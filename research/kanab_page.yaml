@@ -1,0 +1,981 @@
+region: kanab
+checked_at: "2026-12-07"
+places:
+  # ---------------- KANAB ----------------
+  - id: kanab-peekaboo-tour
+    region: kanab
+    name: "Peek-a-boo-Slot-Canyon-Tour ab Kanab (Dreamland Safari Tours, Kanab Tour Company)"
+    kind: tour
+    town: "Kanab, UT"
+    lat: 37.04817
+    lon: -112.52852
+    coord_source: "osm"
+    summary: "Geführte Allrad-Fahrt durch tiefen Sand zu einem schmalen, rot gestreiften Slot. Ohne Allrad kommt ihr nicht hin, mit dem Wohnmobil sowieso nicht."
+    details: "Dreamland Safari Tours fährt eine Tour von ca. 3 h (Drittanbieter-Listing: ca. 113 USD Erwachsene, nicht bestätigt). Kanab Tour Company hat eine kürzere Variante von ca. 1,5 h ab 681 Chinle Drive (Resellerpreise ca. 49–59 USD p. P., nachmittags oft ab 14:00) und teurere UTV-Touren mit Selbstfahren (ca. 175 USD p. P. für 4 h). Dezember-Abfahrtszeiten stehen nirgends verlässlich, also anrufen und für den 21.12. fest buchen, die Feiertagswoche ist voll. Das Wohnmobil bleibt in Kanab stehen, Parken beim Anbieter in der Stadt ist normalerweise kein Problem (S)."
+    url: "https://www.utahsadventurefamily.com/dreamland-safari-tours/"
+    booking: phone
+    phone: "+1 435-644-5506"
+    rv_fit: ok
+    duration: "1,5–3 h je nach Anbieter"
+    cost: "ca. 49–113 USD p. P. (je nach Anbieter, Preise von Resellern, nicht bestätigt)"
+    booking_needed: true
+    best_time: "Mittags bis früher Nachmittag (Slot braucht Sonne im Canyon)"
+    suggested_dates: ["2026-12-21"]
+    tags: [slot, tour, wanderung]
+    uncertain: true
+    uncertain_note: "(S) Stand 7.12. Dezember-Fahrplan und Preise nur über Drittseiten, Telefonnummer aus Verzeichnis. Beim Anbieter bestätigen."
+    sources: ["https://www.utahsadventurefamily.com/dreamland-safari-tours/", "https://www.go-arizona.com/Dreamland-Safari-Tours/", "https://magpie.travel/things-to-do/peekaboo-slot-canyon/df88e93d-1c47-47f7-961e-d84060770576", "https://www.aaa.com/tripcanvas/thing-to-do/peek-a-boo-slot-canyon-small-group-tour-from-kanab-utah-333103P3"]
+    inventory_ids: [kanab-peekaboo-tour]
+
+  - id: kanab-toadstools
+    region: kanab
+    name: "Toadstools Hoodoos (Paria Rimrocks)"
+    kind: activity
+    town: "an der US-89, ca. 70 km östlich von Kanab (UT)"
+    lat: 37.1066
+    lon: -111.8990
+    coord_source: "estimate"
+    summary: "Kurzer, flacher Weg zu Felspilzen aus Sandstein, die im späten Licht gut aussehen."
+    details: "Parkplatz auf der Nordseite der US-89 bei Meile 19,3 (ca. 45 mi östlich von Kanab, Schild BLM „The Toadstools“), 1 km vor der Paria Contact Station. Der Weg ist ca. 0,7 mi (1,1 km) einfach, also ca. 2,5 km hin und zurück, flach, ohne Schotterfahrt. Der Parkplatz ist groß genug für ein Wohnmobil, kann aber voll sein. Die Koordinate ist die der Paria Contact Station, der Parkplatz liegt ca. 2,4 km westlich davon. Kanab–Toadstools 0,9 h, Toadstools–Page 0,7 h. Ideal am Nachmittag 15:00–16:30."
+    url: "https://www.grandcanyontrust.org/?p=14318"
+    booking: none
+    rv_fit: ok
+    price: "kostenlos"
+    duration: "1–1,5 h"
+    distance_km: 2.5
+    best_time: "Nachmittag bis Sonnenuntergang (ca. 17:10)"
+    suggested_dates: ["2026-12-21"]
+    tags: [wanderung, kostenlos, aussicht]
+    uncertain: false
+    sources: ["https://www.grandcanyontrust.org/?p=14318", "https://www.americansouthwest.net/utah/paria_rimrocks"]
+    inventory_ids: [kanab-toadstools]
+
+  - id: kanab-wirepass
+    region: kanab
+    name: "Wire Pass / Buckskin Gulch (nur Tour oder Shuttle)"
+    kind: activity
+    town: "House Rock Valley Road, UT"
+    lat: 37.01911
+    lon: -112.02487
+    coord_source: "osm"
+    summary: "Der Wire-Pass-Slot führt nach 1,7 mi (2,7 km) in die Buckskin Gulch, einen der längsten Slot Canyons der Welt. Mit dem Wohnmobil nicht erreichbar."
+    details: "Die Zufahrt ist die House Rock Valley Road, ca. 8,3 mi (13 km) Piste ab der US-89, nicht regelmäßig gepflegt. Laut BLM-Bericht vom 15.10.2026 ist sie 2WD mit hoher Bodenfreiheit, bei Flut- und Straßenschäden am Ostzugang, passierbar nur wenn es trocken bleibt. Nach Regen wird sie auch für Allrad unpassierbar. Euer Mietvertrag verbietet Schotter, also nur mit Tour oder Shuttle ab Kanab (Anbieter vor Ort erfragen, (S) im Dezember kein gesicherter Fahrplan gefunden). Tagespermit 6,50 USD p. P. über recreation.gov oder am Trailhead, nur Sonnenaufgang bis Sonnenuntergang. Straßenstand beim BLM Kanab: +1 435-644-1200. Kanab–Trailhead 1,3 h."
+    url: "https://www.blm.gov/visit/wire-pass"
+    booking_url: "https://www.recreation.gov/camping/gateways/16450"
+    booking: tour
+    rv_fit: nein
+    price: "6,50 USD p. P. Permit plus Tourpreis"
+    cost: "6,50 USD p. P. Permit, Tour/Shuttle extra"
+    duration: "ca. 3–5 h plus Anfahrt"
+    distance_km: 5.4
+    booking_needed: true
+    best_time: "Vormittag, nur bei trockenem Wetter"
+    suggested_dates: ["2026-12-21"]
+    tags: [slot, wanderung, tour]
+    uncertain: true
+    uncertain_note: "(S) Straßenzustand ändert sich nach jedem Regen, Dezember-Bericht des BLM nicht gefunden, letzter: 15.10.2026."
+    sources: ["https://www.blm.gov/visit/wire-pass", "https://www.blm.gov/sites/default/files/docs/2026-10/2026-10-16_GSENM-Road-Condition-Report.pdf"]
+    inventory_ids: [kanab-wirepass]
+
+  - id: extra-zebra-spooky
+    region: kanab
+    name: "Zebra Slot Canyon / Spooky Gulch (Escalante)"
+    kind: activity
+    town: "Hole-in-the-Rock Road bei Escalante, UT"
+    lat: 37.66168
+    lon: -111.41729
+    coord_source: "osm"
+    summary: "Gestreifter Slot (Zebra) und sehr enger Slot (Spooky) an der Hole-in-the-Rock Road. Ehrliche Einschätzung: zu weit für diese Route."
+    details: "Von Kanab sind es ca. 214 km (3,4 h Auto, mit Wohnmobil ca. 4 h) bis Escalante, dazu Schotterpiste (Hole-in-the-Rock Road: Zebra ca. 7,8 mi ab Escalante, Spooky/Peek-a-Boo erst bei Meile 26, Dry Fork). Eure Mietbedingungen verbieten die Piste, und sie wird bei Regen auch für Allrad unpassierbar. Spooky ist an manchen Stellen nur 25 cm breit. Das lohnt sich nur, wenn ihr Page und den Grand Canyon streicht und eine Nacht in Escalante dranhängt. Empfehlung: lieber die Peek-a-boo-Tour ab Kanab. Straßenstand: Escalante Interagency Visitor Center +1 435-826-5499."
+    url: "https://www.visitutah.com/things-to-do/outdoor-adventures/slot-canyons/peek-a-boo-spooky-gulch/"
+    booking: none
+    rv_fit: nein
+    duration: "ca. 4–6 h plus 2×3,5 h Anfahrt"
+    tags: [slot, wanderung, joker]
+    uncertain: true
+    uncertain_note: "(S) Straßenzustand im Dezember unbekannt. Nur als Joker-Idee, praktisch nicht machbar mit Mietwohnmobil."
+    sources: ["https://www.visitutah.com/things-to-do/outdoor-adventures/slot-canyons/peek-a-boo-spooky-gulch/", "https://www.earthtrekkers.com/hike-zebra-slot-canyon-grand-staircase-escalante"]
+    inventory_ids: [extra-zebra-spooky]
+
+  - id: extra-little-wild-horse
+    region: kanab
+    name: "Little Wild Horse + Bell Canyon (Goblin Valley)"
+    kind: activity
+    town: "San Rafael Swell nahe Goblin Valley, UT"
+    lat: 38.58309
+    lon: -110.80291
+    coord_source: "osm"
+    summary: "Schöne Slot-Wanderung (Rundweg ca. 8 mi, 13 km), aber von Kanab ca. 474 km entfernt. Ehrliche Einschätzung: nicht machbar."
+    details: "Die Straße zum Trailhead ist laut neueren Quellen asphaltiert (Stand Feb. 2026), die Wanderung selbst ist machbar. Das Problem ist die Entfernung: Kanab bis zum Trailhead über 5,5 h Auto, mit Wohnmobil gut 6 h. Das ist ein eigener Tag ohne Page und Grand Canyon, im Dezember mit Dunkelheit ab 17:10 und möglichem Eis im Slot. Nur sinnvoll, wenn ihr die Route ganz umbaut. Straßen- und Wasserstand beim BLM erfragen."
+    url: "https://www.blm.gov/visit/little-wild-horse-trailhead"
+    booking: none
+    rv_fit: ok
+    duration: "4–5 h Wanderung plus ca. 6 h Anfahrt"
+    distance_km: 13
+    tags: [slot, wanderung, joker]
+    uncertain: true
+    uncertain_note: "(S) Nur Joker-Idee."
+    sources: ["https://www.blm.gov/visit/little-wild-horse-trailhead", "https://www.roadtripryan.com/go/t/utah/san-rafael-swell/little-wild-horse-bell-canyon"]
+    inventory_ids: [extra-little-wild-horse]
+
+  - id: kanab-moqui-cave
+    region: kanab
+    name: "Moqui Cave"
+    kind: activity
+    town: "Kanab, UT (US-89, ca. 5 mi nördlich)"
+    lat: 37.11357
+    lon: -112.5553
+    coord_source: "osm"
+    summary: "Kleine Sandsteinhöhle mit Museum und Souvenirs, Roadside-Stopp."
+    details: "Im Sommer 9–19 Uhr geöffnet, im Winter nach Visit Utah „anrufen“ (+1 435-644-8525). Eintritt früher ca. 7 USD (2020, nicht bestätigt). Parken mit Wohnmobil an der US-89 ist unproblematisch. Dauer ca. 30 min. Manche Seiten melden „vorübergehend geschlossen“."
+    url: "https://www.visitutah.com/Places-To-Go/Cities-and-Towns/Kanab/Moqui-Cave"
+    booking: phone
+    phone: "+1 435-644-8525"
+    rv_fit: ok
+    duration: "ca. 0,5 h"
+    tags: [kultur]
+    uncertain: true
+    uncertain_note: "(S) Winteröffnung unklar, vorher anrufen."
+    sources: ["https://www.visitutah.com/Places-To-Go/Cities-and-Towns/Kanab/Moqui-Cave"]
+    inventory_ids: []
+
+  - id: kanab-coral-pink-dunes
+    region: kanab
+    name: "Coral Pink Sand Dunes State Park (Tagesbesuch)"
+    kind: activity
+    town: "Kanab, UT (ca. 31 km, 0,5 h)"
+    lat: 37.04059
+    lon: -112.71315
+    coord_source: "osm"
+    summary: "Rosa Sanddünen, im Winter ruhig. Gut für einen Spaziergang und Fotos, nicht zum Befahren."
+    details: "Park und Campingplatz sind laut Utah State Parks geöffnet (Stand der Seite 22.1.2026, aktuelles Wetter am 7.12.: klar, bis 12.12. kein Niederschlag). Sonnenuntergang dort ca. 17:13. Die Zufahrt ist asphaltiert. Dünen nur zu Fuß betreten, sandige Wege nicht mit dem Wohnmobil befahren. Eintritt pro Fahrzeug (Preis vor Ort, (S))."
+    url: "https://stateparks.utah.gov/parks/coral-pink/"
+    booking: none
+    phone: "+1 801-538-7220"
+    rv_fit: ok
+    duration: "1–2 h"
+    tags: [aussicht, wanderung]
+    uncertain: false
+    sources: ["https://stateparks.utah.gov/parks/coral-pink/current-conditions"]
+    inventory_ids: []
+
+  - id: kanab-best-friends
+    region: kanab
+    name: "Best Friends Animal Sanctuary (Welcome Center)"
+    kind: activity
+    town: "Kanab, UT (ca. 10 km nördlich)"
+    lat: 37.12584
+    lon: -112.54404
+    coord_source: "osm"
+    summary: "Tierheim mit Besucherzentrum im Angel Canyon, kostenlos, mit Rundgang durch einzelne Bereiche."
+    details: "Laut Betreiber täglich 8–17 Uhr (ein anderes Listing nennt 18 Uhr fürs Welcome Center), an Weihnachten geschlossen. Zweistündige Touren starten am Welcome Center, Anmeldung vorher online oder per Telefon (+1 435-688-2327). Ca. 20 min von Kanab, Parken ok. Ideal als Alternative mit schlechtem Wetter."
+    url: "https://bestfriends.org/visit"
+    booking: phone
+    phone: "+1 435-688-2327"
+    rv_fit: ok
+    price: "kostenlos (Spenden willkommen)"
+    duration: "1–2 h"
+    closed_dates: ["2026-12-25"]
+    tags: [tiere, pausentag]
+    uncertain: false
+    sources: ["https://bestfriends.org/visit"]
+    inventory_ids: []
+
+  - id: kanab-belly-dragon
+    region: kanab
+    name: "Belly of the Dragon (Betonröhre unter der US-89)"
+    kind: activity
+    town: "UT-9 / US-89, nördlich von Kanab"
+    lat: 37.21106
+    lon: -112.68416
+    coord_source: "osm"
+    summary: "Gewölbte Entwässerungsröhre mit Sandsteinwänden, ca. 150 m lang. Kurzer Stopp, kostenlos."
+    details: "Liegt in der Nähe von Mount Carmel Junction. Für Dezember 2026 keine bestätigte Info zu Zugang oder Zustand gefunden. Parken am Straßenrand, Wohnmobil eher knapp. Nur ansehen, wenn ihr ohnehin dort vorbeikommt. Mit dem Mount-Carmel-Tunnel-Verbot passt der Umweg für euch nicht zur Route."
+    url: "https://www.visitutah.com/places-to-go/cities-and-towns/kanab/"
+    booking: none
+    rv_fit: knapp
+    price: "kostenlos"
+    duration: "ca. 0,5 h"
+    tags: [kostenlos, kultur]
+    uncertain: true
+    uncertain_note: "(S) Lage laut OSM, Zugang und Zustand nicht geprüft."
+    sources: ["https://photon.komoot.io/api/?q=Belly+of+the+Dragon+Kanab&limit=1"]
+    inventory_ids: []
+
+  - id: kanab-rv-corral
+    region: kanab
+    name: "Kanab RV Corral"
+    kind: camp
+    camp_type: private
+    town: "Kanab, UT"
+    lat: 37.03923
+    lon: -112.52525
+    coord_source: "osm"
+    summary: "Privater RV-Park mitten in Kanab, zu Fuß zu Läden und Restaurants."
+    details: "Zuletzt gemeldeter Preis ca. 48–50 USD/Nacht (2024), Wintertarif nicht bestätigt. Reservierung per Telefon oder Campspot. Offenes Wasser kann im Frost abgestellt sein, Hookups vor Ort erfragen. Telefon laut Verzeichnis +1 435-644-5330."
+    url: "https://www.campspot.com/park/kanab-rv-corral-kanab-ut"
+    booking_url: "https://www.campspot.com/park/kanab-rv-corral-kanab-ut"
+    booking: website
+    rv_max_ft: null
+    rv_fit: ok
+    hookups: "Strom/Wasser/Abwasser (Details vor Ort erfragen)"
+    water: true
+    dump: true
+    price: "ca. 48–50 USD/Nacht (Stand 2024/25)"
+    phone: "+1 435-644-5330"
+    season: "vermutlich ganzjährig, (S)"
+    tags: [rv-tipp, versorgung]
+    uncertain: true
+    uncertain_note: "(S) Winteröffnung und Preis anrufen."
+    sources: ["https://www.campspot.com/park/kanab-rv-corral-kanab-ut", "https://campgrounds.rvlife.com/regions/utah/kanab/kanab-rv-corral-2971"]
+    inventory_ids: []
+
+  - id: kanab-hitch-n-post
+    region: kanab
+    name: "Hitch'n Post RV Park"
+    kind: camp
+    camp_type: private
+    town: "Kanab, UT"
+    lat: 37.04224
+    lon: -112.52489
+    coord_source: "osm"
+    summary: "Kleiner privater Park in der Stadt, Supermarkt in Gehweite."
+    details: "Preise ca. 40–54 USD (Verzeichnisse). Eine Gästin meldete im Juni 2026 eine Vorauszahlung ohne Rückmeldung, also telefonisch bestätigen lassen (+1 435-644-2142 laut Verzeichnis). Dump und Wasser am Platz (S)."
+    url: "https://www.campspot.com/park/hitch-n-post-rv-park-kanab-ut"
+    booking_url: "https://www.campspot.com/park/hitch-n-post-rv-park-kanab-ut"
+    booking: website
+    rv_fit: ok
+    hookups: "Strom/Wasser/Abwasser (S)"
+    water: true
+    dump: true
+    price: "ca. 40–54 USD/Nacht"
+    phone: "+1 435-644-2142"
+    season: "vermutlich ganzjährig, (S)"
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Reservierungsproblem im Juni 2026 gemeldet."
+    sources: ["https://campendium.com/hitch-n-post-rv-park", "https://www.campspot.com/park/hitch-n-post-rv-park-kanab-ut/reviews"]
+    inventory_ids: []
+
+  - id: kanab-crazy-horse
+    region: kanab
+    name: "Crazy Horse RV Resort / Campark"
+    kind: camp
+    camp_type: private
+    town: "Kanab, UT"
+    lat: 37.04421
+    lon: -112.51672
+    coord_source: "osm"
+    summary: "Größerer privater Platz am Ortsrand, ganzjährig geöffnet."
+    details: "Coast Resorts nennt Öffnung 1.1.–31.12. Preise ca. 25–50 USD (The Dyrt, Spanne je Platztyp). Telefon +1 435-644-2782. Winterpreise anrufen."
+    url: "https://www.coastresorts.com/directory/_display.cfm/RCODE-2662/rbtid-2662/rez-0"
+    booking: phone
+    rv_fit: ok
+    hookups: "Strom/Wasser/Abwasser (S)"
+    water: true
+    dump: true
+    price: "ca. 25–50 USD/Nacht (Spanne)"
+    phone: "+1 435-644-2782"
+    season: "ganzjährig"
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preise ohne Datum."
+    sources: ["https://www.coastresorts.com/directory/_display.cfm/RCODE-2662/rbtid-2662/rez-0", "https://campendium.com/crazy-horse-rv-resort"]
+    inventory_ids: []
+
+  - id: kanab-coral-pink-cg
+    region: kanab
+    name: "Coral Pink Sand Dunes State Park Campground"
+    kind: camp
+    camp_type: state
+    town: "Kanab, UT (31 km westlich)"
+    lat: 37.03912
+    lon: -112.72901
+    coord_source: "osm"
+    summary: "Staatsparkplatz mit Anschlüssen bei den Dünen, ruhig und sternenklar."
+    details: "Offen laut Utah State Parks (Stand 22.1.2026). Etwa 12 Plätze mit Strom und Wasser, 16 ohne Anschlüsse (RVshare). Längenangaben widersprüchlich (32 ft alt, 100+ ft neuer), eure 25 ft passen sicher. Reservieren über Utah State Parks oder Telefon +1 801-538-7220 (Mo–Fr 8–17 Uhr). Dump am Park soll kostenlos sein (RVingLife). Nachts um 0 °C und kälter, im Winter Frostschutz beachten."
+    url: "https://stateparks.utah.gov/parks/coral-pink/"
+    booking_url: "https://utahstateparks.reserveamerica.com/"
+    booking: utahstateparks
+    rv_max_ft: null
+    rv_fit: ok
+    hookups: "ca. 12 Plätze mit Strom/Wasser, Rest trocken"
+    water: true
+    dump: true
+    showers: true
+    price: "ca. 30–45 USD/Nacht (S)"
+    phone: "+1 801-538-7220"
+    season: "ganzjährig"
+    tags: [sterne, rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preis und Längenlimit nicht bestätigt."
+    sources: ["https://stateparks.utah.gov/parks/coral-pink/current-conditions", "https://rvshare.com/state-parks/utah/coral-pink-sand-dunes-state-park"]
+    inventory_ids: []
+
+  - id: kanab-blm-paria-dispersed
+    region: kanab
+    name: "BLM-Freicamping Paria Valley Road (bei Toadstools)"
+    kind: camp
+    camp_type: blm
+    town: "US-89 östlich Kanab, UT"
+    lat: 37.1066
+    lon: -111.8990
+    coord_source: "estimate"
+    summary: "Großer, flacher, kostenloser Platz nahe der Paria Contact Station. Nur als Notfall oder Spartipp."
+    details: "Nur ein Nutzerlisting bei The Dyrt („Paria Valley Road BLM Dispersed“), nicht offiziell bestätigt. Keine Anschlüsse, kein Wasser, im Winter Frost. Die Koordinate ist die der Paria Contact Station. Ob die Zufahrt von der US-89 asphaltiert oder Schotter ist, ist (S) unklar. Eure Regel: keine Schotterpisten. Nur nutzen, wenn der Parkplatz direkt an der Straße liegt."
+    url: "https://thedyrt.com/camping/utah/paria-valley-road-blm-dispersed-near-toadstool-hoodoos"
+    booking: none
+    rv_fit: unklar
+    hookups: "keine"
+    water: false
+    dump: false
+    price: "kostenlos"
+    season: "ganzjährig"
+    tags: [kostenlos]
+    uncertain: true
+    uncertain_note: "(S) Zufahrt nicht geprüft."
+    sources: ["https://thedyrt.com/camping/utah/paria-valley-road-blm-dispersed-near-toadstool-hoodoos"]
+    inventory_ids: []
+
+  - id: kanab-supply
+    region: kanab
+    name: "Kanab: Einkauf, Dump, Propan"
+    kind: supply
+    town: "Kanab, UT"
+    lat: 37.04241
+    lon: -112.52264
+    coord_source: "osm"
+    summary: "Honey's Marketplace als Supermarkt, Dump am Coral Pink Park und in der Stadt."
+    details: "Supermarkt: Honey's Marketplace (Lage laut OSM). Dump: Coral Pink Sand Dunes (ca. 10 mi, laut RVingLife kostenlos), Sanidumps nennt außerdem eine städtische Station in Kanab (Lage nicht geprüft). Propan: ein Nutzer nennt die Tankstelle am Grand Plateau RV Resort (täglich 10–14 Uhr), Grand Plateau nicht verifiziert. Besser den RV-Park fragen, bei dem ihr übernachtet. Diesel/Benzin gibt es im Ort."
+    url: "https://sanidumps.com/utah-kanab-rv-dumpsite"
+    booking: none
+    rv_fit: ok
+    tags: [versorgung]
+    uncertain: true
+    uncertain_note: "(S) Öffnungszeiten 24./25.12. und Propan-Station nicht bestätigt."
+    sources: ["https://sanidumps.com/utah-kanab-rv-dumpsite", "https://www.rvinglife.com/utah-kanab-rv-dumpsite", "https://maps.campendium.com/us/kanab-ut/camping-rv/grand-plateau-rv-resort"]
+    inventory_ids: []
+  # ---------------- PAGE ----------------
+  - id: page-wahweap-cg
+    region: page
+    name: "Wahweap Campground & RV Park (Lake Powell)"
+    kind: camp
+    camp_type: nps
+    town: "Page, AZ"
+    lat: 36.99773
+    lon: -111.4996
+    coord_source: "osm"
+    summary: "Großer Platz am See, von Lake Powell Resorts betrieben, ganzjährig geöffnet, mit Vollanschluss-Loops."
+    details: "Laut Verzeichnissen ca. 90–139 Plätze mit Strom (30/50 A), Wasser und Abwasser, dazu ca. 112 trockene Plätze. Zuletzt gemeldeter Preis 64 USD (Juni 2026), andere Quellen bis 100 USD, Winterpreis anrufen. Reservierung über lakepowell.com oder +1 800-528-6154, Campstore +1 928-645-1059. Auf dem Gelände gibt es eine Dump Station (auch für Gäste). Im Dezember ist es ruhig, plant trotzdem die Reservierung für den 21. und 22.12. jetzt. 13 km bis ins Zentrum von Page. Strom zum Heizen ist hier die große Hilfe."
+    url: "https://www.lakepowell.com/"
+    booking_url: "https://www.lakepowell.com/"
+    booking: website
+    rv_fit: ok
+    hookups: "Vollanschluss 30/50 A, Wasser, Abwasser (Loops), daneben trockene Plätze"
+    water: true
+    dump: true
+    showers: true
+    price: "ca. 64–100 USD/Nacht mit Vollanschluss (S)"
+    phone: "+1 928-645-1059"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-21", "2026-12-22"]
+    tags: [rv-tipp, versorgung]
+    uncertain: true
+    uncertain_note: "(S) Winterpreise und Länge nicht bestätigt, keine Winterseite gefunden."
+    sources: ["https://www.recreation.gov/camping/poi/258805", "https://campendium.com/wahweap-campground-rv-park", "https://www.aaa.com/tripcanvas/campground/wahweap-campground-%26-rv-park-NPS97FC7F59_6472_4AB6_A411_A7E6874680BD"]
+    inventory_ids: [page-wahweap]
+
+  - id: page-lake-powell-cg
+    region: page
+    name: "Page Lake Powell Campground"
+    kind: camp
+    camp_type: private
+    town: "Page, AZ"
+    lat: 36.90134
+    lon: -111.45235
+    coord_source: "osm"
+    summary: "Privater Platz im Ort, ganzjährig, ca. 5 min zu Safeway und Tankstellen."
+    details: "Rund 130 Plätze, drei Viertel mit Vollanschluss, Preis ca. 60–65 USD (Campendium, 3/2026), Spanne 28–125 USD je Platz. Telefon +1 928-614-9146 laut Verzeichnis. Eine Dump im Ort (Coppermine Rd) kostet für Nichtgäste 4,05 USD. Guter Ausgangspunkt für Einkäufe am 22.12."
+    url: "https://www.goodsam.com/campgrounds-rv-parks/arizona/page/page-lake-powell-campground-740003681"
+    booking: phone
+    rv_fit: ok
+    hookups: "Strom/Wasser/Abwasser"
+    water: true
+    dump: true
+    showers: true
+    price: "ca. 60–65 USD/Nacht"
+    phone: "+1 928-614-9146"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-21", "2026-12-22"]
+    tags: [rv-tipp, versorgung]
+    uncertain: true
+    uncertain_note: "(S) Preis Winter und Telefon aus Verzeichnis."
+    sources: ["https://maps.campendium.com/us/page-az/camping-rv/page-lake-powell-campground-page-az", "https://www.goodsam.com/campgrounds-rv-parks/arizona/page/page-lake-powell-campground-740003681"]
+    inventory_ids: []
+
+  - id: page-lone-rock
+    region: page
+    name: "Lone Rock Beach (Strandcamping)"
+    kind: camp
+    camp_type: nps
+    town: "Big Water, UT (Glen Canyon NRA, 22 km nördlich von Page)"
+    lat: 37.01553
+    lon: -111.53803
+    coord_source: "osm"
+    summary: "Primitives Camping direkt am Seeufer, first come first served, im Winter nur mit Vakuumtoiletten."
+    details: "Laut NPS ca. 14 USD pro Fahrzeug und Nacht (Listing, Stand unklar), dazu gilt Eintritt für Glen Canyon NRA (Pass gilt, sonst Gebühr, (S)). Im Winter sind Wasser, Duschen und Dump geschlossen, nur Vakuumtoiletten, Camping und Tagesbesuch sind offen. Die Asphaltstraße endet vor dem Strand, danach wird es sandig, das Wohnmobil bleibt am festen Rand, sonst ist Festfahren (Abschleppen nicht garantiert) das Risiko. Auf dem Strand fahren Quads und Buggys. Es gibt eine fahrzeugfreie Zone. Als Spartipp oder Sonnenuntergang sehr gut, als Weihnachtswoche-Nachtplatz nur mit vollem Wassertank."
+    url: "https://www.nps.gov/glca/planyourvisit/lone-rock-beach.htm"
+    booking: fcfs
+    rv_fit: knapp
+    hookups: "keine"
+    water: false
+    dump: false
+    showers: false
+    price: "ca. 14 USD/Nacht plus Eintritt"
+    season: "ganzjährig (nur Vakuumtoiletten im Winter)"
+    suggested_dates: ["2026-12-21", "2026-12-22"]
+    tags: [strand, sterne, sonnenuntergang]
+    uncertain: true
+    uncertain_note: "(S) Gebühr und Sandzustand vor Ort prüfen, Seestand schwankt."
+    sources: ["https://www.nps.gov/glca/planyourvisit/lone-rock-beach.htm", "https://www.nps.gov/glca/planyourvisit/seasonalhours.htm"]
+    inventory_ids: []
+
+  - id: page-walmart
+    region: page
+    name: "Walmart Supercenter Page (Übernachten nach Rückfrage)"
+    kind: camp
+    camp_type: walmart
+    town: "Page, AZ (1017 W Haul Rd)"
+    lat: 36.90488
+    lon: -111.48721
+    coord_source: "osm"
+    summary: "Parkplatz-Übernachtung laut Reisenden meist geduldet, immer vorher im Laden fragen."
+    details: "Campendium und Allstays melden langjährig, dass Übernachten ok ist, ein Besucher bekam kürzlich die Erlaubnis am Servicecounter. Store-Telefon laut Verzeichnis +1 928-645-2622. Ohne Anschlüsse, kostenlos. Walmart schließt üblicherweise am 25.12., am 24.12. früher (S). Maverik mit kostenloser Dump liegt 0,5 mi nördlich."
+    url: "https://campendium.com/walmart-page-az"
+    booking: none
+    rv_fit: ok
+    hookups: "keine"
+    water: false
+    dump: false
+    price: "kostenlos"
+    phone: "+1 928-645-2622"
+    season: "ganzjährig, Erlaubnis vor Ort"
+    closed_dates: ["2026-12-25"]
+    suggested_dates: ["2026-12-22"]
+    tags: [kostenlos, versorgung]
+    uncertain: true
+    uncertain_note: "(S) Erlaubnis im Laden klären, städtische Regeln können sich geändert haben."
+    sources: ["https://campendium.com/walmart-page-az", "https://allstays.com/c/Walmart/AZ-Page-Wal-Mart-1442.htm"]
+    inventory_ids: []
+
+  - id: page-glen-canyon-dam
+    region: page
+    name: "Glen Canyon Dam und Visitor Center"
+    kind: viewpoint
+    town: "Page, AZ"
+    lat: 36.93711
+    lon: -111.48415
+    coord_source: "osm"
+    summary: "Staumauer über dem Colorado, Aussicht auf die Brücke und den Canyon. Kurzer Stopp, kostenlos."
+    details: "Brücke und Dam Overlook sind frei zugänglich, das Visitor Center hat Winterzeiten (S) und zeitweise Führungen. Parken für Wohnmobile ok. Fotos am besten bei Gegenlicht am Vormittag. Dauer 30–60 min."
+    url: "https://www.nps.gov/glca/index.htm"
+    booking: none
+    rv_fit: ok
+    price: "kostenlos (Eintritt Glen Canyon NRA je nach Pass)"
+    duration: "0,5–1 h"
+    tags: [aussicht, kostenlos]
+    uncertain: true
+    uncertain_note: "(S) Visitor-Center-Zeiten im Dezember nicht geprüft."
+    sources: ["https://www.nps.gov/glca/index.htm"]
+    inventory_ids: []
+
+  - id: page-horseshoe
+    region: page
+    name: "Horseshoe Bend (Sonnenaufgang)"
+    kind: viewpoint
+    town: "Page, AZ"
+    lat: 36.88045
+    lon: -111.51613
+    coord_source: "osm"
+    summary: "Aussicht auf die Schlinge des Colorado, 2,4 km hin und zurück auf Sandweg."
+    details: "Parkplatz mit Bus/RV-Plätzen. Gebühr 10 USD pro Fahrzeug (City of Page, Pass gilt nicht), an Feiertagen kann der Schalter nur Bargeld nehmen, also 10 USD bar mitnehmen. Das Tor öffnet bei Sonnenaufgang, Sonnenaufgang am 22.12. ca. 7:35, dann ist es am Rand noch schattig, Licht ab ca. 8:00. Kein Übernachten auf dem Parkplatz. Fester Sandweg, ca. 90 m Abstieg, Absturzkante ohne Geländer."
+    url: "https://horseshoebend.com/parking-fees/"
+    booking: none
+    rv_fit: ok
+    price: "10 USD pro Fahrzeug"
+    cost: "10 USD pro Fahrzeug, bar an Feiertagen"
+    duration: "1–1,5 h"
+    distance_km: 2.4
+    best_time: "Sonnenaufgang bis 9:00"
+    suggested_dates: ["2026-12-22"]
+    tags: [aussicht, sonnenaufgang]
+    uncertain: false
+    sources: ["https://horseshoebend.com/parking-fees/", "https://www.nps.gov/glca/planyourvisit/horseshoe-bend.htm"]
+    inventory_ids: [page-horseshoe]
+
+  - id: page-lower-antelope
+    region: page
+    name: "Lower Antelope Canyon (Ken's Tours, Dixie's)"
+    kind: tour
+    town: "Page, AZ (Indian Route 222)"
+    lat: 36.90431
+    lon: -111.41329
+    coord_source: "osm"
+    summary: "Enger Slot mit Treppen und Leitern, nur mit Navajo-Guide. Im Dezember kommt kein Lichtstrahl bis unten."
+    details: "Zwei Anbieter am Eingang. Dixie's: ca. 80,50 USD all inclusive, Winterzeiten ca. 8:45–14:45, Telefon +1 928-640-1761, Adresse Indian Route 222. Ken's Tours: Navajo-Permit 15 USD pro Person ist im Preis, Preise stehen nicht auf der Seite, Telefon +1 928-645-6997. Reseller verlangen 85–94 USD. Alle Zeiten in Arizona-Zeit (MST). Nur bestimmte Gruppen laufen in der Nebensaison, bei Schnee oder Kälte kann gesperrt sein. Mehr Treppen als Upper, enger, dauert ca. 1,5 h. Navajo-Parks sind am 25.12. und 1.1. laut Navajo-Parks-Seite zu, einer der Anbieter sagt offen an Feiertagen (S). Vor dem 22.12. buchen."
+    url: "https://antelopelowercanyon.com/tour-information"
+    booking_url: "https://antelopelowercanyon.com/tours"
+    booking: website
+    rv_fit: ok
+    price: "ca. 80–94 USD p. P. inkl. Navajo-Permit (S)"
+    cost: "ca. 80,50 USD p. P. (Dixie's), Ken's inkl. 15 USD Permit"
+    duration: "ca. 1,5 h"
+    booking_needed: true
+    best_time: "Vormittag, 9–11 Uhr"
+    closed_dates: ["2026-12-25", "2027-01-01"]
+    suggested_dates: ["2026-12-22"]
+    tags: [slot, tour]
+    uncertain: true
+    uncertain_note: "(S) Feiertagsschließung Antelope-Anbieter unklar, Preise nach Anbieter, 2026er Navajo-Gebühren sind seit 1.1.2026 erhöht."
+    sources: ["https://antelopelowercanyon.com/tour-information", "https://lowerantelope.com/terms-of-service/", "https://www.visitarizona.com/directory/dixies-lower-antelope-canyon-tours", "https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/"]
+    inventory_ids: [page-lower-antelope]
+
+  - id: page-upper-antelope
+    region: page
+    name: "Upper Antelope Canyon (nur als Info)"
+    kind: info
+    town: "Page, AZ"
+    lat: 36.8619
+    lon: -111.3743
+    coord_source: "estimate"
+    summary: "Breiter Slot ohne Treppen, aber teuer und im Dezember ohne Lichtstrahlen. Für euch zweite Wahl."
+    details: "Lichtstrahlen gibt es nur ca. Ende März bis Anfang Oktober um die Mittagszeit. Im Dezember kostet Upper mehr als Lower (Reseller meist über 100 USD, nicht verifiziert) bei weniger Lichteffekt. Upper fällt weg, besser Lower oder Canyon X. Die Koordinate ist eine grobe Schätzung."
+    url: "https://www.antelopecanyon.com/"
+    booking: tour
+    rv_fit: ok
+    tags: [slot, tour]
+    uncertain: true
+    uncertain_note: "(S) Preis nicht geprüft."
+    sources: ["https://www.antelopecanyon.com/off-season-tours/"]
+    inventory_ids: []
+
+  - id: page-canyon-x
+    region: page
+    name: "Canyon X (Antelope Canyon X)"
+    kind: tour
+    town: "Page, AZ"
+    lat: 36.81994
+    lon: -111.30879
+    coord_source: "osm"
+    summary: "Slot mit weniger Besuchern, ohne Leitern, mit Offroad-Anfahrt im Tourfahrzeug."
+    details: "Reseller: Wanderführung ca. 60–80 USD p. P. mit Navajo-Permit (8 USD) im Preis, Fotografentour ca. 235 USD. Alle Zeiten in Arizona-Zeit. Das Wohnmobil bleibt am Treffpunkt. Buchen über den Anbieter, im Dezember laufen nur wenige Abfahrten, also früh anrufen."
+    url: "https://www.aaa.com/tripcanvas/thing-to-do/canyon-x-antelope-tour-from-page-arizona-5350P5"
+    booking: tour
+    rv_fit: ok
+    price: "ca. 60–80 USD p. P."
+    cost: "ca. 60–80 USD p. P. (Reseller)"
+    duration: "ca. 1,5–2 h"
+    booking_needed: true
+    suggested_dates: ["2026-12-22"]
+    tags: [slot, tour]
+    uncertain: true
+    uncertain_note: "(S) Preise nur von Resellern."
+    sources: ["https://www.aaa.com/tripcanvas/thing-to-do/canyon-x-antelope-tour-from-page-arizona-5350P5", "https://www.aaa.com/tripcanvas/thing-to-do/antelope-canyon-x-ticket-with-upgrade-option-to-photo-tour-150592P11"]
+    inventory_ids: [page-canyon-x]
+
+  - id: page-waterholes
+    region: page
+    name: "Waterholes Canyon"
+    kind: activity
+    town: "Page, AZ"
+    lat: 36.88045
+    lon: -111.51613
+    coord_source: "estimate"
+    summary: "Kurze Slot-Runde mit Leitern am Rand von Page, nur mit Navajo-Guide/Permit."
+    details: "Anbieter und Preise nicht geprüft, Dauer ca. 1,5 h mit kurzen Leitern. Koordinate ist die vom Horseshoe Bend (ungefähr nebenan), nicht exakt. Bei Regen nicht betreten (Flutgefahr). Vor Ort bei einem Anbieter in Page buchen."
+    booking: tour
+    rv_fit: ok
+    duration: "ca. 1,5 h"
+    suggested_dates: ["2026-12-22"]
+    tags: [slot, wanderung]
+    uncertain: true
+    uncertain_note: "(S) Anbieter, Preis, Zeiten nicht verifiziert."
+    sources: ["https://www.visitarizona.com/"]
+    inventory_ids: [page-waterholes]
+
+  - id: page-kayak
+    region: page
+    name: "Antelope Canyon Kayak (Lake Powell)"
+    kind: info
+    town: "Page, AZ"
+    lat: 36.9167
+    lon: -111.4833
+    coord_source: "estimate"
+    summary: "Im Dezember zu kalt: Wasser um 8–10 °C, wenige Touren."
+    details: "Keine Dezember-Touren gefunden. Nur bei Windstille und sehr guten Verhältnissen sinnvoll, sonst weglassen. Die Koordinate ist grob (Page)."
+    booking: tour
+    rv_fit: ok
+    tags: [tour]
+    uncertain: true
+    uncertain_note: "(S) Nicht geprüft, wahrscheinlich nicht verfügbar."
+    sources: ["https://www.nps.gov/glca/index.htm"]
+    inventory_ids: []
+
+  - id: page-wahweap-overlook
+    region: page
+    name: "Wahweap Overlook (Sonnenuntergang)"
+    kind: viewpoint
+    town: "Page, AZ"
+    lat: 36.96897
+    lon: -111.49896
+    coord_source: "osm"
+    summary: "Aussicht über Lake Powell und Wahweap Bay, kostenlos, kurzer Aufstieg."
+    details: "Sonnenuntergang um den 22.12. ca. 17:10 Arizona-Zeit (MST). Mit dem Wohnmobil an der Wahweap Marina vorbei anfahren, auf dem Platz können Wohnmobile parken. Danach zurück zum Campground, nicht im Dunkeln spät fahren."
+    url: "https://www.nps.gov/glca/index.htm"
+    booking: none
+    rv_fit: ok
+    price: "kostenlos"
+    duration: "ca. 1 h"
+    best_time: "17:00 Uhr"
+    suggested_dates: ["2026-12-22"]
+    tags: [sonnenuntergang, aussicht, kostenlos]
+    uncertain: false
+    sources: ["https://www.nps.gov/glca/index.htm"]
+    inventory_ids: [page-wahweap-overlook]
+
+  - id: page-rim-trail
+    region: page
+    name: "Page Rim Trail und Aussichtspunkte (New Wave, Lake Powell Overlook)"
+    kind: activity
+    town: "Page, AZ"
+    lat: 36.92082
+    lon: -111.45882
+    coord_source: "osm"
+    summary: "Rundweg von ca. 16 km (in Teilen kürzer) rund um Page mit Blick auf den See, ideal für ein bis zwei Stunden Pause."
+    details: "Der Rim View Trail ist asphaltiert/Sandweg, ohne Gebühr, startet im Ort (mehrere Zugänge). „New Wave“ und „Lake Powell Overlook“ nicht eindeutig verortet, Orte vor Ort mit der Karte prüfen. Gut als Alternative zu Kosten-intensiven Slot-Touren am Nachmittag."
+    url: "https://www.cityofpage.org/"
+    booking: none
+    rv_fit: ok
+    price: "kostenlos"
+    duration: "1–3 h"
+    tags: [wanderung, aussicht, kostenlos]
+    uncertain: true
+    uncertain_note: "(S) Lage und Zugänge nicht verifiziert."
+    sources: ["https://www.cityofpage.org/"]
+    inventory_ids: []
+
+  - id: page-safeway
+    region: page
+    name: "Safeway Page (Großeinkauf)"
+    kind: supply
+    town: "Page, AZ"
+    lat: 36.91579
+    lon: -111.45769
+    coord_source: "osm"
+    summary: "Supermarkt für den Großeinkauf am 22.12."
+    details: "Öffnungszeiten 24./25.12. nicht gefunden (S). Üblich: Heiligabend früherer Schluss, 25.12. oft zu oder kurz. Deshalb Großeinkauf am 22.12. und spätestens am 23.12. morgens, falls ihr nach Monument Valley fahrt."
+    booking: none
+    rv_fit: ok
+    suggested_dates: ["2026-12-22"]
+    tags: [versorgung]
+    uncertain: true
+    uncertain_note: "(S) Feiertagszeiten telefonisch klären."
+    sources: ["https://photon.komoot.io/api/?q=Safeway+Page+Arizona&limit=1"]
+    inventory_ids: []
+
+  - id: page-versorgung
+    region: page
+    name: "Page: Tanken, Dump, Propan, Wasser"
+    kind: supply
+    town: "Page, AZ"
+    lat: 36.90855
+    lon: -111.48292
+    coord_source: "osm"
+    summary: "Maverik (701 Tunnel Rd) mit kostenloser Dump, plus Shell und Pilot."
+    details: "Maverik: Dump hinter den Zapfsäulen, kostenlos, ein Loch, 24 h laut Verzeichnis, Telefon +1 928-645-2696. Shell (901 N US-89): Dump kostenlos mit Spülwasser (Meldung von 2020). Pilot (101 W Glen Dr) ebenfalls als Dump geführt. Lake Powell RV Dump (849 S Coppermine Rd) kostet Nichtgäste 4,05 USD, Wahweap hat eine Dump auf dem Gelände. Propan in Page nicht belegt (S), im RV-Park nachfragen. Diesel/Benzin an Maverik, Shell, Pilot. Plan für den 22.12.: Grauwasser leeren, Frischwasser füllen, Propan voll, Tank voll, 2 bis 3 Kanister Wasser für den Grand Canyon."
+    url: "https://campendium.com/maverik-gas-station-page-az"
+    booking: none
+    rv_fit: ok
+    dump: true
+    water: true
+    suggested_dates: ["2026-12-22"]
+    tags: [versorgung]
+    uncertain: true
+    uncertain_note: "(S) Propan, Feiertagszeiten und Dump-Status vor Ort prüfen."
+    sources: ["https://maps.campendium.com/us/page-az/places/maverik-gas-station-rv-dump", "https://campendium.com/shell-gas-station-page-az", "https://campendium.com/wahweap-dump-station", "https://www.sanidumps.com/arizona-page-rv-dumpsite"]
+    inventory_ids: [page-versorgung]
+
+  # ---------------- MONUMENT VALLEY ----------------
+  - id: mv-park
+    region: monumentvalley
+    name: "Monument Valley Navajo Tribal Park (Eintritt, Valley Drive)"
+    kind: info
+    town: "Oljato-Monument Valley, UT/AZ"
+    lat: 36.98241
+    lon: -110.1118
+    coord_source: "osm"
+    summary: "Navajo-Park mit Aussichtspunkt am Visitor Center. Der 17-Meilen-Valley-Drive ist für Wohnmobile verboten."
+    details: "Winterzeiten ab 17.10.2026: Visitor Center und Scenic Drive 8–17 Uhr, letzte Einfahrt in den Drive 14:30, Mautstelle 7–19 Uhr. Eintritt 10 USD p. P. pro Tag (Navajo-Parks-Seite zeigt teils 8 USD, Gebührenerhöhung zum 1.1.2026 angekündigt), plus laut einer Seite 15 USD pro Fahrzeug (S). National-Park-Pass gilt nicht. Geschlossen am 25.12. und 1.1., außerdem an Thanksgiving. Bei schlechtem Wetter kann gesperrt sein. Motorräder, RVs und Wohnmobile sind auf dem Valley Drive verboten, also nur mit Tour."
+    url: "https://navajonationparks.org/tribal-parks/monument-valley/"
+    booking: none
+    phone: "+1 928-357-4207"
+    rv_fit: ok
+    price: "10 USD p. P. (plus ggf. 15 USD pro Fahrzeug, S)"
+    cost: "10 USD p. P."
+    season: "ganzjährig, Winterzeiten ab 17.10."
+    closed_dates: ["2026-12-25", "2027-01-01"]
+    tags: [aussicht, kultur, joker]
+    uncertain: true
+    uncertain_note: "(S) Fahrzeuggebühr widersprüchlich."
+    sources: ["https://navajonationparks.org/tribal-parks/monument-valley/", "https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/", "https://navajonationparks.org/entry-fee/"]
+    inventory_ids: []
+
+  - id: mv-jeeptour
+    region: monumentvalley
+    name: "Jeep-Tour Valley Drive mit Navajo-Guide"
+    kind: tour
+    town: "Monument Valley, UT/AZ"
+    lat: 36.98241
+    lon: -110.1118
+    coord_source: "osm"
+    summary: "Geführte Allradtour über den Valley Drive, 1,5 bis 2,5 h."
+    details: "Rund 25 Anbieter sind zugelassen (Liste auf navajonationparks.org, z. B. Sacred Monument Tours +1 435-727-3218, Simpson's Trailhandler +1 888-723-6236, Goulding's Tour +1 435-727-3225, Navajo Spirit Tours +1 435-444-7773). Reseller: 1,5 h ca. 73 USD, 2,5 h ca. 65–85 USD p. P., dazu Parkeintritt 10 USD p. P. Preise von Drittseiten (S). Beim 23.12. Ankunft ca. 12 Uhr nutzen, Touren laufen bis zur Dämmerung, 25.12. alles zu."
+    url: "https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/"
+    booking: tour
+    rv_fit: ok
+    price: "ca. 65–85 USD p. P. plus 10 USD Eintritt"
+    cost: "ca. 65–85 USD p. P. plus 10 USD Eintritt (Reseller)"
+    duration: "1,5–2,5 h"
+    booking_needed: true
+    best_time: "Mittags bis Sonnenuntergang"
+    closed_dates: ["2026-12-25", "2027-01-01"]
+    suggested_dates: ["2026-12-23"]
+    tags: [tour, joker, aussicht]
+    uncertain: true
+    uncertain_note: "(S) Preise Reseller, Dezember-Fahrplan nicht geprüft."
+    sources: ["https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/", "https://www.expedia.com/things-to-do/monument-valley-4x4-navajo-guided-tour.a48197193.activity-details"]
+    inventory_ids: [mv-jeeptour]
+
+  - id: mv-sunrise-view
+    region: monumentvalley
+    name: "Sonnenaufgang am Visitor Center / View Hotel"
+    kind: viewpoint
+    town: "Monument Valley, AZ"
+    lat: 36.98212
+    lon: -110.11185
+    coord_source: "osm"
+    summary: "Aussicht auf die drei Felsen (West/East Mitten, Merrick Butte) vom Aussichtspunkt, ohne Schotter."
+    details: "Die Mautstelle öffnet 7 Uhr, Sonnenaufgang um den 24.12. ca. 7:30. Eintritt 10 USD p. P. Der View-Aussichtspunkt vor dem Hotel hat eine Rampe, gut mit Wohnmobil. Danach weiter zum Grand Canyon (3,3 h Auto, mit RV ca. 4 h). Am 25.12. und 1.1. geschlossen."
+    url: "https://navajonationparks.org/tribal-parks/monument-valley/"
+    booking: none
+    rv_fit: ok
+    price: "10 USD p. P."
+    best_time: "Sonnenaufgang"
+    suggested_dates: ["2026-12-24"]
+    tags: [sonnenaufgang, aussicht, joker]
+    uncertain: false
+    sources: ["https://navajonationparks.org/tribal-parks/monument-valley/"]
+    inventory_ids: [mv-sonnenaufgang]
+
+  - id: mv-view-cg
+    region: monumentvalley
+    name: "The View Campground"
+    kind: camp
+    camp_type: private
+    town: "Monument Valley, AZ/UT (Navajo Nation)"
+    lat: 36.98212
+    lon: -110.11185
+    coord_source: "osm"
+    summary: "Stellplätze direkt am Park mit Blick auf die Felsen, aber trocken und mit 24 ft Maximum. Für euch zu kurz."
+    details: "Laut Betreiber maximale Länge 24 ft, eure C25 hat 25–26 ft, also passt sie wahrscheinlich nicht. Nur trockene Plätze, ca. 72–84 USD pro Nacht. Drittseiten nennen Saison März bis November, Schließung ca. 1.12. (nicht offiziell bestätigt). Reservierung +1 435-727-5802 oder monumentvalleyview.com/reservations. Wenn die Betreiber eine Ausnahme machen, wäre es der beste Platz, vorher fragen."
+    url: "https://monumentvalleyview.com/campgr"
+    booking_url: "https://monumentvalleyview.com/reservations/"
+    booking: website
+    rv_max_ft: 24
+    rv_fit: nein
+    hookups: "keine"
+    water: false
+    dump: false
+    price: "ca. 72–84 USD/Nacht"
+    phone: "+1 435-727-5802"
+    season: "(S) laut Drittseiten Mär–Nov"
+    suggested_dates: ["2026-12-23"]
+    tags: [joker, sterne]
+    uncertain: true
+    uncertain_note: "(S) Winter geschlossen? Länge 24 ft."
+    sources: ["https://monumentvalleyview.com/campgr", "https://maps.campendium.com/us/oljato-monument-valley-az/food-drink/the-view-campground-ut"]
+    inventory_ids: [mv-camping]
+
+  - id: mv-gouldings-cg
+    region: monumentvalley
+    name: "Goulding's Monument Valley Campground & RV Park"
+    kind: camp
+    camp_type: private
+    town: "Monument Valley, UT (Goulding's)"
+    lat: 37.00654
+    lon: -110.21509
+    coord_source: "osm"
+    summary: "RV-Park mit Vollanschluss ca. 16 km westlich der Parkeinfahrt, Winter offen laut Verzeichnissen (S)."
+    details: "Vollanschluss mit Wasser, 50 A und Kabel-TV, bis 60 ft laut Campendium. Preis zuletzt 65 USD (10/2026), 2025 ca. 92 USD. Reservierung +1 866-313-9769 oder über die Seite gouldings.com. Winterbetrieb nicht offiziell bestätigt, Pool zu. Von hier sind es ca. 25 min bis zum Visitor Center. Goulding's Tour (+1 435-727-3225) startet am Platz."
+    url: "https://www.gouldings.com/campground/"
+    booking_url: "https://www.gouldings.com/campground/"
+    booking: website
+    rv_max_ft: 60
+    rv_fit: ok
+    hookups: "Strom 50 A, Wasser, Abwasser"
+    water: true
+    dump: true
+    showers: true
+    price: "ca. 65–92 USD/Nacht"
+    phone: "+1 866-313-9769"
+    season: "(S) laut Verzeichnissen ganzjährig"
+    suggested_dates: ["2026-12-23"]
+    tags: [joker, rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Winteröffnung und Preis telefonisch bestätigen."
+    sources: ["https://www.gouldings.com/campground/", "https://maps.campendium.com/us/ut/camping-rv/gouldings-monument-valley-campground-rv-park-ut--4", "https://www.goodsam.com/campgrounds-rv-parks/utah/monument-valley/goulding-s-monument-valley-campground-rv-park-740002537"]
+    inventory_ids: [mv-camping]
+
+  - id: mv-koa
+    region: monumentvalley
+    name: "Monument Valley KOA Journey (im Dezember zu)"
+    kind: camp
+    camp_type: private
+    town: "Monument Valley, UT"
+    lat: 37.01731
+    lon: -110.15475
+    coord_source: "osm"
+    summary: "Laut KOA 2. März bis 31. Oktober offen, also im Dezember geschlossen."
+    details: "KOA nennt Öffnung 2. März bis 31. Oktober, Telefon +1 435-210-8388. Nur als Hinweis im Plan, nicht verfügbar."
+    url: "https://koa.com/campgrounds/monument-valley"
+    booking: website
+    rv_fit: ok
+    price: "k. A."
+    season: "2.3.–31.10."
+    tags: [joker]
+    uncertain: false
+    sources: ["https://koa.com/campgrounds/monument-valley", "https://koa.com/campgrounds/monument-valley/videos/"]
+    inventory_ids: [mv-camping]
+
+nights:
+  - date: "2026-12-20"
+    options: [kanab-rv-corral, kanab-hitch-n-post, kanab-crazy-horse, kanab-coral-pink-cg]
+    note: "Nur relevant, wenn ihr Zion am 20.12. mit dem Tunnelverbot Richtung Kanab verlasst (ca. 2 h) oder vom Joker Bryce kommt. Sonst übernachtet ihr noch in Zion. Kanab ist bequemer für den 21.12., weil die Slot-Tour dort startet. Alle vier telefonisch bestätigen."
+  - date: "2026-12-21"
+    options: [page-wahweap-cg, page-lake-powell-cg, page-lone-rock, page-walmart]
+    note: "Ankunft nach Toadstools ca. 17:30 in der Dämmerung. Wahweap oder Page Lake Powell vorher anrufen (Rezeption schließt früh). Lone Rock und Walmart als Rückfall ohne Reservierung. Wer in Kanab bleibt, nimmt Kanab RV Corral oder Hitch'n Post."
+  - date: "2026-12-22"
+    options: [page-wahweap-cg, page-lake-powell-cg, page-walmart, page-lone-rock]
+    note: "Zweite Nacht Page: in einem Park mit Strom bleiben, weil ihr Tanks füllt und Propan prüft. Walmart nur nach Rückfrage im Laden."
+  - date: "2026-12-23"
+    options: [mv-gouldings-cg, mv-view-cg, page-wahweap-cg, page-lake-powell-cg, page-walmart]
+    note: "Nur wenn der Joker Monument Valley gilt: Goulding's anrufen (Winter?), The View mit 24 ft vermutlich zu kurz oder zu. Fällt Monument Valley aus, nehmt die Page-Optionen. Normalplan: Mather im Grand Canyon (siehe Region grandcanyon)."
+
+day_ideas:
+  - date: "2026-12-21"
+    title: "Zion, Kanab, Toadstools, Page"
+    options:
+      - label: "A: Slot-Tour am Mittag, Toadstools am Nachmittag"
+        text: "Zion ca. 7:15 los, Kanab ca. 9:30 Uhr (Springdale–Kanab ca. 136 km, 1,9 h Auto, mit Wohnmobil ca. 2–2,25 h, wegen Tunnelverbot über La Verkin und SR-59). Ein Teil der Anbieter hat Abfahrten um 14:00, sonst Dreamland anrufen. Danach Toadstools (Kanab–Toadstools 0,9 h, 15:00–16:30), dann 0,7 h nach Page, Ankunft ca. 17:30 bei Dämmerung (Sonnenuntergang ca. 17:10). Zeitzonen: Utah und Arizona im Winter gleich (MST)."
+        place_ids: [kanab-peekaboo-tour, kanab-toadstools, page-wahweap-cg]
+      - label: "B: Ohne Tour, mit Pausen in Kanab"
+        text: "Moqui Cave, Best Friends (Welcome Center 8–17 Uhr) und Coral Pink Dünen anstelle der Tour, danach Toadstools und Page. Gut bei Regen oder Kälte."
+        place_ids: [kanab-moqui-cave, kanab-best-friends, kanab-coral-pink-dunes, kanab-toadstools]
+      - label: "C: Wire Pass als Tour"
+        text: "Nur mit Shuttle/Tour ab Kanab und nur bei trockenem Wetter. House Rock Valley Road laut BLM (Okt. 2026) mit Flutschäden. Vorher BLM Kanab +1 435-644-1200. Permit 6,50 USD p. P. Wenn die Straße zu ist, Variante A oder B."
+        place_ids: [kanab-wirepass]
+      - label: "D: Nacht in Kanab, früh nach Page"
+        text: "Kanab übernachten (20. oder 21.12.), am 22.12. morgens 1,5 h nach Page und Horseshoe Bend zum Mittag statt Sonnenaufgang."
+        place_ids: [kanab-rv-corral, kanab-coral-pink-cg, page-horseshoe]
+  - date: "2026-12-22"
+    title: "Page: Horseshoe Bend, Antelope, Versorgung"
+    options:
+      - label: "A: Sonnenaufgang, Lower Antelope, Versorgung, Wahweap"
+        text: "Horseshoe Bend zum Sonnenaufgang (ca. 7:35, 10 USD bar), Lower Antelope um ca. 9:30–11:00 (ca. 80–94 USD, vorher buchen), Nachmittag Großeinkauf, Dump, Wasser, Propan, Diesel. Zum Sonnenuntergang (ca. 17:10) zum Wahweap Overlook."
+        place_ids: [page-horseshoe, page-lower-antelope, page-safeway, page-versorgung, page-wahweap-overlook]
+      - label: "B: Canyon X statt Lower"
+        text: "Weniger Leute, keine Leitern, Offroad-Anfahrt im Tourfahrzeug. Preis ca. 60–80 USD p. P."
+        place_ids: [page-canyon-x]
+      - label: "C: Waterholes oder Rim Trail"
+        text: "Waterholes Canyon (ca. 1,5 h, kurze Leitern) für Fans, sonst Rim Trail und Glen Canyon Dam am Nachmittag ohne Kosten."
+        place_ids: [page-waterholes, page-rim-trail, page-glen-canyon-dam]
+      - label: "D: Lone Rock am Abend"
+        text: "Kurzer Ausflug zum Strand (22 km), nur bei trockenem Boden, Wohnmobil am festen Rand lassen. Übernachten nur wenn der Tank voll ist."
+        place_ids: [page-lone-rock]
+      - label: "E: Weihnachtseinkauf"
+        text: "Safeway und Walmart öffnen am 24.12. früher zu, am 25.12. meist zu (S). Alles Nötige bis 23.12. kaufen, Vorrat bis 26.12. Dump und Wasser vor dem Grand Canyon, dort ist die Entsorgung unklar."
+        place_ids: [page-safeway, page-walmart, page-versorgung]
+  - date: "2026-12-23"
+    title: "Page oder Monument Valley, dann Grand Canyon"
+    options:
+      - label: "A: Normalplan, Page nach Desert View"
+        text: "Page–Cameron 1,7 h (134 km), Cameron–Desert View 0,7 h (53 km), zusammen ca. 2,4 h Auto, mit Wohnmobil ca. 2,75 h. Desert View Watchtower, Lipan Point, Mather (Region grandcanyon)."
+        place_ids: []
+      - label: "B: Joker Monument Valley"
+        text: "Page–Monument Valley 202 km, 2,7 h Auto, mit Wohnmobil ca. 3 h. Ankunft ca. 12:00, Jeep-Tour nachmittags, Nacht bei Goulding's. Morgen Sonnenaufgang und weiter zum Grand Canyon: Monument Valley–Desert View 252 km, 3,3 h Auto, mit Wohnmobil ca. 3,8 h, nicht 2,5–3 h wie im ersten Plan."
+        place_ids: [mv-jeeptour, mv-gouldings-cg, mv-sunrise-view]
+
+jokers:
+  - id: joker-monument-valley
+    title: "Joker Monument Valley (statt Mojave)"
+    swap: "Mojave (Hole-in-the-Wall) gegen Monument Valley, ein Grand-Canyon-Tag weniger"
+    text: "Tausch: Monument Valley am 23.12. statt Grand-Canyon-Ankunft. Das Wohnmobil darf nicht auf den Valley Drive, also Jeep-Tour (ca. 65–85 USD p. P. plus 10 USD Eintritt). 25.12. und 1.1. ist der Park zu. Platzfrage: The View (24 ft, vermutlich zu) und KOA (zu) fallen aus, Goulding's mit Vollanschluss ist die einzige Option, Winterbetrieb (S) telefonisch klären. Der 26.12. wird danach ein langer Fahrtag. Die Strecke Monument Valley–Desert View ist mit ca. 3,8 h RV länger als im ersten Plan."
+    steps:
+      - {date: "2026-12-23", text: "Page nach Monument Valley (ca. 3 h RV), Mittags Ankunft, Jeep-Tour bis zur Dämmerung (Scenic-Drive-Einfahrt bis 14:30), Nacht bei Goulding's."}
+      - {date: "2026-12-24", text: "Sonnenaufgang (ca. 7:30) am View, dann ca. 3,8 h RV über Kayenta, Tuba City, Cameron nach Desert View (Vorsicht vor der Dämmerung, Sonnenuntergang ca. 17:10)."}
+      - {date: "2026-12-25", text: "Park zu. Nutzt den Canyon-Tag am Grand Canyon."}
+    place_ids: [mv-park, mv-jeeptour, mv-sunrise-view, mv-gouldings-cg, mv-view-cg, mv-koa]
+    inventory_ids: [joker-monument-valley]
+  - id: joker-zebra-spooky
+    title: "Joker Zebra Slot / Spooky Gulch (nicht empfohlen)"
+    swap: "Page und Grand Canyon gegen einen Slot-Tag bei Escalante"
+    text: "Von Kanab ca. 3,4 h (RV 4 h) plus Schotter, im Dezember gefährlich bei Nässe. Nur als Gedanke, praktisch nicht machbar mit Mietwohnmobil."
+    steps: []
+    place_ids: [extra-zebra-spooky]
+    inventory_ids: []
+  - id: joker-little-wild-horse
+    title: "Joker Little Wild Horse / Bell Canyon (nicht empfohlen)"
+    swap: "Ein ganzer Tag Fahrt für 8 mi Slot-Rundweg"
+    text: "Von Kanab ca. 5,8 h Auto zum Trailhead. Unrealistisch für diese Route."
+    steps: []
+    place_ids: [extra-little-wild-horse]
+    inventory_ids: []
+
+drives:
+  - {from: "Springdale", to: "Kanab", route: "SR-9 nach La Verkin/Hurricane, SR-59, AZ-389, US-89A (nicht durch den Zion-Tunnel)", hours_rv: "ca. 2–2,25 h", km: 136, note: "OSRM 1,9 h Auto"}
+  - {from: "Kanab", to: "Page", route: "US-89", hours_rv: "ca. 1,75 h", km: 120, note: "OSRM 1,5 h Auto"}
+  - {from: "Kanab", to: "Toadstools", route: "US-89", hours_rv: "ca. 1 h", km: 70, note: ""}
+  - {from: "Toadstools", to: "Page", route: "US-89", hours_rv: "ca. 0,8 h", km: 49, note: ""}
+  - {from: "Kanab", to: "Coral Pink Sand Dunes", route: "US-89 Richtung Westen, Hancock Road", hours_rv: "ca. 0,6 h", km: 31, note: ""}
+  - {from: "Page", to: "Cameron", route: "US-89", hours_rv: "ca. 2 h", km: 134, note: "OSRM 1,7 h Auto"}
+  - {from: "Cameron", to: "Desert View", route: "AZ-64", hours_rv: "ca. 0,85 h", km: 53, note: ""}
+  - {from: "Page", to: "Desert View", route: "US-89, AZ-64", hours_rv: "ca. 2,75 h", km: 186, note: "OSRM 2,4 h Auto"}
+  - {from: "Page", to: "Monument Valley", route: "US-98, US-160, US-163", hours_rv: "ca. 3 h", km: 202, note: "OSRM 2,7 h Auto"}
+  - {from: "Monument Valley", to: "Desert View", route: "US-163, US-160, US-89, AZ-64", hours_rv: "ca. 3,8 h", km: 252, note: "OSRM 3,3 h Auto, länger als im ersten Plan (2,5–3 h)"}
+  - {from: "Kanab", to: "Escalante (Zebra)", route: "US-89, UT-12", hours_rv: "ca. 4 h", km: 214, note: "plus Schotter"}
+
+warnings:
+  - text: "Zion-Mount-Carmel-Tunnel für euch verboten: Springdale–Kanab nur über La Verkin/Hurricane und SR-59 (ca. 136 km, 2 h)."
+    source: "https://www.nps.gov/zion/"
+    date_checked: "2026-12-07"
+  - text: "BLM-Straßenbericht Grand Staircase vom 15.10.2026: House Rock Valley Road 2WD hoher Boden, Flut-/Straßenschäden am Ostzugang, passierbar nur wenn trocken. Dezemberbericht nicht gefunden. BLM Kanab +1 435-644-1200."
+    source: "https://www.blm.gov/sites/default/files/docs/2026-10/2026-10-16_GSENM-Road-Condition-Report.pdf"
+    date_checked: "2026-12-07"
+  - text: "Monument Valley: alle Navajo-Parks am 25.12. und 1.1. geschlossen, Winterzeiten Scenic Drive 8–17 Uhr, letzte Einfahrt 14:30, Gebührenerhöhung seit 1.1.2026."
+    source: "https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/"
+    date_checked: "2026-12-07"
+  - text: "The View Campground max. 24 ft und laut Drittseiten nur März bis November, KOA Monument Valley 2.3.–31.10. Nur Goulding's bleibt als Option, Winter (S)."
+    source: "https://monumentvalleyview.com/campgr"
+    date_checked: "2026-12-07"
+  - text: "Lone Rock Beach: im Winter nur Vakuumtoiletten, Wasser, Duschen, Dump zu. Sandstrecke ab dem Asphaltende."
+    source: "https://www.nps.gov/glca/planyourvisit/seasonalhours.htm"
+    date_checked: "2026-12-07"
+  - text: "Horseshoe Bend 10 USD pro Fahrzeug, an Feiertagen evtl. nur Bargeld, kein Übernachten."
+    source: "https://horseshoebend.com/parking-fees/"
+    date_checked: "2026-12-07"
+  - text: "Wetter Kanab (Coral Pink, 7.12.): klar, bis 12.12. kein Niederschlag, Sonnenaufgang 7:31, Sonnenuntergang 17:13."
+    source: "https://stateparks.utah.gov/parks/coral-pink/current-conditions"
+    date_checked: "2026-12-07"
+  - text: "Nominatim war blockiert, Koordinaten stammen aus Photon (OSM). Einige Orte (Toadstools-Parkplatz, Waterholes, Upper Antelope, Kayak) sind Schätzungen."
+    source: "https://photon.komoot.io/"
+    date_checked: "2026-12-07"

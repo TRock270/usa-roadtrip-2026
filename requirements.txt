@@ -1,0 +1,6 @@
+streamlit==1.68.0
+folium==1.0.0
+streamlit-folium==0.28.1
+PyYAML==6.0.4
+astral==3.2
+requests==2.34.2

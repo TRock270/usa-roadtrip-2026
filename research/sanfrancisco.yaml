@@ -1,0 +1,911 @@
+region: sanfrancisco
+checked_at: "2026-12-07"
+places:
+  # ---------- Rückgabe ----------
+  - id: sf-rueckgabe-newark
+    name: "Cruise America Newark (Hauptannahme für die Rückgabe)"
+    kind: rental
+    town: "Newark, CA"
+    lat: 37.52539
+    lon: -121.99544
+    coord_source: "nominatim"
+    summary: "Station 5623 John Muir Drive, rund 55 km südlich von San Francisco am Ostufer der Bucht. Rückgabe laut Info an den Koordinator: Sa 2.1. von 9 bis 16 Uhr."
+    details: "Die Station liegt in einem Gewerbegebiet, zu Fuß ist nichts in der Nähe. Rückgabezeit (Sa 9–16 Uhr) stammt aus eurer Buchungsinfo, die Station-Seite von Cruise America nennt im abrufbaren Text keine Zeiten. Telefon laut Stationsseite (510) 661-6719, dort Samstag und Abnahmeablauf bestätigen. Vorher Tanks leeren (Grauwasser, Toilette), Propan und Benzin nach Vertrag, Fahrzeug besenrein. Plant 45–60 min für die Abnahme ein. (S) Ob ein Shuttle zu BART oder Hotel angeboten wird, ist unklar, beim Abholen fragen."
+    url: "https://cruiseamerica.com/rv-rental-locations/california/san-francisco-newark"
+    booking_url: null
+    booking: phone
+    rv_max_ft: null
+    rv_fit: ok
+    price: null
+    phone: "+1 510-661-6719"
+    season: "ganzjährig"
+    closed_weekdays: []
+    closed_dates: ["2027-01-01"]
+    best_time: "Sa 2.1. vormittags, Ankunft ca. 10 Uhr"
+    suggested_dates: ["2027-01-02"]
+    tags: [rv-tipp, versorgung]
+    uncertain: true
+    uncertain_note: "(S) Rückgabezeit Sa 9–16 Uhr nicht auf der Stationsseite bestätigt. Silvester/Neujahr-Schließung der Station vor Ort erfragen."
+    sources: ["https://cruiseamerica.com/rv-rental-locations/california/san-francisco-newark"]
+    inventory_ids: [sf-rueckgabe]
+
+  - id: sf-rueckgabe-road-bear-san-leandro
+    name: "Road Bear / El Monte RV San Leandro (Alternative)"
+    kind: rental
+    town: "San Leandro, CA"
+    lat: 37.73011
+    lon: -122.16697
+    coord_source: "nominatim"
+    summary: "Station 420 San Leandro Blvd, ca. 20 km von Oakland entfernt. Rückgabe vor 10 Uhr, Samstag 2.1. ausnahmsweise geöffnet."
+    details: "Laut Road-Bear-Seite ist die Station von 1.11. bis 15.3. samstags geschlossen, außer 19.12., 26.12. und 2.1. Am Samstag 9–13 Uhr, Rückgabe vor 10 Uhr, Rückgabezeit wird beim Online-Check-in gewählt. Verspätung kostet eine Gebühr plus 50 USD je weitere Stunde. Schließt am 1.1. Von hier gut mit BART (San Leandro Station, ca. 2 km) in die Stadt. Transfer nur auf Anfrage über den Online-Check-in. Telefon (510) 564-4444."
+    url: "https://roadbearrv.com/rv-rental-locations/san-francisco-california"
+    booking_url: null
+    booking: phone
+    rv_max_ft: null
+    rv_fit: ok
+    price: null
+    phone: "+1 510-564-4444"
+    season: "ganzjährig"
+    closed_weekdays: ["Sun"]
+    closed_dates: ["2027-01-01"]
+    best_time: "vor 10 Uhr"
+    suggested_dates: ["2027-01-02"]
+    tags: [rv-tipp]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://roadbearrv.com/rv-rental-locations/san-francisco-california"]
+    inventory_ids: []
+
+  - id: sf-rueckgabe-roadsurfer-millbrae
+    name: "Roadsurfer Bay Area, 200 El Camino Real, Millbrae (Alternative)"
+    kind: rental
+    town: "Millbrae, CA"
+    lat: 37.60072
+    lon: -122.38941
+    coord_source: "nominatim"
+    summary: "Roadsurfer-Station nahe SFO und Millbrae BART. Liegt am besten, wenn ihr am 4.1. früh fliegt."
+    details: "Die Roadsurfer-Seite nennt die Adresse 200 El Camino Real, Millbrae, aber keine Rückgabezeiten und nichts zum Samstag. Von hier sind es ca. 700 m zur BART-Station Millbrae (Linie nach SFO und in die Stadt). Für Camper-Vans und Class-C eher nicht euer Vermieter, nur als Gegenstück zur Rückgabe gelistet."
+    url: "http://roadsurfer.com/rv-rental/usa/california/san-francisco/"
+    booking_url: null
+    booking: phone
+    rv_max_ft: null
+    rv_fit: unklar
+    price: null
+    phone: null
+    season: "ganzjährig"
+    closed_weekdays: []
+    closed_dates: []
+    best_time: null
+    suggested_dates: ["2027-01-02"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Zeiten und Samstag unbekannt. Andere Anbieter (Apollo, Star RV, Moturis, Best Time RV, Indie Campers) haben keine verifizierten Bay-Area-Adressen gefunden."
+    sources: ["http://roadsurfer.com/rv-rental/usa/california/san-francisco/"]
+    inventory_ids: []
+
+  - id: sf-newark-nach-sf
+    name: "Weg von Newark nach San Francisco (BART, Uber)"
+    kind: transport
+    town: "Newark / Fremont, CA"
+    lat: 37.55740
+    lon: -121.97640
+    coord_source: "estimate"
+    summary: "Von Newark geht es mit Uber XL direkt in die Stadt (ca. 45–70 min) oder per Uber zur BART-Station Fremont und dann mit BART nach Powell Street (ca. 60 min)."
+    details: "Uber/Lyft XL für 4 Personen mit Gepäck: Fahrt Newark nach Union Square, Marina oder Fisherman's Wharf ca. 100–160 USD je nach Zeit (Schätzung, (S) in der App vorher prüfen, Samstagmittag meist ruhig). Für 4 Personen und 4 große Koffer lieber zwei Autos oder XL einplanen. BART: Uber zur Station Fremont (ca. 10 km, 20–30 USD), dann Green Line (Berryessa–Daly City) oder Umstieg in Bay Fair, bis Powell Street rund 55–65 min. Fahrpreis Fremont–Powell ca. 8–9 USD pro Person (S, BART-Fahrpreisrechner nutzen). Mit Koffern in Treppen und Umstieg anstrengend. Alternative: Union City BART."
+    url: "https://www.bart.gov/"
+    booking_url: null
+    booking: none
+    price: "Uber XL ca. 100–160 USD, BART ca. 8–9 USD p. P. plus Uber zur Station"
+    duration: "ca. 1–1,25 h"
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preise geschätzt, nicht aus der App."
+    sources: ["https://www.bart.gov/sites/default/files/2025-09/SFOguide_rev092325_web.pdf"]
+    inventory_ids: []
+
+  - id: sf-san-leandro-nach-sf
+    name: "Weg von San Leandro oder Millbrae nach San Francisco"
+    kind: transport
+    town: "San Leandro / Millbrae, CA"
+    lat: 37.72176
+    lon: -122.16068
+    coord_source: "wikipedia"
+    summary: "Von San Leandro (Station ca. 2 km) fahrt ihr mit BART nach Powell Street in ca. 30 min. Von Millbrae sind es 30 min mit BART."
+    details: "Beide Stationen liegen an BART-Linien, deshalb ist die Alternative mit Abstand einfacher als Newark. Fahrpreis BART SFO nach Powell Street ca. 10–11 USD pro Person (Stand 2026, (S) im BART-Fahrpreisrechner prüfen). Uber XL von San Leandro in die Stadt ca. 50–80 USD (Schätzung)."
+    url: "https://www.bart.gov/"
+    booking_url: null
+    booking: none
+    price: "BART ca. 5–11 USD p. P., Uber XL ca. 50–80 USD"
+    duration: "30–45 min"
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preise Schätzung."
+    sources: ["https://www.bart.gov/sites/default/files/2025-09/SFOguide_rev092325_web.pdf"]
+    inventory_ids: []
+
+  # ---------- Nacht 1.1. ----------
+  - id: sf-pacifica-rv
+    name: "San Francisco RV Resort Pacifica"
+    kind: camp
+    camp_type: private
+    town: "Pacifica, CA"
+    lat: 37.64591
+    lon: -122.49301
+    coord_source: "nominatim"
+    summary: "Privater RV-Park an der Küste, 150 Plätze, ganzjährig offen. Gut für einen Abend mit Uber zu Lands End."
+    details: "Adresse 700 Palmetto Ave. Plätze bis 45 ft, asphaltiert, eben. Cruise America nennt ab ca. 97 USD (Inland) und 122 USD (Premium/Durchfahrt) pro Nacht, Check-in 12 Uhr, Check-out 11 Uhr. Pool, Waschraum, WLAN. Von hier sind es 30 min mit Uber zu Lands End (ca. 25–35 USD). Zu Newark am 2.1. rund 1 h Fahrt. Silvester und Neujahr früh buchen, per Telefon oder Webseite."
+    url: "https://www.cruiseamerica.com/destinations/sanfrancisco-rv-rental.aspx"
+    booking_url: null
+    booking: website
+    recgov_id: null
+    rc_place_id: null
+    rv_max_ft: 45
+    rv_fit: ok
+    hookups: "Strom, Wasser, Abwasser (Inland-Plätze)"
+    water: true
+    dump: true
+    showers: true
+    price: "ab ca. 97–122 USD/Nacht (S, Feiertag teurer möglich)"
+    phone: null
+    season: "ganzjährig"
+    closed_weekdays: []
+    closed_dates: []
+    best_time: null
+    suggested_dates: ["2027-01-01"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preise von einer älteren Seite, aktuelle Rate und Verfügbarkeit erfragen."
+    sources: ["https://www.cruiseamerica.com/destinations/sanfrancisco-rv-rental.aspx"]
+    inventory_ids: [sf-pacifica-rv]
+
+  - id: sf-candlestick-rv
+    name: "Candlestick RV Park"
+    kind: camp
+    camp_type: private
+    town: "San Francisco, CA"
+    lat: 37.71598
+    lon: -122.38328
+    coord_source: "nominatim"
+    summary: "Privater Park am südlichen Stadtrand, 650 Gilman Ave. Mit dem Shuttle oder Uber schnell in der Stadt."
+    details: "Laut Cruise America 115 USD pro Tag (unter 30 ft, 2 Personen), 125 USD über 30 ft, jede weitere Person 5 USD. Check-in/-out 11 Uhr, Ruhezeit 23–7 Uhr, Besuch nur bis 23 Uhr. WLAN und Waschsalon, Shuttlebus zur Stadt. Zu Newark ca. 1 h. Viel Autoverkehr und Fahrzeugaufbrüche in der Gegend, nichts im Auto lassen."
+    url: "https://www.cruiseamerica.com/destinations/sanfrancisco-rv-rental.aspx"
+    booking_url: null
+    booking: website
+    rv_max_ft: null
+    rv_fit: ok
+    hookups: "Strom (Details unklar)"
+    water: null
+    dump: true
+    showers: null
+    price: "115–125 USD/Nacht (S)"
+    phone: null
+    season: "ganzjährig"
+    closed_weekdays: []
+    closed_dates: []
+    tags: [rv-tipp, stadt]
+    uncertain: true
+    uncertain_note: "(S) Preise und Shuttle-Zeiten vor Ort prüfen."
+    sources: ["https://www.cruiseamerica.com/destinations/sanfrancisco-rv-rental.aspx"]
+    inventory_ids: []
+
+  - id: sf-marin-park-rv
+    name: "Marin Park RV, Greenbrae"
+    kind: camp
+    camp_type: private
+    town: "Greenbrae, CA"
+    lat: 37.94061
+    lon: -122.51517
+    coord_source: nominatim
+    summary: "Privater RV-Park in Marin, 2140 Redwood Hwy. Gut, wenn ihr am 1.1. Muir Woods mit dem Wohnmobil machen wollt."
+    details: "Rate laut einer Seite 99 USD pro Nacht (S, undatiert). Von hier ca. 25 min nach Muir Woods. Am 2.1. rund 1,5–2 h nach Newark über die San Rafael Bridge und I-580/I-880, also früh los. Tipp: Telefon prüfen, Ankunft nach 12 Uhr üblich."
+    url: null
+    booking_url: null
+    booking: phone
+    rv_max_ft: null
+    rv_fit: unklar
+    hookups: "Strom, Wasser (S)"
+    water: true
+    dump: true
+    showers: null
+    price: "ca. 99 USD/Nacht (S)"
+    phone: null
+    season: "ganzjährig (S)"
+    closed_weekdays: []
+    closed_dates: []
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Koordinaten geschätzt, Preis und Länge unbestätigt."
+    sources: ["https://www.cruiseamerica.com/destinations/sanfrancisco-rv-rental.aspx"]
+    inventory_ids: []
+
+  - id: sf-coyote-point-cg
+    name: "Coyote Point Recreation Area, RV-Plätze"
+    kind: camp
+    camp_type: county
+    town: "San Mateo, CA"
+    lat: 37.58795
+    lon: -122.32726
+    coord_source: "nominatim"
+    summary: "County-Park am Wasser mit 4 RV-Plätzen, nur Reservierung. Wahrscheinlich im Januar zu."
+    details: "Die County-Seiten nennen die Saison unterschiedlich (1.3. oder 1.4. bis 31.10.). Im Januar wahrscheinlich nicht buchbar. 45 USD pro Nacht, Dump 15 USD. Ruf (650) 363-4021 an, sonst Candlestick oder Pacifica."
+    url: "https://parks.smcgov.org/coyote-point-rv-regs"
+    booking_url: null
+    booking: phone
+    rv_max_ft: 38
+    rv_fit: ok
+    hookups: "Wasser, 20 A (3 Plätze, S)"
+    water: true
+    dump: true
+    showers: null
+    price: "45 USD/Nacht"
+    phone: "+1 650-363-4021"
+    season: "wahrscheinlich nur Mär/Apr–Okt"
+    closed_weekdays: []
+    closed_dates: []
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Im Januar wahrscheinlich geschlossen."
+    sources: ["https://parks.smcgov.org/coyote-point-rv-regs"]
+    inventory_ids: []
+
+  - id: sf-chabot-cg
+    name: "Anthony Chabot Campground (Castro Valley)"
+    kind: camp
+    camp_type: county
+    town: "Castro Valley, CA"
+    lat: 37.73452
+    lon: -122.10181
+    coord_source: "nominatim"
+    summary: "EBRPD-Campingplatz mit 12 RV-Plätzen mit Vollanschluss. Von November bis März zu."
+    details: "Laut East Bay Regional Park District ist der Platz von November bis März saisonal geschlossen. Für den 1.1. also keine Option. Preis außerhalb der Winterzeit ca. 45 USD plus 8 USD Reservierungsgebühr (Stand älter)."
+    url: "https://ebparks.org/parks/anthony-chabot/camping"
+    booking_url: null
+    booking: website
+    rv_max_ft: null
+    rv_fit: unklar
+    hookups: "Vollanschluss 30 A (12 Plätze)"
+    water: true
+    dump: true
+    showers: null
+    price: "ca. 45 USD (außerhalb der Winterzeit)"
+    phone: null
+    season: "Nov–Mär geschlossen"
+    closed_weekdays: []
+    closed_dates: []
+    tags: [rv-tipp]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://ebparks.org/parks/anthony-chabot/camping"]
+    inventory_ids: []
+
+  # ---------- Hotelviertel ----------
+  - id: sf-area-union-square
+    name: "Union Square (Hotelviertel)"
+    kind: hotel-area
+    town: "San Francisco, CA"
+    lat: 37.78805
+    lon: -122.4075
+    coord_source: "wikipedia"
+    summary: "Zentral, viele Hotels, Cable Car und BART (Powell) vor der Tür. Gute Basis für 2 Nächte ohne Auto."
+    details: "Vorteile: BART Powell zu SFO in ca. 30 min, Muni, Cable Car, Chinatown zu Fuß. Nachteile: Tenderloin und 6th St am Rand wirken nachts rau, Bettler und Autoaufbrüche. Beispielhotels: Handlery Union Square Hotel, Chancellor Hotel on Union Square. Preise Anfang Januar sind Wintertief: Schnappschüsse 90–270 USD pro Nacht (S, Einzelabfragen, keine Statistik). Für 4 Personen zwei Zimmer einplanen, Frühstück selten dabei."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 100–270 USD/Nacht (S)"
+    tags: [stadt]
+    uncertain: true
+    uncertain_note: "(S) Preise Einzelabfragen, Sicherheit aus allgemeiner Kenntnis."
+    sources: ["https://www.hotels.com/ho113571"]
+    inventory_ids: []
+
+  - id: sf-area-fishermans-wharf
+    name: "Fisherman's Wharf (Hotelviertel)"
+    kind: hotel-area
+    town: "San Francisco, CA"
+    lat: 37.80833
+    lon: -122.41556
+    coord_source: "wikipedia"
+    summary: "Touristisch, nahe Pier 39, Alcatraz, Fahrradverleih. Weiter zu BART und Flughafen."
+    details: "Vorteile: Alcatraz-Fähre, Pier 39, Blazing Saddles, Cable Car Powell-Hyde fahren hier. Nachteile: teuer und laut, wenig echte Restaurants, Abends ruhig. Zum Flughafen mit Uber ca. 40–60 USD oder Muni plus BART. Preis Hotel ca. 150–250 USD (S). Beispiel: Hotel Zephyr."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 150–250 USD/Nacht (S)"
+    tags: [stadt]
+    uncertain: true
+    uncertain_note: "(S) Preise geschätzt."
+    sources: []
+    inventory_ids: []
+
+  - id: sf-area-embarcadero
+    name: "Embarcadero / Ferry Building (Hotelviertel)"
+    kind: hotel-area
+    town: "San Francisco, CA"
+    lat: 37.79555
+    lon: -122.39347
+    coord_source: "osm"
+    summary: "Ruhiger, am Wasser, nahe Ferry Building und BART Embarcadero."
+    details: "Vorteile: Fähre nach Sausalito, BART Embarcadero, ruhige Abende, Farmers Market samstags. Nachteile: Geschäftsviertel, am Wochenende wenig los. Preise Anfang Januar mittel bis hoch (S). Beispiel: Hyatt Regency San Francisco."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 150–300 USD/Nacht (S)"
+    tags: [stadt]
+    uncertain: true
+    uncertain_note: "(S) Preise geschätzt."
+    sources: []
+    inventory_ids: []
+
+  - id: sf-area-marina
+    name: "Marina / Cow Hollow (Hotelviertel)"
+    kind: hotel-area
+    town: "San Francisco, CA"
+    lat: 37.803
+    lon: -122.436
+    coord_source: "wikipedia"
+    summary: "Sicher, ruhig, Crissy Field und Golden Gate zu Fuß erreichbar. Weit zu BART."
+    details: "Vorteile: sicher, nahe Brücke, Crissy Field und Palace of Fine Arts, einfache Motels an der Lombard St. Nachteile: kein BART, Flughafen nur mit Uber (ca. 40–60 USD). Preise ca. 120–200 USD (S). Beispiel: Marina Inn (S, nicht geprüft)."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 120–200 USD/Nacht (S)"
+    tags: [stadt]
+    uncertain: true
+    uncertain_note: "(S) Preise geschätzt."
+    sources: []
+    inventory_ids: []
+
+  - id: sf-area-mission
+    name: "Mission District (Hotelviertel)"
+    kind: hotel-area
+    town: "San Francisco, CA"
+    lat: 37.7599
+    lon: -122.4148
+    coord_source: estimate
+    summary: "Gutes Essen und BART (16th/24th St), wenige klassische Hotels, eher Airbnb."
+    details: "Vorteile: Restaurants, Dolores Park, direkte BART zum Flughafen (ca. 25 min). Nachteile: nachts stellenweise rau (16th St), wenige Hotels, Aufbrüche. Preis ca. 120–220 USD (S)."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 120–220 USD/Nacht (S)"
+    tags: [stadt, essen]
+    uncertain: true
+    uncertain_note: "(S) Koordinate geschätzt."
+    sources: []
+    inventory_ids: []
+
+  - id: sf-area-millbrae-sfo
+    name: "Millbrae / SFO (Flughafen-Hotels)"
+    kind: hotel-area
+    town: "Millbrae / Burlingame, CA"
+    lat: 37.6003
+    lon: -122.3867
+    coord_source: "wikipedia"
+    summary: "Flughafenhotels südlich der Stadt, billig und nah am Flug. In der Stadt selbst nichts los."
+    details: "Vorteile: kurze Wege zum Flug am 4.1., BART Millbrae (Direktzug in die Stadt, ca. 35 min), oft Gratis-Shuttle. Nachteile: ihr verbringt 2 Abende in einer Vorstadt. Beispiele: Aloft SFO in Millbrae, Bay Landing Hotel SFO in Burlingame (beide in der Road-Bear-Shuttleliste). Preis ca. 100–180 USD (S). Lohnt, wenn der Flug am 4.1. früh geht."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 100–180 USD/Nacht (S)"
+    tags: [stadt]
+    uncertain: true
+    uncertain_note: "(S) Preise geschätzt."
+    sources: ["https://roadbearrv.com/rv-rental-locations/san-francisco-california"]
+    inventory_ids: []
+
+  # ---------- Gepäck ----------
+  - id: sf-gepaeck-bounce
+    name: "Gepäck einlagern: Bounce und Radical Storage"
+    kind: info
+    town: "San Francisco, CA"
+    lat: 37.7955
+    lon: -122.3935
+    coord_source: "estimate"
+    summary: "Bounce hat Standorte unter anderem am Ferry Building, Union Square und Fisherman's Wharf, ca. 4–6 USD pro Gepäckstück und Tag."
+    details: "Pro Tasche meist 3,90–5,90 USD (S, mehrere Standorte, nicht einheitlich). 24-h-Preis, Versicherung bis 10.000 USD. Bounce gibt es auch am SFO. Radical Storage: keine Preise gefunden (S). Sinnvoll am 2.1., falls Hotel noch nicht einchecken lässt (Check-in oft ab 15 Uhr), sonst Hotel fragt Gepäck für 0 USD. Am 4.1. ebenso: Check-out, dann Koffer lagern."
+    url: "https://bounce.com/city/san-francisco/ferry-building"
+    booking_url: "https://bounce.com/city/san-francisco/ferry-building"
+    booking: website
+    price: "ca. 4–6 USD pro Gepäckstück/Tag (S)"
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Standorte und Preise vor Buchung prüfen."
+    sources: ["https://bounce.com/city/san-francisco/ferry-building"]
+    inventory_ids: [sf-gepaeck]
+
+  # ---------- Aktivitäten ----------
+  - id: sf-golden-gate-rad-faehre
+    name: "Leihrad über die Golden Gate Bridge nach Sausalito, Fähre zurück"
+    kind: activity
+    town: "San Francisco / Sausalito, CA"
+    lat: 37.80604
+    lon: -122.42061
+    coord_source: "nominatim"
+    summary: "Rad bei Blazing Saddles (Hyde St) leihen, über die Brücke nach Sausalito, mit Golden Gate Ferry zum Ferry Building."
+    details: "Leihrad ca. 36 USD pro Tag, online ca. 29 USD (S), Winter-Rabatt von 30 % bis 28.2. angekündigt (Seite undatiert). Strecke ca. 13 km nach Sausalito, mit Fotostopps ca. 2 h. Fähre Sausalito nach SF: 14 USD Papier, 8,50 USD mit Clipper oder kontaktloser Bankkarte (Stand 2026). Rückfahrt ca. 30 min. Fahrplan im Winter dünn, vorher prüfen. Radrückgabe in der Wharf, Fähre landet am Ferry Building, dann Muni oder Uber."
+    url: "https://www.goldengate.org/ferry/fares"
+    booking_url: "https://blazingsaddles.com"
+    booking: website
+    price: "Rad ca. 29–36 USD + Fähre 8,50 USD p. P."
+    duration: "4–5 h"
+    distance_km: 13
+    booking_needed: false
+    best_time: "Vormittag, Brücke ab Sonnenaufgang"
+    suggested_dates: ["2027-01-03"]
+    tags: [aussicht, kostenlos]
+    uncertain: true
+    uncertain_note: "(S) Fahrplan Winterfähre und Leihzeiten prüfen. Wind auf der Brücke."
+    sources: ["https://blazingsaddles.com", "https://www.goldengate.org/ferry/fares"]
+    inventory_ids: [sf-golden-gate-rad-faehre]
+
+  - id: sf-crissy-ferry-building
+    name: "Crissy Field, Fußweg auf die Golden Gate Bridge"
+    kind: activity
+    town: "San Francisco, CA"
+    lat: 37.80460
+    lon: -122.46661
+    coord_source: "nominatim"
+    summary: "Flacher Strandweg Crissy Field (ca. 2 km bis Fort Point), von dort oder vom Welcome Center zu Fuß auf die Brücke."
+    details: "Brücke Fußweg ostseitig, 2,7 km einfach bis zur Mitte etwa 1,3 km. Nehmt winddichte Jacken mit. Crissy Field Café und Warming Hut für Kaffee. Von der Stadt per Bus 30 oder Uber. Gut bei klarem Wetter, bei Nebel sieht man die Brücke kaum."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    duration: "2–3 h"
+    distance_km: 5
+    booking_needed: false
+    best_time: "Vormittag oder Sonnenuntergang (ca. 17:05)"
+    suggested_dates: ["2027-01-03", "2027-01-04"]
+    tags: [aussicht, kostenlos, sonnenuntergang]
+    uncertain: false
+    uncertain_note: ""
+    sources: []
+    inventory_ids: [sf-crissy-ferry-building]
+
+  - id: sf-golden-gate-welcome-center
+    name: "Golden Gate Bridge Welcome Center"
+    kind: viewpoint
+    town: "San Francisco, CA"
+    lat: 37.8076
+    lon: -122.4741
+    coord_source: "estimate"
+    summary: "Parkplatz und Infostand am Südende der Brücke, Start für den Fußweg."
+    details: "Mit Bus 28 oder Uber ab Stadt. Brücke Fußgängerweg täglich offen (S, Zeiten Winter: ca. 5–18:30 Uhr). Am Welcome Center Souvenirs, WC."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    tags: [aussicht, kostenlos]
+    uncertain: true
+    uncertain_note: "(S) Koordinate geschätzt."
+    sources: []
+    inventory_ids: [sf-crissy-ferry-building]
+
+  - id: sf-ferry-building
+    name: "Ferry Building Marketplace"
+    kind: food
+    town: "San Francisco, CA"
+    lat: 37.79555
+    lon: -122.39347
+    coord_source: "nominatim"
+    summary: "Markthalle am Embarcadero mit Läden und Restaurants, Samstag Farmers Market."
+    details: "Samstag 8–14 Uhr Farmers Market (Quelle undatiert). Am 1.1. ist der Marktplatz laut verschiedenen Quellen entweder geschlossen oder verkürzt offen. Rückfahrt der Fähre aus Sausalito endet hier. (S) Telefon (415) 693-0996 prüfen. Cable Car und BART Embarcadero direkt daneben."
+    url: "https://www.ferrybuildingmarketplace.com/?p=3461"
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    best_time: "Sa 2.1. vormittags (Farmers Market)"
+    suggested_dates: ["2027-01-02"]
+    tags: [essen, stadt]
+    uncertain: true
+    uncertain_note: "(S) Öffnung 1.–3.1. unklar."
+    sources: ["https://www.ferrybuildingmarketplace.com/?p=3461"]
+    inventory_ids: [sf-crissy-ferry-building]
+
+  - id: sf-lands-end
+    name: "Lands End Trail und Sutro Baths, Sonnenuntergang"
+    kind: viewpoint
+    town: "San Francisco, CA"
+    lat: 37.77976
+    lon: -122.51160
+    coord_source: "nominatim"
+    summary: "Küstenweg mit Blick auf die Golden Gate Bridge, Ruinen der Sutro Baths am Ende. Sonnenuntergang um ca. 17:05."
+    details: "Lands End Lookout und Weg ab Parkplatz Point Lobos Ave, 5 km hin und zurück. Mit Wohnmobil kaum Parkplatz, Lookout-Parkplatz klein, Fahrzeugaufbrüche. Besser Uber (ca. 25–35 USD ab Zentrum) oder Bus 38. Unterwegs Eagle's Point und Labyrinth. Danach Cliff House oder Sutro Baths ansehen. Winterwetter windig, Regenjacke."
+    url: "https://www.nps.gov/goga/planyourvisit/lands-end.htm"
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    duration: "2–3 h"
+    distance_km: 5
+    best_time: "ab 15:30 bis Sonnenuntergang"
+    suggested_dates: ["2027-01-01", "2027-01-03"]
+    tags: [wanderung, aussicht, sonnenuntergang, kostenlos]
+    uncertain: false
+    uncertain_note: ""
+    sources: []
+    inventory_ids: [sf-lands-end]
+
+  - id: sf-muir-woods
+    name: "Muir Woods National Monument"
+    kind: activity
+    town: "Mill Valley, CA"
+    lat: 37.89639
+    lon: -122.58022
+    coord_source: "nominatim"
+    summary: "Küstenmammutbäume nördlich der Golden Gate Bridge. Parkplatz oder Shuttle müssen reserviert werden, auch für Wohnmobile bis 35 ft."
+    details: "Reservierung Pflicht für Parkplatz und Shuttle. Eintritt 15 USD ab 16 Jahren. Parken: bis 17 ft ca. 10 USD, 17–22 ft 30 USD, 22–35 ft 45 USD, nur front-in, 1 h 45 min Limit, kein Generator. Euer Class C (25–26 ft) zählt als Large (45 USD). Freigabe: Hälfte der Slots 90 Tage vorher, Hälfte 3 Tage vorher, jeweils 9 Uhr Pazifik, über gomuirwoods.com/oversize. Für den 1.1. also der 3-Tage-Slot am 29.12. um 9 Uhr. Anfahrt für 30–35 ft nur über Highway 1 und Muir Beach. Der Shuttle fährt laut Info nur April bis Oktober, im Winter also nicht. Ohne Wohnmobil mit Uber: kein offizieller Drop-off, Reservierung fürs Fahrzeug nötig. Park ist täglich 8 Uhr bis Sonnenuntergang offen. (S) Zufahrt bei Sturm gesperrt."
+    url: "https://www.nps.gov/muwo/faqs.htm"
+    booking_url: "https://gomuirwoods.com"
+    booking: website
+    price: "Eintritt 15 USD p. P., Parken Large 45 USD"
+    cost: "15 USD p. P. + 45 USD pro Fahrzeug (Large)"
+    duration: "2–3 h"
+    booking_needed: true
+    best_time: "früh, Vormittag"
+    suggested_dates: ["2027-01-01"]
+    tags: [redwoods, wanderung, slot]
+    uncertain: true
+    uncertain_note: "(S) Preise für Parken ändern sich alle 2 Jahre. Slot um 29.12. 9 Uhr Pazifik holen."
+    sources: ["https://gomuirwoods.com/muir/faq", "https://www.nps.gov/muwo/faqs.htm"]
+    inventory_ids: [sf-muir-woods]
+
+  - id: sf-alcatraz
+    name: "Alcatraz (Tagestour und Nachttour)"
+    kind: tour
+    town: "San Francisco, CA"
+    lat: 37.80655
+    lon: -122.40515
+    coord_source: "nominatim"
+    summary: "Fähre ab Pier 33 zur Gefängnisinsel mit Audioguide. Tickets bis 90 Tage vorher."
+    details: "Tagestour 47,95 USD (ab 12), Nachttour 59,65 USD, Behind-the-Scenes ca. 104,65 USD. Nachttour nur Dienstag bis Samstag, also am 2.1. möglich, nicht am 4.1. Am 1.1. Alcatraz laut einer Quelle geschlossen (S). Im Januar ist es selten ausverkauft, 2–3 Wochen vorher reichen oft (S, Drittquelle). Heute ist die Buchung offen. Nur über die offizielle Seite kaufen."
+    url: "https://www.nps.gov/alca/planyourvisit/fees.htm"
+    booking_url: "https://alcatrazcitycruises.com/tickets/"
+    booking: tour
+    price: "47,95 USD Tag, 59,65 USD Nacht"
+    cost: "47,95 USD p. P. (Tag), 59,65 USD p. P. (Nacht)"
+    duration: "ca. 2,5–3 h"
+    booking_needed: true
+    best_time: "Vormittag"
+    suggested_dates: ["2027-01-03"]
+    tags: [tour, kultur]
+    uncertain: true
+    uncertain_note: "(S) Verfügbarkeit und Schließung am 1.1. bei Alcatraz City Cruises prüfen."
+    sources: ["https://www.nps.gov/alca/planyourvisit/fees.htm"]
+    inventory_ids: [sf-alcatraz]
+
+  - id: sf-pier39
+    name: "Pier 39 und Seelöwen"
+    kind: viewpoint
+    town: "San Francisco, CA"
+    lat: 37.80985
+    lon: -122.41035
+    coord_source: "nominatim"
+    summary: "Seelöwen liegen auf den K-Docks westlich von Pier 39, ganzjährig, im Winter meist viele."
+    details: "Eintritt frei. Zu sehen ab Pier 39 Westseite. Kombinierbar mit Alcatraz-Fähre (Pier 33, 10 min zu Fuß) und Cable Car Powell-Hyde. Vormittags weniger Menschen."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    duration: "1 h"
+    best_time: "Vormittag"
+    suggested_dates: ["2027-01-03"]
+    tags: [tiere, kostenlos]
+    uncertain: false
+    uncertain_note: ""
+    sources: []
+    inventory_ids: [sf-pier39]
+
+  - id: sf-cable-car
+    name: "Cable Car (Powell-Hyde, Powell-Mason, California St)"
+    kind: activity
+    town: "San Francisco, CA"
+    lat: 37.784
+    lon: -122.408
+    coord_source: "wikipedia"
+    summary: "Die historischen Wagen fahren ab Powell/Market. Lange Schlangen an den Endhaltestellen."
+    details: "Einzelfahrt ca. 8–9 USD (S, Quellen widersprechen sich), Tages-Passport mit Muni ca. 13–15 USD. Nach SFMTA-Seite gibt es eine Fareänderung ab 4.1.2027 (Betrag unklar, S). Linie California St hat meist kürzere Schlangen."
+    url: "https://www.sfmta.com/ar/node/46055"
+    booking_url: null
+    booking: none
+    price: "ca. 8–9 USD pro Fahrt (S)"
+    tags: [stadt, kultur]
+    uncertain: true
+    uncertain_note: "(S) Preis und Fareänderung am 4.1.2027 prüfen."
+    sources: ["https://www.sfmta.com/ar/node/46055"]
+    inventory_ids: []
+
+  - id: sf-chinatown-north-beach
+    name: "Chinatown und North Beach"
+    kind: activity
+    town: "San Francisco, CA"
+    lat: 37.80087
+    lon: -122.41000
+    coord_source: "wikipedia"
+    summary: "Chinatown ab Dragon Gate (Grant Ave), danach North Beach mit Cafés und City Lights Books, Coit Tower oben."
+    details: "Zu Fuß ab Union Square 15 min. Washington Square Park als Mittelpunkt, Essen in North Beach. Coit Tower 11 Uhr bis Abend (S). Kostenlos, bei Regen Läden und Cafés."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    duration: "2–3 h"
+    tags: [stadt, essen, kultur, regen]
+    uncertain: false
+    uncertain_note: ""
+    sources: []
+    inventory_ids: []
+
+  - id: sf-twin-peaks
+    name: "Twin Peaks"
+    kind: viewpoint
+    town: "San Francisco, CA"
+    lat: 37.75241
+    lon: -122.44759
+    coord_source: "nominatim"
+    summary: "Rundumblick über die Stadt, windig und kühl. Gut zum Sonnenuntergang bei klarem Wetter."
+    details: "Mit Uber ca. 15–20 USD ab Zentrum. Parkplatz klein, Autoaufbrüche. Warm anziehen. Nebel möglich."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    best_time: "Sonnenuntergang (ca. 17:05)"
+    tags: [aussicht, sonnenuntergang, kostenlos]
+    uncertain: false
+    uncertain_note: ""
+    sources: []
+    inventory_ids: []
+
+  - id: sf-golden-gate-park
+    name: "Golden Gate Park: Academy of Sciences und de Young"
+    kind: activity
+    town: "San Francisco, CA"
+    lat: 37.77147
+    lon: -122.46868
+    coord_source: "wikipedia"
+    summary: "Zwei Museen am Music Concourse. Gut für Regentage."
+    details: "California Academy of Sciences (Aquarium, Planetarium, Regenwald) ca. 39,95 USD Erwachsene (2026, S). de Young ca. 15 USD (S, Sonderausstellungen teurer), Hamon Tower mit Aussicht kostenlos. Samstags gratis für Bay-Area-Bewohner, nicht für euch. Montag de Young vermutlich zu (S). Anfahrt Bus 5 oder 44."
+    url: "https://www.calacademy.org/admission"
+    booking_url: "https://www.calacademy.org/admission"
+    booking: website
+    price: "Academy ca. 40 USD, de Young ca. 15 USD (S)"
+    duration: "3–4 h"
+    tags: [regen, kultur, tiere]
+    uncertain: true
+    uncertain_note: "(S) Preise aus Drittquellen."
+    sources: ["https://www.calacademy.org/admission"]
+    inventory_ids: []
+
+  - id: sf-exploratorium
+    name: "Exploratorium"
+    kind: activity
+    town: "San Francisco, CA"
+    lat: 37.8014
+    lon: -122.3976
+    coord_source: "wikipedia"
+    summary: "Mitmachmuseum am Pier 15. Gute Regenoption."
+    details: "Eintritt ca. 36 USD Erwachsene (2026, S). Meistens Montag zu (S). Ab Ferry Building zu Fuß 10 min. Plant 3 h."
+    url: null
+    booking_url: null
+    booking: website
+    price: "ca. 36 USD (S)"
+    duration: "3 h"
+    tags: [regen, kultur]
+    uncertain: true
+    uncertain_note: "(S) Preis und Öffnungstage prüfen."
+    sources: []
+    inventory_ids: []
+
+  - id: sf-mission-dolores
+    name: "Mission District und Dolores Park"
+    kind: activity
+    town: "San Francisco, CA"
+    lat: 37.75965
+    lon: -122.42608
+    coord_source: "wikipedia"
+    summary: "Wandbilder in der Clarion Alley, Burritos, Park mit Blick auf die Skyline."
+    details: "BART 16th St oder 24th St. Dolores Park bei Sonne voll, Mission Dolores Church daneben. Essen: Taquerias an der Valencia St. Abends 16th St meiden, Taschen eng halten."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    duration: "2–3 h"
+    tags: [essen, stadt, kostenlos]
+    uncertain: false
+    uncertain_note: ""
+    sources: []
+    inventory_ids: []
+
+  - id: sf-baker-beach-sunset
+    name: "Sonnenuntergang: weitere Orte (Baker Beach, Battery Spencer)"
+    kind: viewpoint
+    town: "San Francisco / Sausalito, CA"
+    lat: 37.7936
+    lon: -122.4836
+    coord_source: "estimate"
+    summary: "Baker Beach liegt unter der Brücke, Battery Spencer in Marin mit Brückenblick von Norden."
+    details: "Baker Beach mit Uber ca. 20 USD. Battery Spencer nur mit Auto oder steiler Radtour. Sonnenuntergang ca. 17:05 am 2.1., ca. 17:10 am 4.1."
+    url: null
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    tags: [sonnenuntergang, aussicht]
+    uncertain: true
+    uncertain_note: "(S) Koordinate Baker Beach geschätzt."
+    sources: []
+    inventory_ids: []
+
+  - id: sf-highway1-pacifica
+    name: "Highway 1 über Pacifica und Devil's Slide"
+    kind: info
+    town: "Pacifica, CA"
+    lat: 37.5925
+    lon: -122.5100
+    coord_source: "estimate"
+    summary: "Die Küstenstraße nach Süden führt seit 2013 durch die Tunnel am Devil's Slide."
+    details: "Tunnel für euer Fahrzeug problemlos (Höhe ok). Aktuelle Sperrungen im Dezember 2026 nicht gefunden, vor Fahrt Caltrans QuickMap prüfen. Bei Sturm kann Highway 1 an der Küste dicht sein. Auf Highway 1 in Marin gilt CHP-Limit von 35 ft."
+    url: "https://quickmap.dot.ca.gov"
+    booking_url: null
+    booking: none
+    price: "kostenlos"
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Sperrungen vor Fahrt prüfen."
+    sources: ["https://www.nps.gov/muwo/faqs.htm"]
+    inventory_ids: []
+
+  - id: extra-armstrong-redwoods
+    name: "Armstrong Redwoods bei Guerneville"
+    kind: activity
+    town: "Guerneville, CA"
+    lat: 38.53806
+    lon: -123.01
+    coord_source: "wikipedia"
+    summary: "Mammutbaumhain im Sonoma County, ca. 110 km nördlich der Stadt. Ohne Auto weit."
+    details: "Ohne Wohnmobil nur mit Tagesmietwagen sinnvoll: ca. 1,5–2 h pro Strecke. Mietwagen ca. 60–100 USD Tag plus Sprit und Gebühr (S, Schätzung). State-Park-Parkgebühr ca. 10 USD (Quelle parks.ca.gov). Oft Regen im Winter, Russian River kann überfluten (S). Einfacher: Muir Woods mit Wohnmobil am 1.1., dann braucht ihr Armstrong nicht. Alternative Tagesausflug Point Reyes (ca. 1,25 h, Strand und Leuchtturm, Mietwagen nötig)."
+    url: "https://www.parks.ca.gov/450"
+    booking_url: null
+    booking: none
+    price: "ca. 10 USD/Fahrzeug (S)"
+    cost: "ca. 10 USD pro Fahrzeug (S)"
+    duration: "ganzer Tag, 3 h Hin- und Rückfahrt"
+    distance_km: 110
+    booking_needed: false
+    suggested_dates: ["2027-01-03"]
+    tags: [redwoods, wanderung]
+    uncertain: true
+    uncertain_note: "(S) Aktuelle Wintersperrung nicht gefunden."
+    sources: ["https://www.parks.ca.gov/450"]
+    inventory_ids: [extra-armstrong-redwoods]
+
+  - id: sf-point-reyes
+    name: "Point Reyes National Seashore (Tagesmietwagen)"
+    kind: activity
+    town: "Point Reyes Station, CA"
+    lat: 38.06667
+    lon: -122.88333
+    coord_source: "wikipedia"
+    summary: "Küste mit Leuchtturm und Elefantenrobben, ca. 70 km nördlich. Nur mit Auto."
+    details: "Ca. 1,25–1,5 h ab Stadt. Im Januar sind Seeelefanten am Chimney Rock möglich (S). Leuchtturmtreppe bei Wind zu (S). Alternative zu Armstrong."
+    url: "https://www.nps.gov/pore"
+    booking_url: null
+    booking: none
+    price: "kostenlos (S)"
+    duration: "ganzer Tag"
+    tags: [tiere, strand]
+    uncertain: true
+    uncertain_note: "(S) Öffnungszeiten Leuchtturm prüfen."
+    sources: []
+    inventory_ids: []
+
+jokers:
+  - id: joker-sf-mietwagen
+    title: "Joker Tagesmietwagen: Armstrong Redwoods oder Point Reyes"
+    swap: "Ein freier Tag in der Stadt gegen einen Ausflug nach Norden"
+    text: "Mietwagen zu viert ca. 60–100 USD plus Sprit. Nur sinnvoll, wenn der Flug am 4.1. spät geht oder der 3.1. regenfrei ist."
+    steps:
+      - {date: "2027-01-03", text: "Mietwagen abholen, nach Guerneville oder Point Reyes fahren, abends zurück und Wagen abgeben."}
+    place_ids: [extra-armstrong-redwoods, sf-point-reyes]
+    inventory_ids: []
+
+nights:
+  - date: "2027-01-01"
+    options: [sf-pacifica-rv, sf-candlestick-rv, sf-marin-park-rv, sf-coyote-point-cg]
+    note: "Hauptannahme Rückgabe in Newark: Pacifica oder Candlestick, je ca. 1 h zur Station. Marin Park passt nur, wenn ihr Muir Woods am 1.1. macht. Chabot ist von Nov bis März zu, Coyote Point im Januar wahrscheinlich zu. Für Silvester und Neujahr Plätze telefonisch buchen."
+
+day_ideas:
+  - date: "2027-01-01"
+    title: "Neujahr: letzter Wohnmobiltag in der Bay Area"
+    options:
+      - label: "A: Muir Woods mit dem Wohnmobil"
+        text: "Parkslot für 22–35 ft (45 USD) am 29.12. um 9 Uhr Pazifik buchen (3-Tage-Fenster), sonst über das 90-Tage-Fenster. Anfahrt ab Pacifica ca. 1 h, 1 h 45 min Parkzeit. Nacht in Marin Park."
+        place_ids: [sf-muir-woods, sf-marin-park-rv]
+      - label: "B: Pacifica, Küste, Lands End per Uber"
+        text: "Wohnmobil in Pacifica abstellen, nachmittags mit Uber zu Lands End und zum Sonnenuntergang um ca. 17:05."
+        place_ids: [sf-pacifica-rv, sf-lands-end]
+      - label: "C: Highway 1 durch die Devil's-Slide-Tunnel"
+        text: "Küstenfahrt Richtung Half Moon Bay, Strand und Pause, abends Candlestick oder Pacifica."
+        place_ids: [sf-highway1-pacifica, sf-candlestick-rv]
+  - date: "2027-01-02"
+    title: "Rückgabe in Newark und Ankunft in der Stadt"
+    options:
+      - label: "A: Newark (Hauptannahme)"
+        text: "Rückgabe zwischen 9 und 16 Uhr. Abnahme ca. 45–60 min. Dann Uber XL ins Hotel (ca. 100–160 USD) oder Uber plus BART. Gepäck ggf. am Ferry Building einlagern, Farmers Market bis 14 Uhr, abends Nachttour Alcatraz (Sa möglich) nur bei freiem Slot."
+        place_ids: [sf-rueckgabe-newark, sf-newark-nach-sf, sf-ferry-building, sf-gepaeck-bounce]
+      - label: "B: San Leandro oder Millbrae"
+        text: "Rückgabe vor 10 Uhr in San Leandro, dann BART in 30 min nach Powell Street. Ab Millbrae genauso."
+        place_ids: [sf-rueckgabe-road-bear-san-leandro, sf-rueckgabe-roadsurfer-millbrae, sf-san-leandro-nach-sf]
+      - label: "C: Nachmittag in der Stadt"
+        text: "Cable Car, Chinatown, North Beach, Abendessen. Sonnenuntergang um ca. 17:05 an Twin Peaks."
+        place_ids: [sf-cable-car, sf-chinatown-north-beach, sf-twin-peaks]
+  - date: "2027-01-03"
+    title: "Voller Stadttag (Sonntag)"
+    options:
+      - label: "A: Rad über die Brücke, Fähre zurück"
+        text: "Rad ab Wharf, über Golden Gate nach Sausalito, Fähre (8,50 USD mit Clipper) zum Ferry Building. Dann Lands End zum Sonnenuntergang."
+        place_ids: [sf-golden-gate-rad-faehre, sf-ferry-building, sf-lands-end]
+      - label: "B: Alcatraz plus Pier 39"
+        text: "Alcatraz-Tagestour (47,95 USD), Seelöwen am Pier 39, Cable Car."
+        place_ids: [sf-alcatraz, sf-pier39, sf-cable-car]
+      - label: "C: Regen: Museen"
+        text: "Academy of Sciences und de Young im Golden Gate Park oder Exploratorium."
+        place_ids: [sf-golden-gate-park, sf-exploratorium]
+      - label: "D: Tagesmietwagen"
+        text: "Armstrong Redwoods oder Point Reyes, ca. 3 h Fahrt insgesamt."
+        place_ids: [extra-armstrong-redwoods, sf-point-reyes]
+  - date: "2027-01-04"
+    title: "Rückflug ab SFO"
+    options:
+      - label: "A: Flug früh (vor 12 Uhr)"
+        text: "Frühstück, dann BART von Powell nach SFO (ca. 30 min, 10–11 USD p. P.). Besser gleich in Millbrae/SFO schlafen."
+        place_ids: [sf-area-millbrae-sfo]
+      - label: "B: Flug mittags bis nachmittags"
+        text: "Vormittag Crissy Field und Fußweg auf die Brücke, Koffer in der Gepäckaufbewahrung, BART mit 3 h Puffer."
+        place_ids: [sf-crissy-ferry-building, sf-gepaeck-bounce]
+      - label: "C: Flug spät (ab 19 Uhr)"
+        text: "Voller Tag: Rad nach Sausalito oder Alcatraz, am Nachmittag Gepäck holen und BART. Am 4.1. gilt eine Muni-Fareänderung (S)."
+        place_ids: [sf-golden-gate-rad-faehre, sf-alcatraz, sf-cable-car]
+
+drives:
+  - from: "Pacifica"
+    to: "Newark"
+    route: "I-280, CA-92, I-880"
+    hours_rv: "1–1,25 h"
+    km: 55
+    note: "Samstag meist wenig Verkehr, Mautbrücke San Mateo/Dumbarton (S)."
+  - from: "Greenbrae (Marin Park)"
+    to: "Newark"
+    route: "I-580, I-880"
+    hours_rv: "1,5–2 h"
+    km: 95
+    note: "Richmond-San-Rafael-Brücke mit Maut (S)."
+  - from: "Pacifica"
+    to: "Muir Woods"
+    route: "Highway 1, US-101, Muir Beach Road"
+    hours_rv: "1,25 h"
+    km: 55
+    note: "30–35 ft nur über Highway 1 und Muir Beach, 25 ft auch über Upper Muir Woods Rd (Limit 30 ft)."
+  - from: "Newark"
+    to: "San Francisco (Union Square)"
+    route: "I-880, I-80"
+    hours_rv: "0,75–1,25 h (Auto)"
+    km: 55
+    note: "Uber XL ca. 100–160 USD (Schätzung)."
+
+warnings:
+  - text: "Muir Woods: Der Shuttle fährt nur an Wochenenden und Feiertagen von April bis Oktober. Im Januar nur mit reserviertem Parkplatz (Wohnmobil 22–35 ft: 45 USD) oder Tour. Slots 90 bzw. 3 Tage vorher um 9 Uhr Pazifik."
+    source: "https://gomuirwoods.com/muir/faq"
+    date_checked: "2026-12-07"
+  - text: "Anthony Chabot (EBRPD) ist von November bis März geschlossen."
+    source: "https://ebparks.org/parks/anthony-chabot/camping"
+    date_checked: "2026-12-07"
+  - text: "Road Bear San Leandro: Rückgabe vor 10 Uhr, am 1.1. zu, 2.1. ausnahmsweise Samstag offen. Cruise America Newark: Zeiten nur aus eurer Buchungsinfo, nicht verifiziert."
+    source: "https://roadbearrv.com/rv-rental-locations/san-francisco-california"
+    date_checked: "2026-12-07"
+  - text: "Alcatraz Nachttour nur Dienstag bis Samstag. Am 1.1. laut einer Quelle geschlossen (S). Tickets 90 Tage im Voraus."
+    source: "https://www.nps.gov/alca/planyourvisit/fees.htm"
+    date_checked: "2026-12-07"
+  - text: "Golden Gate Ferry Sausalito: 14 USD Papier, 8,50 USD Clipper oder kontaktlose Bankkarte (2026). Winterfahrplan vorher prüfen."
+    source: "https://www.goldengate.org/ferry/fares"
+    date_checked: "2026-12-07"
+  - text: "Muni-Fareänderung ab 4.1.2027 laut SFMTA angekündigt, Beträge nicht eindeutig."
+    source: "https://www.sfmta.com/ar/node/46055"
+    date_checked: "2026-12-07"

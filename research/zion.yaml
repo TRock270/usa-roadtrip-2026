@@ -1,0 +1,935 @@
+region: zion
+checked_at: "2026-12-07"
+places:
+  - id: zion-hurricane-einkauf
+    region: zion
+    name: "Einkauf in Hurricane oder St. George"
+    kind: supply
+    town: "Hurricane, UT"
+    lat: 37.1475
+    lon: -113.2894
+    coord_source: estimate
+    summary: "Letzter großer Einkauf vor Zion. Springdale hat nur kleine, teure Läden."
+    details: "Hurricane liegt an der SR-9, St. George ca. 30 km weiter westlich an der I-15. Dort gibt es Supermärkte, Tankstellen und Propan. Wasser, Kanister und Frostschutz zuerst, weil es in Bryce und am Grand Canyon nachts bis etwa -12 °C kalt wird. (S) Genaue Läden und Öffnungszeiten an den Feiertagen nicht geprüft."
+    booking: none
+    tags: [versorgung, rv-tipp]
+    uncertain: true
+    uncertain_note: "Koordinate ist Ortsmitte (Schätzung), keine Filiale."
+    sources: ["https://www.nps.gov/zion/planyourvisit/basicinfo.htm"]
+    inventory_ids: [hurricane-stgeorge-einkauf]
+
+  - id: zion-watchman-cg
+    region: zion
+    name: "Watchman Campground"
+    kind: camp
+    camp_type: nps
+    town: "Springdale, UT"
+    lat: 37.19739
+    lon: -112.98608
+    coord_source: nominatim
+    summary: "Einziger NPS-Platz im Zion Canyon, der im Winter offen ist. Loop A und B haben Strom, direkt am Südeingang und am Pa'rus Trail."
+    details: "Loop A und B sind elektrisch (30 A, ein paar Plätze 50 A), Loop C und D ohne Strom, E ist Gruppe, F Zelt. Dump-Station mit Trinkwasser am Eingang. Generatoren sind verboten. Reservierung nur über recreation.gov, bis 6 Monate vorher, ohne Reservierung kommt ihr nicht rein. Preis steht nicht auf der Seite (S), rechnet mit ca. 35 USD für Strom. Eine Maximallänge nennt die Seite nicht, 25 ft passen in A/B nach Erfahrung der Mieter meist, bei der Buchung die Spurlänge prüfen. Sonnenuntergang ist hier früh, weil die Felswand im Westen steht (ca. 16:45 Schatten)."
+    url: "https://www.nps.gov/zion/planyourvisit/watchman-campground.htm"
+    booking_url: "https://www.recreation.gov/camping/campgrounds/232445"
+    booking: recreation.gov
+    recgov_id: 232445
+    rv_max_ft: null
+    rv_fit: unklar
+    hookups: "Strom 30 A (wenige 50 A) in Loop A/B, kein Wasser/Abwasser am Platz"
+    water: true
+    dump: true
+    showers: false
+    price: "(S) ca. 35 USD/Nacht, Seite nennt keinen Preis"
+    phone: "+1 435-772-7622"
+    season: "ganzjährig offen, Winter mit weniger Plätzen"
+    duration: null
+    best_time: null
+    suggested_dates: ["2026-12-18", "2026-12-19", "2026-12-20"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Live-Verfügbarkeit Dez. 2026 nicht abrufbar. Vor Fahrt auf recreation.gov prüfen, an Feiertagen oft voll."
+    sources: ["https://www.recreation.gov/camping/campgrounds/232445", "https://www.nps.gov/zion/planyourvisit/campgrounds-in-zion.htm", "https://www.nps.gov/zion/learn/news/2025-11-28-winter-shuttles.htm"]
+    inventory_ids: [zion-watchman]
+
+  - id: zion-south-cg
+    region: zion
+    name: "South Campground"
+    kind: camp
+    camp_type: nps
+    town: "Springdale, UT"
+    lat: 37.1992
+    lon: -112.9876
+    coord_source: estimate
+    summary: "Zweiter NPS-Platz am Südeingang, im Winter geschlossen. Nur als Nachfrage-Option gedacht."
+    details: "Der NPS hat South am 29.5.2026 wieder geöffnet (Reservierung nur 14 Tage vorher über recreation.gov) und schreibt, er schließe im Winter. Die NPS-Seite zu Kosten und Strom nennt keine Dezember-Daten. Im Vorjahr war er im Dezember zu. Rechnet damit, dass er zu ist, und schaut 14 Tage vor Ankunft (ab 4.12. für den 18.12.) kurz auf recreation.gov. Keine Anschlüsse bekannt."
+    url: "https://www.nps.gov/zion/planyourvisit/campgrounds-in-zion.htm"
+    booking_url: "https://www.recreation.gov/camping/campgrounds/272266"
+    booking: recreation.gov
+    recgov_id: 272266
+    rv_max_ft: null
+    rv_fit: unklar
+    hookups: "keine bekannt"
+    water: true
+    dump: null
+    season: "Winter geschlossen (S)"
+    tags: []
+    uncertain: true
+    uncertain_note: "Stand 7.12.: NPS-Conditions-Seite sagt, South schließe im Winter, ohne Datum."
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm", "https://www.nps.gov/zion/learn/news/zion-national-park-to-reopen-south-campground-on-may-29.htm", "https://www.nps.gov/zion/learn/news/2025-11-28-winter-shuttles.htm"]
+    inventory_ids: []
+
+  - id: zion-lava-point-cg
+    region: zion
+    name: "Lava Point Campground"
+    kind: camp
+    camp_type: nps
+    town: "Kolob Terrace, UT"
+    lat: 37.38389
+    lon: -113.03296
+    coord_source: osm
+    summary: "Zugangsstraße im Winter zu, Platz geschlossen. Nur zur Info."
+    details: "Lava Point liegt auf rund 2.100 m an der Kolob Terrace Road. Die Straße ist ab Herbst meist gesperrt, der Platz ist im Winter zu."
+    url: "https://www.nps.gov/zion/planyourvisit/campgrounds-in-zion.htm"
+    booking: none
+    rv_fit: nein
+    season: "geschlossen"
+    tags: []
+    uncertain: false
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm", "https://www.nps.gov/zion/learn/news/2025-11-28-winter-shuttles.htm"]
+    inventory_ids: []
+
+  - id: zion-springdale-private
+    region: zion
+    name: "Zion Canyon Campground & RV Resort"
+    kind: camp
+    camp_type: private
+    town: "Springdale, UT"
+    lat: 37.1928
+    lon: -112.99116
+    coord_source: osm
+    summary: "Privater Platz mitten in Springdale, 800 m vom Südeingang, mit Vollanschluss."
+    details: "Laut AAA 101 Vollanschlüsse und 14 Plätze mit Strom und Wasser (20/30/50 A). Adresse 479 Zion Park Blvd. Preise melden Gäste zwischen 100 und 146 USD, im Winter oft darunter (S), also anrufen. Ihr kommt zu Fuß oder mit Shuttle zum Park, auf dem Weg zum Pa'rus Trail liegt er fast. Gute Reserve, wenn Watchman voll ist."
+    url: "https://www.zioncamp.com/locations/utah-rv-campground-zion-national-park/"
+    booking: phone
+    rv_max_ft: null
+    rv_fit: ok
+    hookups: "Vollanschluss 30/50 A, Wasser, Abwasser"
+    water: true
+    dump: true
+    showers: true
+    price: "(S) ca. 80-146 USD/Nacht, Winterpreis erfragen"
+    phone: "+1 435-772-3237"
+    season: "(S) ganzjährig, Winterbetrieb beim Platz bestätigen lassen"
+    suggested_dates: ["2026-12-18", "2026-12-19", "2026-12-20"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Winterpreis und Verfügbarkeit nicht geprüft."
+    sources: ["https://aaa.com/travelinfo/utah/zion-national-park/campgrounds/zion-canyon-campground-and-rv-resort-10856.html", "https://Www.campendium.com/zion-canyon-campground-rv-resort"]
+    inventory_ids: []
+
+  - id: zion-river-resort
+    region: zion
+    name: "Zion River Resort RV Park"
+    kind: camp
+    camp_type: private
+    town: "Virgin, UT"
+    lat: 37.20268
+    lon: -113.17703
+    coord_source: osm
+    summary: "Großer privater Platz in Virgin an der SR-9, ca. 20 Minuten bis Springdale, Vollanschluss, Winter offen."
+    details: "Vollanschluss mit 50 A, betonierte Stellplätze, auch große Rigs. Gästeberichte nennen 43-100 USD, Winterrabatte soll es geben (S). Telefon laut Verzeichnissen 888-822-8594. Auf der Tagesfahrt Richtung Hurricane oder Kolob liegt er günstig."
+    booking: phone
+    rv_fit: ok
+    hookups: "Vollanschluss 30/50 A"
+    water: true
+    dump: true
+    showers: true
+    price: "(S) ca. 45-100 USD/Nacht"
+    phone: "+1 888-822-8594"
+    season: "(S) ganzjährig"
+    suggested_dates: ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Preise stammen aus Gästeberichten, keine Winterliste gefunden."
+    sources: ["https://www.campingroadtrip.com/campgrounds/campground/campground/15225", "https://campgrounds.rvlife.com/regions/utah/virgin/zion-river-resort-rv-park-campground-2999"]
+    inventory_ids: []
+
+  - id: zion-west-rv
+    region: zion
+    name: "Zions West RV Park"
+    kind: camp
+    camp_type: private
+    town: "Leeds, UT"
+    lat: 37.23145
+    lon: -113.3634
+    coord_source: osm
+    summary: "Ruhiger privater Platz an der I-15, 15 Minuten nördlich von Hurricane, gut für die Anreise von Las Vegas."
+    details: "Gästeberichte nennen freie Duschen und Wäsche. Preis und Winteröffnung sind nicht belegt (S). Nach Springdale braucht ihr ca. 50 Minuten. Als Notnacht auf dem Weg gedacht."
+    booking: phone
+    rv_fit: ok
+    hookups: "(S) Strom/Wasser, Details beim Platz"
+    water: true
+    dump: null
+    showers: true
+    price: null
+    season: "(S) unklar"
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Nur Verzeichnis-Treffer, keine eigene Seite geprüft."
+    sources: ["https://campgrounds.rvlife.com/regions/utah/leeds/zion-west-rv-park-11196"]
+    inventory_ids: []
+
+  - id: zion-willowwind
+    region: zion
+    name: "WillowWind RV Park"
+    kind: camp
+    camp_type: private
+    town: "Hurricane, UT"
+    lat: 37.17421
+    lon: -113.30867
+    coord_source: osm
+    summary: "Günstiger privater Platz in Hurricane, 30 Minuten bis Springdale, Vollanschluss."
+    details: "Ein Gast nennt 56 USD für Vollanschluss, undatiert (S). Nahe zu Walmart und Tankstellen in Hurricane, gut als Einkaufsstopp mit Übernachtung. Telefon und Winterpreis beim Platz erfragen."
+    booking: phone
+    rv_fit: ok
+    hookups: "Vollanschluss"
+    water: true
+    dump: true
+    price: "(S) ca. 56 USD"
+    season: "(S) unklar"
+    suggested_dates: ["2026-12-18", "2026-12-21"]
+    tags: [rv-tipp, kostenlos]
+    uncertain: true
+    uncertain_note: "Preis undatiert."
+    sources: ["https://www.goodsam.com/campgrounds-rv-parks/campground/id/890001221"]
+    inventory_ids: []
+
+  - id: zion-sand-hollow-sp
+    region: zion
+    name: "Sand Hollow State Park (Westside, Lakeview, Sandpit)"
+    kind: camp
+    camp_type: state
+    town: "Hurricane, UT"
+    lat: 37.1228
+    lon: -113.38525
+    coord_source: osm
+    summary: "Staatspark mit Vollanschluss für 50 USD, ganzjährig offen, 40 Minuten bis Springdale."
+    details: "Westside hat Vollanschluss (50 USD), Lakeview Teil- oder Vollanschluss (45/50 USD), Sandpit ohne Anschluss 35 USD, mit Strom/Wasser 45 USD. Zwei Fahrzeuge pro Platz, jedes weitere 30 USD. Dump-Station vor Ort. Reservierung über Utah State Parks, ein Teil der Plätze ist ohne Reservierung zu haben. Tageseintritt für Nicht-Utah-Bewohner 35 USD pro Fahrzeug (S) ob bei Übernachtung enthalten. Winterzeit 7-21 Uhr."
+    url: "https://stateparks.utah.gov/parks/sand-hollow/"
+    booking_url: "https://utahstateparks.reserveamerica.com/camping/sand-hollow-state-park/r/campgroundDetails.do?contractCode=UT&parkId=345761"
+    booking: utahstateparks
+    rv_fit: ok
+    hookups: "Vollanschluss (Westside, Lakeview), Teilanschluss (Sandpit, Lakeview)"
+    water: true
+    dump: true
+    showers: true
+    price: "35-50 USD/Nacht"
+    phone: "+1 435-680-0715"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-18", "2026-12-21"]
+    tags: [rv-tipp]
+    uncertain: false
+    sources: ["https://stateparks.utah.gov/parks/sand-hollow/park-fees", "https://stateparks.utah.gov/parks/sand-hollow/current-conditions/"]
+    inventory_ids: []
+
+  - id: zion-blm-hurricane-cliffs
+    region: zion
+    name: "BLM Hurricane Cliffs Dispersed Camping"
+    kind: camp
+    camp_type: blm
+    town: "Hurricane, UT (SR-59)"
+    lat: 37.178389
+    lon: -113.239627
+    coord_source: official
+    summary: "Kostenlose BLM-Stellplätze mit Nummern östlich von Hurricane, ohne Anschlüsse. Zufahrt Schotter, daher mit dem Mietwagen-Vertrag kritisch."
+    details: "56 nummerierte Plätze, kostenlos, ohne Reservierung, max. 14 Tage. Die Zufahrten sind Schotterwege, nicht alle Spuren sind für Wohnmobile gebaut, manche haben keinen Wendeplatz. Nach Regen unpassierbar. Euer Vertrag verbietet in der Regel Schotterpisten, deshalb nur als letzte Notfalloption und nur wenn die Spur trocken und breit aussieht (S). Kein Wasser, keine Toilette, Feuer nur in Stahlringen."
+    url: "https://www.blm.gov/visit/hurricane-cliffs-designated-dispersed-camping-area"
+    booking: fcfs
+    rv_fit: knapp
+    hookups: "keine"
+    water: false
+    dump: false
+    price: "kostenlos"
+    season: "ganzjährig"
+    tags: [kostenlos, rv-tipp]
+    uncertain: true
+    uncertain_note: "SCHOTTER-ZUFAHRT: Vertragsrisiko, nur Notoption."
+    sources: ["https://www.blm.gov/visit/hurricane-cliffs-designated-dispersed-camping-area"]
+    inventory_ids: []
+
+  - id: zion-smithsonian-butte
+    region: zion
+    name: "Smithsonian Butte Byway (BLM, nur Info)"
+    kind: info
+    town: "Rockville, UT"
+    lat: 37.1355
+    lon: -113.1130
+    coord_source: estimate
+    summary: "Schotterstraße südlich von Virgin. Campen ist laut BLM-Broschüre in 800 m Abstand beidseits der Straße verboten. Nichts für das Wohnmobil."
+    details: "Die Straße ist ein Back Country Byway auf Schotter. Verzeichnisse listen Plätze, die BLM-Broschüre widerspricht. Für euch gestrichen."
+    booking: none
+    rv_fit: nein
+    tags: []
+    uncertain: true
+    uncertain_note: "SCHOTTER, Camping dort laut BLM verboten, Koordinate grob."
+    sources: ["https://www.blm.gov/sites/blm.gov/files/uploads/recreation_utah_stgeorgeCampingBrochure.pdf"]
+    inventory_ids: []
+
+  - id: zion-adventures-trockenanzug
+    region: zion
+    name: "Zion Adventures: Narrows-Trockenanzug leihen"
+    kind: rental
+    town: "Springdale, UT"
+    lat: 37.1885
+    lon: -112.9990
+    coord_source: estimate
+    summary: "Trockenanzug-Paket ab 79 USD, Abholung am Vorabend möglich, im Dezember 8-18 Uhr."
+    details: "Das Dry-Suit-Package ist das Winterpaket (ab 79 USD pro Person und Tag), mit Neoprensocken, Wasserschuhen und Wanderstock. Dazu Thermo-Unterwäsche mitbringen, der Anzug isoliert nicht. Abholen am Vorabend, wenn die Größen da sind. Laden Springdale: 36 Lion Blvd, zweiter Laden in Virgin (1055 SR-9). Dezember 8-18 Uhr, Weihnachten zu. Online reservieren, Vollzahlung bei Buchung, Stornierung bis 14 Tage vorher frei. Alternativen: Zion Outfitter (Eingang), Zion Guru (Dry Bib 85 USD) (S)."
+    url: "https://www.zionadventures.com/rent-narrows-equipment-227320.html"
+    booking_url: "https://www.zionadventures.com/rent-narrows-equipment-227320.html"
+    booking: website
+    cost: "ab 79 USD p. P. und Tag"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [tour, slot]
+    uncertain: false
+    sources: ["https://www.zionadventures.com/rent-narrows-equipment-227320.html", "https://www.zionguru.com/narrows-rental-equipment"]
+    inventory_ids: [zion-trockenanzug]
+
+  - id: zion-narrows
+    region: zion
+    name: "The Narrows von unten (Riverside Walk bis Wall Street)"
+    kind: activity
+    town: "Zion Canyon, UT"
+    lat: 37.285
+    lon: -112.9475
+    coord_source: estimate
+    summary: "Im Flussbett des Virgin River zwischen engen Wänden, ohne Permit bis Big Spring. Im Dezember nur mit Trockenanzug."
+    details: "Start am Ende des Riverside Walk am Temple of Sinawava. Bis Wall Street ca. 5-6 h hin und zurück, Wasser 3-7 °C (38-45 °F). Der Park sperrt bei einem Durchfluss über 150 cfs oder bei Flash-Flood-Warning. Stand 7.12. 19:35 Uhr: 77 cfs am Pegel Springdale (USGS 09405500, vorläufig), also derzeit offen. Vorher Pegel und Wetter prüfen, Rangerinfo 435-772-3256. Gehstock, Stirnlampe, Trockenbeutel, 3 l Wasser. Sonne erreicht den Boden kaum, es ist dort kalt."
+    url: "https://www.nps.gov/zion/planyourvisit/narrowssafety.htm"
+    booking: none
+    duration: "5-6 h"
+    cost: "Eintritt Zion 35 USD pro Fahrzeug"
+    best_time: "Start gegen 9-10 Uhr"
+    suggested_dates: ["2026-12-19"]
+    tags: [wanderung, tour, slot]
+    uncertain: true
+    uncertain_note: "Sperrung nach Regen oder Schneeschmelze möglich, am Tag selbst prüfen."
+    sources: ["https://www.nps.gov/zion/planyourvisit/narrowssafety.htm", "https://www.nps.gov/zion/planyourvisit/conditions.htm", "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=09405500&parameterCd=00060&siteStatus=all"]
+    inventory_ids: [zion-narrows]
+
+  - id: zion-al-lotterie
+    region: zion
+    name: "Angels-Landing-Lotterie (Day-before)"
+    kind: info
+    town: "Zion Canyon, UT"
+    lat: 37.20011
+    lon: -112.98692
+    coord_source: osm
+    summary: "Permit nur über recreation.gov. Antrag am Vortag, Ergebnis um 16 Uhr per E-Mail."
+    details: "Bewerbung von 0:01 bis 15:00 Uhr am Tag vor der Wanderung, Zeiten in Utah-Zeit (Mountain). Ergebnis bis 16:00 Uhr per E-Mail. Kosten 6 USD je Antrag, bei Gewinn 3 USD je Person. Bis zu 6 Personen pro Antrag, ihr seid 5. Die Winterlotterie (1.12.-28.2.) war schon im Oktober. Für Wanderung am 20.12. also am 19.12. bis 15 Uhr, im Canyon gibt es kein Netz, also morgens im Camp oder Springdale beantragen. Ohne Gewinn: Scout Lookout."
+    url: "https://www.nps.gov/zion/learn/news/2026-02-11-angels-landing.htm"
+    booking_url: "https://www.recreation.gov/permits/4675326"
+    booking: recreation.gov
+    cost: "6 USD je Antrag + 3 USD p. P. bei Gewinn"
+    booking_needed: true
+    suggested_dates: ["2026-12-19"]
+    tags: [slot]
+    uncertain: false
+    sources: ["https://www.recreation.gov/permits/4675326", "https://www.nps.gov/zion/learn/news/2026-02-11-angels-landing.htm"]
+    inventory_ids: [zion-al-lotterie]
+
+  - id: zion-angels-landing
+    region: zion
+    name: "Angels Landing"
+    kind: activity
+    town: "Zion Canyon, UT"
+    lat: 37.26944
+    lon: -112.94806
+    coord_source: wikipedia
+    summary: "Grat mit Ketten auf 450 Hm, ca. 8,7 km hin und zurück, nur mit Permit."
+    details: "Start Grotto, ca. 4-5 h. Im Dezember sind Ketten und Fels morgens oft vereist, Microspikes mitnehmen, bei Eis umdrehen. Ohne Permit geht ihr bis Scout Lookout. Mit eigenem Auto parkt ihr am Grotto auf dem Scenic Drive (bis 25.12. offen, bei vollem Parkplatz Sperrung, also vor 8 Uhr rein). Ob ein 25-ft-Wohnmobil dort Stellfläche hat, ist (S) offen."
+    url: "https://www.nps.gov/zion/planyourvisit/permitsandreservations.htm"
+    booking: recreation.gov
+    duration: "4-5 h"
+    distance_km: 8.7
+    elevation_m: 450
+    cost: "Permit 3 USD p. P. bei Gewinn"
+    booking_needed: true
+    best_time: "früher Morgen"
+    suggested_dates: ["2026-12-20"]
+    tags: [wanderung, aussicht]
+    uncertain: true
+    uncertain_note: "Eis und Permit."
+    sources: ["https://www.recreation.gov/permits/4675326", "https://en.wikipedia.org/wiki/Angels_Landing"]
+    inventory_ids: [zion-angels-landing]
+
+  - id: zion-scout-lookout
+    region: zion
+    name: "Scout Lookout"
+    kind: viewpoint
+    town: "Zion Canyon, UT"
+    lat: 37.27481
+    lon: -112.9507
+    coord_source: osm
+    summary: "Derselbe Weg wie Angels Landing bis zum Aussichtspunkt vor dem Grat, ohne Permit."
+    details: "Ab Grotto ca. 3,6 km hin und zurück, 300 Hm, mit den Walter's Wiggles. 2-3 h. Im Dezember glatt, Microspikes. Gute Alternative, wenn die Lotterie nicht klappt."
+    url: "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    booking: none
+    duration: "2-3 h"
+    distance_km: 3.6
+    elevation_m: 300
+    suggested_dates: ["2026-12-20"]
+    tags: [wanderung, aussicht]
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm"]
+    inventory_ids: [zion-scout-lookout]
+
+  - id: zion-emerald-pools
+    region: zion
+    name: "Emerald Pools"
+    kind: activity
+    town: "Zion Canyon, UT"
+    lat: 37.251
+    lon: -112.9584
+    coord_source: osm
+    summary: "Kurze Wanderung von der Lodge zu den Lower, Middle und Upper Pools, im Winter oft mit Eis."
+    details: "Lower Pools ca. 1,9 km, bis Upper Pools gesamt ca. 4 km, 2-3 h. (S) Der Weg zu den oberen Becken war in der Vergangenheit teils gesperrt, die Conditions-Seite nennt Stand 7.12. keine Sperrung, aber Hidden Canyon zu und East Rim Trail bei Weeping Rock durch Felssturz teilweise gesperrt. Parkplatz an der Lodge, im Winter bis Weihnachten zugänglich."
+    url: "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    booking: none
+    duration: "2-3 h"
+    distance_km: 4
+    suggested_dates: ["2026-12-20"]
+    tags: [wanderung, regen]
+    uncertain: true
+    uncertain_note: "Teilsperrungen laut Rangern vor Ort prüfen."
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm"]
+    inventory_ids: [zion-emerald-pools]
+
+  - id: zion-parus
+    region: zion
+    name: "Pa'rus Trail"
+    kind: activity
+    town: "Springdale, UT"
+    lat: 37.21388
+    lon: -112.97644
+    coord_source: nominatim
+    summary: "Asphaltweg am Virgin River, ca. 2,8 km, flach, guter Sonnenuntergangsspaziergang direkt ab Watchman."
+    details: "Start am Visitor Center, Länge 1,75 Meilen (2,8 km) einfach. Fußgänger haben Vorrang, Räder erlaubt, nur Pedal-Pedelecs der Klasse 1. Von Watchman aus zu Fuß erreichbar."
+    url: "https://www.nps.gov/zion/planyourvisit/bicycling.htm"
+    booking: none
+    duration: "1-2 h"
+    distance_km: 2.8
+    best_time: "kurz vor Sonnenuntergang"
+    suggested_dates: ["2026-12-18"]
+    tags: [wanderung, sonnenuntergang, kostenlos]
+    sources: ["https://www.nps.gov/zion/planyourvisit/bicycling.htm"]
+    inventory_ids: [zion-parus]
+
+  - id: zion-pausentag-springdale
+    region: zion
+    name: "Pausentag Springdale mit Leihrädern"
+    kind: activity
+    town: "Springdale, UT"
+    lat: 37.19972
+    lon: -112.98867
+    coord_source: osm
+    summary: "Räder in Springdale leihen und den Pa'rus Trail oder die leere Scenic Drive fahren."
+    details: "Zion Outfitter am Parkeingang vermietet E-Bikes für 79 USD, Rückgabe eine Stunde vor Ladenschluss (im Winter 18 Uhr). Zion Guru nennt E-Bikes ab ca. 73-83 USD (4 bzw. 8 h) (S). Im Park nur Klasse-1-E-Bikes. Ohne Shuttle bis 25.12. ist die Scenic Drive für Räder ruhig, aber auch für Autos offen (ca. 10 km einfach bis Temple of Sinawava). Abends essen in Springdale."
+    url: "https://zionoutfitter.com/bike-zion/"
+    booking: website
+    cost: "ca. 79 USD E-Bike pro Person"
+    tags: [pausentag, stadt, essen]
+    uncertain: true
+    uncertain_note: "Preise vom Anbieter vorab prüfen."
+    sources: ["https://zionoutfitter.com/bike-zion/", "https://www.zionguru.com/ebikeszion"]
+    inventory_ids: [zion-pausentag-springdale]
+
+  - id: zion-scenic-drive-privat
+    region: zion
+    name: "Zion Canyon Scenic Drive mit eigenem Fahrzeug"
+    kind: info
+    town: "Zion Canyon, UT"
+    lat: 37.2155
+    lon: -112.9801
+    coord_source: estimate
+    summary: "Bis 25.12. fährt kein Shuttle, ihr dürft selbst auf die Scenic Drive. Ab 26.12. nur Shuttle."
+    details: "Laut NPS-Shuttle-Seite (Stand 4.12.) gibt es 29.11.-25.12. keinen Shuttle, vom 26.12. bis 2.1. fährt er (Zion Canyon Line 8:00-16:30 ab Visitor Center, Springdale Line ab 8:00). Die Recreation.gov-Seite bestätigt: Scenic Drive nur Shuttle vom 26.12. bis 2.1. Bei vollen Parkplätzen sperrt der Park die Straße, daher vor 8 Uhr rein. Für ein 25-ft-Wohnmobil sind die Parkplätze eng (S), Grotto und Temple of Sinawava haben Platz am Rand."
+    url: "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"
+    booking: none
+    cost: "Eintritt 35 USD pro Fahrzeug, Nicht-Einwohner +100 USD p. P. ab 16 J. oder Jahrespass 250 USD"
+    best_time: "vor 8 Uhr"
+    suggested_dates: ["2026-12-19", "2026-12-20", "2026-12-21"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Privatzugang kann an vollen Tagen gesperrt werden."
+    sources: ["https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm", "https://www.nps.gov/zion/planyourvisit/fees.htm", "https://www.recreation.gov/permits/4675326"]
+    inventory_ids: [zion-scenic-drive-privat]
+
+  - id: zion-tunnel-verbot
+    region: zion
+    name: "Tunnelverbot Zion-Mt. Carmel und Ausfahrt über SR-59/AZ-389"
+    kind: transport
+    town: "Springdale, UT"
+    lat: 37.2155
+    lon: -112.9801
+    coord_source: estimate
+    summary: "Der Tunnel ist für euer Fahrzeug (2,5 m breit) verboten. Zufahrt nach Kanab über Hurricane, SR-59 und AZ-389."
+    details: "Seit 7.6.2026 gelten Beschränkungen für große Fahrzeuge zwischen Canyon Junction und Ostausgang. Eure Breite von ca. 2,5 m liegt über 2,39 m. Auch die NPS-Seite nennt Grenzen (35'9 Länge, 11'4 Höhe, 7'10 Breite), im Zweifel gilt die strengere Angabe (2,39 m). Route: Springdale SR-9 nach Hurricane, SR-59 nach Hildale und Colorado City, AZ-389 nach Fredonia, US-89A nach Kanab. Rund 2-2,5 h, ca. 150 km (Schätzung). Außerdem nachts zeitweise Sperrungen wegen UDOT-Bauarbeiten laut NPS-Meldung vom 15.9.2026. Canyon Overlook (östlich des Tunnels) ist nicht erreichbar."
+    url: "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    booking: none
+    tags: [rv-tipp]
+    uncertain: false
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm", "https://www.nps.gov/zion/learn/news/2026-09-15-tunnel-night-closures.htm", "https://www.nps.gov/zion/learn/news/2026-10-09-zmch.htm"]
+    inventory_ids: [zion-tunnel-verbot]
+
+  - id: zion-kolob-taylor
+    region: zion
+    name: "Kolob Canyons: Taylor Creek Trail"
+    kind: activity
+    town: "New Harmony, UT"
+    lat: 37.46188
+    lon: -113.19945
+    coord_source: osm
+    summary: "Ruhiger Park-Abschnitt an der I-15, Taylor Creek ca. 8 km hin und zurück, kaum Höhenmeter."
+    details: "Eigene Einfahrt an der I-15 Exit 40, ca. 40-45 Minuten von Springdale. Scenic Drive ca. 8 km, kann bei Schnee gesperrt sein. Visitor Center im Winter 8-12 und 13-17 Uhr (Stand 7.12.). Eintritt wie Zion. Die Wanderung hat Bachquerungen, im Winter vereist. Ruhig, Wohnmobil kein Problem."
+    url: "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
+    booking: none
+    duration: "3-4 h"
+    distance_km: 8
+    suggested_dates: ["2026-12-20"]
+    tags: [wanderung, regen]
+    uncertain: true
+    uncertain_note: "Winterstraße kann gesperrt sein."
+    sources: ["https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm", "https://www.nps.gov/zion/planyourvisit/hours.htm"]
+    inventory_ids: [zion-kolob-taylor]
+
+  - id: zion-kanarra
+    region: zion
+    name: "Kanarra Falls"
+    kind: activity
+    town: "Kanarraville, UT"
+    lat: 37.53779
+    lon: -113.17561
+    coord_source: osm
+    summary: "Schlucht mit Wasserfall und Leiter bei Cedar City, Permit nötig."
+    details: "15 USD pro Person, im Winter eiskaltes Wasser und glatte Leiter. (S) Winterbetrieb, Preis und Buchungsseite nicht belegt. Vor Ort oder beim Anbieter prüfen. Trockenanzug nötig."
+    booking: website
+    cost: "(S) ca. 15 USD p. P."
+    booking_needed: true
+    duration: "3-4 h"
+    suggested_dates: ["2026-12-20"]
+    tags: [wanderung, tour]
+    uncertain: true
+    uncertain_note: "Winterstatus und Permit nicht geprüft."
+    sources: ["https://redrockadventure.com/index.php/other/waterfalls/kanarra-falls-permit-now-required-to-hike"]
+    inventory_ids: [zion-kanarra]
+
+  - id: zion-riverside-walk
+    region: zion
+    name: "Riverside Walk"
+    kind: activity
+    town: "Zion Canyon, UT"
+    lat: 37.285
+    lon: -112.9475
+    coord_source: estimate
+    summary: "Asphaltweg zum Beginn der Narrows, 3 km hin und zurück, flach."
+    details: "Start am Temple of Sinawava, ca. 1 h. Im Winter oft vereist."
+    booking: none
+    duration: "1 h"
+    distance_km: 3.2
+    tags: [wanderung, regen]
+    sources: ["https://www.nps.gov/zion/planyourvisit/narrowssafety.htm"]
+    inventory_ids: []
+
+  - id: zion-canyon-overlook
+    region: zion
+    name: "Canyon Overlook Trail (mit Wohnmobil nicht erreichbar)"
+    kind: viewpoint
+    town: "Zion Canyon, UT"
+    lat: 37.2145
+    lon: -112.9425
+    coord_source: estimate
+    summary: "Liegt östlich des Mt.-Carmel-Tunnels. Für euch wegen Tunnelverbot nicht erreichbar."
+    details: "Parkplatz direkt am Ostportal. Nur mit Mietwagen oder Tour, nicht mit dem C25."
+    booking: none
+    rv_fit: nein
+    tags: [aussicht]
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm"]
+    inventory_ids: []
+
+  - id: zion-springdale-essen
+    region: zion
+    name: "Essen in Springdale"
+    kind: food
+    town: "Springdale, UT"
+    lat: 37.18887
+    lon: -112.99855
+    coord_source: osm
+    summary: "Mehrere Restaurants entlang der SR-9, viele im Winter mit verkürzten Zeiten."
+    details: "Üblich sind Whiptail Grill, Oscar's Cafe, Zion Pizza & Noodle, Cafe Soleil, Bit & Spur und Zion Brewery. (S) Winteröffnung und Weihnachtszeiten nicht geprüft. Vom Watchman sind es zu Fuß ca. 15 Minuten. Reserviert an den Feiertagen vorher."
+    booking: phone
+    tags: [essen, stadt]
+    uncertain: true
+    uncertain_note: "Öffnungszeiten nicht belegt."
+    sources: ["https://www.nps.gov/zion/planyourvisit/basicinfo.htm"]
+    inventory_ids: []
+
+  - id: zion-regen
+    region: zion
+    name: "Regenoptionen Zion"
+    kind: info
+    town: "Springdale, UT"
+    lat: 37.20011
+    lon: -112.98692
+    coord_source: osm
+    summary: "Bei Regen oder Hochwasser: Narrows aus, Auto-Scenic-Drive, Kolob, Pausentag."
+    details: "Visitor Center 8-17 Uhr. Scenic Drive mit dem Auto, Aussichten vom Auto, Kolob Canyons Road. Bei Flash-Flood-Warnung bleibt ihr aus allen Schluchten. Narrows ab 150 cfs zu. Wenn der Platz nass ist, Duschen im privaten RV-Park."
+    booking: none
+    tags: [regen]
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm"]
+    inventory_ids: []
+
+  - id: bryce-sr20
+    region: bryce
+    name: "Anfahrt SR-20 (Pass) nach Bryce"
+    kind: transport
+    town: "Panguitch, UT"
+    lat: 37.8231
+    lon: -112.4350
+    coord_source: estimate
+    summary: "Von der I-15 bei Parowan über SR-20 nach Panguitch, weiter US-89 und SR-12 nach Bryce. Pass auf ca. 2.400 m, im Winter oft Schnee."
+    details: "UDOT hat am 4.12. Traktionswarnungen und Road Weather Alerts für SR-20 am Gipfel und SR-12 gemeldet. Am Fahrtag udottraffic.utah.gov und UDOT-Kameras (SR-12 bei Red Canyon) prüfen. Ketten oder Winterreifen? (S) beim Vermieter fragen. Nicht bei Schnee oder Dunkelheit fahren. Zion bis Bryce ca. 3-3,5 h über Kolob und Cedar City (Schätzung)."
+    url: "https://udottraffic.utah.gov/"
+    booking: none
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Lage am Fahrtag prüfen."
+    sources: ["https://kutv.com/newsletter-daily/winter-storm-brings-widespread-rain-snow-raising-concerns-for-road-conditions-across-utah", "https://www.nps.gov/brca/planyourvisit/weatheroutlook.htm"]
+    inventory_ids: [bryce-sr20]
+
+  - id: bryce-north-cg
+    region: bryce
+    name: "Bryce Canyon North Campground, Loop A"
+    kind: camp
+    camp_type: nps
+    town: "Bryce Canyon, UT"
+    lat: 37.6405
+    lon: -112.1665
+    coord_source: estimate
+    summary: "Ganzjährig offen, Loop A im Winter, ohne Strom, 30 USD, per recreation.gov reservierbar."
+    details: "Loops A und B haben befestigte Plätze für Wohnmobile, C und D nur Zelt/Van. Es gibt keine Anschlüsse. Der Dump ist im Winter geschlossen, Ersatz in Bryce Canyon City (Sinclair) (S). Wasser (S) im Winter an wenigen Stellen. Nachts bis -12 °C, Leitungen sind gefährdet. Reservierung bis 6 Monate vorher (Zeitraum 5.10.-31.12.). 20 USD No-Show-Gebühr. Spur-Länge in der Buchung prüfen, Maximum nicht angegeben."
+    url: "https://www.nps.gov/brca/planyourvisit/campgrounds.htm"
+    booking_url: "https://www.recreation.gov/camping/campgrounds/234058"
+    booking: recreation.gov
+    recgov_id: 234058
+    rv_fit: unklar
+    hookups: "keine"
+    water: true
+    dump: false
+    showers: false
+    price: "30 USD/Nacht"
+    phone: "+1 435-834-5322"
+    season: "Loop A ganzjährig"
+    suggested_dates: ["2026-12-20"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Wasser/Dump im Winter eingeschränkt, Verfügbarkeit ungeprüft."
+    sources: ["https://www.nps.gov/brca/planyourvisit/campgrounds.htm", "https://www.recreation.gov/camping/campgrounds/234058"]
+    inventory_ids: [bryce-north-cg]
+
+  - id: bryce-rubys-rv
+    region: bryce
+    name: "Ruby's Inn RV Park and Campground / Winter-Überlauf"
+    kind: camp
+    camp_type: private
+    town: "Bryce Canyon City, UT"
+    lat: 37.6700
+    lon: -112.1560
+    coord_source: estimate
+    summary: "Der RV-Platz ist im Winter zu (1.4.-30.10.). Hinter dem Best Western Ruby's Inn gibt es im Winter einen Überlaufbereich mit Strom."
+    details: "Laut Ruby's Seite ist der Campground nur April bis Oktober offen. Verzeichnisse nennen einen Winterbereich hinter dem Hotel, nur Strom, ca. 63 USD, ohne Reservierung (S). Telefon (866) 866-6616 für die Seite, Campendium nennt 866-878-9373. Vor Ort fragen, Dump (S) oft nur im Sommer."
+    url: "https://www.rubysinn.com/rv-park-campground/"
+    booking: phone
+    rv_fit: ok
+    hookups: "(S) nur Strom im Winterbereich"
+    price: "(S) ca. 63 USD"
+    phone: "+1 866-866-6616"
+    season: "Campground 1.4.-30.10.; Winterbereich (S)"
+    suggested_dates: ["2026-12-20"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "Winterangebot nur aus Verzeichnissen."
+    sources: ["https://www.rubysinn.com/rv-park-campground/", "https://campendium.com/best-western-plus-rubys-inn"]
+    inventory_ids: []
+
+  - id: bryce-sunset-point
+    region: bryce
+    name: "Sunset Point"
+    kind: viewpoint
+    town: "Bryce Canyon, UT"
+    lat: 37.6227
+    lon: -112.1654
+    coord_source: estimate
+    summary: "Aussichtspunkt am Amphitheater, Sonnenuntergang gegen 17:10 Uhr, Parkplatz für Wohnmobile."
+    details: "Rim Trail zu Sunrise Point ca. 1,5 km flach. Im Dezember glatt, Spikes tragen. Sonnenuntergang in Bryce 17:09 Uhr (berechnet), Dämmerung bis ca. 17:40."
+    url: "https://www.nps.gov/brca/planyourvisit/conditions.htm"
+    booking: none
+    best_time: "17:00 Uhr"
+    suggested_dates: ["2026-12-20"]
+    tags: [aussicht, sonnenuntergang]
+    sources: ["https://www.nps.gov/brca/planyourvisit/conditions.htm"]
+    inventory_ids: [bryce-sunset-point]
+
+  - id: bryce-sunrise-point
+    region: bryce
+    name: "Sunrise Point"
+    kind: viewpoint
+    town: "Bryce Canyon, UT"
+    lat: 37.63125
+    lon: -112.16452
+    coord_source: nominatim
+    summary: "Sonnenaufgang gegen 7:42 Uhr, Start von Queen's Garden."
+    details: "Sonnenaufgang Bryce ca. 7:41-7:43 Uhr Utah-Zeit (berechnet). Es ist bei -10 °C kalt, Handschuhe, Spikes. Parkplatz auch für große Fahrzeuge am Lodge-Bereich (S)."
+    booking: none
+    best_time: "7:40 Uhr"
+    suggested_dates: ["2026-12-21"]
+    tags: [aussicht, sonnenaufgang]
+    sources: ["https://www.nps.gov/brca/planyourvisit/conditions.htm"]
+    inventory_ids: [bryce-sunrise-point]
+
+  - id: bryce-queens-navajo
+    region: bryce
+    name: "Queen's Garden und Navajo Loop (Two Bridges)"
+    kind: activity
+    town: "Bryce Canyon, UT"
+    lat: 37.6283
+    lon: -112.1654
+    coord_source: estimate
+    summary: "Kombi 4,6 km, ca. 180 Hm. Die Wall-Street-Seite ist im Winter gesperrt, Two Bridges bleibt offen."
+    details: "Laut NPS sind im Winter die Wall Street Seite des Navajo Loop und der Rim Trail zwischen Inspiration und Bryce Point geschlossen. Two Bridges ist für Hin- und Rückweg oder Kombination mit Queen's Garden offen. Kein aktuelles Closure-Notice für Dezember 2026 gefunden, trotzdem im Visitor Center (8-16:30 Uhr) fragen. Spikes nötig."
+    url: "https://www.nps.gov/tripideas/hiking-in-winter.htm"
+    booking: none
+    duration: "2-3 h"
+    distance_km: 4.6
+    elevation_m: 180
+    suggested_dates: ["2026-12-21"]
+    tags: [wanderung, aussicht]
+    uncertain: true
+    uncertain_note: "Aktueller Zustand vor Ort prüfen."
+    sources: ["https://www.nps.gov/tripideas/hiking-in-winter.htm"]
+    inventory_ids: [bryce-queens-navajo]
+
+  - id: bryce-peekaboo-loop
+    region: bryce
+    name: "Peekaboo Loop"
+    kind: activity
+    town: "Bryce Canyon, UT"
+    lat: 37.61450
+    lon: -112.15908
+    coord_source: nominatim
+    summary: "7,8 km, ca. 480 Hm, die Runde ab Bryce Point oder Queen's Garden."
+    details: "Der Rim Trail zum Bryce Point ist im Winter gesperrt, ihr geht über Queen's Garden hinein. Pferde-Passagen vereist, 3-4 h, Stirnlampe nicht nötig, Spikes ja. Peekaboo ist eine Hauptwanderung, die bei Schnee anstrengend wird."
+    booking: none
+    duration: "3-4 h"
+    distance_km: 7.8
+    elevation_m: 480
+    suggested_dates: ["2026-12-21"]
+    tags: [wanderung]
+    uncertain: true
+    uncertain_note: "Zustand vor Ort prüfen."
+    sources: ["https://www.nps.gov/tripideas/hiking-in-winter.htm"]
+    inventory_ids: [bryce-peekaboo-loop]
+
+  - id: bryce-sterne
+    region: bryce
+    name: "Milchstraße und Dark-Sky in Bryce"
+    kind: activity
+    town: "Bryce Canyon, UT"
+    lat: 37.6283
+    lon: -112.1654
+    coord_source: estimate
+    summary: "Dark-Sky-Park, aber der zunehmende Mond verkürzt das dunkle Fenster stark."
+    details: "Monduntergang (berechnet für Bryce, Utah-Zeit): 19.12. 2:36, 20.12. 3:47, 21.12. 5:02, 22.12. 6:17. Astronomische Dämmerung beginnt um ca. 6:05. Dunkelfenster also 19.12. etwa 2:40-6:00, 20.12. 3:50-6:00, 21.12. nur 5:05-6:00. Dass der Mond nach Mitternacht untergeht, stimmt nur bedingt, besser sind der 19. und 20.12. morgens. Abends steht der Mond 60-95 % beleuchtet am Himmel. Ranger-Vollmondwanderung nur einmal im Monat, Dezember-Datum nicht gefunden (S)."
+    url: "https://www.nps.gov/brca/planyourvisit/fullmoonhikes.htm"
+    booking: none
+    best_time: "kurz vor 6 Uhr"
+    suggested_dates: ["2026-12-20"]
+    tags: [sterne]
+    uncertain: false
+    sources: ["https://www.nps.gov/brca/planyourvisit/fullmoonhikes.htm"]
+    inventory_ids: [bryce-sterne]
+
+  - id: extra-watchman-trail
+    region: zion
+    name: "Watchman Trail ab Campingplatz"
+    kind: activity
+    town: "Springdale, UT"
+    lat: 37.20039
+    lon: -112.98728
+    coord_source: osm
+    summary: "Kurze Wanderung ab dem Visitor Center zu einem Aussichtspunkt über Springdale."
+    details: "Ca. 5,2 km hin und zurück, 110-120 Hm, 2 h. Start am Visitor Center, vom Watchman aus zu Fuß erreichbar. Gut zum Sonnenuntergang, Sonne im Tal ist ab ca. 16:30 weg. Im Winter sind kurze Eisstellen möglich. (S) Länge nach NPS-Angabe nicht bestätigt, die Seite war nicht erreichbar."
+    booking: none
+    duration: "2 h"
+    distance_km: 5.2
+    elevation_m: 115
+    best_time: "Nachmittag"
+    suggested_dates: ["2026-12-18"]
+    tags: [wanderung, sonnenuntergang, joker, kostenlos]
+    uncertain: true
+    uncertain_note: "Distanz aus Erfahrungswerten."
+    sources: ["https://www.nps.gov/zion/planyourvisit/conditions.htm"]
+    inventory_ids: [extra-watchman-trail]
+
+  - id: extra-bryce-nachtwanderung
+    region: bryce
+    name: "Nachtwanderung Bryce bei klarem Himmel"
+    kind: activity
+    town: "Bryce Canyon, UT"
+    lat: 37.6227
+    lon: -112.1654
+    coord_source: estimate
+    summary: "Kurzer Gang am Rim bei Kälte und Sternenhimmel, am besten am 19. oder 20.12. gegen 4-5:45 Uhr."
+    details: "Nur am Rim Trail zwischen Sunset und Sunrise Point (1,5 km), nicht in den Canyon. Stirnlampe mit Rotlicht, Spikes. Temperaturen -10 bis -15 °C. Bei Glätte und Dunkelheit nur mit der Gruppe, Schnee kann die Straße zum Parkplatz sperren."
+    booking: none
+    best_time: "4:00-5:45 Uhr"
+    suggested_dates: ["2026-12-20"]
+    tags: [sterne, joker]
+    uncertain: true
+    uncertain_note: "Wetter und Glätte."
+    sources: ["https://www.nps.gov/brca/planyourvisit/fullmoonhikes.htm"]
+    inventory_ids: [extra-bryce-nachtwanderung]
+
+nights:
+  - date: "2026-12-18"
+    options: [zion-watchman-cg, zion-springdale-private, zion-river-resort, zion-west-rv, zion-sand-hollow-sp, zion-blm-hurricane-cliffs]
+    note: "Watchman auf recreation.gov zuerst versuchen, sonst Zion Canyon Campground (Springdale) oder Zion River Resort. Auf dem Weg von Las Vegas Zions West (Leeds) oder Sand Hollow. BLM nur Notfall, Schotter."
+  - date: "2026-12-19"
+    options: [zion-watchman-cg, zion-springdale-private, zion-river-resort, zion-sand-hollow-sp, zion-willowwind]
+    note: "Zwei Nächte am selben Platz sparen Einrichten. Trockenanzüge am Vortag holen."
+  - date: "2026-12-20"
+    options: [zion-watchman-cg, zion-springdale-private, zion-river-resort, bryce-north-cg, bryce-rubys-rv]
+    note: "Mit Joker Bryce stattdessen North Campground (reservieren) oder Ruby's Winterbereich."
+  - date: "2026-12-21"
+    options: [zion-watchman-cg, zion-river-resort, zion-willowwind, bryce-north-cg, zion-sand-hollow-sp]
+    note: "Meist geht es ab dem 21.12. nach Kanab oder Page, die Plätze dort stehen unter Kanab und Page. Hier nur Zion und Bryce, falls ihr verlängert."
+
+day_ideas:
+  - date: "2026-12-18"
+    title: "Anreise Zion, Trockenanzüge, Abendspaziergang"
+    options:
+      - label: "A: Direkt nach Zion"
+        text: "Einkauf in Hurricane, Watchman beziehen, Trockenanzüge bis 18 Uhr bei Zion Adventures abholen, dann Pa'rus Trail zum Sonnenuntergang (ca. 17:13)."
+        place_ids: [zion-hurricane-einkauf, zion-watchman-cg, zion-adventures-trockenanzug, zion-parus]
+      - label: "B: Kurzer Weg Watchman Trail"
+        text: "Stattdessen Watchman Trail ab dem Visitor Center, 2 h."
+        place_ids: [extra-watchman-trail]
+  - date: "2026-12-19"
+    title: "Zion: The Narrows"
+    options:
+      - label: "A: Narrows bis Wall Street"
+        text: "Vorher bis 15 Uhr Lotterie für Angels Landing am 20.12. beantragen. Pegel prüfen (7.12.: 77 cfs, Sperrung ab 150). Mit Trockenanzug 5-6 h."
+        place_ids: [zion-narrows, zion-al-lotterie, zion-riverside-walk]
+      - label: "B: Narrows zu"
+        text: "Scout Lookout und Emerald Pools heute, Narrows morgen."
+        place_ids: [zion-scout-lookout, zion-emerald-pools]
+  - date: "2026-12-20"
+    title: "Zion: Angels Landing oder Alternativen"
+    options:
+      - label: "A: Mit Permit"
+        text: "Angels Landing, 8,7 km, früh, Spikes. Zeit 4-5 h. Zion mit 3 Nächten: zweiter Tag in Zion."
+        place_ids: [zion-angels-landing]
+      - label: "B: Ohne Permit"
+        text: "Scout Lookout plus Emerald Pools."
+        place_ids: [zion-scout-lookout, zion-emerald-pools]
+      - label: "C: Kolob Canyons"
+        text: "Taylor Creek, ruhig, 45 Minuten Anfahrt."
+        place_ids: [zion-kolob-taylor, zion-kanarra]
+      - label: "D: Pausentag"
+        text: "Leihräder, Pa'rus Trail, Essen in Springdale."
+        place_ids: [zion-pausentag-springdale, zion-parus, zion-springdale-essen]
+      - label: "E: Joker Bryce"
+        text: "Kolob, dann SR-20 nach Bryce, Sunset Point, Nacht im North Campground."
+        place_ids: [zion-kolob-taylor, bryce-sr20, bryce-sunset-point, bryce-north-cg]
+  - date: "2026-12-21"
+    title: "Weiter nach Kanab oder Bryce-Tag"
+    options:
+      - label: "A: Zion 2 Nächte, Ausfahrt"
+        text: "Über Hurricane, SR-59, AZ-389 nach Kanab (2-2,5 h), Toadstools, weiter Page."
+        place_ids: [zion-tunnel-verbot]
+      - label: "B: Mit Bryce"
+        text: "Sonnenaufgang Sunrise Point 7:42, Queen's Garden und Navajo Two Bridges, danach über US-89 nach Kanab (ca. 1,75 h) und weiter nach Page."
+        place_ids: [bryce-sunrise-point, bryce-queens-navajo, bryce-peekaboo-loop, bryce-sterne]
+      - label: "C: Zion 3 Nächte, ohne Bryce"
+        text: "Dritte Zion-Nacht, Pausentag, Abfahrt 22.12. (Page-Tag entfällt oder wird kürzer)."
+        place_ids: [zion-pausentag-springdale, zion-watchman-cg]
+
+jokers:
+  - id: joker-bryce
+    title: "Joker Bryce Canyon"
+    swap: "Zweiter Zion-Tag und Peek-a-boo-Tour gegen Bryce"
+    text: "Bryce sieht anders aus als Zion, im Winter oft mit Schnee. Es ist deutlich kälter (Hoch ca. 3 °C, Tief ca. -10 °C), die Hauptstraße kann am Mile Marker 3 zeitweise gesperrt sein, der Dump ist geschlossen. Lohnt sich vor allem ohne Angels-Landing-Permit bei stabilem Wetter. Fahrzeiten (Schätzung): Springdale-Kolob 1 h, Kolob-Bryce ca. 2-2,25 h, Bryce-Kanab 1,75 h, Kanab-Page 1,25 h."
+    steps:
+      - {date: "2026-12-20", text: "Kolob Taylor Creek, dann I-15, SR-20, US-89 nach Bryce. Sunset Point, Nacht North Campground Loop A."}
+      - {date: "2026-12-21", text: "Sonnenaufgang Sunrise Point, Queen's Garden und Navajo Two Bridges. Danach über Kanab nach Page."}
+    place_ids: [bryce-north-cg, bryce-sunset-point, bryce-sunrise-point, bryce-queens-navajo, bryce-peekaboo-loop, bryce-sterne, bryce-sr20, extra-bryce-nachtwanderung]
+    inventory_ids: [joker-bryce]
+
+drives:
+  - from: "Springdale"
+    to: "Kanab"
+    route: "SR-9, Hurricane, SR-59, AZ-389, US-89A (Tunnelumfahrung)"
+    hours_rv: "2-2,5 h"
+    km: 150
+    note: "Schätzung, nicht auf Karte gemessen."
+  - from: "Springdale"
+    to: "Kolob Canyons"
+    route: "SR-9, I-15 Nord, Exit 40"
+    hours_rv: "ca. 1 h"
+    km: 60
+    note: "Schätzung."
+  - from: "Kolob Canyons"
+    to: "Bryce Canyon"
+    route: "I-15, SR-20, US-89, SR-12"
+    hours_rv: "2-2,25 h"
+    km: 170
+    note: "Schätzung. Pass auf 2.400 m."
+  - from: "Bryce Canyon"
+    to: "Kanab"
+    route: "SR-12, US-89 Süd"
+    hours_rv: "ca. 1,75 h"
+    km: 130
+    note: "Schätzung."
+  - from: "Kanab"
+    to: "Page"
+    route: "US-89"
+    hours_rv: "ca. 1,25 h"
+    km: 120
+    note: "Schätzung, genauer unter Page."
+
+warnings:
+  - text: "Mount-Carmel-Tunnel für euer Fahrzeug verboten (Breite). Ausfahrt über SR-59/AZ-389."
+    source: "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    date_checked: "2026-12-07"
+  - text: "Scenic Drive: bis 25.12. keine Shuttles, private Fahrzeuge erlaubt (bei vollen Parkplätzen gesperrt). Shuttle 26.12.-2.1."
+    source: "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"
+    date_checked: "2026-12-07"
+  - text: "East Rim Trail bei Weeping Rock teilweise gesperrt, Hidden Canyon zu, Observation Point ab dem Canyon nicht erreichbar."
+    source: "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    date_checked: "2026-12-07"
+  - text: "South Campground und Lava Point im Winter zu. Nur Watchman hat im Zion Canyon offen."
+    source: "https://www.nps.gov/zion/planyourvisit/campgrounds-in-zion.htm"
+    date_checked: "2026-12-07"
+  - text: "Bryce: Wall-Street-Seite und Rim Trail Inspiration-Bryce Point im Winter zu. Dump im North Campground zu."
+    source: "https://www.nps.gov/tripideas/hiking-in-winter.htm"
+    date_checked: "2026-12-07"
+  - text: "Mond: Untergang 19.12. 2:36, 20.12. 3:47, 21.12. 5:02. Milchstraße nur 19./20.12. morgens sinnvoll. Vollmond 24.12. 1:28 UTC."
+    source: "https://www.nps.gov/brca/planyourvisit/fullmoonhikes.htm"
+    date_checked: "2026-12-07"
+  - text: "Nicht-US-Einwohner: Zuschlag 100 USD p. P. ab 16 J. oder Jahrespass 250 USD, in Zion und Bryce."
+    source: "https://www.nps.gov/zion/planyourvisit/fees.htm"
+    date_checked: "2026-12-07"
+  - text: "Koordinaten Bryce, Narrows, Riverside Walk, Zion Adventures, BLM-Schotter und mehrere Orte sind Schätzungen (coord_source estimate), Nominatim/Photon waren zeitweise blockiert."
+    source: "https://photon.komoot.io"
+    date_checked: "2026-12-07"

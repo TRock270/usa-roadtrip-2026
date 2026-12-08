@@ -1,0 +1,644 @@
+status:
+- topic: Shutdown-Frist 11.12.2026
+  text: 'Die Finanzierung der Bundesbehörden läuft am Fr 11.12. aus. Stand 7./8.12. gibt es keine Einigung. House-Republikaner
+    wollen eine schlanke Übergangslösung (eine Quelle nennt bis 19.3.), Senats-Republikaner ein größeres Paket,
+    Demokraten verlangen Auflagen zur Iran-Finanzierung. Eine Analyse erwartet eine weitere Übergangslösung bis
+    2027 (Prognose, keine Meldung). Bei einem Shutdown blieben die Parks im Herbst 2025 großteils zugänglich (Straßen,
+    Wege, Aussichtspunkte), aber Besucherzentren, Müll, Toiletten und teils Campingplätze waren eingeschränkt oder
+    zu, das Wohnmobil-Vermietgeschäft ist privat und läuft weiter. Am Fr 11.12. und Mo 14.12. noch einmal nachsehen.
+    Der Plan für den Fall: Campingplätze in Staats- und Privatparks (Valley of Fire, KOA, RV-Parks) bevorzugen,
+    in NPS-Parks kein Wasser und keine Toiletten voraussetzen.'
+  source: https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/
+  date_checked: '2026-12-07'
+  severity: mittel
+  inventory_ids:
+  - x-shutdown
+- topic: Grand Canyon South Rim, Wasser nach Sturzflut vom 29.8.
+  text: 'Am Fr 20.11. ging der Park von Stufe 4 auf Stufe 3 der Wasserbeschränkungen, alle sechs Hotels im Park
+    (u. a. Yavapai Lodge mit 50 Zimmern im Soft-Opening) haben wieder geöffnet. Die Reparatur der Trans-Canyon-Leitung
+    läuft weiter, eine neue Aufbereitungsanlage sollte laut NPS (Stand 5.11.) ab ca. 16.11. Wasser liefern, Verteilung
+    ab Thanksgiving, Auffüllen der Speicher ca. 45 Tage. Mather Campground: laut den NPS-Seiten gilt für Stufe 3,
+    dass Hähne zu sind, aber Wasser am Check-in-Kiosk und an der Entsorgungs-/Wasserstation (Mather) gibt. Camper
+    Services und Feuer sind verboten. Trailer Village: für 2026 keine Bestätigung gefunden. Restaurants: kein aktueller
+    Stand. (S) Unklar, ob Duschen, Toiletten und Spülung am Mather aktuell laufen. Vorher anrufen (+1 928-638-7888),
+    2–3 Wasserkanister (ca. 40–60 l) mitnehmen, Frischtank vollmachen und die Entsorgungsstation im Voraus klären.
+    Hinweis: Die gefundene NPS-Seite „Current Water Restrictions FAQ“ ist teils ein Text aus 2024, daher nur als
+    Anhaltspunkt.'
+  source: https://www.azfamily.com/2026/11/20/south-rim-hotels-reopen-almost-3-months-after-flooding-damaged-trans-canyon-waterline/
+  date_checked: '2026-12-07'
+  severity: hoch
+  inventory_ids: []
+- topic: Highway 1 Big Sur
+  text: 'Wegen der Gefahr von Murgängen auf den Brandflächen war die Küstenstrecke am 18.–20.11. komplett gesperrt.
+    Seit Fr 20.11., 8:30 Uhr ist Highway 1 wieder offen, mit wechselseitiger Verkehrsregelung bei Fernwood (Postmile
+    47,5), bis zu 10 min Wartezeit. Neuere Meldungen als 20.11. gab es nicht. Mit dem starken El Niño sind weitere
+    kurzfristige Sperrungen bei Regen wahrscheinlich. Brandstand: Timber Fire am 12.10. zu 97 % eingedämmt. Pfeiffer
+    Big Sur State Park ist seit 16.10. wieder offen (Campground, Lodge, River Path), geschlossen bleiben Pfeiffer
+    Falls, Valley View, Oak Grove, Mount Manuel, River Gorge und Pine Ridge. Julia Pfeiffer Burns: Partington Cove
+    offen, Hinterlandwege östlich der Straße zu. Teile des Los Padres National Forest bleiben gesperrt. US-101 als
+    Ausweichstrecke bereithalten, am Tag vorher Caltrans QuickMap prüfen.'
+  source: https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026
+  date_checked: '2026-12-07'
+  severity: hoch
+  inventory_ids: []
+- topic: Zion-Mount-Carmel-Highway, Großfahrzeug-Regel
+  text: 'Die Regel gilt seit 7.6.2026 für den gesamten Abschnitt Canyon Junction bis East Entrance, nicht nur für
+    den Tunnel. Grenzen mit Spiegeln, Klimaanlage und Anbauten: Breite 7 ft 10 in (2,39 m), Höhe 11 ft 4 in (3,45
+    m), Länge 35 ft 9 in (10,9 m), 50.000 lb. Der C25 ist ca. 2,5 m breit (laut Vermieter 8,3 ft ohne Spiegel) und
+    ca. 3,7 m hoch, damit ist die Durchfahrt verboten. Umleitung nach Bryce über SR-20 nördlich von Cedar City (ca.
+    2,5 h, +42 min), zum North Rim über SR-59 (+10 min, der North Rim ist im Winter zu). Zion fahrt ihr von Süden
+    über Springdale an und verlasst es auf demselben Weg. NPS-Seite zuletzt aktualisiert am 1.12.2026.'
+  source: https://www.nps.gov/zion/planyourvisit/large-vehicles.htm
+  date_checked: '2026-12-07'
+  severity: hoch
+  inventory_ids: []
+- topic: 'Valley of Fire: Westeinfahrt und Jahresschließung'
+  text: Die Westeinfahrt (I-15 Exit 75) ist seit 3.8.2026 montags bis donnerstags für den Bau einer neuen Spur und
+    eines Kassenhäuschens zu, Fr–So offen, Bauarbeiten laut Presse bis Ende 2026. Die Osteinfahrt (Overton, SR-169)
+    ist immer offen. Dazu schließt der Park jedes Jahr vom 1. bis 14.12. komplett und öffnet am 15.12. wieder. Am
+    Do 17.12. (Pausentag mit Tagesmietwagen oder Tour) ist also nur die Osteinfahrt nutzbar, am Fr 18.12. beide.
+    Campingplätze im Park sind nur mit Reservierung (reservenevada). (S) Ob die Schließung 1.–14.12. 2026 wie angekündigt
+    endet, kurz vorher auf parks.nv.gov prüfen.
+  source: https://parks.nv.gov/news/temporary-closure-of-the-west-entrance-at-valley-of-fire
+  date_checked: '2026-12-07'
+  severity: mittel
+  inventory_ids: []
+- topic: 'Mojave: South Kelbaker Road und Essex Road'
+  text: 'Die South Kelbaker Road (Kelso bis I-40) ist seit 16.11.2026 für 12–18 Monate gesperrt (Straßenbau 66,5
+    Mio. USD, bis 2029). Damit sind Kelso Dunes, der Primitiv-Zeltplatz Kelso Dunes und Granite Pass/Kelbaker Boulders
+    zu. Hart Mine Road ebenfalls zu. Essex Road (zu Hole-in-the-Wall und Mitchell Caverns) ist offen, hat aber Schutt
+    und Auswaschungen nahe der Black Canyon Road. Kelso-Cima Road und Kelbaker Road Nord (Kelso bis Baker) sind
+    offen mit Schlaglöchern. Hole-in-the-Wall und Midhills Campground sind offen, das Info-Center in Hole-in-the-Wall
+    hat Wasser. Kelso Depot: Innen zu, Außenbereich, WC und Wasser offen. Handy geht in der Mojave kaum. Stand NPS
+    19.11.2026.'
+  source: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  severity: mittel
+  inventory_ids: []
+- topic: NPS-Zuschlag für Nicht-Residenten und Jahrespass
+  text: Seit 1.1.2026 kostet der Eintritt in elf Parks für Nicht-Residenten ab 16 Jahren 100 USD pro Person zusätzlich,
+    auf eurer Route Zion, Bryce und Grand Canyon. Der Jahrespass für Nicht-Residenten kostet 250 USD und deckt das
+    Fahrzeug (die Gruppe) und den Zuschlag ab. Es gibt keine Hinweise auf eine Preisänderung für Privatreisende.
+    Interior hat am 4.12.2026 angekündigt, dass ab 1.1.2027 Passagiere gewerblicher Straßentouren den Zuschlag trotz
+    Pass zahlen, das betrifft euch als Selbstfahrer nicht. Gebührenfreie Tage gelten nur für US-Residenten. Der
+    Pass gilt nur mit Reisepass des Inhabers.
+  source: https://www.nps.gov/aboutus/nonresident-fees.htm
+  date_checked: '2026-12-07'
+  severity: mittel
+  inventory_ids:
+  - x-jahrespass
+- topic: El Niño und Wetter Dezember 2026/Januar 2027
+  text: 'NOAA/CPC sieht mit über 90 % Wahrscheinlichkeit einen sehr starken El Niño im Winter 2026/27. Der Winterausblick
+    vom 15.10. begünstigt überdurchschnittlichen Niederschlag im Südwesten und Süden, für Kalifornien ist ein nasser
+    Winter angesagt. Eine konkrete Vorhersage für 16.12.–2.1. liegt nicht vor (Suchlimit erreicht). Folgen für euch:
+    Murgang- und Erdrutschgefahr auf den Brandflächen von Big Sur, kurzfristige Sperrungen von Highway 1, Schnee
+    und Eis in Bryce und am Grand Canyon, Sturzflutgefahr in Slots und Wash-Straßen im Südwesten. Ab 14.12. täglich
+    die NWS-Vorhersage (weather.gov) und Caltrans prüfen.'
+  source: https://watchers.news/2026/10/16/very-strong-el-nino-favors-wetter-south-and-warmer-north-in-noaas-2026-27-winter-outlook-u-s/
+  date_checked: '2026-12-07'
+  severity: mittel
+  inventory_ids: []
+- topic: 'Vermietstationen: Öffnungszeiten und Feiertage'
+  text: Cruise America (Annahme, siehe rental) hat Henderson und Newark im Winter Mo–Fr 8:30–17:00, Sa 9:00–16:00
+    und sonntags zu. Übernahme Fr 18.12. früh geht frühestens um 8:30 Uhr. Die Rückgabe am Sa 2.1. liegt zwischen
+    9:00 und 16:00 Uhr. Die Seiten nennen keine Feiertage. Möglich ist, dass die Stationen am 25.12. und 1.1. zu
+    sind. Das sind beides Freitage, also in der Regel Werktage mit Sonderregel. Bei Panne oder Fragen an Feiertagen
+    gilt die 24/7-Linie (+1 800-671-8042). Alles schriftlich bestätigen lassen.
+  source: https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark
+  date_checked: '2026-12-07'
+  severity: hoch
+  inventory_ids: []
+- topic: Getty Center schließt 15.3.2027
+  text: Das Getty Center schließt laut Ankündigung ab 15.3.2027 für rund ein Jahr (Wiedereröffnung Frühjahr 2028).
+    Im Dezember 2026 ist es noch offen, aber voll. Das Getty Villa in Malibu bleibt offen. Mit dem Wohnmobil kommt
+    ihr an Getty Center und Getty Villa nicht auf die Parkplätze.
+  source: https://www.getty.edu/news/getty-announces-major-modernization-efforts/
+  date_checked: '2026-12-07'
+  severity: niedrig
+  inventory_ids: []
+- topic: Eaton- und Palisades-Brandgebiete LA
+  text: 'Das Eaton-Brandgebiet (Eaton Canyon, Altadena Crest Trail, Chaney Trail, Hastings Debris Basin) ist laut
+    Forest Service und LA County bis 31.12.2027 gesperrt. In den Santa Monica Mountains sind die Quellen uneinheitlich:
+    Topanga State Park meldete ab 12.6.2026 Day-Use und Wege wieder offen, MRCA-Flächen wie Temescal Gateway, Greenbriar
+    und Vanalden waren zuletzt (Mitte 2025) noch zu. (S) Vor dem Besuch auf trails.lacounty.gov und parks.ca.gov
+    nachsehen. Bei Red-Flag-Warnung (Santa-Ana-Wind) sind die Parks in den Bergen oft ganztägig zu.'
+  source: https://trails.lacounty.gov/Alert/4270/eaton-fire-and-palisades-fire-closures
+  date_checked: '2026-12-07'
+  severity: niedrig
+  inventory_ids: []
+- topic: Highway 1 bei Aptos, State Park Dr.
+  text: Caltrans kündigt an, dass die Auf- und Abfahrten State Park Dr. an der Highway 1 ab Fr 18.12. langfristig
+    gesperrt sind. Das betrifft die Gegend Aptos bei Santa Cruz. Vom 7. bis 14.12. gibt es tagsüber einzelne Spursperrungen
+    (Abwasserarbeiten in Santa Cruz). Geringe Auswirkung, für Santa Cruz Anfahrt vorher in QuickMap prüfen.
+  source: https://dot.ca.gov/caltrans-near-me/district-5/d5-news
+  date_checked: '2026-12-07'
+  severity: niedrig
+  inventory_ids: []
+rental:
+  vendor_guess: Cruise America, Fahrzeugkategorie C25 Standard, gebucht über das deutsche Portal bestCAMPER (bestcamper.de)
+  confidence: 'mittel-hoch (ca. 85 %). Das Portal bestCAMPER führt Cruise America mit den Kategorien C18, C21, C25
+    Standard und C30 und nennt als Stationen genau Las Vegas (Henderson) und San Francisco (Newark). Das passt zu
+    One-Way Las Vegas nach Bay Area. Nicht belegt: ob eure Buchung diese Konstellation ist, daher die Buchungsbestätigung
+    prüfen (Vermieter, Station, Fahrzeugcode).'
+  candidates:
+  - name: Cruise America C25 Standard (über bestCAMPER)
+    likelihood: wahrscheinlichste Variante
+    stations: 'Las Vegas: 551 N. Gibson Rd, Henderson NV 89011, +1 702-565-2224. San Francisco: 5623 John Muir Drive,
+      Newark CA 94560, +1 510-661-6719.'
+    note: bestCAMPER ist Vermittler, der Mietvertrag läuft mit Cruise America. C25 ist dort die 5-Personen-Kategorie.
+    url: https://www.bestcamper.de/usa/wohnmobil-mieten/cruise-america
+  - name: Best Time RV (Las Vegas / Hayward)
+    likelihood: möglich, nur wegen des Namens
+    stations: 'Las Vegas: 6590 Boulder Highway, Las Vegas NV 89122, +1 800-838-0219. Hayward CA (Adresse nicht gefunden).'
+    note: Kein Beleg für eine Kategorie „C25“ bei Best Time RV gefunden. Nur ein Namensanklang.
+    url: https://camperchamp.com/de/usa/best-time/
+  - name: Road Bear oder El Monte (Class C ca. 24–26 ft)
+    likelihood: unwahrscheinlich
+    stations: Las Vegas (Road Bear, El Monte) und Bay Area (El Monte, San Francisco)
+    note: Als Alternativen genannt. Keine Verbindung zum Code „C25“ gefunden.
+    url: https://roadbearrv.com/rv-rental-locations/las-vegas-nevada
+  stations:
+  - gen-rental-henderson
+  - gen-rental-newark
+  vehicle:
+    category: Cruise America C25 Standard (Alkoven-Wohnmobil, 5 Personen), Ford V8, Automatik, Benzin, Baujahr ca.
+      2019–2024+ (Ford oder ähnlich)
+    length_ft: 25
+    length_m: 7.6
+    width_ft: 8.3
+    width_m: 2.5
+    height_m: 3.72
+    height_note: Höhe nur aus Drittquellen (Caravan Club, Alan Rogers), nicht vom Vermieter. Breite laut Vermieter
+      ca. 2,5 m, mit Spiegeln größer (ca. 2,6–2,7 m, geschätzt).
+    fresh_water: 40 gal / 151 l
+    grey_water: 24,5 gal / 92,7 l
+    black_water: 24,5 gal / 92,7 l
+    propane: 12,2 gal / 46 l (nutzbar ca. 80 %, also ca. 37 l)
+    water_heater: 6 gal / 22,7 l
+    fuel: 55 gal / 208 l
+    generator: 4 kW fest eingebaut, versorgt Dachklima, 120-V-Steckdosen, Mikrowelle, Kühlschrank. Nutzung kostet
+      extra (Betrag nicht gefunden).
+    sleeping: Alkoven-Bett 57x96 in, Dinette-Bett 37x72 in, Heckbett 54x72 in. 2 Sitzgurte in der Kabine, 3 hinten,
+      also genau 5 Plätze.
+    other: Bad mit Dusche und Toilette, 3-flammiger Gasherd, Mikrowelle, Kühl-/Gefrierfach, Heizung und Klima, 51
+      cu ft Außenstauraum.
+  rules:
+  - 'Winter: Cruise America übergibt die Fahrzeuge zwischen Mitte Oktober und März in kalten Regionen „trocken winterisiert“.
+    Wer bei Frost die Wasseranlage in Betrieb nimmt, haftet für alle Frostschäden. Mit Frostschutz in der Anlage
+    bleiben nur die Toilette nutzbar, Spüle und Dusche sind außer Betrieb. Bei der Übernahme fragen, in welchem
+    Zustand das Fahrzeug ist (Quelle: cruiseamerica.com Winterisierung).'
+  - 'Schotterstraßen: In den gefundenen Seiten nicht belegt. Für Vermittler gilt allgemein „nur befestigte oder
+    gut unterhaltene Straßen“. Plant deshalb keine Schotterpisten ein.'
+  - 'Schneeketten: In den gefundenen Seiten nicht belegt. (S) Schriftlich klären, ob erlaubt und ob Ketten im Fahrzeug
+    sind.'
+  - 'Generator: gegen Gebühr, Stundenkontingent nicht gefunden. (S) Preis pro Stunde und Freistunden erfragen.'
+  - 'Mietstationen: Winter Mo–Fr 8:30–17:00, Sa 9:00–16:00, So geschlossen. Reservierungs-Hotline +1 800-671-8042,
+    24/7.'
+  - 'Feiertage: keine Angaben auf den Seiten, Stationen am 25.12. und 1.1. wohl zu.'
+  - 'One-Way: Gebühr möglich (Höhe nicht gefunden). Prüfen, ob sie im Preis ist.'
+  - Anhänger-Ziehen mit eigener Kupplung ist erlaubt, für euch irrelevant.
+  - 'Fahrer: alle Fahrer müssen im Vertrag eingetragen sein, Mindestalter und Haftpflicht-Paket vor Reise prüfen
+    (nicht gefunden, (S)).'
+  sources:
+  - https://www.bestcamper.de/usa/wohnmobil-mieten/cruise-america
+  - https://CRUISEAMERICA.COM/rv-rentals/our-vehicles/standard
+  - https://www.cruiseamerica.com/rv-rental-locations/nevada/las-vegas
+  - https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark
+  - https://camperchamp.com/usa/cruise-america/c-25
+  - https://www.cruiseamerica.com/trip-inspiration/how-to-winterize-your-rv
+  - https://caravanclub.co.uk/contentassets/76e465a6dd1642efbf450d5c086e19ae/c25-cruise-america-standard-260724.pdf
+checklist:
+- id: chk-shutdown
+  title: Shutdown-Nachrichten 8.–11.12. verfolgen
+  text: 'Am Fr 11.12. endet die Finanzierung. Am 11., 14. und 16.12. nachsehen, ob es eine Übergangsregelung gibt.
+    Bei Shutdown: NPS-Seiten und Campingplatz-Status prüfen, Plan B mit Staats- und Privatplätzen.'
+  url: https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/
+  urgency: sofort
+  inventory_ids:
+  - x-shutdown
+- id: chk-esta
+  title: ESTA prüfen oder beantragen
+  text: Nur auf der offiziellen Seite. Die Entscheidung kommt meist innerhalb von Minuten, kann aber bis zu 72 h
+    dauern. Für jeden der 5 Reisenden prüfen, ob die Genehmigung noch gilt und bis 4.1.2027 reicht. Reisepass muss
+    noch gültig sein.
+  url: https://esta.cbp.dhs.gov/
+  urgency: sofort
+  inventory_ids:
+  - x-esta
+- id: chk-recgov
+  title: recreation.gov-Konto anlegen
+  text: Konto mit Zahlungsmittel und Handynummer vorbereiten. Campingplätze sind bis 6 Monate im Voraus buchbar,
+    Dezember-Termine also jetzt. Wichtig ist Mather Campground am Grand Canyon (ID 232490), dazu Zion und Joshua
+    Tree. Beim Buchen den Fahrzeug-Längen-Filter auf mindestens 26 ft stellen.
+  url: https://www.recreation.gov/camping/campgrounds/232490
+  urgency: sofort
+  inventory_ids:
+  - x-recgov-konto
+- id: chk-jahrespass
+  title: Jahrespass Nicht-Residenten (250 USD) einplanen
+  text: 'Ohne Pass kostet der Zuschlag 100 USD pro Person ab 16 Jahren und Park: bei 5 Personen 500 USD je Park,
+    in Zion, Bryce und Grand Canyon zusammen 1.500 USD. Mit Pass 250 USD für die ganze Gruppe, also 50 USD pro Person
+    bei 5. Der Pass deckt das Fahrzeug, auch wenn ab 27.12. nur noch 4 im Auto sitzen. Kauf am ersten Parkeingang
+    möglich (S), kein Bargeld am Grand Canyon. Reisepass des Passinhabers mitführen. Auf der Strecke ohne Zuschlag:
+    Joshua Tree, Death Valley, Mojave. Parkgebühr am Horseshoe Bend (10 USD) und Antelope-Touren decken weder Pass
+    noch Zuschlag.'
+  url: https://www.nps.gov/aboutus/nonresident-fees.htm
+  urgency: sofort
+  inventory_ids:
+  - x-jahrespass
+- id: chk-rental
+  title: Vermieter-Details schriftlich klären
+  text: 'Bestätigung bestCAMPER/Cruise America prüfen: Station Henderson, Übergabe Fr 18.12. ab 8:30 Uhr, Rückgabe
+    Sa 2.1. Newark bis 16:00 Uhr. Fragen: Zustand winterisiert?, Frostschutz erlaubt?, Schneeketten?, Generatorstunden
+    und Preis, One-Way-Gebühr, Propan voll, Schotter, Feiertagsnummer, Rückgabe schon am So 3.1. (Station sonntags
+    zu).'
+  url: https://www.bestcamper.de/usa/wohnmobil-mieten/cruise-america
+  urgency: sofort
+  inventory_ids: []
+- id: chk-stornoalarm
+  title: Storno-Alarme einrichten
+  text: Campflare (App und Website, nach Angabe der Anbieter kostenlos) und Campnab (Scan auf campnab.com, Preise
+    seit 2024 geändert, (S)) melden freiwerdende Plätze bei recreation.gov. Alarme für Mather (232490), Watchman
+    und South Campground in Zion, Atlatl Rock, Joshua Tree und Pfeiffer Big Sur setzen, Benachrichtigung auf dem
+    Handy laut stellen. Zwischen 5 und 10 Uhr morgens kommen die meisten Stornos.
+  url: https://campflare.com/
+  urgency: sofort
+  inventory_ids:
+  - x-stornoalarm
+- id: chk-gc-water
+  title: 'Grand Canyon: Wasserstand bei der Parkverwaltung erfragen'
+  text: 'Vor Abreise anrufen oder NPS-Seite prüfen: Duschen und Toiletten am Mather, Trailer Village, Entsorgung,
+    Restaurants an Heiligabend. Wasserkanister mitnehmen.'
+  url: https://www.nps.gov/grca/planyourvisit/conditions.htm
+  urgency: vor-abflug
+  inventory_ids: []
+- id: chk-winterfest
+  title: Wohnmobil winterfest übernehmen
+  text: Siehe Abschnitt Winter und Wohnmobil. Bei der Übergabe Frostzustand, Propanstand, Batterie, Generator und
+    Heizung zeigen lassen, Kanister und Frostschutz klären.
+  url: https://www.cruiseamerica.com/trip-inspiration/how-to-winterize-your-rv
+  urgency: vor-abflug
+  inventory_ids:
+  - x-winterfest
+- id: chk-apps
+  title: Straßenlage-Apps installieren
+  text: NPS-App (Park laden für Offline), Caltrans QuickMap (Kalifornien), UDOT Traffic bzw. Zion Area Road Restrictions
+    (Utah), az511.gov (Arizona), NWS weather.gov. Für Mojave die NPS-Seite „Road Conditions“.
+  url: https://quickmap.dot.ca.gov/
+  urgency: vor-abflug
+  inventory_ids:
+  - x-strassenlage
+- id: chk-offline
+  title: Offline-Karten und NPS-App laden
+  text: 'Google Maps Offline-Gebiete für Utah/Arizona, Mojave, Big Sur, Death Valley laden. Alternativ Organic Maps
+    oder Gaia. NPS-App: Zion, Grand Canyon, Joshua Tree, Mojave offline speichern. Navi nicht auf Schotterabkürzungen
+    führen lassen (Mojave warnt davor).'
+  url: https://www.nps.gov/subjects/digital/nps-apps.htm
+  urgency: vor-abflug
+  inventory_ids:
+  - x-offline-karten
+- id: chk-packen
+  title: Packliste prüfen
+  text: Microspikes, Stirnlampen, warme Schichten, Schlafsäcke, Fernglas, Trockenbeutel. Siehe Info-Abschnitt Packliste.
+  url: ''
+  urgency: vor-abflug
+  inventory_ids:
+  - x-mitbringen
+- id: chk-wetter
+  title: Wetter und Straßensperrungen täglich prüfen
+  text: Ab 14.12. NWS-Vorhersage für Zion, Page, Grand Canyon, Joshua Tree, Big Sur. Vor jeder Etappe QuickMap/UDOT/az511
+    prüfen. Bei Sturzflutwarnung keine Slots und keine Wash-Straßen.
+  url: https://www.weather.gov/
+  urgency: unterwegs
+  inventory_ids: []
+- id: chk-versorgung
+  title: Versorgung vor Weihnachten planen
+  text: Am 24.12. früh einkaufen und tanken, am 25.12. sind fast alle Läden zu. Propan vor 24.12. voll machen (Page,
+    ggf. Williams/Tusayan). Grauwasser und Schwarzwasser vor Wochenenden und Feiertagen entleeren.
+  url: ''
+  urgency: unterwegs
+  inventory_ids: []
+info_sections:
+- id: info-kosten
+  title: 'Kosten pro Person: 5 Personen bis 27.12., danach 4'
+  text: 'Die Gruppe besteht bis zum 27.12. aus 5 Erwachsenen, danach aus 4.
+
+
+    - Nicht-Residenten-Zuschlag ohne Pass: 100 USD pro Person und Park. Bei 5 sind das 500 USD je Park.
+
+    - Jahrespass: 250 USD für die ganze Gruppe, also 50 USD p. P. bei 5. Ab 27.12. keine Änderung am Preis, aber
+    der Pass lohnt sich mit 4 Personen weiter (400 USD ohne Pass je Park).
+
+    - Reguläre Eintritte (Zion, Grand Canyon, Bryce) sind pro Fahrzeug, die Personenzahl ändert nichts.
+
+    - Pro Nacht am Campingplatz zählt die Anzahl der Fahrzeuge, nicht der Personen.
+
+    - Mietpreis, One-Way-Gebühr und Generatorstunden stehen nicht in den gefundenen Seiten. Aus der Buchung eintragen.
+
+    '
+  inventory_ids:
+  - x-jahrespass
+- id: info-packliste
+  title: Packliste Winter
+  text: '- Microspikes für Zion (Angels Landing, Emerald Pools), Bryce und Grand Canyon (Bright Angel, South Kaibab).
+
+    - Stirnlampen pro Person, ab 17 Uhr ist es dunkel.
+
+    - Warme Schichten: Fleece, Daunenjacke, Mütze, Handschuhe, Thermounterwäsche. Nachts bis −12 °C am Grand Canyon
+    und in Bryce.
+
+    - Schlafsäcke zusätzlich zu den Mietdecken (Komfort bis −10 °C).
+
+    - Fernglas für Wale, See-Elefanten, Kondore.
+
+    - Trockenbeutel für Narrows und Küste.
+
+    - Wasserkanister (2–3 Stück à 10–20 l), Frostschutzmittel nur nach Klärung mit dem Vermieter.
+
+    - Adapter Typ A/B, 12-V-USB-Ladegeräte, Powerbank, Mehrfachstecker.
+
+    - Reisepass (Pass-Inhaber), ESTA-Ausdruck, Führerschein, Internationaler Führerschein, Kreditkarte mit PIN.
+
+    - Regenjacken, Müllsäcke, Taschenlampe, Erste-Hilfe-Set.
+
+    '
+  inventory_ids:
+  - x-mitbringen
+- id: info-winter-wohnmobil
+  title: Winter und Wohnmobil
+  text: 'Frost
+
+    - Am Grand Canyon und in Bryce bis −12 °C. Das Fahrzeug kommt laut Cruise America im Winter oft „trocken winterisiert“
+    (Wasserleitungen leer). Wer die Wasseranlage nutzt, haftet für Frostschäden. Empfehlung: mit Kanisterwasser
+    leben und die Toiletten der Campingplätze nutzen.
+
+    - Heizung nachts mindestens auf 12 °C. Schranktüren an Spüle und Bad offen, Wasserpumpe nachts aus, Dachluke
+    einen Spalt auf gegen Kondenswasser.
+
+
+    Propan
+
+    - Tank des C25: 12,2 gal (46 l), nutzbar ca. 37 l. Bei −10 °C gehen pro Nacht 8–12 l weg, zwei bis drei Frostnächte
+    schafft ein voller Tank. Nachfüllen in Page vor Grand Canyon und am 26.12. in Twentynine Palms. An Weihnachten
+    füllt kaum jemand nach.
+
+
+    Batterie und Generator
+
+    - Der Heizungslüfter leert die Bordbatterie in etwa einer Frostnacht. Generator (4 kW) in jedem erlaubten Zeitfenster
+    laufen lassen. Fahrzeugtank über halb voll halten, der Generator schaltet sonst ab.
+
+    - Generatorstunden kosten extra, Preis klären. Ruhezeiten auf Campingplätzen beachten (meist 22–6 Uhr).
+
+
+    Wasser
+
+    - Frischwasser 40 gal (151 l), Grau 92 l, Schwarz 92 l. Am Grand Canyon mit Wasserkrise 2–3 Kanister mitnehmen.
+    Ohne Duschen reichen für 4–5 Personen ca. 120–150 l für zweieinhalb Tage.
+
+    - Grau- und Schwarzwasser nur an Entsorgungsstationen leeren, nie im Gelände.
+
+    '
+  inventory_ids:
+  - x-winterfest
+- id: info-feiertage
+  title: Feiertage 24./25.12. und 31.12./1.1.
+  text: '- 24.12. (Do): Läden schließen früh (oft 18 Uhr oder früher). Einkaufen und tanken vormittags.
+
+    - 25.12. (Fr): fast alles zu, auch viele Supermärkte (Walmart, Costco normalerweise zu, (S)), Besucherzentren
+    und Restaurants. Tankstellen großer Ketten (Love''s, Pilot, Chevron) meist auf. Mietstationen wohl zu.
+
+    - 31.12. (Do): normal, Läden schließen früher. Silvester-Feuerwerk ist im Wald verboten.
+
+    - 1.1. (Fr): das meiste ist offen, Mietstationen wohl zu, Parks offen.
+
+    - Cruise America (Annahme): Sonntags geschlossen, Sa 9:00–16:00. Rückgabe Sa 2.1. also nur bis 16:00 Uhr.
+
+    - Ab 26.12. fährt in Zion der Feiertags-Shuttle, ihr seid dann weg.
+
+    '
+  inventory_ids: []
+- id: info-zeitzonen
+  title: Zeitzonen
+  text: '- Las Vegas, Kalifornien: Pacific Time (UTC−8).
+
+    - Utah (Zion, Bryce, Kanab) und Arizona (Page, Grand Canyon, Monument Valley, Navajo Nation): Mountain Standard
+    Time (UTC−7), also 1 h später als Las Vegas.
+
+    - Arizona hat keine Sommerzeit, im Winter ist die Navajo Nation gleich wie Arizona und Utah.
+
+    - Die Uhr springt auf der Strecke Las Vegas zu Zion und bei Grand Canyon zu Joshua Tree jeweils um 1 h. Sonnenuntergang
+    in Zion 17:17 MST entspricht 16:17 PST.
+
+    '
+  inventory_ids: []
+- id: info-sonnenzeiten
+  title: Sonnenzeiten (Ortszeit)
+  text: 'Berechnet mit dem USNO-Rechner, Sonnenaufgang bis -untergang, Ende der bürgerlichen Dämmerung in Klammern.
+
+
+    | Ort | 18.12. | 24.12. | 31.12. | 2.1. |
+
+    |---|---|---|---|---|
+
+    | Las Vegas | 6:46–16:28 (16:57) | 6:49–16:31 (17:00) | 6:51–16:36 (17:05) | 6:52–16:38 |
+
+    | Zion | 7:40–17:17 (17:46) | 7:43–17:20 (17:49) | 7:46–17:25 (17:54) | 7:46–17:26 |
+
+    | Page | 7:34–17:12 (17:41) | 7:37–17:15 (17:44) | 7:39–17:19 (17:48) | 7:39–17:21 |
+
+    | Grand Canyon | 7:34–17:17 (17:45) | 7:37–17:20 (17:48) | 7:39–17:24 (17:53) | 7:39–17:26 |
+
+    | Joshua Tree | 6:45–16:38 (17:06) | 6:48–16:41 (17:09) | 6:50–16:46 (17:13) | 6:50–16:47 |
+
+    | Los Angeles | 6:53–16:46 (17:14) | 6:56–16:49 (17:17) | 6:58–16:54 (17:22) | 6:59–16:55 |
+
+    | Big Sur | 7:13–16:55 (17:23) | 7:16–16:58 (17:26) | 7:18–17:02 (17:31) | 7:19–17:04 |
+
+    | San Francisco | 7:20–16:53 (17:22) | 7:23–16:56 (17:25) | 7:25–17:01 (17:30) | 7:25–17:02 |
+
+
+    In Canyons ist es früher dunkel. Etappen so legen, dass ihr 30–45 min vor Sonnenuntergang am Platz seid.
+
+    '
+  inventory_ids:
+  - x-sonnenzeiten
+- id: info-sterne-mond
+  title: Sterne und Mond
+  text: 'Mondphasen (USNO, UTC, daneben Ortszeit Pazifik):
+
+    - Neumond Mi 9.12. 0:52 UTC (8.12. 16:52 PST)
+
+    - Erstes Viertel Do 17.12. 5:42 UTC (16.12. 21:42 PST)
+
+    - Vollmond Do 24.12. 1:28 UTC, in Pazifikzeit Mi 23.12. 17:28 Uhr, in Utah/Arizona 18:28 Uhr
+
+    - Letztes Viertel Mi 30.12. 18:59 UTC
+
+    - Neumond Do 7.1.2027 20:24 UTC
+
+
+    Was das für euch heißt (Las Vegas, Mondauf-/untergang Ortszeit):
+
+    - 18.–21.12.: Mond geht gegen 12–13 Uhr auf und nach Mitternacht unter (18.12. in Las Vegas 0:44 Uhr, in Zion
+    1:36 Uhr). Wer gegen 4–5 Uhr rausgeht, hat bis zur Dämmerung dunklen Himmel in Zion, Bryce oder Valley of Fire.
+
+    - 22.–28.12.: heller Mond, am 24.12. 99 % beleuchtet, Aufgang in Las Vegas 17:24 Uhr. Gut für Mondspaziergänge
+    am Canyonrand, schlecht für die Milchstraße.
+
+    - Ab 29.12.: Mond geht später auf. Am 31.12. geht er in Las Vegas um 0:26 Uhr auf, in Big Sur gegen 0:54 Uhr,
+    also dunkler Abend bis Mitternacht. Gut für Montaña de Oro und Big Sur bei klarem Himmel.
+
+    - 2.1.: Mondaufgang in San Francisco gegen 3:05 Uhr, 21 % beleuchtet.
+
+    '
+  inventory_ids:
+  - x-sterne-mond
+- id: info-tiere
+  title: Tiere unterwegs
+  text: '| Tier | Wo | Chance |
+
+    |---|---|---|
+
+    | See-Elefanten mit Jungen | Piedras Blancas bei San Simeon (ab Mitte Dezember) | sehr sicher |
+
+    | Seelöwen | Monterey, Pier 39 in San Francisco | sehr sicher |
+
+    | Seeotter | Morro Bay, Elkhorn Slough, Monterey | sehr wahrscheinlich |
+
+    | Wapitis (Elk) | Grand Canyon Village, Desert View Drive | wahrscheinlich |
+
+    | Grauwale | Point Lobos, Kirk Creek, Whale-Watching ab Monterey | möglich, Bestand derzeit sehr niedrig |
+
+    | Monarchfalter | Pismo Beach | wenige |
+
+    | Kondore | Big Sur, Grand Canyon | mit Glück, Fernglas mitnehmen |
+
+
+    Regeln: Abstand zu Wapitis und Hirschen mindestens 25 yards (23 m), nicht füttern. Auf dem Dämmerungs- und Nachtweg
+    mit Wildwechsel rechnen (Maultierhirsche, Wapitis), nach 17 Uhr nicht über Land fahren.
+
+    '
+  inventory_ids:
+  - x-tiere
+- id: info-andrang
+  title: 'Andrang: wann wo wenig los ist'
+  text: '- Am leersten ist es zum Sonnenaufgang: Horseshoe Bend, Fire Wave, Mather Point und Point Lobos sind früh
+    fast leer.
+
+    - Wochenenden: 19./20.12. in Zion vor 8 Uhr rein, 26.12. in Joshua Tree nur mit Reservierung, 2./3.1. an der
+    Küste früh los.
+
+    - Zwischen Weihnachten und Neujahr ist Hochsaison.
+
+    - Antelope Canyon: die erste Tour des Tages buchen oder gleich Canyon X.
+
+    - Die ruhigsten Orte der Reise: Kolob Canyons, Toadstools am späten Nachmittag, Hole-in-the-Wall, Big Sur an
+    Neujahr.
+
+    - Grand Canyon: nach der Wasserkrise ist die Zahl der Gäste hoch, weil die Hotels wieder offen sind. (S) Mather
+    früh ansteuern.
+
+    '
+  inventory_ids:
+  - x-andrang
+- id: info-weglassen
+  title: Weglassen-Liste
+  text: '- Sedona: mit Wohnmobil mühsam, über Weihnachten voll, rote Felsen habt ihr schon.
+
+    - Yosemite: liegt abseits der Route und kostet zu viel Zeit.
+
+    - Mt. Baldy bei LA: im Winter vereist, im Dezember 2025 gab es tödliche Abstürze.
+
+    - Upper Antelope: im Dezember ohne Lichtstrahlen und teurer, Lower Antelope (60–85 USD) reicht.
+
+    - Kajak auf dem Lake Powell: zu kalt, Wasserstand niedrig.
+
+    - Oatman an der Route 66: enge Kehren.
+
+    - Sequoia: Generals Highway mit Fahrzeugen über 22 ft abgeraten, oft Kettenpflicht, Zuschlag gilt auch dort.
+
+    '
+  inventory_ids:
+  - x-weglassen-liste
+- id: info-strassenlage
+  title: Straßenlage-Links
+  text: '- Kalifornien: Caltrans QuickMap https://quickmap.dot.ca.gov/, CHP-Verkehrslage https://cad.chp.ca.gov/,
+    Caltrans District 5 (Big Sur) https://dot.ca.gov/caltrans-near-me/district-5/d5-news
+
+    - Utah: UDOT Zion Area Road Restrictions https://zionarea.udot.utah.gov/road-restrictions/
+
+    - Arizona: https://az511.gov
+
+    - Mojave: https://www.nps.gov/moja/planyourvisit/conditions.htm
+
+    - Grand Canyon: https://www.nps.gov/grca/planyourvisit/conditions.htm
+
+    - Wetter: https://www.weather.gov/
+
+    '
+  inventory_ids:
+  - x-strassenlage
+- id: info-offline
+  title: Mobilfunk-Funklöcher und Offline-Karten
+  text: 'Kein oder kaum Netz: Zion Canyon, Navajo Nation (Monument Valley), Mojave (laut NPS unzuverlässig), Big
+    Sur an der Küste, Death Valley, Teile des Grand Canyon (Desert View). Offline-Karten, NPS-App-Park und Entsorgungs-/Tankstellenliste
+    vorher speichern. Notrufe (911) funktionieren auch ohne eigenen Anbieter, soweit ein Netz da ist.
+
+
+    Tipp: eSIM mit Verizon- oder AT&T-Netz hat auf dem Land meist die beste Abdeckung. (S) Deckung am Zielort vorher
+    prüfen.
+
+    '
+  inventory_ids:
+  - x-offline-karten
+- id: info-notfall
+  title: Notfallnummern
+  text: '- Notruf in den USA: 911 (Polizei, Feuerwehr, Rettung). Vom Handy geht auch 112, es wird meist nach 911
+    umgeleitet.
+
+    - Grand Canyon National Park (Information): +1 928-638-7888.
+
+    - Cruise America Hotline: +1 800-671-8042 (24/7). Pannenhilfe-Nummer steht im Mietvertrag.
+
+    - Poison Control (Giftnotruf USA): +1 800-222-1222.
+
+    - Auslandskrankenversicherung und Rückholdienst-Nummer vorher in die Handy-Notizen legen.
+
+    - Straßensperrungen: 511 in den meisten Bundesstaaten.
+
+    '
+  inventory_ids: []
+- id: info-gesperrt-wohnmobil
+  title: Für euer Wohnmobil gesperrt oder ungeeignet
+  text: '- Zion-Mount-Carmel-Highway (Breite über 2,39 m, Höhe über 3,45 m).
+
+    - Hermit Road am Grand Canyon (ab 22 ft nicht erlaubt, Shuttle nutzen).
+
+    - Valley Drive im Monument Valley (Schotter).
+
+    - Point Lobos (Fahrzeuge über 21 ft).
+
+    - Artists Drive in Death Valley (über 25 ft).
+
+    - Sycamore Canyon Road zum Pfeiffer Beach.
+
+    - Parkplätze am Getty Center und Getty Villa.
+
+    - Alle Schotterstraßen laut Mietvertrag.
+
+    '
+  inventory_ids: []
+- id: info-elnino
+  title: 'Wetter: El Niño im Winter 2026/27'
+  text: '- NOAA/CPC: sehr starker El Niño mit über 90 % Wahrscheinlichkeit im Winter. Nasserer Winter im Südwesten
+    und in Kalifornien erwartet.
+
+    - Was das heißt: Regen und Murgänge an Big Sur, Schnee und Eis in Bryce und am Grand Canyon, Sturzfluten in
+    Washes und Slots.
+
+    - Kein konkreter Wetterbericht für 16.12.–2.1. gefunden. Ab 14.12. täglich NWS prüfen und bei Warnungen Etappen
+    tauschen.
+
+    '
+  inventory_ids: []

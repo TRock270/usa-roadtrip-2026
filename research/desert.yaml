@@ -1,0 +1,2706 @@
+region: mojave
+checked_at: '2026-12-07'
+regions:
+- mojave
+- joshuatree
+- deathvalley
+places:
+- id: moj-kingman-tanken
+  name: 'Kingman: tanken und einkaufen'
+  kind: supply
+  camp_type: null
+  region: mojave
+  town: Kingman, AZ
+  lat: 35.217
+  lon: -114.0105
+  coord_source: wikipedia
+  summary: Letzte große Stadt vor der Mojave National Preserve. Hier voll tanken, Wasser und Lebensmittel für 2 Tage laden.
+  details: 'In der Preserve gibt es weder Sprit noch Essen. Von Kingman bis zur Essex Road sind es etwa 110 Meilen über die I-40, bis Hole-in-the-Wall noch einmal 20. Tank und Frischwasser vollmachen, Einkauf in einem Supermarkt in der Stadt. Wer 25.12. durchfährt, tankt besser schon morgens in Williams oder Ash Fork, falls dort etwas offen ist. (S) Welche Tankstellen und Supermärkte am 25.12. offen sind, ist nicht geprüft: Truckstops an der I-40 haben meist 24 h offen, Supermärkte meist nicht. Am 24.12. in Williams oder Flagstaff vorsorgen.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - versorgung
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Öffnung am 25.12. nicht einzeln geprüft, Tank am 24.12. möglichst schon voll haben.
+  sources:
+  - https://www.nps.gov/moja/planyourvisit/conditions.htm
+  - https://en.wikipedia.org/wiki/Kingman,_Arizona
+  inventory_ids:
+  - moj-kingman-tanken
+- id: moj-seligman
+  name: Seligman an der Route 66
+  kind: viewpoint
+  camp_type: null
+  region: mojave
+  town: Seligman, AZ
+  lat: 35.32694
+  lon: -112.87222
+  coord_source: wikipedia
+  summary: Kleiner Ort an der alten Route 66 mit Neonschildern und alten Läden. Am 25.12. ist fast alles zu.
+  details: 'Seligman liegt an der Ausfahrt der I-40 (AZ-66), etwa 45 Meilen westlich von Williams. Am Weihnachtstag haben die Läden und Cafés zu, ihr könnt nur durch die Hauptstraße rollen und Fotos machen (Wohnmobil passt, Parken am Straßenrand). Wer Kaffee und Souvenirs will, kommt besser am 24.12. oder gar nicht. Zeit: 20–30 min.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  duration: 20–30 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - kultur
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Öffnungszeiten der Läden 25.12. unklar, Stand 7.12. kein Beleg gefunden.
+  sources:
+  - https://en.wikipedia.org/wiki/Seligman,_Arizona
+  inventory_ids:
+  - moj-seligman
+- id: moj-hitw-cg
+  name: Hole-in-the-Wall Campground
+  kind: camp
+  camp_type: nps
+  region: mojave
+  town: Mojave National Preserve, CA
+  lat: 35.045476
+  lon: -115.391395
+  coord_source: official
+  summary: NPS-Platz auf 1.340 m (4.400 ft) mit 37 Stellplätzen unter Vulkanfelsen, in der Preserve ohne Sprit und Essen. Abends ist es still, nachts kalt.
+  details: 'Reservierung über recreation.gov (ID 10332664), Stand 7.12. sind für die Nacht 24.12. 30 Plätze frei, 25.12. 29, 26.12. 28, nur wenige fehlen. Zwei davon sind Fußwegplätze. Trinkwasserhähne am Platz, Entsorgungsstation vorhanden. Die Hähne sind laut NPS nicht fürs Füllen von Fahrzeugtanks gedacht: Kanister am Visitor Center oder in Kelso füllen. Plätze sind Nonelectric, 1–2 Fahrzeugplätze, max. 8 Personen, Generator 8–19 Uhr. Zufahrt ab I-40 Exit Essex Road, 10 Meilen nach Norden, rechts auf die Black Canyon Road, 10 Meilen (alles asphaltiert bis zur Platzzufahrt). Maximale Fahrzeuglänge in der Quelle nicht genannt, NPS schreibt, die meisten Wohnmobile passen. Kein Handyempfang, Wi-Fi am Info Center. Zeit ab Kingman etwa 2 h 15, ab Grand Canyon (Mather) 6–6,5 h reine Fahrt.'
+  url: https://www.nps.gov/moja/planyourvisit/camping.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/10332664
+  booking: recreation.gov
+  recgov_id: 10332664
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: keine
+  water: true
+  dump: true
+  showers: false
+  price: null
+  phone: +1 760-252-6100
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: 1340
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  - sterne
+  - pausentag
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/10332664
+  - https://www.nps.gov/moja/planyourvisit/camping.htm
+  - https://www.nps.gov/moja/planyourvisit/conditions.htm
+  inventory_ids:
+  - moj-hole-in-the-wall
+- id: moj-mid-hills-cg
+  name: Mid Hills Campground
+  kind: camp
+  camp_type: nps
+  region: mojave
+  town: Mojave National Preserve, CA
+  lat: 35.123425
+  lon: -115.433098
+  coord_source: official
+  summary: Ruhiger NPS-Platz auf 1.700 m mit 25 Plätzen, aber 9 Meilen Schotter. Mit dem Mietwohnmobil nicht erlaubt.
+  details: 'recreation.gov ID 10332703. Die Anfahrt nach dem Hole-in-the-Wall Info Center ist unbefestigt (Wild Horse Canyon Road), laut NPS nicht für Wohnmobile und Trailer empfohlen. Kein Wasser am Platz, nur Plumpsklos. Alle 25 Plätze sind für 24.–26.12. noch frei, aber wegen Schotter für euch keine Option. Wer reservieren will: Hole-in-the-Wall nehmen und den Rings Loop am Morgen laufen.'
+  url: https://www.nps.gov/moja/planyourvisit/camping.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/10332703
+  booking: recreation.gov
+  recgov_id: 10332703
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: nein
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: null
+  phone: +1 760-252-6100
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: 1700
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates: []
+  tags:
+  - sterne
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/10332703
+  - https://www.nps.gov/moja/planyourvisit/camping.htm
+  inventory_ids:
+  - moj-hole-in-the-wall
+- id: moj-rings-loop
+  name: Rings Loop Trail
+  kind: activity
+  camp_type: null
+  region: mojave
+  town: Hole-in-the-Wall, CA
+  lat: 35.03870
+  lon: -115.39718
+  coord_source: nominatim
+  summary: 2,4 km Rundweg, bei dem ihr in einer schmalen Schlucht an Metallringen die Felswand hochklettert. Startet am Campground.
+  details: 'Der Weg beginnt am Hole-in-the-Wall Campground bzw. dem Picnic Area. Zwei Abschnitte mit Metallringen und Griffen, eine Passage ist eng, Rucksäcke vorher abnehmen. Im Dezember morgens kalt und schattig, Eis auf den Ringen möglich. Rund 1–1,5 h. Wenn ihr 25.12. erst um 15 Uhr ankommt, bleibt bis Sonnenuntergang (ca. 16:35) knapp Zeit: lieber am 26.12. morgens.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: null
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1–1,5 h
+  distance_km: 2.4
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: Vormittag
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt, Eis möglich, Seite des Trails bei NPS nicht einzeln geprüft.
+  sources:
+  - https://www.nps.gov/moja/planyourvisit/conditions.htm
+  inventory_ids:
+  - moj-rings-loop
+- id: moj-essex-road
+  name: Essex Road (Zufahrt Hole-in-the-Wall)
+  kind: info
+  camp_type: null
+  region: mojave
+  town: Essex, CA
+  lat: 34.73361
+  lon: -115.245
+  coord_source: wikipedia
+  summary: Asphaltierte Zufahrt von der I-40 zum Platz. Offen, aber mit Ausspülungen und Schutt an der Kreuzung Black Canyon Road.
+  details: 'Laut NPS-Seite (Stand 19.11.) ist die Essex Road offen mit Vorsicht: Schutt und mehrere Auswaschungen nahe der Black Canyon Road. Langsam fahren. Nicht auf Schotter abbiegen, auch wenn das Navi es vorschlägt. Seit dem Sturmwetter Anfang Dezember gibt es keinen neueren Bericht, vor der Abfahrt die Conditions-Seite prüfen und im Visitor Center (760-252-6100) fragen. Rückfall: Needles.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Stand NPS 19.11., danach keine Aktualisierung gesehen.
+  sources:
+  - https://www.nps.gov/moja/planyourvisit/conditions.htm
+  inventory_ids:
+  - moj-hole-in-the-wall
+- id: moj-kelso-depot
+  name: Kelso Depot und Kelso Dunes (Kelbaker Süd gesperrt)
+  kind: viewpoint
+  camp_type: null
+  region: mojave
+  town: Kelso, CA
+  lat: 35.01212
+  lon: -115.65322
+  coord_source: photon
+  summary: Altes Bahnhofsgebäude der Mojave Preserve und Ausgangspunkt für die Kelso Dunes. Die Südzufahrt über die Kelbaker Road ab I-40 ist seit 16.11. zu.
+  details: 'South Kelbaker Road (Kelso bis I-40) ist seit 16.11.2026 für 12–18 Monate gesperrt (Straßenbau bis 2029). Kelso erreicht ihr nur von Norden (Baker via Kelbaker North) oder über Cima/Kelso-Cima Road von der I-15. Das Depot-Innere ist zu, außen sind Toiletten, Parkplatz und Wasserhahn offen. Kelso Dunes Road: in einer Tabelle als gesperrt, im Status als offen geführt, (S) beim Ranger fragen. Die primitiven Camps Kelso Dunes und Granite Pass sind zu. Der Kelso-Abstecher von der I-40 aus fällt damit weg. Ab Hole-in-the-Wall sind es über Cedar Canyon und Kelso-Cima Road etwa 40 Meilen einfach.'
+  url: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - aussicht
+  - pausentag
+  uncertain: true
+  uncertain_note: (S) Kelso Dunes Road Status widersprüchlich auf NPS-Seite.
+  sources:
+  - https://www.nps.gov/moja/planyourvisit/conditions.htm
+  inventory_ids:
+  - moj-hole-in-the-wall
+- id: moj-amboy
+  name: 'Amboy: Roy''s Motel und Route 66'
+  kind: viewpoint
+  camp_type: null
+  region: mojave
+  town: Amboy, CA
+  lat: 34.5588
+  lon: -115.74357
+  coord_source: photon
+  summary: Geisterort an der Route 66 mit dem Neonschild von Roy's. Die Tankstelle und der Laden öffnen unregelmäßig, das Café war lange zu.
+  details: 'Roy''s Neonschild leuchtet abends. (S) Ob Café, Cottages und Tankstelle Ende Dezember 2026 betrieben werden, ist nicht belegt: eine Seite nennt 8–20:30 Uhr, andere Quellen beschreiben Motel und Café als verlassen, Eröffnung zum Jubiläum 2026 war geplant. Nicht auf Sprit dort verlassen. Zufahrt ab I-40 über die Amboy Road, 7 Meilen asphaltiert nach Süden, (S) die Ausfahrt liegt nahe der gesperrten South Kelbaker Road: Exit-Nummer und Schilder vor Ort prüfen, Navi nicht blind folgen. Alternativ ab Ludlow über die Route 66 nach Osten (ca. 28 Meilen). Laut County war die Route 66 zwischen Ludlow und Amboy 2025 offen, das Stück von Brücke 70 am Ostrand von Amboy bis zur Kelbaker Road war wegen Brücken gesperrt, die Amboy-Brücke 77 ist seit März 2024 wieder offen. Von Amboy führt die Amboy Road (asphaltiert, ca. 55 Meilen, einsam) nach Twentynine Palms. Vorher tanken.'
+  url: https://dpw.sbcounty.gov/?p=1743
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 45–60 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - kultur
+  - rv-tipp
+  uncertain: true
+  uncertain_note: '(S) Roy''s und Route 66 National Trails Hwy: Stand Dezember 2026 nicht belegt, County Public Works anrufen.'
+  sources:
+  - https://www.nbcpalmsprings.com/local-and-community/2025/02/01/route-66-update-no-closure-from-ludlow-to-amboy-100th-anniversary-preparations-underway
+  - https://route66news.com/?p=47747
+  inventory_ids:
+  - moj-amboy
+- id: moj-amboy-crater
+  name: Amboy Crater Trail
+  kind: activity
+  camp_type: null
+  region: mojave
+  town: Amboy, CA
+  lat: 34.5439
+  lon: -115.7911
+  coord_source: wikipedia
+  summary: Schlackenkegel mit 4 Meilen Hin- und Rückweg, im Winter angenehm. Parkplatz an der Route 66 westlich von Amboy.
+  details: BLM-Gelände, kein Eintritt. Der Weg ist rund 6,4 km hin und zurück, wenig Schatten, von November bis April gut zu laufen. Mit dem Wohnmobil kommt ihr auf asphaltierter Strecke zum Parkplatz. 1,5–2 h einplanen, vorher Zeit gegen Sonnenuntergang prüfen (16:35 bis 16:50).
+  url: https://www.blm.gov/visit/amboy-crater
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1,5–2 h
+  distance_km: 6.4
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Zufahrt vor Ort prüfen, Länge laut Hikespeak.
+  sources:
+  - https://www.blm.gov/visit/amboy-crater
+  inventory_ids:
+  - moj-amboy
+- id: moj-needles-desert-view
+  name: Desert View RV Resort, Needles
+  kind: camp
+  camp_type: private
+  region: mojave
+  town: Needles, CA
+  lat: 34.84806
+  lon: -114.61417
+  coord_source: wikipedia
+  summary: Privater RV-Park in Needles mit Vollanschluss, Rückfall, falls die Essex Road oder Hole-in-the-Wall zu sind.
+  details: Laut Good Sam 14 Full-Hookup-Plätze, 30/50 A, Plätze groß. Grober Preis zuletzt 50 USD (Roadtrippers, März 2025). Adresse laut Listing 5300 Route 66, Needles. Needles liegt etwa 1 h 30 von Hole-in-the-Wall und 2 h 15 von Kingman. (S) Reservierung und Verfügbarkeit für 25.12. telefonisch klären. Von Needles bis Twentynine Palms sind es ca. 3,5 h, daher passt es nur für die Nacht 25.12.
+  url: https://goodsam.com/campgrounds-rv-parks/california/needles/desert-view-rv-resort-240000003
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: null
+  price: ca. 50 USD/Nacht (Stand 2025)
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate Stadt Needles, Telefon nicht verifiziert, Preis 2025.
+  sources:
+  - https://goodsam.com/campgrounds-rv-parks/california/needles/desert-view-rv-resort-240000003
+  inventory_ids:
+  - moj-needles-rueckfall
+- id: moj-needles-koa
+  name: Needles KOA Journey
+  kind: camp
+  camp_type: private
+  region: mojave
+  town: Needles, CA
+  lat: 34.84806
+  lon: -114.61417
+  coord_source: wikipedia
+  summary: KOA mit Vollanschluss, Pool und Waschmaschinen an der alten Route 66 in Needles.
+  details: Adresse laut Campendium 5400 National Old Trails Rd. Anschlüsse bis 50 A, Wasser, Abwasser, Wi-Fi gegen Gebühr. Günstiger als manche Nachbarn laut Rezension, Preis nicht belegt. Buchung über KOA-Website oder Telefon. (S) 24./25.12. Verfügbarkeit nicht geprüft.
+  url: https://campendium.com/needles-koa
+  booking_url: null
+  booking: website
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom 20/30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Preis und Verfügbarkeit nicht geprüft, Koordinate Stadt.
+  sources:
+  - https://maps.campendium.com/us/needles-ca/camping-rv/needles-koa-journey-needles-ca--0
+  inventory_ids:
+  - moj-needles-rueckfall
+- id: moj-i40-fuel
+  name: Sprit an der I-40 an Weihnachten
+  kind: fuel
+  camp_type: null
+  region: mojave
+  town: Williams bis Barstow
+  lat: 35.217
+  lon: -114.0105
+  coord_source: estimate
+  summary: Truckstops an der I-40 haben meist rund um die Uhr offen. Für den 25.12. gibt es keine belegte Liste, Tank also früh füllen.
+  details: 'Zwischen Williams, Ash Fork, Kingman, Needles, Ludlow und Barstow gibt es Tankstellen und Truckstops an den Ausfahrten. (S) Am 25.12.2026 war für keine einzelne Station eine Öffnungszeit zu belegen. Regel: In Williams oder Kingman auf mindestens 3/4 Tank füllen, in Needles oder Ludlow nachfüllen, in der Preserve gibt es nichts. Diesel und Benzin sind an Truckstops fast immer, Supermärkte und Läden dort an Feiertagen oft zu.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) keine Quelle für konkrete Weihnachtsöffnungszeiten.
+  sources:
+  - https://www.nps.gov/moja/planyourvisit/conditions.htm
+  inventory_ids:
+  - moj-kingman-tanken
+- id: jt-jumbo-rocks-cg
+  name: Jumbo Rocks Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.99222
+  lon: -116.0625
+  coord_source: official
+  summary: 124 Plätze zwischen großen Granitblöcken, mitten im Park, bestes Bouldern direkt am Platz. Ihr braucht eine Reservierung.
+  details: recreation.gov ID 272300. Reservierungspflicht ganzjährig. Stand 7.12. waren für die Nächte 24.12. 6, 25.12. 2 und 26.12. 0 Plätze frei, 27.12. 0. Die freien Plätze sind meist Tent-Only, für das Wohnmobil also kaum nutzbar. Kein Wasser (nächstes am Oasis Visitor Center, 11 Meilen), keine Entsorgung. Trailer zählen als zweites Fahrzeug, kein Überlauf. Generator nur 7–9, 12–14 und 17–19 Uhr. Rund 30 USD pro Nacht, dazu 30 USD Parkeintritt. Es gibt keine Länge in der Quelle, viele Plätze zwischen Felsen sind eng, 25 ft kann klappen, (S) Platzbeschreibung vor dem Buchen prüfen. Stornos tauchen über Campflare auf.
+  url: https://www.nps.gov/jotr/planyourvisit/jumbo-rocks-campground.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/272300
+  booking: recreation.gov
+  recgov_id: 272300
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: 30 USD/Nacht plus 30 USD Eintritt pro Fahrzeug
+  phone: +1 760-367-5554
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  - sterne
+  uncertain: true
+  uncertain_note: (S) Länge der Plätze nicht belegt, Verfügbarkeit ändert sich täglich.
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/272300
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+  - jt-bouldern
+- id: jt-ryan-cg
+  name: Ryan Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.98314
+  lon: -116.15451
+  coord_source: official
+  summary: Kleiner Platz mit 31 Plätzen am Fuß des Ryan Mountain, nur sehr begrenzt für Wohnmobile.
+  details: recreation.gov ID 10056207. Stand 7.12. waren alle Nächte vom 24. bis 27.12. ausgebucht. 'Limited RV campsites', 20 Plätze Standard, 10 Tent-Only. Kein Wasser, keine Entsorgung, Oasis Visitor Center 17 Meilen. Nur zur Not mit Storno-Alarm versuchen.
+  url: https://www.nps.gov/jotr/planyourvisit/ryan-campground.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/10056207
+  booking: recreation.gov
+  recgov_id: 10056207
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: 30 USD/Nacht plus 30 USD Eintritt
+  phone: +1 760-367-5554
+  season: ganzjährig (Sommer zu)
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates: []
+  tags:
+  - wanderung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/10056207
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+  - jt-ryan-mountain
+- id: jt-indian-cove-cg
+  name: Indian Cove Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Twentynine Palms, CA
+  lat: 34.12
+  lon: -116.15583
+  coord_source: official
+  summary: Nordrand des Parks, 101 Plätze an Felswänden, Straße von CA-62 asphaltiert. Wenige Wohnmobilplätze noch frei.
+  details: 'recreation.gov ID 232472. Stand 7.12.: Standard-Plätze 24.12. 11, 25.12. 3, 26.12. 0, 27.12. 1. Beispiel Plätze 025 (25 ft, Kies, Back-in) und 035 (28 ft). Kein Trinkwasser (Ranger Station 2 Meilen), kein Strom, 35 USD. Zufahrt Indian Cove Road ab CA-62, 9,3 Meilen östlich des Westeingangs, asphaltiert. Zum LAX 3,5–4 h mit Wohnmobil, früh los.'
+  url: https://www.nps.gov/jotr/planyourvisit/indian-cove-campground.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/232472
+  booking: recreation.gov
+  recgov_id: 232472
+  rc_place_id: null
+  rv_max_ft: 28
+  rv_fit: knapp
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: 35 USD/Nacht plus 30 USD Eintritt
+  phone: +1 760-362-4367
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  - sterne
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/232472
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+- id: jt-black-rock-cg
+  name: Black Rock Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Yucca Valley, CA
+  lat: 34.07167
+  lon: -116.38917
+  coord_source: official
+  summary: Westlichster Platz im Park, 99 Plätze mit Trinkwasser, Toiletten mit Spülung und Entsorgungsstation. Beste Wahl für die Nacht vor dem LAX-Tag.
+  details: 'recreation.gov ID 232473, Reservierung ganzjährig, Stand 7.12.: Standard-Plätze 24.12. 15, 25.12. 12, 26.12. 3 (Nr. 071, 043 mit 35 ft Kies Pull-through, 004 mit 28 ft Back-in), 27.12. 22 inkl. Zelt. Strom nein, Wasser ja, Dump ja. Zufahrt 5 Meilen von Yucca Valley über Joshua Lane, asphaltiert. Kein separater Parkeintritt am Platz. Zum LAX etwa 140 Meilen, 3–3,5 h im Wohnmobil, siehe Variante jt-westrand-palmsprings. Jetzt reservieren: Platz 043 für die Nacht 26.12. ist die gute Wahl.'
+  url: https://www.nps.gov/jotr/planyourvisit/black-rock-campground.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/232473
+  booking: recreation.gov
+  recgov_id: 232473
+  rc_place_id: null
+  rv_max_ft: 35
+  rv_fit: ok
+  hookups: keine
+  water: true
+  dump: true
+  showers: false
+  price: 35 USD/Nacht
+  phone: +1 760-367-3001
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/232473
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+  - jt-westrand-palmsprings
+- id: jt-cottonwood-cg
+  name: Cottonwood Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Mecca, CA
+  lat: 33.75
+  lon: -115.825
+  coord_source: official
+  summary: Südeingang des Parks, 62 Plätze mit Trinkwasser und Spültoiletten, nur 7 Meilen von der I-10. Offene Wüste, keine Felsen.
+  details: 'recreation.gov ID 272299. Stand 7.12.: Standard-Plätze 24.12. 31, 25.12. 27, 26.12. 16, 27.12. 2. Viele Plätze sind kurz (20 ft), B02 hat 26 ft, A07 und A21 parallel. Plätze genau prüfen. Zufahrt I-10 Exit 168 Mecca/Twentynine Palms, 7 Meilen, asphaltiert. Von hier ist es zum LAX etwa 150 Meilen, 3–3,5 h im Wohnmobil, der kürzeste Weg aus dem Park, ohne Berge. Sehr dunkler Himmel, Kälte nachts rund 3–5 Grad.'
+  url: https://www.nps.gov/jotr/planyourvisit/cottonwood-campground.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/272299
+  booking: recreation.gov
+  recgov_id: 272299
+  rc_place_id: null
+  rv_max_ft: 26
+  rv_fit: knapp
+  hookups: keine
+  water: true
+  dump: true
+  showers: false
+  price: 35 USD/Nacht plus 30 USD Eintritt
+  phone: +1 760-367-5554
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  - sterne
+  uncertain: true
+  uncertain_note: (S) Länge der Plätze je nach Nr. 20–26 ft.
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/272299
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+  - jt-westrand-palmsprings
+- id: jt-hidden-valley-cg
+  name: Hidden Valley Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 34.0128
+  lon: -116.1673
+  coord_source: estimate
+  summary: 44 Plätze ohne Reservierung zwischen Granitblöcken, direkt am Hidden-Valley-Rundweg. Im Dezember an Wochenenden fast immer voll.
+  details: 'First come, first served, 25 USD, max. 25 ft Fahrzeug inklusive Anhänger. Park schreibt, dass FCFS-Plätze von September bis Mai fast jedes Wochenende voll sind. Wer sicher gehen will: am Freitag (25.12.) oder Samstag bis 9 Uhr am Eingang sein und beim Ranger nach Resten fragen. Kein Wasser, keine Entsorgung. Mit 25–26 ft ist das Wohnmobil an der Grenze, Regel ist hart, Plätze eng.'
+  url: https://www.nps.gov/jotr/planyourvisit/hidden-valley-campground.htm
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: 25
+  rv_fit: knapp
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: 25 USD/Nacht
+  phone: +1 760-367-5554
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt, 25-ft-Grenze mit eurem Fahrzeug sehr knapp.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+  - jt-bouldern
+- id: jt-white-tank-cg
+  name: White Tank Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.98515
+  lon: -116.01658
+  coord_source: nominatim
+  summary: Kleiner FCFS-Platz mit 15 Plätzen bei Arch Rock, nur Fahrzeuge bis 25 ft.
+  details: 25 USD, FCFS, max. 25 ft, kein Wasser. Wegen der kleinen Zahl an Plätzen früh am Tag kommen. Direkt am Arch Rock Nature Trail (ca. 1,6 km).
+  url: https://www.nps.gov/jotr/planyourvisit/white-tank-campground.htm
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: 25
+  rv_fit: knapp
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: 25 USD/Nacht
+  phone: +1 760-367-5554
+  season: ganzjährig (Sommer zeitweise zu)
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+  - jt-bouldern
+- id: jt-belle-cg
+  name: Belle Campground
+  kind: camp
+  camp_type: nps
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 34.00166
+  lon: -116.01952
+  coord_source: nominatim
+  summary: 18 FCFS-Plätze, laut NPS bis 35 ft, die meisten passen 25–30 ft. Die einzige FCFS-Option mit etwas Länge.
+  details: 25 USD, FCFS, kein Wasser. Belle liegt an der Pinto Basin Road, weniger belebt als Hidden Valley. Mit 25–26 ft geht es meist. Früh sein, am Wochenende voll.
+  url: https://www.nps.gov/jotr/planyourvisit/belle-campground.htm
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: 35
+  rv_fit: ok
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: 25 USD/Nacht
+  phone: +1 760-367-5554
+  season: ganzjährig (Sommer zu)
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-camping
+- id: jt-blm-south
+  name: BLM Joshua Tree South (Cottonwood Springs Road)
+  kind: camp
+  camp_type: blm
+  region: joshuatree
+  town: Chiriaco Summit, CA
+  lat: 33.7164
+  lon: -115.7739
+  coord_source: estimate
+  summary: Freie Flächen am Südeingang, direkt an der asphaltierten Cottonwood Springs Road. Kostenlos, 14 Tage max, ohne Service.
+  details: 'Laut NPS gibt es Zeltplätze/Camping auf BLM-Flächen südlich des Parks, nicht näher als 300 ft von Straßen. Campendium und Boondocker-Seiten beschreiben große offene Flächen direkt an der Kreuzung mit der Cottonwood Springs Road, aber auch weichen Sand: das Wohnmobil nicht in Sandspuren fahren, nur auf festem Boden stehen. Keine Toiletten, kein Wasser, keine Müllabfuhr. Fahrt zum LAX ab hier etwa 2,5 h mit dem Wohnmobil. Stay-Limit 14 Tage. (S) RV-Legalität und Mindestabstand nicht per BLM-Seite belegt, im BLM-Office Palm Springs fragen.'
+  url: https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: unklar
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: kostenlos
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - kostenlos
+  - sterne
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Genaue Koordinate geschätzt, Sandgefahr, Regeln beim BLM prüfen.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  - https://campendium.com/joshua-tree-south
+  inventory_ids:
+  - jt-camping
+  - jt-westrand-palmsprings
+- id: jt-jtlake-rv
+  name: Joshua Tree Lake RV & Campground
+  kind: camp
+  camp_type: private
+  region: joshuatree
+  town: Joshua Tree, CA
+  lat: 34.20601
+  lon: -116.24477
+  coord_source: photon
+  summary: Privater Platz mit 38 Full-Hookup-Plätzen und See, etwa 15 Minuten vom Westeingang.
+  details: Adresse 2601 Sunfair Road, Telefon 760-366-1213. Hookups 30/50 A, Preisangaben schwanken laut Listings zwischen 22 und 47 USD, Dyrt nennt 39–139 USD. Länge der Plätze nicht belegt, viele Rigs größer als 30 ft sind dort. Gute Rückfallnacht für 26.12., Fahrt zum LAX etwa 2 h 40 min bis 3 h 20 min im Wohnmobil.
+  url: https://www.campspot.com/park/joshua-tree-lake-rv-and-campground-joshua-tree-ca
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: 30/50 A, Wasser, Abwasser an 38 Plätzen
+  water: true
+  dump: true
+  showers: null
+  price: 22–47 USD je nach Listing (S)
+  phone: +1 760-366-1213
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Preise und Länge nicht einheitlich, anrufen.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  - https://campgrounds.rvlife.com/regions/california/joshua-tree/joshua-tree-lake-rv-campground-9801
+  inventory_ids:
+  - jt-camping
+- id: jt-29palms-rv-resort
+  name: Twentynine Palms RV Resort
+  kind: camp
+  camp_type: private
+  region: joshuatree
+  town: Twentynine Palms, CA
+  lat: 34.1436
+  lon: -116.0636
+  coord_source: estimate
+  summary: Großer Platz (über 160 RV-Plätze) in Twentynine Palms mit Vollanschluss. Gut für Propan, Waschen und Einkaufen.
+  details: Adresse 4949 Desert Knoll Avenue, Telefon 760-367-3320. 30/50 A, Wasser und Abwasser an jedem Platz laut Betreiber. Preise in Listings 45–65 USD. Der Ort liegt 5 Minuten vom Oasis Visitor Center. Ab hier Fahrt zum LAX etwa 3,5–4 h, Ausfahrt über CA-62/I-10. Gut für Nacht 25. oder 26.12. mit Pausentag im Park und Einkauf.
+  url: https://www.visitgreaterpalmsprings.com/listing/twentynine-palms-rv-resort/33657/amp/
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: 45–65 USD je nach Listing (S)
+  phone: +1 760-367-3320
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Preise und Verfügbarkeit Weihnachten nicht geprüft, Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  - https://campendium.com/twentynine-palms-resort
+  inventory_ids:
+  - jt-camping
+  - jt-propan-29palms
+- id: jt-tortoise-rock-casino
+  name: Tortoise Rock Casino, Twentynine Palms
+  kind: camp
+  camp_type: casino
+  region: joshuatree
+  town: Twentynine Palms, CA
+  lat: 34.11958
+  lon: -116.05162
+  coord_source: nominatim
+  summary: Casino mit Parkplatz für Selbstversorger-Wohnmobile, kostenlos, ohne Anschlüsse. Laut NPS-Liste erlaubt.
+  details: Adresse 73829 Baseline Road, Telefon 760-367-9759. Self-contained RV parking ohne Hookups laut NPS-Seite. (S) Dauer und Anmeldung beim Sicherheitsdienst klären. Laut, nachts hell, aber an Weihnachten möglicherweise ruhig. Rückfall, wenn alles voll ist.
+  url: https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: keine
+  water: false
+  dump: false
+  showers: null
+  price: kostenlos (S)
+  phone: +1 760-367-9759
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - kostenlos
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate Stadt, aktuelle Regeln anrufen.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  inventory_ids:
+  - jt-camping
+- id: jt-propan-29palms
+  name: Propan in Twentynine Palms und Yucca Valley
+  kind: propane
+  camp_type: null
+  region: joshuatree
+  town: Twentynine Palms, CA
+  lat: 34.13556
+  lon: -116.05417
+  coord_source: wikipedia
+  summary: Propan nachfüllen vor dem Park, bevor es zum LAX-Tag geht. Eine bestätigte Adresse wurde nicht gefunden.
+  details: 'Die Orte Twentynine Palms und Yucca Valley haben RV-Parks mit Verkauf oder Austausch von Gasflaschen und Tankstellen mit Propan, aber für Dezember 2026 wurde keine belegte Adresse mit Öffnungszeiten gefunden. (S) Am Wochenende nach Weihnachten (26.12. Samstag, 27.12. Sonntag) rechnet mit kurzen oder geschlossenen Öffnungszeiten. Plan: am 24./25.12. unterwegs auffüllen (Williams, Kingman) und in Twentynine Palms am Samstagmorgen bei Twentynine Palms RV Resort (760-367-3320) fragen. Der Tank reicht für 2–3 Nächte Heizen.'
+  url: null
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Keine bestätigte Propanstelle gefunden, vor Ort fragen.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  inventory_ids:
+  - jt-propan-29palms
+- id: jt-bouldern
+  name: Bouldern an Jumbo Rocks und Hidden Valley
+  kind: activity
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 34.0128
+  lon: -116.1673
+  coord_source: estimate
+  summary: Granit-Blöcke direkt an der Straße, leichte bis mittlere Probleme. Hidden Valley hat einen 1-Meilen-Rundweg.
+  details: Crashpads habt ihr nicht dabei, ohne Pad nur niedrige Blöcke und leichte Probleme. Im Dezember sind es tagsüber 12–16 Grad und nachts Frost, die Reibung ist gut. Hidden-Valley-Parkplatz ist klein und oft voll, Wohnmobil 25 ft eher an der Seitenstraße. Jumbo Rocks Picnic Area hat Parkplätze, Platz für größere Fahrzeuge.
+  url: https://www.nps.gov/jotr/planyourvisit/climbing.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 2–4 h
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Koordinate Hidden Valley geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-bouldern
+- id: jt-barker-dam
+  name: Barker Dam Trail mit Felszeichnungen
+  kind: activity
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 34.0127
+  lon: -116.0755
+  coord_source: estimate
+  summary: Rundweg von rund 1,8 km zu einem alten Stausee und Felszeichnungen. Im Dezember kann Wasser stehen.
+  details: 'Stand 2.12.: Teilsperrung des Nordwest-Abschnitts der Schleife. Ein Teil davon könnt ihr als Hin- und Rückweg laufen, Seite NPS prüfen. Rund 1,5 h. Parkplatz gibt es mit Wohnmobilplätzen im Nordteil am Straßenrand.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1–1,5 h
+  distance_km: 1.8
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - wanderung
+  - kultur
+  uncertain: true
+  uncertain_note: (S) Teilsperrung NW-Abschnitt (NPS, 2.12.).
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-barker-dam
+- id: jt-ryan-mountain
+  name: Ryan Mountain zum Sonnenuntergang
+  kind: activity
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.98611
+  lon: -116.13472
+  coord_source: wikipedia
+  summary: Gipfelweg mit Rundumblick, 4,8 km hin und zurück, ca. 320 Hm. Die Aussicht ist ab dem Gipfel gut.
+  details: Gipfel auf 1.664 m. Zum Sonnenuntergang (ca. 16:50) 1,5 h hin und zurück mit Stirnlampe zurück, im Dunkeln der Weg gut markiert. Parkplatz mit Platz für Wohnmobile. Im Dezember kühl und windig, Handschuhe.
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 2–2,5 h
+  distance_km: 4.8
+  elevation_m: 1664
+  cost: null
+  booking_needed: null
+  best_time: späterer Nachmittag
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - wanderung
+  - aussicht
+  - sonnenuntergang
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-ryan-mountain
+- id: jt-skull-rock
+  name: Skull Rock Nature Trail
+  kind: activity
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.99647
+  lon: -116.06559
+  coord_source: nominatim
+  summary: Kurzer Rundweg an einem Fels, der aussieht wie ein Totenkopf. Direkt an der Straße bei Jumbo Rocks.
+  details: 1,7 Meilen Nature Trail oder nur ein kurzer Abstecher von der Straße. Teilsperrung im Ostabschnitt (NPS, 2.12.). Parken direkt an der Straße oder am Jumbo Rocks Campground.
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 30–45 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Teilsperrung Ostabschnitt, Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-bouldern
+- id: jt-cholla
+  name: Cholla Cactus Garden
+  kind: viewpoint
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.925
+  lon: -115.927
+  coord_source: estimate
+  summary: Kurzer Rundweg durch ein dichtes Feld von Teddybär-Cholla, 0,25 Meilen, im Gegenlicht am schönsten.
+  details: An der Pinto Basin Road, etwa 20 Meilen von Jumbo Rocks Richtung Süden. Zum Sonnenaufgang oder Sonnenuntergang kommt Licht durch die Stacheln. Liegt auf dem Weg zum Südausgang (Cottonwood). Wohnmobil-Parkplatz ok.
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 30 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - aussicht
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-bouldern
+- id: jt-keys-view
+  name: Keys View
+  kind: viewpoint
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.92640
+  lon: -116.18723
+  coord_source: nominatim
+  summary: Aussichtspunkt auf 1.580 m über dem Coachella Valley, bis zur San-Andreas-Spalte. Gut zum Sonnenuntergang.
+  details: 'Asphaltierte Stichstraße, 5 Meilen von der Hauptstraße. NPS: kann zum Sonnenuntergang wegen Andrang zeitweise geschlossen werden. Wohnmobil fahrbar, Parkplatz klein, am späten Nachmittag voll.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 30 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - aussicht
+  - sonnenuntergang
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt, Straße kann am Abend zu sein.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-ryan-mountain
+- id: jt-arch-rock
+  name: Arch Rock Nature Trail
+  kind: activity
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.9975
+  lon: -116.0145
+  coord_source: estimate
+  summary: Kurzer Weg zu einem natürlichen Felsbogen ab dem White Tank Campground, etwa 1,6 km.
+  details: Parken am White Tank Campground (Platz klein, Wohnmobil auf der Straße). Rund 45 min, gutes Licht am späten Nachmittag.
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 45 min
+  distance_km: 1.6
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  inventory_ids:
+  - jt-bouldern
+- id: jt-pausentag
+  name: Pausentag zwischen den Felsen
+  kind: activity
+  camp_type: null
+  region: joshuatree
+  town: Joshua Tree NP, CA
+  lat: 33.9922
+  lon: -116.0625
+  coord_source: official
+  summary: 'Ein Tag ohne Programm: Frühstück in der Sonne, kurze Spaziergänge, Klettern an den Blöcken, abends Sterne.'
+  details: 'Am Samstag, 26.12., könnt ihr den Tag ohne Fahrtstress im Park verbringen, wenn ihr im Park einen Platz habt (nur FCFS oder Storno). Nachts mit 0–3 Grad rechnen. Der Vollmond war am 23.12., am 26.12. geht der Mond erst am Abend auf, die Sterne sind also vor 21 Uhr gut zu sehen. Programm ohne Zwang: Jumbo Rocks, Skull Rock, ein Stück Barker Dam, Sonnenuntergang auf Keys View.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - pausentag
+  - sterne
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  inventory_ids:
+  - jt-pausentag
+- id: jt-westrand-palmsprings
+  name: Nacht Westrand / Palm Springs / Banning vor dem LAX-Tag
+  kind: hotel-area
+  camp_type: null
+  region: joshuatree
+  town: Palm Springs, CA
+  lat: 33.83028
+  lon: -116.54528
+  coord_source: wikipedia
+  summary: Wer am Sonntag um 13–14 Uhr am LAX sein muss, schläft am 26.12. möglichst nah an der I-10 westlich des Parks. Fahrzeiten siehe Details.
+  details: 'Fahrzeiten zum LAX am Sonntag 27.12. (Wohnmobil, Start 6:30–7:00, Rückreiseverkehr auf der I-10 Richtung Westen baut sich ab ca. 9–10 Uhr auf, Stau bei Beaumont/Redlands/Pomona): Black Rock/Yucca Valley 3–3,5 h; Cottonwood 3–3,5 h; Indian Cove und Twentynine Palms 3,5–4 h; Jumbo Rocks/Ryan/Hidden Valley 3,5–4,5 h; Palm Springs/Desert Hot Springs ca. 2,5–3 h; Cabazon/Banning 2–2,5 h; Yucaipa ca. 1,5–2 h. Als Regel: Start 6:30 an Black Rock, Ankunft ca. 10–10:30 bei normalem Verkehr, ca. 11:30 bei Stau. Maßgeblich ist die Ankunft am Terminal, nicht in Playa del Rey. Ab Mittag fließt die I-10 nach Westen nur noch zäh. Wer am Samstag lange im Park bleibt, hat bei Banning oder Yucaipa den größten Puffer.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Fahrzeiten sind Schätzungen ohne Echtzeit-Verkehr.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  inventory_ids:
+  - jt-westrand-palmsprings
+- id: jt-palmsprings-koa
+  name: Palm Springs / Joshua Tree KOA, Desert Hot Springs
+  kind: camp
+  camp_type: private
+  region: joshuatree
+  town: Desert Hot Springs, CA
+  lat: 33.96111
+  lon: -116.50167
+  coord_source: wikipedia
+  summary: KOA an der Dillon Road, etwa 20 Minuten vom Westeingang und 5 Minuten von der I-10. Vollanschluss.
+  details: Adresse 70405 Dillon Road, Desert Hot Springs. Von hier bis LAX ca. 2,5–3 h Wohnmobil. Preise und Verfügbarkeit 26.12. nicht geprüft (die KOA-Seite ließ sich nicht abrufen), online oder per Telefon reservieren.
+  url: https://koa.com/campgrounds/palm-springs/
+  booking_url: null
+  booking: website
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom, Wasser, Abwasser (KOA-Standard, S)
+  water: true
+  dump: true
+  showers: true
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate Desert Hot Springs, Preise nicht geprüft.
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  inventory_ids:
+  - jt-westrand-palmsprings
+- id: jt-banning-koa
+  name: Banning Stagecoach KOA
+  kind: camp
+  camp_type: private
+  region: joshuatree
+  town: Banning, CA
+  lat: 33.93167
+  lon: -116.8975
+  coord_source: wikipedia
+  summary: 'KOA bei Banning an der I-10, der kürzeste Weg zum LAX aus dieser Liste ohne Großstadtverkehr: ca. 2–2,5 h.'
+  details: Die KOA-Seite ließ sich nicht abrufen, Preise, Länge und Verfügbarkeit sind nicht geprüft. Banning liegt westlich von Palm Springs, 90 Meilen vor LAX. Vom Park bis hierhin 1,5–2 h Wohnmobil, also am Samstag um 14 Uhr los und dann 17 Uhr da. Das kostet den Nachmittag im Park.
+  url: https://www.koa.com/campgrounds/banning-stagecoach/
+  booking_url: null
+  booking: website
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom, Wasser (S)
+  water: true
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate Banning-Stadt, alles ungeprüft.
+  sources:
+  - https://www.koa.com/campgrounds/banning-stagecoach/local-area/attractions/
+  inventory_ids:
+  - jt-westrand-palmsprings
+- id: jt-yucaipa-regional-park
+  name: Yucaipa Regional Park
+  kind: camp
+  camp_type: county
+  region: joshuatree
+  town: Yucaipa, CA
+  lat: 34.03361
+  lon: -117.04306
+  coord_source: wikipedia
+  summary: County-Park mit Campingplatz am Rand der LA-Region, ca. 1,5 h bis LAX. Als Rückfall genannt, nicht geprüft.
+  details: Dezember-Verfügbarkeit, Stellplatzlänge und Preise nicht geprüft. Auf San Bernardino County Regional Parks nachsehen. Fahrt zum LAX ca. 75 Meilen, bei Verkehr 1,5–2 h.
+  url: https://parks.sbcounty.gov/park/yucaipa-regional-park/
+  booking_url: null
+  booking: website
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: unklar
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Nicht geprüft, Koordinate Yucaipa-Stadt, URL aus Gedächtnis.
+  sources:
+  - https://en.wikipedia.org/wiki/Yucaipa,_California
+  inventory_ids:
+  - jt-westrand-palmsprings
+- id: jt-chiriaco-summit
+  name: Chiriaco Summit (Truckstop und Museum)
+  kind: supply
+  camp_type: null
+  region: joshuatree
+  town: Chiriaco Summit, CA
+  lat: 33.66083
+  lon: -115.72139
+  coord_source: wikipedia
+  summary: Tankstelle, Café und Patton-Museum an der I-10 direkt am Südeingang. Letzter Tank vor dem Park.
+  details: Chiriaco Road 62450, Tel. 760-227-3227. Steht auf der NPS-Liste unter Plätzen südlich des Parks. Hier tanken und essen auf dem Weg nach Cottonwood/BLM Joshua Tree South.
+  url: https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: +1 760-227-3227
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/jotr/planyourvisit/camping-outside-of-the-park.htm
+  inventory_ids:
+  - jt-westrand-palmsprings
+- id: dv-furnace-creek-cg
+  name: Furnace Creek Campground
+  kind: camp
+  camp_type: nps
+  region: deathvalley
+  town: Furnace Creek, CA
+  lat: 36.46306
+  lon: -116.86778
+  coord_source: official
+  summary: 136 Plätze nahe Visitor Center, 18 mit Vollanschluss. Reservierung Pflicht von 15.10. bis 15.4., fast immer ausgebucht.
+  details: 'recreation.gov ID 232496. Stand 7.12.: für 24.12. ist nur Platz 046 (62 ft, Asphalt, ohne Strom) frei, für 25. und 26.12. gibt es keinen RV-Platz mehr (nur Zeltplätze). Tent-Only-Bereich ist laut NPS wegen Flut gesperrt. Plätze müssen komplett auf Asphalt passen. Wasser, Spültoiletten, Dump im Ort. Check-in am Kiosk. 30 USD Parkeintritt extra. Storno-Alarm lohnt (Campflare). Hookups: Plätze 39–52 Back-in, 67–77 Pull-through. Die Alternativen sind Sunset (FCFS) und Stovepipe Wells.'
+  url: https://www.nps.gov/deva/planyourvisit/developed-campgrounds.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/232496
+  booking: recreation.gov
+  recgov_id: 232496
+  rc_place_id: null
+  rv_max_ft: 62
+  rv_fit: ok
+  hookups: Vollanschluss an 18 Plätzen (30/50 A), sonst keine
+  water: true
+  dump: true
+  showers: false
+  price: null
+  phone: +1 760-786-2441
+  season: Reservierung 15.10.–15.4.
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: true
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.recreation.gov/camping/campgrounds/232496
+  - https://www.nps.gov/deva/planyourvisit/developed-campgrounds.htm
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - dv-furnace-creek
+- id: dv-sunset-cg
+  name: Sunset Campground
+  kind: camp
+  camp_type: nps
+  region: deathvalley
+  town: Furnace Creek, CA
+  lat: 36.45979
+  lon: -116.86370
+  coord_source: nominatim
+  summary: Großer Kies-Parkplatz-Platz ohne Anschlüsse bei Furnace Creek, FCFS, im Winter für Wohnmobile gedacht.
+  details: 'Stand NPS-Conditions 7.12.: geöffnet. Keine Reservierung, wer zuerst kommt. Keine Anschlüsse, Wasser und Toiletten in der Nähe laut NPS-Seite nicht belegt. Eng zusammen, Generatoren laufen. Preis nicht belegt. Fährt man von Pahrump an, ist Sunset die erste Wahl, wenn Furnace Creek voll ist. Am 25.12. vor 16 Uhr ankommen, damit ihr nicht im Dunkeln sucht.'
+  url: https://www.nps.gov/deva/planyourvisit/developed-campgrounds.htm
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: keine
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: +1 760-786-3200
+  season: Winter, Stand 7.12. offen
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Preis, Wasser, Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  - https://www.nps.gov/deva/planyourvisit/developed-campgrounds.htm
+  inventory_ids:
+  - joker-death-valley
+- id: dv-texas-spring-cg
+  name: Texas Spring Campground
+  kind: camp
+  camp_type: nps
+  region: deathvalley
+  town: Furnace Creek, CA
+  lat: 36.4549
+  lon: -116.8535
+  coord_source: estimate
+  summary: 'Zu: Flutschäden, Stand 7.12.'
+  details: NPS listet Texas Spring unter geschlossen (Flood damage). Kein Datum für Wiedereröffnung. Daher keine Option für 25./26.12.
+  url: https://www.nps.gov/deva/planyourvisit/conditions.htm
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: zu wegen Flut
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags: []
+  uncertain: true
+  uncertain_note: Stand 7.12. geschlossen, Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - joker-death-valley
+- id: dv-stovepipe-wells-cg
+  name: Stovepipe Wells Campground und RV Park
+  kind: camp
+  camp_type: nps
+  region: deathvalley
+  town: Stovepipe Wells, CA
+  lat: 36.602
+  lon: -117.145
+  coord_source: estimate
+  summary: NPS-Platz (FCFS, nur hintere Zeltreihe zu) und daneben der private RV Park des Resorts mit Anschlüssen. Näher an den Mesquite Dunes.
+  details: 'Stand NPS 7.12.: Campground offen, hintere Zeltreihe zu. FCFS, Dump-Station im Platz. Hookups gibt es nur im Stovepipe Wells RV Park (Resort, Telefon laut Resort-Seite, hier nicht belegt). Der Resort-Laden verkauft Sprit (teuer) und hat Restaurant. Ab Furnace Creek 24 Meilen, 30 min. Mesquite Flat Sand Dunes 2 Meilen vom Platz. Nächster Weg gegen LAX: über CA-190 nach Westen.'
+  url: https://www.stovepipedeathvalley.com/
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: nur im Resort-RV-Park (S)
+  water: true
+  dump: true
+  showers: null
+  price: null
+  phone: +1 760-786-3200
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Resort-Preise und RV-Park-Details nicht geprüft, Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  - https://www.nps.gov/deva/planyourvisit/developed-campgrounds.htm
+  inventory_ids:
+  - extra-stovepipe-wells
+  - joker-death-valley
+- id: dv-mesquite-spring-cg
+  name: Mesquite Spring Campground
+  kind: camp
+  camp_type: nps
+  region: deathvalley
+  town: Scotty's Castle Road, CA
+  lat: 36.96247
+  lon: -117.36887
+  coord_source: nominatim
+  summary: Kleiner Platz im Norden auf 600 m, FCFS, mit Dump. Die Zufahrt über Ubehebe/Scotty's ist teils gesperrt.
+  details: 'Stand 7.12.: Campground offen. Bonnie Clare Road und Scotty''s Castle sind zu, Ubehebe Crater tentativ bis 20.12. Zufahrt über CA-190 und Scotty''s Castle Road (Teil) ist nicht belegt (S). Für euch ein Umweg von ca. 45 Meilen ab Stovepipe, daher nur Rückfall.'
+  url: https://www.nps.gov/deva/planyourvisit/conditions.htm
+  booking_url: null
+  booking: fcfs
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: keine
+  water: null
+  dump: true
+  showers: null
+  price: null
+  phone: +1 760-786-3200
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - sterne
+  uncertain: true
+  uncertain_note: (S) Zufahrtsstatus, Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - joker-death-valley
+- id: dv-hoover-pahrump
+  name: Anfahrt über Hoover Dam und Pahrump
+  kind: transport
+  camp_type: null
+  region: deathvalley
+  town: Hoover Dam, NV
+  lat: 36.01556
+  lon: -114.73778
+  coord_source: wikipedia
+  summary: Von Kingman über US-93 und die Hoover-Dam-Brücke bis Las Vegas, dann NV-160 nach Pahrump und CA-127/CA-190 nach Furnace Creek.
+  details: 'Strecke ab Grand Canyon (South Rim): ca. 410–430 Meilen, 8–9 h im Wohnmobil (Schätzung, der erste Plan nannte 365 Meilen/7–7,5 h). Abfahrt 7:30 Arizona-Zeit (6:30 Kalifornien) heißt Ankunft 15–15:30 Kalifornien, kurz vor Sonnenuntergang (ca. 16:40). Letzter Sprit in Pahrump (nicht im Park, dort teuer). Über die Hoover-Dam-Bypass-Brücke fahrt ihr am Damm vorbei. (S) Tankstelle/Laden Öffnung am 25.12. nicht geprüft.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Gesamtstrecke eigene Schätzung, im Navi prüfen.
+  sources:
+  - https://en.wikipedia.org/wiki/Hoover_Dam
+  - https://en.wikipedia.org/wiki/Pahrump,_Nevada
+  inventory_ids:
+  - dv-hoover-pahrump
+- id: dv-golden-canyon
+  name: Golden Canyon mit Gower Gulch
+  kind: activity
+  camp_type: null
+  region: deathvalley
+  town: Furnace Creek, CA
+  lat: 36.422
+  lon: -116.847
+  coord_source: estimate
+  summary: 5–13 km, je nach Runde, goldene Schluchten bis zum Red Cathedral und Manly Beacon. Straße und Trailhead sind seit dem Regen zu.
+  details: 'Stand 7.12.: Golden Canyon (Zufahrt) ''tentatively'' offen bis 11.12. laut NPS, nicht gesichert. Weg kann Schlammreste haben, Geröll und Flutschäden. Runde: Golden Canyon, Zabriskie Point, Gower Gulch, 6 Meilen (13 km), oder Kurzvariante bis Red Cathedral (3,5 km). Vor Ort Rangerauskunft. Mit Wohnmobil Parkplatz ca. 25 ft möglich (S).'
+  url: https://www.nps.gov/deva/planyourvisit/golden-canyon.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 2–5 h
+  distance_km: 6.0
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Zufahrt wegen Flut, Wiedereröffnung 'tentatively 12/11'.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  - https://home.nps.gov/deva/learn/nature/december2026flooding.htm
+  inventory_ids:
+  - dv-golden-canyon
+- id: dv-badwater
+  name: Badwater Basin
+  kind: viewpoint
+  camp_type: null
+  region: deathvalley
+  town: Badwater, CA
+  lat: 36.25028
+  lon: -116.82583
+  coord_source: wikipedia
+  summary: Salzfläche 86 m unter dem Meeresspiegel, 17 Meilen südlich von Furnace Creek. Straße aktuell nach Flut zu.
+  details: 'Stand 7.12.: Badwater Basin ''tentatively'' offen bis 11.12. Asphaltiert, Parkplatz für Wohnmobile ok. Rund 1 h 30 hin und zurück ab Furnace Creek mit Spaziergang auf der Salzfläche. Ohne Schatten, im Dezember mild (ca. 15–18 Grad).'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1–1,5 h
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - aussicht
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Wiedereröffnung 'tentatively 12/11'.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - dv-badwater
+- id: dv-sidewinder
+  name: Sidewinder Canyon
+  kind: activity
+  camp_type: null
+  region: deathvalley
+  town: Badwater Road, CA
+  lat: 36.05054
+  lon: -116.73463
+  coord_source: nominatim
+  summary: Drei Slots, in die man kriecht und klettert, ca. 8,4 km und 480 Hm. Stirnlampe und Handschuhe.
+  details: 'Parkplatz liegt an der Badwater Road, nicht an unbefestigter Straße (S). Stand 7.12.: Status des Trails nicht auf der NPS-Seite, nach der Flut Geröll und Schlamm möglich, Rangerauskunft. Start früh, Zeit 3–4 h.'
+  url: https://www.nps.gov/deva/planyourvisit/sidewinder-canyon.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 3–4 h
+  distance_km: 8.4
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - wanderung
+  - slot
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt, Zustand nach Flut unbekannt.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - dv-sidewinder
+- id: dv-zabriskie
+  name: Zabriskie Point zum Sonnenuntergang
+  kind: viewpoint
+  camp_type: null
+  region: deathvalley
+  town: Furnace Creek, CA
+  lat: 36.42
+  lon: -116.81111
+  coord_source: wikipedia
+  summary: Gefaltete Lehmhügel direkt an der CA-190, 5 min zu Fuß vom Parkplatz. Offen laut NPS.
+  details: 'Stand 7.12.: erreichbar über SR-190. Sonnenuntergang ca. 16:40, Fahrt zurück zum Platz bei Dämmerung kurz. Parkplatz ok für Wohnmobil.'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 45 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-25'
+  - '2026-12-26'
+  tags:
+  - aussicht
+  - sonnenuntergang
+  - kostenlos
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - dv-zabriskie
+- id: dv-mesquite-dunes
+  name: Mesquite Flat Sand Dunes zum Sonnenaufgang
+  kind: activity
+  camp_type: null
+  region: deathvalley
+  town: Stovepipe Wells, CA
+  lat: 36.608
+  lon: -117.1
+  coord_source: estimate
+  summary: Sanddünen 2 Meilen östlich von Stovepipe Wells, per CA-190 erreichbar. Sonnenaufgang ca. 6:55.
+  details: 'Stand 7.12.: offen über CA-190. Ohne Weg, ihr lauft zu den Dünen (1–2 km). Mit Wohnmobil gut: Platz am Parkplatz. Für den LAX-Termin ist Sonnenaufgang hier nur mit Abfahrt nach 9 Uhr möglich, also nur wenn die Nacht 26.12. westlich liegt (Lone Pine/Ridgecrest).'
+  url: null
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1–2 h
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - sonnenaufgang
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - dv-mesquite-dunes
+- id: dv-artists-drive
+  name: Artists Drive
+  kind: viewpoint
+  camp_type: null
+  region: deathvalley
+  town: Furnace Creek, CA
+  lat: 36.36
+  lon: -116.818
+  coord_source: estimate
+  summary: 9 Meilen Einbahnstraße mit bunten Hügeln. Fahrzeuglimit 25 ft, aktuell wegen Flut gesperrt.
+  details: 'Stand 7.12.: Artists Drive geschlossen (Flut), kein Datum. Limit 25 ft (S, nicht neu geprüft), euer Fahrzeug an der Grenze. Falls offen: Artists Palette ist der Haltepunkt.'
+  url: https://www.nps.gov/deva/planyourvisit/conditions.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 45 min
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags:
+  - aussicht
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Gesperrt, Längenlimit nicht neu geprüft.
+  sources:
+  - https://www.nps.gov/deva/planyourvisit/conditions.htm
+  inventory_ids:
+  - joker-death-valley
+- id: dv-titus-canyon
+  name: Titus Canyon (zu bis Mai 2027)
+  kind: info
+  camp_type: null
+  region: deathvalley
+  town: Death Valley, CA
+  lat: 36.82278
+  lon: -117.17333
+  coord_source: wikipedia
+  summary: 'Einbahn-Schotterstraße durch eine Schlucht. Für euch aus zwei Gründen nicht möglich: Schotter und Sperrung bis Mai 2027.'
+  details: 'NPS: Titus Canyon Road, one-way section closed for repairs, voraussichtlich bis Mai 2027. Mit Mietwohnmobil sowieso nicht.'
+  url: https://www.nps.gov/deva/learn/news/titus-canyon-closing-oct-2-2026.htm
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: nein
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates: []
+  tags: []
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/deva/learn/news/titus-canyon-closing-oct-2-2026.htm
+  inventory_ids:
+  - joker-death-valley
+- id: dv-lone-pine
+  name: Lone Pine mit Blick auf Mt. Whitney
+  kind: viewpoint
+  camp_type: null
+  region: deathvalley
+  town: Lone Pine, CA
+  lat: 36.60611
+  lon: -118.07944
+  coord_source: wikipedia
+  summary: Kleinstadt an der US-395 unterhalb der Sierra Nevada (Mt. Whitney 4.421 m). Gute Nachtstation auf dem Rückweg nach LA.
+  details: 'Von Furnace Creek über CA-190 (Towne Pass, Panamint Valley) nach Lone Pine 106 Meilen, 2,5–3 h im Wohnmobil. Vom Eastern Sierra Visitor Center an der Kreuzung US-395/CA-136 seht ihr das Gebirge. Sonnenuntergang am Berg ca. 16:40. Von Lone Pine bis LAX ca. 200 Meilen, 4,5–5 h im Wohnmobil: Start 7:00, Ankunft ca. 12–12:30 bei Normalverkehr. Wenig Puffer.'
+  url: https://www.fs.usda.gov/inyo
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1 h
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - aussicht
+  - rv-tipp
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://en.wikipedia.org/wiki/Lone_Pine,_California
+  - https://www.blm.gov/visit/alabama-hills-national-scenic-area
+  inventory_ids:
+  - dv-lone-pine
+- id: dv-alabama-hills
+  name: Alabama Hills (nur Whitney Portal Road)
+  kind: viewpoint
+  camp_type: null
+  region: deathvalley
+  town: Lone Pine, CA
+  lat: 36.6147
+  lon: -118.0959
+  coord_source: wikipedia
+  summary: Felsformationen mit Mobius Arch westlich von Lone Pine. Die Movie Road ist Schotter, mit dem Wohnmobil nicht erlaubt.
+  details: 'Zufahrt: US-395 in Lone Pine, am Ampel-Kreuz westlich auf die Whitney Portal Road, etwa 2,5 Meilen bis zur Movie Road (unbefestigt, Waschbrett, darf nicht mit Mietwohnmobil). Fahrt nur auf der asphaltierten Whitney Portal Road: schöne Blicke auf die Hügel vor der Sierra. Der Mobius Arch und das meiste liegt an Schotter. Für das Wohnmobil bleibt: Whitney Portal Road bis zum Lone Pine Campground (Inyo NF), Fotos aus dem Auto, Eastern Sierra Visitor Center. (S) Winterstatus oberhalb des Campingplatzes nicht geprüft. Camping nur mit kostenloser BLM-Genehmigung, aber überall Schotter.'
+  url: https://www.blm.gov/visit/alabama-hills-national-scenic-area
+  booking_url: null
+  booking: none
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: knapp
+  hookups: null
+  water: null
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: 1 h
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - aussicht
+  - kostenlos
+  uncertain: true
+  uncertain_note: '(S) Whitney Portal Road im Winter: Schnee/Sperrung nicht geprüft.'
+  sources:
+  - https://www.blm.gov/visit/alabama-hills-national-scenic-area
+  inventory_ids:
+  - extra-alabama-hills
+- id: dv-lone-pine-boulder-creek
+  name: Boulder Creek RV Resort, Lone Pine
+  kind: camp
+  camp_type: private
+  region: deathvalley
+  town: Lone Pine, CA
+  lat: 36.54561
+  lon: -118.04592
+  coord_source: nominatim
+  summary: RV Resort an der US-395 südlich von Lone Pine, Vollanschluss, Winter offen (S).
+  details: Listings sagen 68 Full-Hookup-Plätze, 30/50 A, andere nur 'select sites'. Vor Anreise anrufen und Öffnung zu Weihnachten bestätigen. Fahrt ab hier bis LAX ca. 200 Meilen, 4,5–5 h.
+  url: https://www.outdoorsy.com/campground-rental/lone-pine_ca/boulder-creek-rv-resort_58-listing
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Telefon nicht belegt, Koordinate geschätzt.
+  sources:
+  - https://www.outdoorsy.com/campground-rental/lone-pine_ca/boulder-creek-rv-resort_58-listing
+  inventory_ids:
+  - dv-lone-pine
+- id: dv-ridgecrest-rv
+  name: Bertrand's RV Park und andere Plätze, Ridgecrest
+  kind: camp
+  camp_type: private
+  region: deathvalley
+  town: Ridgecrest, CA
+  lat: 35.6225
+  lon: -117.67083
+  coord_source: wikipedia
+  summary: Ridgecrest ist eine echte Stadt mit Läden, Tankstellen und Hookup-Plätzen, 3,5–4 h bis LAX im Wohnmobil.
+  details: 'Bertrand''s High Desert Mobile Home & RV Park, 4331 W Inyokern Rd: 50 A, Wasser, Sewer laut Listing. Desert Empire Fair RV Park nahe Inyokern mit Vollanschluss. Von Ridgecrest über US-395 und CA-14 bis LAX etwa 150 Meilen. Von Furnace Creek 3,5–4 h im Wohnmobil über CA-190, Panamint Valley. (S) Preise, Länge, Weihnachtsöffnung nicht geprüft.'
+  url: https://maps.campendium.com/us/ridgecrest-ca/camping-rv/bertrands-high-desert-mobile-home-rv-park
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: unklar
+  hookups: 50 A, Wasser, Abwasser (laut Listing)
+  water: true
+  dump: true
+  showers: null
+  price: null
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Listing-Daten, Koordinate Stadt.
+  sources:
+  - https://maps.campendium.com/us/ridgecrest-ca/camping-rv/bertrands-high-desert-mobile-home-rv-park
+  inventory_ids:
+  - dv-lone-pine
+- id: dv-mojave-spaceport-rv
+  name: Spaceport RV Park, Mojave
+  kind: camp
+  camp_type: private
+  region: deathvalley
+  town: Mojave, CA
+  lat: 35.0525
+  lon: -118.17389
+  coord_source: wikipedia
+  summary: Hookup-Platz in der Stadt Mojave, die kürzeste Wegstrecke zum LAX aus dieser Liste (ca. 2–3 h).
+  details: Vollanschluss, Kies/Beton, ca. 35 USD laut Listing. Von Mojave nach LAX etwa 100 Meilen (CA-14, I-5/I-405), im Wohnmobil 2–3 h mit Verkehr. Von Furnace Creek 5 h im Wohnmobil.
+  url: https://www.aaa.com/travelinfo/california/mojave/campgrounds/sierra-trails-rv-park-76488.html
+  booking_url: null
+  booking: phone
+  recgov_id: null
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: null
+  price: ca. 35 USD (Listing)
+  phone: null
+  season: null
+  closed_weekdays: []
+  closed_dates: []
+  duration: null
+  distance_km: null
+  elevation_m: null
+  cost: null
+  booking_needed: null
+  best_time: null
+  suggested_dates:
+  - '2026-12-26'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Listing, Koordinate Stadt.
+  sources:
+  - https://www.aaa.com/travelinfo/california/mojave/campgrounds/sierra-trails-rv-park-76488.html
+  inventory_ids:
+  - dv-lone-pine
+nights:
+- date: '2026-12-24'
+  options:
+  - moj-hitw-cg
+  - moj-needles-desert-view
+  - moj-needles-koa
+  - dv-furnace-creek-cg
+  - jt-black-rock-cg
+  - jt-cottonwood-cg
+  note: 'Heiligabend ist laut Zeitplan am Grand Canyon (Mather), die Wüste kommt erst am 25.12. Falls ihr früher los wollt: Hole-in-the-Wall (29 Plätze frei) oder Needles. Joshua Tree ist ab Grand Canyon 7+ h entfernt, Black Rock hat 15 Plätze frei, Cottonwood 31. Furnace Creek hat nur noch Platz 046 (62 ft). Kostenlose legale Wohnmobil-Option auf Asphalt für diese Nacht nicht gefunden.'
+- date: '2026-12-25'
+  options:
+  - moj-hitw-cg
+  - moj-needles-desert-view
+  - moj-needles-koa
+  - jt-black-rock-cg
+  - jt-indian-cove-cg
+  - jt-cottonwood-cg
+  - dv-sunset-cg
+  - dv-stovepipe-wells-cg
+  note: 'Standard: Hole-in-the-Wall reservieren (jetzt noch 29 Plätze, recgov 10332664). Fällt die Essex Road aus, Needles. Joshua Tree: Black Rock 12 Plätze, Indian Cove 3, Cottonwood 27. Death Valley nur als Joker: Furnace Creek hat keinen RV-Platz mehr, Sunset und Stovepipe sind FCFS. Kostenlos und legal mit Wohnmobil wurde für diese Nacht nichts auf Asphalt gefunden (Dispersed in der Preserve nur an Schotterstraßen).'
+- date: '2026-12-26'
+  options:
+  - jt-black-rock-cg
+  - jt-cottonwood-cg
+  - jt-blm-south
+  - jt-hidden-valley-cg
+  - jt-white-tank-cg
+  - jt-belle-cg
+  - jt-jtlake-rv
+  - jt-29palms-rv-resort
+  - jt-palmsprings-koa
+  - jt-banning-koa
+  - jt-yucaipa-regional-park
+  - jt-tortoise-rock-casino
+  - dv-lone-pine-boulder-creek
+  - dv-ridgecrest-rv
+  - dv-mojave-spaceport-rv
+  note: 'Stand 7.12.: Jumbo Rocks, Ryan, Indian Cove 0 freie Plätze. Black Rock hat noch 3 Standardplätze (043 mit 35 ft Pull-through, 004 mit 28 ft, 071), Cottonwood 16 (B02 hat 26 ft, viele nur 20 ft). Jetzt buchen. Für den LAX-Tag am Sonntag: Black Rock oder Cottonwood sind die besten Plätze im Park. Sicherer ist Palm Springs, Banning oder Yucaipa. Death Valley Joker: Lone Pine, Ridgecrest oder Mojave.'
+day_ideas:
+- date: '2026-12-25'
+  title: 'Weihnachtstag: Grand Canyon in die Wüste'
+  options:
+  - label: 'A: Mojave, Hole-in-the-Wall'
+    text: 'Ab Mather 8:15, Williams, I-40, Kingman, Essex Road, Hole-in-the-Wall, ca. 300 Meilen, 6–6,5 h reine Fahrt, mit Pausen 7 h. Tank in Williams oder Kingman. Essex Road: Ausspülungen, langsam, GPS nicht auf Schotter folgen. Ankunft nach 15 Uhr, Rings Loop erst am 26.12.'
+    place_ids:
+    - moj-kingman-tanken
+    - moj-i40-fuel
+    - moj-essex-road
+    - moj-hitw-cg
+    - moj-rings-loop
+    - moj-seligman
+  - label: 'B: Rückfall Needles'
+    text: 'Wenn die Essex Road oder der Platz ausfällt: I-40 bis Needles (ca. 5 h ab Mather), RV-Park mit Vollanschluss, Abend Essen im Ort.'
+    place_ids:
+    - moj-needles-desert-view
+    - moj-needles-koa
+  - label: 'C: Direkt nach Joshua Tree'
+    text: Ab Mather 7:45 bis Black Rock oder Indian Cove, ca. 7–7,5 h, dort Reservierungspflicht. Ihr kommt kurz vor Sonnenuntergang an.
+    place_ids:
+    - jt-black-rock-cg
+    - jt-indian-cove-cg
+    - jt-cottonwood-cg
+  - label: 'D: Joker Death Valley'
+    text: Ab Mather 7:15 über Kingman, Hoover Dam, Pahrump nach Furnace Creek/Sunset, 8–9 h. Ankunft grenzwertig.
+    place_ids:
+    - dv-hoover-pahrump
+    - dv-sunset-cg
+    - dv-stovepipe-wells-cg
+    - dv-zabriskie
+- date: '2026-12-26'
+  title: 'Samstag: Mojave, Amboy, Joshua Tree'
+  options:
+  - label: 'A: Rings Loop, Amboy, Joshua Tree'
+    text: 8 Uhr Rings Loop (1–1,5 h), dann Essex Road, I-40, Amboy Road nach Amboy (Roy's, Crater ca. 1,5–2 h), weiter über Amboy Road nach Twentynine Palms, ca. 55 Meilen. Zusammen 4,5–5 h Fahrt. Nachmittag Ryan Mountain oder Keys View, Sonnenuntergang ca. 16:50. Nacht Black Rock.
+    place_ids:
+    - moj-rings-loop
+    - moj-amboy
+    - moj-amboy-crater
+    - jt-ryan-mountain
+    - jt-keys-view
+    - jt-black-rock-cg
+  - label: 'B: Kurzer Weg, früher zum LAX'
+    text: Rings Loop auslassen, 8 Uhr los, I-40, Barstow, I-15 und I-10 oder direkt Richtung Palm Springs. Nacht Banning/Yucaipa, Sonntag 2–2,5 h zum LAX.
+    place_ids:
+    - jt-banning-koa
+    - jt-yucaipa-regional-park
+    - jt-westrand-palmsprings
+  - label: 'C: Pausentag Joshua Tree'
+    text: 'Wer einen Platz im Park hat: Jumbo Rocks, Skull Rock, Barker Dam, Bouldern, Sonnenuntergang auf Ryan Mountain. Cholla Cactus Garden und Cottonwood auf dem Weg zum Südausgang.'
+    place_ids:
+    - jt-pausentag
+    - jt-bouldern
+    - jt-skull-rock
+    - jt-barker-dam
+    - jt-cholla
+    - jt-arch-rock
+  - label: 'D: Joker Death Valley'
+    text: Vormittag Golden Canyon/Badwater/Sidewinder (je nach Status), 11:30 los über Panamint Valley nach Lone Pine, Ankunft vor Dunkelheit. Siehe Joker.
+    place_ids:
+    - dv-golden-canyon
+    - dv-badwater
+    - dv-sidewinder
+    - dv-lone-pine
+- date: '2026-12-27'
+  title: 'Sonntag: früh zum LAX'
+  options:
+  - label: 'A: Von Black Rock / Cottonwood'
+    text: 'Start 6:30, I-10 West, Ankunft am LAX 10–11:30 bei normalem Verkehr. Rückreiseverkehr baut sich ab 9–10 Uhr auf: 11:30 im Stau. Mit Puffer: bis 11 Uhr am Flughafen.'
+    place_ids:
+    - jt-black-rock-cg
+    - jt-cottonwood-cg
+    - jt-westrand-palmsprings
+  - label: 'B: Von Palm Springs / Banning / Yucaipa'
+    text: Start 8:00, Ankunft ca. 10:30–11:30, keine Hektik, Raum für Frühstück.
+    place_ids:
+    - jt-palmsprings-koa
+    - jt-banning-koa
+    - jt-yucaipa-regional-park
+  - label: 'C: Joker: ab Lone Pine / Ridgecrest / Mojave'
+    text: Lone Pine Start 7:00, CA-14, Ankunft ca. 12–12:30, kein Puffer. Ridgecrest 8:00, Ankunft ca. 12:00. Mojave 8:30, Ankunft ca. 11:30.
+    place_ids:
+    - dv-lone-pine
+    - dv-ridgecrest-rv
+    - dv-mojave-spaceport-rv
+jokers:
+- id: joker-death-valley
+  title: Joker Death Valley (statt Mojave und Joshua Tree)
+  swap: Mojave und Joshua Tree gegen eine Nacht Death Valley und eine Nacht Lone Pine/Ridgecrest/Mojave
+  text: 'Ehrliche Rechnung: Von Furnace Creek bis LAX am Sonntag um 13–14 Uhr geht es nur mit Abfahrt um 6 Uhr im Dunkeln, ca. 300 Meilen und 5,5–6 h im Wohnmobil, ohne Pausen und mit dem Sonntagsverkehr in Palmdale/Santa Clarita: Ankunft frühestens 12–12:30, realistisch eher 13–14 Uhr. Das ist zu riskant. Deshalb umbauen: Nacht 25.12. Death Valley (Sunset oder Stovepipe, Furnace Creek hat keinen RV-Platz mehr), Samstag halber Tag Death Valley, gegen 11:30 weiter und die Nacht 26.12. in Lone Pine (4,5–5 h bis LAX), Ridgecrest (3,5–4 h) oder Mojave (2–2,5 h). Der Preis: 25.12. ist eine 8–9 h lange Fahrt (ca. 410–430 Meilen, der erste Plan hatte 365), Ankunft knapp vor der Dunkelheit. Death Valley bleibt nur ein Nachmittag und ein Vormittag, Zabriskie Point zum Sonnenuntergang und die Mesquite Dunes zum Sonnenaufgang gehen nicht beide. Dazu kommt der Flutschaden vom 1./2.12.: Badwater und Golden Canyon ''tentatively'' ab 11.12. offen, Artists Drive, Dantes View, Texas Spring und fast alle Schotterstraßen
+    zu. Die Alabama Hills sind mit dem Wohnmobil kein Gewinn (Movie Road Schotter). Fazit: Nur wenn ihr mehr Death Valley als Joshua Tree wollt und den Flughafentermin mit Mojave-Stadt oder Ridgecrest absichert.'
+  steps:
+  - date: '2026-12-25'
+    text: Grand Canyon, 7:15 los, Kingman, Hoover Dam, Las Vegas, Pahrump tanken, Sunset oder Stovepipe Wells, ca. 8–9 h.
+  - date: '2026-12-26'
+    text: Vormittag Golden Canyon oder Badwater (falls offen), Zabriskie Point, 11:30 los über CA-190 und Panamint Valley nach Lone Pine oder Ridgecrest (3,5–4 h), vor 16:40 ankommen, nicht im Dunkeln fahren; Ridgecrest nur, wenn der Start vor 12 Uhr klappt.
+  - date: '2026-12-27'
+    text: Lone Pine 7:00 oder Ridgecrest 8:00 los, CA-14, Palmdale, LAX bis spätestens 12:30.
+  place_ids:
+  - dv-furnace-creek-cg
+  - dv-sunset-cg
+  - dv-stovepipe-wells-cg
+  - dv-hoover-pahrump
+  - dv-golden-canyon
+  - dv-badwater
+  - dv-sidewinder
+  - dv-zabriskie
+  - dv-mesquite-dunes
+  - dv-lone-pine
+  - dv-alabama-hills
+  - dv-lone-pine-boulder-creek
+  - dv-ridgecrest-rv
+  - dv-mojave-spaceport-rv
+  inventory_ids:
+  - joker-death-valley
+drives:
+- from: Grand Canyon (Mather)
+  to: Hole-in-the-Wall
+  route: AZ-64, US-180, I-40, Essex Road, Black Canyon Road
+  hours_rv: 6–6,5 h
+  km: 480
+  note: Williams, Kingman, Needles; Essex Road mit Ausspülungen
+- from: Hole-in-the-Wall
+  to: Twentynine Palms (über Amboy)
+  route: Essex Road, I-40 West, Amboy Road, Amboy Road Süd
+  hours_rv: 3–3,5 h
+  km: 210
+  note: Amboy Road Süd einsam, vorher tanken
+- from: Black Rock Campground
+  to: LAX
+  route: CA-62, I-10 West, I-405/I-105
+  hours_rv: 3–3,5 h (Sonntag früh)
+  km: 225
+  note: Rückreisewelle ab ca. 9–10 Uhr
+- from: Cottonwood
+  to: LAX
+  route: I-10 West
+  hours_rv: 3–3,5 h
+  km: 240
+  note: ''
+- from: Twentynine Palms / Indian Cove
+  to: LAX
+  route: CA-62, I-10 West
+  hours_rv: 3,5–4 h
+  km: 240
+  note: Staureserve einplanen
+- from: Banning
+  to: LAX
+  route: I-10 West
+  hours_rv: 2–2,5 h
+  km: 145
+  note: Yucaipa 1,5–2 h
+- from: Grand Canyon
+  to: Furnace Creek (Death Valley)
+  route: I-40, US-93, Hoover Dam, Las Vegas, NV-160 Pahrump, NV-372/CA-190
+  hours_rv: 8–9 h
+  km: 680
+  note: Schätzung, erster Plan 365 Meilen
+- from: Furnace Creek
+  to: Lone Pine
+  route: CA-190, US-395
+  hours_rv: 2,5–3 h
+  km: 170
+  note: Towne Pass, Panamint Valley
+- from: Lone Pine
+  to: LAX
+  route: US-395, CA-14, I-5/I-405
+  hours_rv: 4,5–5 h
+  km: 320
+  note: Sonntagmorgen
+- from: Furnace Creek
+  to: LAX direkt
+  route: CA-190, US-395, CA-14
+  hours_rv: 5,5–6 h
+  km: 470
+  note: nur mit 6 Uhr Abfahrt, nicht empfohlen
+warnings:
+- text: South Kelbaker Road (Kelso bis I-40) ist seit 16.11.2026 für 12–18 Monate gesperrt. Kelso Depot, Kelso Dunes und die primitiven Camps Kelso Dunes und Granite Pass sind von der I-40 aus nicht erreichbar.
+  source: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+- text: Essex Road offen, aber mit Schutt und Ausspülungen nahe der Black Canyon Road. Nicht dem Navi auf Schotter folgen.
+  source: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+- text: Mid Hills Campground hat 9 Meilen Schotter und ist laut recreation.gov-Beschreibung nicht für Wohnmobile empfohlen.
+  source: https://www.recreation.gov/camping/campgrounds/10332703
+  date_checked: '2026-12-07'
+- text: 'Death Valley: Flut vom 1./2.12. Badwater und Golden Canyon ''tentatively'' offen bis 11.12., Artists Drive, Dantes View zu, Ubehebe bis 20.12., Scotty''s Castle zu, Texas Spring zu, Emigrant zu, Schotterstraßen unpassierbar. SR-190 offen, aber mit Schlamm und Schutt.'
+  source: https://www.nps.gov/deva/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+- text: Furnace Creek Campground hat für 25. und 26.12. keinen RV-Platz mehr frei, nur Zeltplätze.
+  source: https://www.recreation.gov/camping/campgrounds/232496
+  date_checked: '2026-12-07'
+- text: 'Joshua Tree: Jumbo Rocks, Ryan und Indian Cove haben für 26.12. keine freien Plätze mehr. Black Rock hat 3 Standard-Plätze, Cottonwood 16.'
+  source: https://www.recreation.gov/camping/campgrounds/232473
+  date_checked: '2026-12-07'
+- text: 'Joshua Tree: Teilsperrung auf dem Barker Dam Trail (NW-Abschnitt) und dem Skull Rock Trail (Ost). Lost Horse, Queen Valley, Geology Tour und Berdoo Canyon Road zu.'
+  source: https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+- text: Titus Canyon Road voraussichtlich bis Mai 2027 gesperrt.
+  source: https://www.nps.gov/deva/learn/news/titus-canyon-closing-oct-2-2026.htm
+  date_checked: '2026-12-07'
+- text: 'Route 66 National Trails Highway: zwischen Ludlow und Amboy laut Bericht 2025 offen, östlich Amboy bis Essex wegen Brücken zu. Aktueller Stand Dezember 2026 nicht belegt.'
+  source: https://dpw.sbcounty.gov/?p=1743
+  date_checked: '2026-12-07'

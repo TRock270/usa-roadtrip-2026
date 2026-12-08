@@ -1,0 +1,365 @@
+# Routenvarianten: Gerüste, keine festen Pläne. Pro Tag: Titel, kurzer Text, Orte (places), Nacht-Optionen, Route (für OSRM).
+# Gemeinsame Tage stehen einmal als YAML-Anker (&name) und werden mit *name wiederverwendet.
+# Routenpunkte ohne eigenen Ort: [lon, lat]. Zwischenpunkte Hurricane/Fredonia halten die Route vom Zion-Tunnel fern.
+
+_shared:
+  d16: &d16
+    date: "2026-12-16"
+    title: "Ankunft, Strip am Abend"
+    text: "Ankommen, einchecken, abends zu Fuß über den Strip. Nichts planen."
+    places: [lv-strip-abend]
+  d17: &d17
+    date: "2026-12-17"
+    title: "Valley of Fire per Tour oder Mietwagen"
+    text: |
+      Der freie Tag ist der beste Termin für Valley of Fire: Am 18.12. reicht die Zeit nach Übernahme und Einkauf nicht, ohne im Dunkeln nach Zion zu fahren. Donnerstags ist die Westeinfahrt zu, ihr kommt also über die Osteinfahrt (Exit 93, Overton). Mit Tour werdet ihr gegen 7 Uhr am Hotel abgeholt, mit Mietwagen ab Strip ca. 1,25 h. Fire Wave mit Seven Wonders, White Domes, Elephant Rock.
+      Wer lieber in der Stadt bleibt: Red Rock Canyon (Zeitfenster-Ticket für den Scenic Drive) oder Hoover Dam.
+    places: [lv-vof-tour, lv-vof-mietwagen, vof-firewave, vof-whitedomes, vof-elephantrock, vof-osteinfahrt, lv-redrock, lv-hoover]
+  d18: &d18
+    date: "2026-12-18"
+    title: "Übernahme in Henderson, nach Zion"
+    text: |
+      Station öffnet um 8:30 Uhr (vermutlich Cruise America Henderson, prüfen). Einweisung 1–1,5 h, danach Einkauf in Henderson, nur das Nötigste. Den Rest gibt es in Hurricane kurz vor Zion. Direkt nach Springdale sind es mit dem Wohnmobil ca. 3–3,5 h, mit Einkaufsstopp in Hurricane eher 4–4,5 h. In Utah ist es eine Stunde später, Sonnenuntergang 17:16. Ihr müsst also spätestens um 11 Uhr in Henderson losfahren. Seid ihr um 11 Uhr noch nicht unterwegs, schlaft in Hurricane (Sand Hollow, ca. 3 h) und fahrt morgen früh die letzten 40 min. In Springdale die Trockenanzüge für morgen abholen. Wer noch Kraft hat: Pa'rus Trail oder Watchman Trail ab dem Campingplatz.
+    places: [gen-rental-henderson, lv-einkauf, lv-rei, hurricane-stgeorge-einkauf, zion-adventures-trockenanzug, zion-parus, extra-watchman-trail]
+    night: "Zion, Watchman"
+    night_options: [zion-watchman-cg, zion-springdale-private, zion-river-resort, zion-willowwind, zion-west-rv, lv-sandhollow]
+    route: [gen-rental-henderson, lv-einkauf, hurricane-stgeorge-einkauf, zion-watchman-cg]
+  d19: &d19
+    date: "2026-12-19"
+    title: "Zion: The Narrows"
+    text: |
+      Vor 8 Uhr auf den Scenic Drive (bis 25.12. ohne Shuttle, bei vollen Parkplätzen wird gesperrt). Narrows von unten bis Wall Street und zurück, 5–6 h im Trockenanzug. Ab 150 cfs ist die Narrows zu, dann heute Scout Lookout und Emerald Pools und die Narrows morgen.
+      Vor dem Losgehen die Angels-Landing-Lotterie für morgen beantragen (0:01–15 Uhr Utah-Zeit, im Canyon gibt es kein Netz).
+    places: [zion-narrows, zion-riverside-walk, zion-al-lotterie, zion-scenic-drive-privat, zion-scout-lookout, zion-emerald-pools]
+    night: "Zion, Watchman"
+    night_options: [zion-watchman-cg, zion-springdale-private, zion-river-resort, zion-willowwind]
+  d20: &d20
+    date: "2026-12-20"
+    title: "Zion: Angels Landing oder Alternativen"
+    text: |
+      Mit Permit Angels Landing (8,7 km, 450 Hm, Ketten morgens oft vereist, Microspikes). Ohne Permit bis Scout Lookout und dazu Emerald Pools. Ruhiger: Kolob Canyons mit Taylor Creek (8 km hin und zurück, Anfahrt ca. 45 min über die I-15, eigener Eingang). Oder Pausentag in Springdale mit Leihrädern.
+    places: [zion-angels-landing, zion-scout-lookout, zion-emerald-pools, zion-kolob-taylor, zion-kanarra, zion-pausentag-springdale]
+    night: "Zion, Watchman"
+    night_options: [zion-watchman-cg, zion-springdale-private, zion-river-resort, zion-willowwind]
+  d21: &d21
+    date: "2026-12-21"
+    title: "Kanab: Peek-a-boo, Toadstools, Page"
+    text: |
+      Um 7:15 Uhr los. Wegen des Tunnelverbots über Hurricane, SR-59 und AZ-389 nach Kanab, ca. 2 h. Peek-a-boo-Slot als Jeep-Tour am späten Vormittag, nachmittags die Toadstools an der US-89 (2,5 km, flach), danach ca. 40 min nach Page. Insgesamt sind es ca. 4 h Fahrt. Kürzester Tag des Jahres: die letzten Minuten fahrt ihr eventuell in der Dämmerung. Wer das nicht will, schläft in Kanab und fährt morgen früh nach Page.
+    places: [zion-tunnel-verbot, kanab-peekaboo-tour, kanab-toadstools, kanab-wirepass, kanab-supply]
+    night: "Page"
+    night_options: [page-wahweap-cg, page-lake-powell-cg, page-lone-rock, page-walmart, kanab-rv-corral, kanab-hitch-n-post]
+    route: [zion-watchman-cg, [-113.2899, 37.1753], [-112.5263, 36.9455], kanab-peekaboo-tour, kanab-toadstools, page-wahweap-cg]
+  d22: &d22
+    date: "2026-12-22"
+    title: "Page: Horseshoe Bend, Antelope, Versorgung"
+    text: |
+      Sonnenaufgang (7:35) am Horseshoe Bend. Am Vormittag Lower Antelope oder Canyon X. Nachmittag ist Versorgungszeit für Weihnachten: Großeinkauf bis einschließlich 26.12. (am 24.12. schließen die Läden früh, am 25.12. fast alle zu), Grau- und Schwarzwasser leeren (Maverik hat eine Dump), Frischwasser und Kanister füllen, Propan und Tank voll. Sonnenuntergang am Wahweap Overlook.
+    places: [page-horseshoe, page-lower-antelope, page-canyon-x, page-waterholes, page-versorgung, page-safeway, page-wahweap-overlook, page-glen-canyon-dam]
+    night: "Page"
+    night_options: [page-wahweap-cg, page-lake-powell-cg, page-lone-rock, page-walmart]
+  d23: &d23
+    date: "2026-12-23"
+    title: "Desert View Drive zum South Rim"
+    text: |
+      Page, Cameron, Desert View, ca. 2,5 h. Dann der Desert View Drive mit Watchtower, Navajo Point und Lipan Point bis zum Village, mit den Halten zusammen ca. 3,5–4 h Fahrt. Mather ist für Wohnmobile über Weihnachten belegt (Stand 7.12.). Trailer Village ist seit 20.11. wieder offen und hat Vollanschluss: anrufen. Sonst Camper Village in Tusayan (15 min). Sonnenuntergang am Mather oder Yavapai Point, dazu geht der fast volle Mond auf.
+    places: [gc-desert-view-drive, gc-desert-view-watchtower, gc-lipan-point, gc-mather-yavapai-sunset, gc-vollmond, gc-wasser-tanks]
+    night: "Grand Canyon oder Tusayan"
+    night_options: [gc-trailer-village, gc-camper-village, gc-williams-railway-rv, gc-mather-cg, gc-cameron-trading-post-rv]
+    route: [page-wahweap-cg, [-111.4129, 35.8758], gc-desert-view-watchtower, gc-trailer-village]
+  d24: &d24
+    date: "2026-12-24"
+    title: "In den Canyon hinein, Heiligabend am Rand"
+    text: |
+      Vormittags South Kaibab bis Ooh Aah Point oder Cedar Ridge (Microspikes), alternativ Grandview Trail. Nachmittags Rim Trail. Das Arizona Steak House hat diese Saison zu: Heiligabend also selbst kochen oder El Tovar und Maswik vorher anfragen. Abends Mondspaziergang am Rand.
+    places: [gc-south-kaibab, gc-grandview, gc-bright-angel, gc-rim-trail, gc-hermit-rad, gc-heli, gc-heiligabend, gc-market-plaza]
+    night: "Grand Canyon oder Tusayan"
+    night_options: [gc-trailer-village, gc-camper-village, gc-williams-koa, gc-williams-canyon-motel-rv, gc-mather-cg]
+  d25: &d25
+    date: "2026-12-25"
+    title: "Weihnachten: in die Mojave"
+    text: |
+      Sonnenaufgang am Mather Point (7:35), um 7:45 Uhr los. Über Williams und die I-40 bis Kingman (volltanken, in der Mojave gibt es nichts), dann Essex Road nach Hole-in-the-Wall. Der Routenrechner sagt 6,2 h mit dem Auto, mit dem Wohnmobil rechnet 7–7,5 h plus Pausen. Seligman an der Route 66 hat an Weihnachten zu, das lohnt den Umweg nicht. In Kalifornien ist es eine Stunde früher. Ankunft gegen 15 Uhr kalifornischer Zeit, Sonnenuntergang 16:35. Die Essex Road hat stellenweise Geröll und ausgewaschene Ränder: langsam fahren. Den Rings Loop (2,4 km) macht ihr am besten morgen früh. Hole-in-the-Wall hatte am 7.12. noch 29 freie Plätze, jetzt reservieren.
+    places: [gc-sunrise-mather, moj-kingman-tanken, moj-i40-fuel, moj-essex-road, moj-rings-loop]
+    night: "Mojave, Hole-in-the-Wall"
+    night_options: [moj-hitw-cg, moj-needles-desert-view, moj-needles-koa]
+    route: [gc-trailer-village, [-112.1910, 35.2495], [-114.0530, 35.1894], moj-hitw-cg]
+  d26: &d26
+    date: "2026-12-26"
+    title: "Rings Loop, Route 66 bei Amboy, Joshua Tree"
+    text: |
+      Ein Fahrtag: Hole-in-the-Wall bis Amboy ca. 1,8 h, Amboy bis Joshua Tree noch einmal 1,8 h, mit dem Wohnmobil und den Halten zusammen 4,5–5 h. Um 8:30 Uhr los, dann seid ihr gegen 14 Uhr im Park. Morgens kurz durch die Ringe, dann über die Amboy Road an Roy's und dem Amboy Crater vorbei nach Twentynine Palms (Propan nachfüllen). In Joshua Tree bleiben bis zum Sonnenuntergang (16:41) gut zwei Stunden: eins auswählen, Hidden Valley, Barker Dam oder Skull Rock, und den Sonnenuntergang an einem Aussichtspunkt. Ryan Mountain (2 h hin und zurück) schafft ihr nur, wenn ihr Amboy weglasst. Wer mehr Zeit im Park will, lässt Amboy weg und fährt über die I-40 und Twentynine Palms. Für die Nacht zählt die Nähe zur I-10: Black Rock oder Cottonwood im Park (am 7.12. in Black Rock nur noch ein Platz für 25 ft, Cottonwood meist nur 20 ft), sonst Palm Springs oder Banning.
+    places: [moj-rings-loop, moj-amboy, moj-amboy-crater, jt-propan-29palms, jt-bouldern, jt-barker-dam, jt-skull-rock, jt-ryan-mountain, jt-cholla, jt-keys-view, jt-arch-rock, jt-pausentag]
+    night: "Joshua Tree oder Palm Springs"
+    night_options: [jt-black-rock-cg, jt-cottonwood-cg, jt-palmsprings-koa, jt-banning-koa, jt-29palms-rv-resort, jt-jtlake-rv, jt-yucaipa-regional-park]
+    route: [moj-hitw-cg, moj-amboy, [-116.0542, 34.1356], jt-barker-dam, jt-black-rock-cg]
+  d27: &d27
+    date: "2026-12-27"
+    title: "Zum LAX, eine Person fliegt heim"
+    text: |
+      Um 7 Uhr los, die Rückreisewelle auf der I-10 baut sich erst gegen 9–10 Uhr auf. Ab Black Rock 3–3,5 h. Das Wohnmobil nicht ins Terminal fahren: auf dem Platz abstellen (Dockweiler liegt 10–20 min vom LAX) und mit Uber XL zum Abflug-Level. Danach ist der Nachmittag frei.
+    places: [la-lax-dropoff, la-lax-metro-apm, la-uber-metro, jt-westrand-palmsprings]
+  d01: &d01
+    date: "2027-01-01"
+    title: "Neujahr: nach Norden Richtung Bay Area"
+    text: |
+      Letzter Tag mit dem Wohnmobil. Früh Point Lobos (nur zu Fuß, Wohnmobil legal am Highway 1 abstellen) oder Elkhorn Slough mit Kajak bei Flut, dann über Santa Cruz und Highway 1 nach Pacifica. Abends packen, putzen, Tanks leeren. Muir Woods mit dem Wohnmobil ginge auch (Slot am 29.12. um 9 Uhr buchen), dann Nacht in Marin.
+    places: [bs-point-lobos, mty-elkhorn-kajak, mty-elkhorn-safari, mty-whale-watching, sc-henry-cowell, sc-natural-bridges, sc-hwy1-davenport-pescadero, sf-highway1-pacifica, sf-muir-woods]
+    night: "Pacifica oder Candlestick"
+    night_options: [sf-pacifica-rv, sf-candlestick-rv, sc-half-moon-bay-sb, sc-costanoa-rv, sf-marin-park-rv]
+    route: [mty-aquarium, mty-elkhorn-kajak, sc-henry-cowell, sf-pacifica-rv]
+  d02: &d02
+    date: "2027-01-02"
+    title: "Rückgabe Newark, dann San Francisco"
+    text: |
+      Rückgabe am Samstag bis 16 Uhr (Annahme: Cruise America Newark, Station 9–16 Uhr). Pacifica bis Newark ca. 1 h, die Übergabe dauert 45–60 min. Am besten um 10 Uhr in Pacifica los, dann seid ihr mittags in der Stadt. Danach mit BART ab Fremont oder Uber XL in die Stadt, Gepäck ins Hotel. Abends Ferry Building oder Embarcadero.
+    places: [gen-rental-newark, sf-newark-nach-sf, sf-gepaeck-bounce, sf-ferry-building, sf-crissy-ferry-building]
+    route: [sf-pacifica-rv, gen-rental-newark]
+  d03: &d03
+    date: "2027-01-03"
+    title: "San Francisco: Golden Gate, Alcatraz oder Museen"
+    text: |
+      Leihrad über die Golden Gate Bridge nach Sausalito und mit der Fähre zurück (ca. 4 h). Oder Alcatraz am Vormittag und danach Pier 39 mit den Seelöwen. Bei Regen Golden Gate Park mit Academy of Sciences und de Young. Sonnenuntergang an Lands End.
+    places: [sf-golden-gate-rad-faehre, sf-golden-gate-welcome-center, sf-alcatraz, sf-pier39, sf-lands-end, sf-golden-gate-park, sf-exploratorium, sf-cable-car, sf-chinatown-north-beach, sf-twin-peaks, sf-mission-dolores, sf-baker-beach-sunset]
+  d04: &d04
+    date: "2027-01-04"
+    title: "Letzter Tag, Rückflug"
+    text: "Je nach Flugzeit: Gepäck einlagern, Crissy Field und ein Stück auf die Brücke, Ferry Building. Zum SFO mit BART ab Powell oder Embarcadero (ca. 35 min)."
+    places: [sf-crissy-ferry-building, sf-ferry-building, sf-gepaeck-bounce, sf-area-millbrae-sfo]
+
+variants:
+  - id: klassik
+    name: "Klassik"
+    summary: |
+      Unsere Empfehlung. Valley of Fire am freien Tag in Vegas, drei Nächte Zion, Peek-a-boo-Tour in Kanab, zwei Nächte Page, Weihnachten am Grand Canyon, Mojave und Joshua Tree. Nach dem LAX eine Nacht in LA, dann in fünf Etappen die Küste hinauf: Malibu, Santa Barbara, Pismo, Morro Bay, Big Sur an Silvester, Monterey.
+      Ändern lässt sich jeder Tag: Die Joker tauschen Inhalte, die Optionen stehen bei jedem Tag.
+    inventory_ids: []
+    days:
+      - *d16
+      - *d17
+      - *d18
+      - *d19
+      - *d20
+      - *d21
+      - *d22
+      - *d23
+      - *d24
+      - *d25
+      - *d26
+      - &k1227
+        date: "2026-12-27"
+        title: "Zum LAX, Nachmittag in LA"
+        text: |
+          Um 7 Uhr los, Uber XL zum Abflug-Level, Wohnmobil auf dem Platz. Nachmittags Griffith Observatory (sonntags bis 22 Uhr, zum Sonnenuntergang auf die Terrasse) oder Santa Monica und Venice.
+          Dockweiler verlangt über die Feiertage 3 Nächte. Fragt vorher an, ob eine Nacht geht (310-322-4951, Mo–Fr 9–17 Uhr). Sonst Hollywood RV Park in Van Nuys oder Bolsa Chica.
+        places: [la-lax-dropoff, la-uber-metro, la-griffith, la-santa-monica-venice, la-walk-of-fame]
+        night: "Los Angeles"
+        night_options: [la-dockweiler-rv, la-hollywood-rv-park, la-bolsa-chica, la-malibu-surf-outpost]
+        route: [jt-black-rock-cg, la-lax-dropoff, la-dockweiler-rv]
+      - &k1228
+        date: "2026-12-28"
+        title: "Hollywood Sign früh, Malibu, Santa Barbara"
+        text: |
+          Montag: Griffith und Getty Center sind zu. Früh per Uber zum Wonder View Trailhead und über den Grat zum Hollywood Sign (ca. 5 km, gut 500 Hm). Danach mit dem Wohnmobil den Pacific Coast Highway nach Westen: Sycamore Canyon in Point Mugu (Leo Carrillo ist gesperrt), Sonnenuntergang an El Matador oder schon in Carpinteria. Carpinteria war am 7.12. für den 28.12. noch frei.
+        places: [la-hollywood-sign-grat, la-mt-hollywood, extra-runyon-canyon, la-sycamore-canyon, la-el-matador, la-sandstone-peak, la-getty-villa, la-leo-carrillo]
+        night: "Carpinteria oder Santa Barbara"
+        night_options: [cc-carpinteria-sb, cc-sb-sunrise-rv, la-rincon-parkway, la-faria-beach, la-malibu-creek-cg, la-sycamore-canyon-cg, cc-el-capitan-sb]
+        route: [la-dockweiler-rv, la-sycamore-canyon, cc-carpinteria-sb]
+      - &k1229
+        date: "2026-12-29"
+        title: "Gaviota-Küste, Pismo, Morro Bay"
+        text: |
+          Durch Santa Barbara durch (Stearns Wharf nur bis 20 ft, das Wohnmobil gehört auf den Garden Street Lot). Fotostopp an der Gaviota-Küste, in Pismo kurz in den Monarch Butterfly Grove (2025/26 nur 471 Falter) und auf den Pier. Weiter nach Morro Bay oder schon in Pismo schlafen. Oceano war am 7.12. für diese Nacht frei.
+        places: [cc-santa-barbara-stadt, cc-gaviota-kueste, cc-pismo-monarch-grove, cc-pismo-pier, cc-morro-rock, cc-solvang-lompoc]
+        night: "Pismo oder Morro Bay"
+        night_options: [cc-oceano-cg, cc-pismo-north-beach, cc-pismo-coast-village, cc-morro-bay-sp, cc-morro-dunes-rv, cc-morro-strand-sb]
+        route: [cc-carpinteria-sb, cc-gaviota-kueste, cc-pismo-pier, cc-morro-bay-sp]
+      - &k1230
+        date: "2026-12-30"
+        title: "Morro Bay und Montaña de Oro"
+        text: |
+          Ein Tag ohne lange Fahrt. Vormittags Kajak zu den Seeottern in der Morro Bay oder der Bluff Trail in Montaña de Oro mit Aufstieg zum Valencia Peak. Abends Morro Rock im letzten Licht. Bei Regen Hearst Castle (60 Tage im Voraus buchbar, Restplätze prüfen).
+        places: [cc-morro-kajak, cc-montana-de-oro-trails, cc-spooners-cove, cc-morro-rock, cc-hearst-castle]
+        night: "Morro Bay"
+        night_options: [cc-morro-bay-sp, cc-morro-strand-sb, cc-islay-creek, cc-morro-dunes-rv]
+      - &k1231
+        date: "2026-12-31"
+        title: "See-Elefanten, Big Sur, Silvester"
+        text: |
+          Morro Bay oder Cambria: tanken und einkaufen. Mittags Piedras Blancas mit den See-Elefanten und ihren Jungen, Moonstone Beach. Spätestens 13:30 Uhr weiter, Highway 1 nach Norden (vorher Caltrans QuickMap). Ab Cambria bis Big Sur sind es ca. 2,5 h mit dem Wohnmobil, ihr kommt also zur Dämmerung an. Die Nacht in Big Sur ist noch nicht sicher: Pfeiffer war am 7.12. für Silvester voll, also die privaten Plätze (Riverside, Big Sur Campground, Fernwood) bis spätestens 23.12. anrufen und nach Plätzen für 25 ft fragen. Kirk Creek war am 7.12. voll. Habt ihr bis dahin nichts Festes, schlaft an Silvester in Cambria (Washburn oder San Simeon Creek, am 7.12. frei) und fahrt Big Sur am 1.1. komplett bei Tag. Silvester ruhig unter Sternen, der Mond geht erst gegen 1 Uhr auf.
+        places: [cc-cambria-tanken, cc-piedras-blancas, cc-moonstone-beach, bs-bixby-bridge, bs-silvester-sterne, bs-mcway-falls, bs-partington-cove, bs-nepenthe, bs-taphouse, bs-deetjens, mty-first-night-monterey, bs-hwy1-ausweich-101]
+        night: "Big Sur oder Monterey"
+        night_options: [bs-pfeiffer-big-sur-cg, bs-riverside-campground, bs-big-sur-campground, bs-fernwood, cc-washburn, cc-san-simeon-creek, bs-kirk-creek-cg]
+        route: [cc-morro-bay-sp, cc-piedras-blancas, bs-riverside-campground]
+      - &k0101
+        date: "2027-01-01"
+        title: "Neujahr: Big Sur langsam, dann nach Norden"
+        text: |
+          Ausschlafen, Pfeiffer River Path mit Redwood-Boardwalk oder Buzzard's Roost (beide offen). Dann Bixby Bridge und Point Lobos (Wohnmobil am Highway 1 parken, über 21 ft nicht in den Park). Bis Pacifica sind es danach noch ca. 2,5–3 h, also spätestens um 13:30 Uhr in Carmel los, Santa Cruz nur durchfahren. Wer in Cambria geschlafen hat, fährt heute Big Sur mit zwei, drei Halten und lässt Point Lobos weg: dann sind es ca. 5,5 h reine Fahrt, um 8:30 Uhr los.
+        places: [bs-river-path-boardwalk, bs-buzzards-roost, bs-bixby-bridge, bs-point-lobos, bs-garrapata-soberanes, bs-grauwale, mty-17-mile-drive, sc-henry-cowell, sc-hwy1-davenport-pescadero]
+        night: "Pacifica oder Candlestick"
+        night_options: [sf-pacifica-rv, sf-candlestick-rv, sc-half-moon-bay-sb, sc-costanoa-rv, sc-new-brighton-sb]
+        route: [bs-riverside-campground, bs-bixby-bridge, bs-point-lobos, sf-pacifica-rv]
+      - *d02
+      - *d03
+      - *d04
+
+  - id: canyons
+    name: "Mehr Canyons"
+    summary: |
+      Wie Klassik, aber mit Bryce Canyon: Der zweite Zion-Tag und die Peek-a-boo-Tour fallen weg, dafür Kolob Canyons, die Hoodoos im Schnee und eine Nacht im Dark-Sky-Park (bis −12 °C). Lohnt sich, wenn ihr kein Angels-Landing-Permit habt und das Wetter stabil ist. Ab Page identisch mit Klassik.
+    inventory_ids: [joker-bryce]
+    days:
+      - *d16
+      - *d17
+      - *d18
+      - *d19
+      - date: "2026-12-20"
+        title: "Kolob Canyons, über die SR-20 nach Bryce"
+        text: |
+          Über die I-15 zu den Kolob Canyons (Taylor Creek, 8 km, wenig Höhenmeter), dann SR-20 und US-89 nach Bryce, insgesamt ca. 4–4,5 h Fahrt. Um 8 Uhr in Springdale los. Die SR-20 führt über einen Pass auf rund 2.400 m: morgens bei UDOT die Straßenlage prüfen. Sonnenuntergang am Sunset Point. North Campground Loop A hat keinen Strom, die Dump ist im Winter zu.
+        places: [zion-kolob-taylor, bryce-sr20, bryce-sunset-point]
+        night: "Bryce, North Campground"
+        night_options: [bryce-north-cg, bryce-rubys-rv, kanab-rv-corral, kanab-hitch-n-post]
+        route: [zion-watchman-cg, zion-kolob-taylor, [-112.4497, 37.7397], bryce-north-cg]
+      - date: "2026-12-21"
+        title: "Bryce zum Sonnenaufgang, Toadstools, Page"
+        text: |
+          Wer früh rausgeht, sieht vor der Dämmerung noch die Milchstraße (Mond geht gegen 5 Uhr unter). Sonnenaufgang am Sunrise Point, dann Queen's Garden und Navajo Loop über die Two-Bridges-Seite (4,6 km, ca. 180 Hm) oder der längere Peekaboo Loop (7,8 km). Danach über Kanab zu den Toadstools und nach Page, ca. 3 h.
+        places: [bryce-sterne, extra-bryce-nachtwanderung, bryce-sunrise-point, bryce-queens-navajo, bryce-peekaboo-loop, kanab-toadstools]
+        night: "Page"
+        night_options: [page-wahweap-cg, page-lake-powell-cg, page-lone-rock, page-walmart]
+        route: [bryce-north-cg, [-112.5285, 37.0475], kanab-toadstools, page-wahweap-cg]
+      - *d22
+      - *d23
+      - *d24
+      - *d25
+      - *d26
+      - *k1227
+      - *k1228
+      - *k1229
+      - *k1230
+      - *k1231
+      - *k0101
+      - *d02
+      - *d03
+      - *d04
+
+  - id: kueste
+    name: "Mehr Küste"
+    summary: |
+      Bis Joshua Tree wie Klassik. Am 27.12. nach dem LAX gleich nach Ventura, LA bleibt beim Abflug. Dafür zwei ruhige Tage mehr an der Küste: Pismo, Morro Bay, eine Nacht Big Sur vor Silvester, Silvester in Monterey mit First Night und Neujahr an der Monterey Bay mit Kajak oder Whale-Watching. Hollywood Sign, Griffith und Getty stehen als Optionen für den Nachmittag des 27.12. in der Liste.
+    inventory_ids: [la-variante-2-naechte]
+    days:
+      - *d16
+      - *d17
+      - *d18
+      - *d19
+      - *d20
+      - *d21
+      - *d22
+      - *d23
+      - *d24
+      - *d25
+      - *d26
+      - date: "2026-12-27"
+        title: "LAX, dann nach Ventura"
+        text: |
+          Nach dem Abschied am LAX über den Pacific Coast Highway nach Westen: Santa Monica, Malibu, Sycamore Canyon. Sonnenuntergang an El Matador, Nacht am Meer bei Ventura (Rincon Parkway oder Faria Beach, County-Plätze, vorher buchen). Wer noch Stadt will: Griffith Observatory am Nachmittag, dann wird es abends eine Fahrt im Dunkeln.
+        places: [la-lax-dropoff, la-santa-monica-venice, la-sycamore-canyon, la-el-matador, la-griffith, la-getty-center]
+        night: "Ventura"
+        night_options: [la-rincon-parkway, la-faria-beach, la-sycamore-canyon-cg, cc-carpinteria-sb]
+        route: [jt-black-rock-cg, la-lax-dropoff, la-sycamore-canyon, la-rincon-parkway]
+      - date: "2026-12-28"
+        title: "Santa Barbara, Gaviota, Pismo"
+        text: |
+          Kurze Etappen. Santa Barbara mit Mission und Funk Zone (Wohnmobil auf den Garden Street Lot), Gaviota-Küste, nachmittags Pismo Pier und Monarch Grove. Joker Kanalinseln: Statt Santa Barbara mit Island Packers ab Ventura nach Santa Cruz Island (Abfahrt morgens, Wetterentscheid um 5:30 Uhr), Nacht dann noch einmal bei Ventura.
+        places: [cc-santa-barbara-stadt, cc-gaviota-kueste, cc-pismo-pier, cc-pismo-monarch-grove, la-ch-island-packers]
+        night: "Pismo"
+        night_options: [cc-oceano-cg, cc-pismo-north-beach, cc-pismo-coast-village]
+        route: [la-rincon-parkway, cc-santa-barbara-stadt, cc-gaviota-kueste, cc-pismo-pier]
+      - date: "2026-12-29"
+        title: "Morro Bay, Kajak, Montaña de Oro"
+        text: "Kajak zu den Seeottern, Bluff Trail und Valencia Peak, Morro Rock zum Sonnenuntergang."
+        places: [cc-morro-kajak, cc-montana-de-oro-trails, cc-spooners-cove, cc-morro-rock]
+        night: "Morro Bay"
+        night_options: [cc-morro-bay-sp, cc-morro-strand-sb, cc-islay-creek, cc-morro-dunes-rv]
+        route: [cc-pismo-pier, cc-montana-de-oro-trails, cc-morro-bay-sp]
+      - date: "2026-12-30"
+        title: "Piedras Blancas, Big Sur"
+        text: |
+          See-Elefanten in Piedras Blancas, Hearst Castle bei Regen, dann Highway 1 nach Big Sur. Pfeiffer ist für diese Nacht die erste Wahl und hatte am 7.12. im Main Camp noch Plätze frei: jetzt buchen.
+        places: [cc-piedras-blancas, cc-hearst-castle, cc-moonstone-beach, bs-mcway-falls, bs-partington-cove, bs-river-path-boardwalk]
+        night: "Big Sur"
+        night_options: [bs-pfeiffer-big-sur-cg, bs-riverside-campground, bs-big-sur-campground, bs-fernwood, bs-kirk-creek-cg]
+        route: [cc-morro-bay-sp, cc-piedras-blancas, bs-pfeiffer-big-sur-cg]
+      - date: "2026-12-31"
+        title: "Big Sur am Morgen, Silvester in Monterey"
+        text: |
+          Buzzard's Roost oder River Path, Bixby Bridge, Point Lobos, Carmel. Abends First Night Monterey in der Innenstadt (Kunst- und Familienfest). Nacht in Carmel oder an der Monterey Bay.
+        places: [bs-buzzards-roost, bs-bixby-bridge, bs-point-lobos, bs-garrapata-soberanes, mty-first-night-monterey, mty-aquarium]
+        night: "Monterey"
+        night_options: [mty-carmel-river-rv, mty-marina-dunes-rv, mty-moss-landing-koa, mty-laguna-seca, sc-koa-watsonville]
+        route: [bs-pfeiffer-big-sur-cg, bs-bixby-bridge, bs-point-lobos, mty-carmel-river-rv]
+      - date: "2027-01-01"
+        title: "Neujahr an der Monterey Bay, dann Pacifica"
+        text: |
+          Kajak in der Elkhorn Slough mit der Flut oder Whale-Watching ab Monterey, das Aquarium hat an Neujahr offen (prüfen). Nachmittags Henry Cowell Redwoods und Highway 1 über Davenport nach Pacifica.
+        places: [mty-elkhorn-kajak, mty-elkhorn-safari, mty-whale-watching, mty-aquarium, sc-henry-cowell, sc-ano-nuevo, sc-hwy1-davenport-pescadero]
+        night: "Pacifica oder Half Moon Bay"
+        night_options: [sf-pacifica-rv, sc-half-moon-bay-sb, sf-candlestick-rv, sc-costanoa-rv]
+        route: [mty-carmel-river-rv, mty-elkhorn-kajak, sc-henry-cowell, sf-pacifica-rv]
+      - *d02
+      - *d03
+      - *d04
+
+jokers:
+  - id: joker-valley-of-fire-18
+    title: "Valley of Fire am 18.12. mit Nacht im Park"
+    swap: "Freier Vegas-Tag ohne Ausflug, Zion beginnt einen Tag später (eine Zion-Nacht weniger)"
+    text: |
+      Freitags ist die Westeinfahrt offen. Nach Übernahme und Einkauf ca. 1–1,25 h ins Valley of Fire, nachmittags White Domes und Fire Wave, Nacht im Atlatl Rock Campground (Strom und Wasser, reservenevada.com, mindestens 72 h vorher, also bis 15.12.). Am 19.12. früh nach Zion (ca. 2,5 h), dort Narrows am 20.12.
+    steps:
+      - {date: "2026-12-18", text: "Übernahme, Einkauf, Valley of Fire am Nachmittag, Nacht Atlatl Rock."}
+      - {date: "2026-12-19", text: "Morgens Fire Wave im ersten Licht, dann nach Zion. Nachmittags Scout Lookout oder Emerald Pools."}
+      - {date: "2026-12-20", text: "Narrows, dann weiter wie Klassik."}
+    place_ids: [vof-atlatl, vof-firewave, vof-whitedomes, vof-mousestank, lv-echobay]
+    inventory_ids: [vof-atlatl]
+  - id: joker-zion-pausentag
+    title: "Pausentag statt Programm"
+    swap: "Ein Programmtag gegen einen ruhigen Tag"
+    text: |
+      Gute Stellen für einen Tag ohne Plan: 20.12. Springdale mit Leihrädern, 26.12. Joshua Tree (über die I-40 ohne Amboy ca. 3,5 h Fahrt, Nachmittag zwischen den Felsen), 1.1. Big Sur mit einer zweiten Nacht. Der Big-Sur-Pausentag kostet die Monterey-Etappe.
+    place_ids: [zion-pausentag-springdale, jt-pausentag, bs-river-path-boardwalk]
+    inventory_ids: [zion-pausentag-springdale, jt-pausentag, bs-pausentag]
+
+booking_priority:
+  - title: "Joshua Tree für Sa 26.12."
+    text: "Stand 7.12.: Jumbo Rocks, Ryan, Indian Cove voll. Black Rock hatte noch einen Platz für 25 ft, Cottonwood mehr, aber meist nur bis 20 ft. Sofort buchen, sonst Palm Springs KOA oder Banning KOA."
+    place_id: jt-black-rock-cg
+  - title: "Grand Canyon 23.–25.12."
+    text: "Mather ist für Wohnmobile belegt. Trailer Village anrufen (seit 20.11. wieder offen, Vollanschluss). Parallel Camper Village in Tusayan. Für Mather einen Storno-Alarm (Campflare, Campnab) setzen."
+    place_id: gc-trailer-village
+  - title: "Hole-in-the-Wall für Fr 25.12."
+    text: "Nur mit Reservierung, am 7.12. noch 29 Plätze frei."
+    place_id: moj-hitw-cg
+  - title: "Watchman 18.–21.12."
+    text: "Am 7.12. noch über 100 Plätze frei, aber jetzt buchen, ein Wochenende ist dabei."
+    place_id: zion-watchman-cg
+  - title: "LA-Nacht 27.12. klären"
+    text: "Dockweiler anrufen (310-322-4951, Mo–Fr 9–17 Uhr PT): geht eine Nacht trotz 3-Nächte-Regel? Sonst Hollywood RV Park oder Bolsa Chica (am 7.12. frei)."
+    place_id: la-dockweiler-rv
+  - title: "Küste 28.–31.12."
+    text: "Am 7.12. frei: Carpinteria (28.12.), Oceano (29.12.), Morro Bay SP, Morro Strand und Islay Creek (30.12.), Washburn und San Simeon Creek (31.12.). Pfeiffer ist an Silvester voll (am 30.12. noch frei, Variante Mehr Küste). Für Silvester in Big Sur die privaten Plätze bis 23.12. anrufen. Sonst Washburn oder San Simeon Creek bei Cambria."
+    place_id: cc-carpinteria-sb
+  - title: "Pacifica für Fr 1.1."
+    text: "San Francisco RV Resort telefonisch oder über Thousand Trails buchen."
+    place_id: sf-pacifica-rv
+  - title: "Touren"
+    text: "Trockenanzüge Zion Adventures (19.12.), Peek-a-boo-Tour Kanab (21.12.), Lower Antelope oder Canyon X (22.12.), optional Valley-of-Fire-Tour (17.12.). Später: Alcatraz, Hearst Castle, Kajak."
+  - title: "Hotel San Francisco 2.–4.1."
+    text: "Zwei Nächte. Viertel: Embarcadero oder Union Square für kurze Wege, Millbrae für einen frühen Flug."
+    place_id: sf-area-embarcadero
+  - title: "Atlatl Rock (nur für den Joker Valley of Fire am 18.12.)"
+    text: "reservenevada.com, mindestens 72 h vorher, also bis 15.12."
+    place_id: vof-atlatl

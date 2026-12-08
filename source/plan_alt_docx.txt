@@ -1,0 +1,584 @@
+USA-Roadtrip Winter 2026/27
+Las Vegas → Zion → Page → Grand Canyon → Mojave → Joshua Tree → Los Angeles → Highway 1 → San Francisco
+Ankunft Las Vegas Mi 16.12.2026 · Wohnmobil Do 17.12.2026 bis Mo 4.1.2027 · Rückflug ab San Francisco am Abend des 4.1.
+Stand der Recherche: 5. November 2026, Claude abgeglichen mit DeepSeek und Qwen
+So ist der Plan gedacht
+Die Tage sind ein Gerüst, ihr könnt jederzeit schieben. Bei jedem Tag steht eine Alternative für denselben Tag. Daneben gibt es Joker: Das sind Tauschgeschäfte über mehrere Tage, zum Beispiel Bryce statt des zweiten Zion-Tags. Ein Joker bringt keine Zeit, er tauscht nur Inhalte.
+Fest sind vier Dinge: die Übernahme am 17.12., Los Angeles am 27.12., die Rückgabe am 4.1. und, fast fest, Weihnachten am Grand Canyon. Das ergibt sich aus der Geografie: Der Canyon liegt genau zwischen Page und dem Weg nach LA, und den Campingplatz dort müsst ihr ohnehin für feste Nächte reservieren.
+Im Dezember geht die Sonne zwischen 16:30 und 17:20 unter. Der beste Rhythmus: mit dem ersten Licht los, die große Wanderung am Vormittag, Fahrten am frühen Nachmittag, vor der Dunkelheit am Platz. Fahrt nicht im Dunkeln über Land, ihr seht nichts, und auf den Straßen stehen Wapitis und Rinder.
+Ein (S) im Text heißt: Der Status war im November unklar oder ändert sich oft, kurz vorher auf der offiziellen Seite oder beim Ranger nachfragen.
+Die Route auf einen Blick
+Tag
+Datum
+Etappe
+Fahrt ca.
+Nacht
+1
+Do 17.12.
+Übernahme in Las Vegas, Einkauf
+–
+Las Vegas (Valley of Fire nur bei früher Übernahme)
+2
+Fr 18.12.
+Valley of Fire, dann Zion
+1 h + 2,5 h
+Zion, Watchman
+3
+Sa 19.12.
+Zion: The Narrows
+–
+Zion, Watchman
+4
+So 20.12.
+Zion: Angels Landing oder Alternativen (Joker Bryce)
+–
+Zion, Watchman
+5
+Mo 21.12.
+Kanab: Peek-a-boo-Jeeptour, Toadstools, Page
+3,5 h
+Page
+6
+Di 22.12.
+Horseshoe Bend, Antelope Canyon, Versorgung
+–
+Page
+7
+Mi 23.12.
+Desert View Drive zum Grand Canyon (Joker Monument Valley)
+2,5 h
+Grand Canyon, Mather
+8
+Do 24.12.
+In den Canyon hinein, Heiligabend am Rand
+–
+Grand Canyon, Mather
+9
+Fr 25.12.
+Grand Canyon → Mojave (Joker Death Valley)
+6–6,5 h
+Mojave, Hole-in-the-Wall
+10
+Sa 26.12.
+Rings Loop, Route 66 bei Amboy, Joshua Tree
+2–2,5 h
+Joshua Tree
+11
+So 27.12.
+Früh nach Los Angeles
+3,5–4,5 h
+LA, Dockweiler
+12
+Mo 28.12.
+LA: Naturtag Malibu und Point Mugu
+2 h gesamt
+LA, Dockweiler
+13
+Di 29.12.
+LA: Hollywood Sign, Griffith oder Getty
+–
+LA, Dockweiler
+14
+Mi 30.12.
+Küste: Santa Barbara, Pismo, Morro Bay
+4,5–5 h
+Morro Bay
+15
+Do 31.12.
+See-Elefanten, Big Sur, Silvester
+3 h
+Big Sur
+16
+Fr 1.1.
+Big Sur (Pausentag-Option)
+–
+Big Sur
+17
+Sa 2.1.
+Point Lobos, Monterey, Elkhorn Slough
+1,5 h
+Monterey Bay
+18
+So 3.1.
+Redwoods bei Santa Cruz, Küste, San Francisco
+3 h
+Pacifica (SF)
+19
+Mo 4.1.
+Rückgabe, San Francisco ohne Wohnmobil, Abflug
+1 h
+Flug
+
+Gesamtstrecke grob 2.000 Meilen (3.200 km). Für Highway 1 von LA bis San Francisco empfehlen wir 4 Tage plus einen Puffer- oder Pausentag, so ist der Plan gebaut.
+Einen Tag verloren?
+	•	Vor Weihnachten ist der zweite Zion-Tag (Tag 4) euer Puffer. Fällt er weg, fahrt ihr am 20.12. schon nach Kanab und habt in Page einen halben Tag mehr.
+	•	Seid ihr erst am 24.12. am Grand Canyon: eine Nacht dort, am 25.12. wie geplant in die Mojave. Der große Canyon-Tag fällt weg, Sonnenuntergang und Sonnenaufgang bleiben.
+	•	Zwischen 25. und 27.12. gibt es keinen Puffer, die Wüstentage sind selbst der Puffer für den Termin in LA. Wird es eng (Schnee auf der I-40, Defekt), fahrt vom Grand Canyon aus direkt Richtung LA und lasst Mojave oder Joshua Tree aus.
+	•	Nach Los Angeles fällt zuerst der dritte LA-Tag weg, danach der Pausentag in Big Sur.
+Was sich 2026 geändert hat
+Diese Punkte sind neu und ändern die klassische Route.
+	•	Zion-Tunnel: Seit 7.6.2026 dürfen Fahrzeuge, die mit Spiegeln breiter als 2,39 m oder höher als 3,45 m sind, nicht mehr durch den Zion-Mount-Carmel-Tunnel. Begleitfahrten gibt es nicht mehr. Ein typisches Miet-Wohnmobil ist rund 2,54 m breit. Ihr fahrt also von Süden über Springdale in den Park und verlasst ihn auf demselben Weg, Richtung Kanab über SR-59 und AZ-389 (1,5 bis 2 h). Canyon Overlook und die Ostseite des Parks erreicht ihr mit dem Wohnmobil nicht.
+	•	Parkgebühren: Seit 1.1.2026 zahlen Nicht-US-Residenten ab 16 Jahren in elf Parks 100 USD pro Person zusätzlich zum Eintritt, auf eurer Route in Zion, Bryce, am Grand Canyon und in Sequoia. Für euch vier wären das in Zion und am Grand Canyon zusammen 870 USD. Der neue Jahrespass für Nicht-Residenten kostet 250 USD, gilt für das ganze Fahrzeug und deckt den Zuschlag ab. Kauft ihn. Der Inhaber muss bei jeder Einfahrt mit Reisepass dabei sein. Joshua Tree, Death Valley und die Mojave haben keinen Zuschlag. Am Grand Canyon wird kein Bargeld genommen.
+	•	Grand Canyon ohne Wasser: Am 29.8.2026 hat eine Sturzflut die Wasserleitung zum South Rim zerstört. Seit 31.8. sind alle Hotels im Park und Trailer Village geschlossen. Auf dem Mather Campground sind Wasserhähne, Toiletten und Duschen zu, es gibt Dixi-Klos. Trinkwasser gibt es aus Tanks an den Trailheads von Bright Angel und South Kaibab. Einen verbindlichen Termin für den Normalbetrieb nennt der NPS nicht. Plant so, als gäbe es zu Weihnachten kein Wasser.
+	•	Big Sur nach den Bränden: Highway 1 ist durchgehend offen, auch der lange gesperrte Abschnitt am Regent's Slide (seit Januar 2026). Der Timber Fire und der Plaskett Fire haben seit August aber große Flächen verbrannt und waren Ende Oktober noch nicht ganz aus. Viele Wanderwege sind gesperrt, darunter Ewoldsen, Pfeiffer Falls, Valley View, Mt. Manuel, Oak Grove, Salmon Creek, Cone Peak, Limekiln Falls und Rocky Ridge in Garrapata. Für diesen Winter ist ein starker El Niño vorhergesagt, auf den frischen Brandflächen drohen Erdrutsche. Plant Highway 1 ein, haltet aber die US-101 als Ausweg bereit.
+	•	Valley of Fire: Wegen Bauarbeiten ist die Westeinfahrt (I-15 Exit 75) bis Ende 2026 montags bis donnerstags gesperrt, auch für die Ausfahrt. Freitag bis Sonntag ist sie offen. Die Osteinfahrt (I-15 Exit 93, über Overton und SR-169) ist immer offen.
+	•	Mojave: Ab 16.11.2026 ist die South Kelbaker Road gesperrt, damit kommt man von der I-40 nicht mehr zu den Kelso Dunes. Hole-in-the-Wall bleibt über die Essex Road erreichbar.
+	•	Los Angeles: Nach den Bränden vom Januar 2025 sind einzelne Wege noch zu, Eaton Canyon und Echo Mountain bis Ende 2027. Bei Santa-Ana-Wind (Red Flag Warning) können die Parks in den Santa Monica Mountains ganztägig schließen. Das Getty Center schließt im März 2027 für rund ein Jahr, im Dezember wird es entsprechend voll.
+	•	Shutdown-Risiko: Die aktuelle Finanzierung der US-Bundesbehörden läuft am 11.12.2026 aus. Beim letzten Shutdown 2025 blieben die Parks meist offen, Toiletten, Müllabfuhr, Besucherzentren und Campingplätze fielen aber teils aus. Verfolgt vom 8. bis 11.12. die Nachrichten.
+Vor der Reise erledigen
+Nach Dringlichkeit sortiert. Rund um Weihnachten ist vieles knapp, bucht so früh wie möglich.
+Was
+Wo
+Hinweis
+ESTA prüfen oder beantragen
+esta.cbp.dhs.gov
+Nur über die offizielle Seite.
+Konto auf recreation.gov
+recreation.gov
+Für Campingplätze in den Nationalparks und die Angels-Landing-Lotterie.
+Wohnmobil
+Road Bear oder El Monte (gemeinsame Stationen), Cruise America, Roadsurfer, oder über ein deutsches Portal (CU Camper, CamperDays, Canusa u. a.)
+One-Way Las Vegas → Bay Area. Größe C25 bis C28, lieber kürzer (einige Plätze nehmen nur 25 ft = 7,6 m). Schriftlich klären: Übernahme am 17.12. so früh wie möglich, ob das Fahrzeug winterfest übergeben werden kann (unsere Empfehlung, siehe Winter und Wohnmobil), Größe des Propantanks, Frostschutzmittel in den Abwassertanks erlaubt?, Schneeketten erlaubt?, Generatorkosten, Rückgabezeit am 4.1., Haftpflicht mindestens 1 Mio. USD. Ein Depot nahe SFO (z. B. Roadsurfer in Millbrae) spart am Rückgabetag Zeit.
+Mather Campground, 23.–25.12.
+recreation.gov
+Der kritischste Platz. Im Winter nur mit Reservierung, Pine Loop, bis 30 ft. Ist nichts frei: Laut NPS werden täglich ab 8 Uhr rund 15 Plätze für denselben Tag im Campground-Büro verkauft, dann früh aus Page los. Rückfall: private Plätze in Tusayan oder Williams (Winterbetrieb vorher anrufen).
+Watchman Campground, 18.–21.12.
+recreation.gov
+Loop A oder B (Fahrzeuge ab 19 ft), dort mit Strom.
+Hole-in-the-Wall, 25.12.
+recreation.gov
+Laut NPS nur mit Reservierung.
+Joshua Tree, 26.12. (Samstag)
+recreation.gov
+Jumbo Rocks, Ryan, Indian Cove oder Black Rock. Ohne Reservierung am Samstag kaum Chancen.
+Dockweiler RV Park, 27.–30.12.
+beaches.lacounty.gov
+Über die Feiertage mindestens 3 Nächte, buchbar bis 90 Tage vorher.
+Küste 30.12.–2.1.
+ReserveCalifornia, recreation.gov
+Morro Bay State Park oder Morro Strand, Pfeiffer Big Sur (bis 32 ft, 2 Nächte), Monterey Bay. Wahrscheinlich ausgebucht, also Storno-Alarm einrichten (Campflare, Campnab) und private Plätze als Rückfall.
+San Francisco RV Resort, 3.1.
+Pacifica, über Thousand Trails
+Direkt an der Route, ca. 100–120 USD.
+Trockenanzüge Narrows, 19.12.
+Zion Adventures, Springdale
+Ab 79 USD, kostenlos stornierbar bis 72 h vorher.
+Peek-a-boo-Slot, 21.12.
+Dreamland Safari Tours u. a., Kanab
+Tour um ca. 9:30 Uhr, 3 h, ab etwa 113 USD.
+Antelope Canyon, 22.12.
+Navajo-Touranbieter
+Lower Antelope oder Canyon X. Am 25.12. und 1.1. geschlossen.
+Getty Center, 29.12. (optional)
+getty.edu
+Kostenlose Zeittickets, frei ab etwa 6 Wochen vorher.
+Kajak Elkhorn Slough, 2.1.
+Kayak Connection, Monterey Bay Kayaks u. a.
+Geführt ca. 90–100 USD, vormittags bei Flut.
+Whale-Watching, 2.1.
+z. B. Monterey Bay Whale Watch
+Ab ca. 76 USD. Kurzfristig buchen, wetterabhängig.
+Hearst Castle (Regenoption)
+ReserveCalifornia
+60 Tage im Voraus buchbar, am 1.1. geschlossen.
+Alcatraz (optional)
+Alcatraz City Cruises
+Oft ausverkauft, am 1.1. geschlossen.
+Muir Woods (optional)
+gomuirwoods.com
+Wohnmobil-Parkplatz 45 USD für höchstens 1:45 h, Slots 90 und 3 Tage vorher, jeweils 9 Uhr kalifornischer Zeit.
+Jahrespass Nicht-Residenten
+am Eingang von Zion oder digital auf recreation.gov
+250 USD, nicht erstattbar. Bei einem Shutdown werden womöglich keine Gebühren kassiert, darum erst am Tor kaufen.
+
+Aus Deutschland mitbringen, damit der erste Tag nicht im Laden endet: Microspikes (Grödel) für alle, Stirnlampen, warme Schichten, Mütze und Handschuhe, warme Schlafsäcke als Reserve, Fernglas, Trockenbeutel.
+
+Teil 1: Las Vegas, Valley of Fire und Zion (Tag 1 bis 4)
+Tag 1 · Do 17.12. · Übernahme in Las Vegas
+Plan
+Übernahme meist ab 13 Uhr, die Einweisung dauert 1 bis 2 h. Danach nur Lebensmittel einkaufen (ca. 1 h). Sonnenuntergang 16:28.
+Nacht
+Ein RV-Park in Las Vegas. Das ist der Normalfall.
+Alternative
+Bekommt ihr eine frühe Übernahme vor etwa 11 Uhr (Early Bird), fahrt noch ins Valley of Fire und schlaft auf dem Atlatl Rock Campground. Donnerstags ist die Westeinfahrt gesperrt, ihr fahrt also über die Osteinfahrt (I-15 Exit 93, Overton, ca. 1,25 h) (reservenevada.com, mindestens 72 h vorher, ob die Einfahrt nach Sonnenuntergang geht, beim Buchen klären).
+Tipp
+Was ihr in Las Vegas nicht bekommt, gibt es morgen in Hurricane oder St. George auf dem Weg nach Zion. Springdale hat nur kleine, teure Läden.
+
+Tag 2 · Fr 18.12. · Valley of Fire, dann Zion
+Fahrt
+Las Vegas → Valley of Fire 1 h (freitags ist die Westeinfahrt offen), → Springdale 2,5 h. Raus fahrt ihr am besten über die Osteinfahrt und Overton zur I-15 nach Norden. In Utah ist es eine Stunde später.
+Plan
+Gegen 6:15 Uhr in der Dämmerung los, ab ca. 7:15 Uhr im Valley of Fire. Fire Wave als Runde mit den Seven Wonders (2,9 km), danach White Domes mit kurzem Slot-Abschnitt (1,8 km). Gegen 11:30 Uhr weiter nach Zion. In Springdale die Trockenanzüge für morgen abholen (ab 15 Uhr am Vortag). Zum Sonnenuntergang (17:17) eine kurze Runde am Pa'rus Trail am Fluss.
+Nacht
+Zion, Watchman Campground
+Tipp
+Eintritt Valley of Fire 15 USD pro Fahrzeug, der Nationalpark-Pass gilt dort nicht.
+
+Tag 3 · Sa 19.12. · The Narrows
+Plan
+The Narrows von unten, ohne Permit bis Big Spring. Mit Trockenanzug durch den Virgin River bis Wall Street und zurück, ca. 5 bis 6 h. Im Dezember ist das Wasser eiskalt, ohne Anzug geht es nicht.
+Lotterie
+Heute früh, bevor ihr losgeht, die Angels-Landing-Lotterie für morgen beantragen (recreation.gov, zwischen 0:01 und 15 Uhr Utah-Zeit, 6 USD, bei Gewinn 3 USD pro Person). Im Canyon habt ihr kein Netz. Das Ergebnis kommt am Nachmittag.
+Anfahrt
+Bis 25.12. fährt im Zion Canyon kein Shuttle, ihr dürft selbst auf den Scenic Drive. Sind die Parkplätze voll, sperrt der Park die Straße, also vor 8 Uhr rein.
+Alternative
+Ist die Narrows gesperrt (ab 150 cfs Durchfluss oder bei Sturzflutgefahr, Wert hängt im Visitor Center aus): Scout Lookout und Emerald Pools heute, Narrows morgen.
+Nacht
+Watchman
+Andrang
+Samstag, also früh rein. Im Dezember ist Zion aber viel leerer als im Frühjahr.
+
+Tag 4 · So 20.12. · Angels Landing oder Alternativen
+Mit Permit
+Angels Landing: ca. 8,7 km, 450 Hm, ein schmaler Grat mit Ketten. Früh los, morgens sind die Ketten oft vereist. Mit Microspikes gehen, bei Eis umdrehen.
+Ohne Permit
+Bis Scout Lookout, das ist derselbe Weg ohne den Grat, dazu die Emerald Pools.
+Alternative
+Kolob Canyons im Norden des Parks (45 min, eigener Eingang an der I-15): Taylor Creek, 8 km, wenig Höhenmeter, sehr ruhig. Oder Kanarra Falls bei Cedar City (S): ein Slot mit Wasserfall und Leiter, Permit 15 USD pro Person, im Winter eiskaltes Wasser und eine glatte Leiter.
+Pausentag-Option
+Ein langsamer Tag in Springdale: Räder leihen und den Pa'rus Trail entlang, abends am Platz. Ruhig ist Zion am Sonntag nicht, schön schon.
+Nacht
+Watchman (Strom an den Plätzen, gut für Frostnächte; Generatoren sind dort verboten)
+
+Joker Bryce Canyon
+Tausch: der zweite Zion-Tag und die Peek-a-boo-Tour gegen Bryce. Bryce sieht ganz anders aus als Zion, ein Wald aus orangefarbenen Felstürmen (Hoodoos), im Winter oft mit Schnee. Dafür ist es richtig kalt, nachts um −12 °C, und es wäre eure dritte Frostnacht in vier Tagen. Lohnt sich vor allem, wenn ihr kein Angels-Landing-Permit bekommt und das Wetter stabil ist.
+	•	So 20.12.: Von Zion über die I-15 zu den Kolob Canyons (Taylor Creek), dann über SR-20 und US-89 nach Bryce (insgesamt ca. 3 h Fahrt). Die SR-20 führt über einen Pass auf rund 2.400 m, im Winter oft mit Schnee, morgens die Straßenlage bei UDOT prüfen. Sonnenuntergang am Sunset Point. Nacht im North Campground, Loop A (ganzjährig offen, nur mit Reservierung).
+	•	Mo 21.12.: Bryce ist ein Dark-Sky-Park, der Mond geht in diesen Nächten nach Mitternacht unter. Wer vor der Dämmerung rausgeht, sieht die Milchstraße. Sonnenaufgang am Sunrise Point, dann Queen's Garden und Navajo Loop über die Two-Bridges-Seite (4,6 km, ca. 180 Hm; Wall Street ist im Winter gesperrt) oder der längere Peekaboo Loop (7,8 km, ca. 480 Hm). Danach über Kanab zu den Toadstools und nach Page (ca. 3 h).
+	•	(S): Im Februar 2026 war der Navajo Loop nach Erdrutschen gesperrt.
+Teil 2: Kanab und Page (Tag 5 bis 6)
+Tag 5 · Mo 21.12. · Peek-a-boo-Jeeptour, Toadstools, Page
+Fahrt
+Springdale → Kanab über SR-59 und AZ-389, 1,5 bis 2 h. Kanab → Page 1,25 h.
+Plan
+Um 7:15 Uhr in Zion los. Um ca. 9:30 Uhr die Peek-a-boo-Tour ab Kanab: Mit dem Geländewagen durch tiefen Sand zu einem schmalen, rot gestreiften Slot, den man ohne Allrad nicht erreicht. Das ist eure Jeep-Tour. Am Nachmittag (ca. 15 bis 16:30 Uhr) die Toadstools an der US-89: 2,5 km, flach, Parkplatz direkt an der Straße, Felspilze im letzten Licht. Danach 30 min nach Page.
+Alternative
+Wire Pass und Buckskin Gulch, einer der längsten Slot Canyons der Welt. Die Zufahrt sind 13 km Piste, im Winter oft unpassierbar und mit dem Miet-Wohnmobil verboten. Nur als Tour oder Shuttle ab Kanab, Straßenzustand beim BLM Kanab erfragen: (435) 644-1200.
+Nacht
+Page (Wahweap Campground am Lake Powell, Winterbetrieb vorher anrufen: 928-645-1059, oder ein privater Platz in Page)
+Tipp
+Der 21.12. ist der kürzeste Tag des Jahres. Die letzten 30 min nach Page fahrt ihr eventuell in der Dämmerung.
+
+Tag 6 · Di 22.12. · Horseshoe Bend, Antelope Canyon, Versorgung
+Plan
+Zum Sonnenaufgang (ca. 7:35) an den Horseshoe Bend. Der Weg hat 2,4 km hin und zurück. Parken kostet 10 USD, der Pass gilt hier nicht. Am Vormittag Lower Antelope Canyon: viele Treppen, enger als Upper Antelope und günstiger (60–85 USD). Lichtstrahlen gibt es im Dezember in keinem der beiden. Zum Sonnenuntergang an den Wahweap Overlook über dem Lake Powell.
+Alternative
+Canyon X statt Lower Antelope: deutlich weniger Leute, ähnlich schön, keine Leitern. Wer noch Lust auf einen zweiten Slot hat: Waterholes Canyon (ca. 1,5 h, kurze Leitern).
+Versorgung
+Der Nachmittag ist für die Vorbereitung auf den Grand Canyon. Großeinkauf für Weihnachten (am 25.12. sind fast alle Läden zu, am 24.12. schließen sie früh). Grau- und Schwarzwasser leeren (am Grand Canyon nicht mit einer Entsorgungsstation rechnen), Frischwassertank füllen, falls das Fahrzeug nicht winterfest ist, zusätzlich 2 bis 3 Kanister Trinkwasser, Propan randvoll, Fahrzeugtank voll. Vorräte für vier Tage, also bis einschließlich 26.12.
+Nacht
+Page
+
+Teil 3: Grand Canyon über Weihnachten (Tag 7 bis 8)
+Tag 7 · Mi 23.12. · Desert View Drive zum South Rim
+Fahrt
+Page → Cameron → Desert View, ca. 2,5 h
+Plan
+Ihr kommt von Osten über den Desert View Drive, die schönsten Aussichtspunkte liegen auf dem Weg: Desert View Watchtower, Navajo Point, Lipan Point. Von Lipan Point seht ihr den Colorado weit unten, am besten mittags mitnehmen. Zum Sonnenuntergang (ca. 17:15) an den Mather Point oder Yavapai Point, beide nah am Campingplatz.
+Nacht
+Mather Campground, ohne Wasser, mit Dixi-Klos. Das Gebäude mit Duschen und Wäscherei (Camper Services) ist zu. Generatoren dürfen nur von 7 bis 9 und von 18 bis 20 Uhr laufen.
+Tipp
+Am Abend des 23.12. ist Vollmond (18:28 Uhr Arizona-Zeit). Der Mond geht über dem Canyon auf, als die Sonne untergeht.
+Achtung
+Die Hermit Road ist im Winter nur für Fahrzeuge unter 22 ft offen, für euch also nicht.
+
+Tag 8 · Do 24.12. · In den Canyon hinein, Heiligabend am Rand
+Plan A
+South Kaibab Trail. Zum Trailhead fahren Shuttle-Busse (Hiker's Express bzw. Kaibab Rim Route, Winterfahrplan ab 1.12. vor Ort). Ooh Aah Point 2,9 km hin und zurück, Cedar Ridge 4,8 km, Skeleton Point 9,7 km mit 630 Hm. Der obere Teil ist im Winter oft vereist, Microspikes sind Pflicht.
+Plan B
+Grandview Trail bis Horseshoe Mesa, ca. 9,7 km und rund 760 Hm, 4 bis 5 h. Der Weg wird nicht gepflegt, ist teils schmal mit tiefem Abgrund und oben häufig vereist. Ist es am Coconino Saddle glatt, umdrehen. Der Trailhead liegt am Desert View Drive und ist mit dem Wohnmobil erreichbar.
+Nachmittag
+Rim Trail am Village. Oder, je nach Wetter, Räder leihen und auf der Hermit Road zum Hopi Point. Wer sich etwas gönnen will: Helikopterflug ab Tusayan (269–449 USD p. P.), fällt im Winter öfter wetterbedingt aus.
+Heiligabend
+Der Mond ist noch fast voll und geht gegen 18:15 Uhr auf. Sterne seht ihr kaum, dafür ist es hell genug für einen Spaziergang am Canyonrand. Restaurants sind wegen der Wasserkrise eingeschränkt. Das Arizona Steak House im Bright Angel hatte im Oktober geöffnet, Anfang Dezember fragen, ob es an Heiligabend offen hat.
+Wasser
+Trinkwasser holt ihr aus den Tanks an den Trailheads von Bright Angel und South Kaibab. Ob die Entsorgungsstation offen ist, ist unklar (S), ihr kommt mit den in Page geleerten Tanks aber ohnehin bis zur Mojave.
+Nacht
+Mather
+Wetter
+Tags 4 bis 9 °C, nachts −7 bis −12 °C
+
+Joker Monument Valley
+Tausch: die Mojave gegen Monument Valley. Ihr seid dann vom 24. bis 26.12. am Grand Canyon statt vom 23. bis 25.12., und der 26.12. wird ein langer Fahrtag.
+	•	Mi 23.12.: Page → Monument Valley (ca. 2 h). Der Valley Drive ist eine Schotterpiste, die Mietverträge verbieten, also eine Jeep-Tour mit Navajo-Guide (ab etwa 92 USD p. P.). Eintritt 10 USD p. P. plus 15 USD pro Fahrzeug, letzte Einfahrt im Winter 14:30.
+	•	Do 24.12.: Sonnenaufgang im Monument Valley, über Desert View zum Grand Canyon (2,5 bis 3 h).
+	•	Fr 25.12.: der Canyon-Tag von Tag 8.
+	•	Sa 26.12.: Grand Canyon → Joshua Tree, mit dem Wohnmobil über 7 h.
+	•	Haken: Übernachten ist schwierig. The View nimmt nur Fahrzeuge bis 24 ft, Goulding's ist von November bis März zu, beim KOA vorher anrufen (435-210-8388). Am 25.12. und 1.1. ist der Park geschlossen.
+	•	Unsere Einschätzung: Mit dem Wohnmobil im Dezember umständlich, und eine Jeep-Tour habt ihr in Kanab schon. Eher lassen.
+Teil 4: Wüste auf dem Weg nach Los Angeles (Tag 9 bis 11)
+Tag 9 · Fr 25.12. · Grand Canyon → Mojave
+Fahrt
+Grand Canyon → Williams → I-40 → Kingman → Essex Road → Hole-in-the-Wall, ca. 300 Meilen, mit dem Wohnmobil 6 bis 6,5 h reine Fahrt, mit Pausen rund 7 h. In Kalifornien ist es wieder eine Stunde früher.
+Plan
+Sonnenaufgang (ca. 7:35) am Mather Point, um 8:15 Uhr los. Am Weihnachtstag sind die Straßen leer. Ankunft ca. 14:30 bis 15 Uhr kalifornischer Zeit. Dann bleibt vor Sonnenuntergang (ca. 16:35) Zeit für den Rings Loop: 2,4 km, man klettert an Metallringen durch einen schmalen Canyon hinauf. Wird es später, macht ihr ihn am nächsten Morgen.
+Nacht
+Hole-in-the-Wall Campground in der Mojave National Preserve (reserviert)
+Warum hier
+Hier ist kaum jemand, und es sieht ganz anders aus als am Grand Canyon. Außerdem teilt der Stopp die lange Strecke nach LA.
+Tipp
+In Kingman volltanken, in der Mojave gibt es keinen Sprit. Truckstops an der I-40 haben an Weihnachten meist offen, verlasst euch aber nicht darauf. Seligman an der Route 66 lohnt sich am Weihnachtstag kaum, dort hat alles zu. Die Wasserhähne am Platz eignen sich nicht zum Tankfüllen.
+(S)
+Am 4.11. warnte der NPS vor Ausspülungen auf der Essex Road nahe der Black Canyon Road. Vorher die Seite „Current Conditions" prüfen. Rückfall: ein RV-Park in Needles.
+
+Tag 10 · Sa 26.12. · Route 66 bei Amboy, Joshua Tree
+Fahrt
+Hole-in-the-Wall → Amboy (Route 66) → Twentynine Palms, 2 bis 2,5 h
+Plan
+Morgens noch einmal durch die Rings, dann über ein leeres Stück der alten Route 66 nach Amboy. In Twentynine Palms Propan auffüllen. In Joshua Tree am frühen Nachmittag Bouldern und Klettern an den Felsen von Jumbo Rocks oder Hidden Valley, Barker Dam mit Felszeichnungen (1,8 km). Zum Sonnenuntergang auf den Ryan Mountain (4,8 km, 320 Hm, Rundumblick über die Joshua Trees).
+Pausentag-Option
+Ein langsamer Tag: ausschlafen, nach Joshua Tree fahren (sind nur 2 h) und den Nachmittag ohne Programm zwischen den Felsen von Jumbo Rocks verbringen.
+Nacht
+Joshua Tree, reserviert. Ohne Reservierung: Hidden Valley oder White Tank (wer zuerst kommt, nur bis 25 ft), sonst private Plätze in Joshua Tree oder Twentynine Palms.
+
+Tag 11 · So 27.12. · Früh nach Los Angeles
+Fahrt
+Joshua Tree → Los Angeles, ca. 150 Meilen. Am Sonntag nach Weihnachten rollt die Rückreisewelle über die I-10, mit dem Wohnmobil 3,5 bis 4,5 h.
+Plan
+Um 7 Uhr losfahren, die Welle baut sich erst ab dem späten Vormittag auf. Keine Wanderung mehr am Morgen.
+Wenn der Termin früh ist
+Liegt euer Termin in LA vor etwa 14 Uhr, schlaft am 26.12. schon am Westrand (Black Rock Campground) oder in der Gegend von Palm Springs und Banning.
+Nacht
+Dockweiler RV Park in Playa del Rey, direkt am Strand neben dem Flughafen (Fluglärm), 3 Nächte
+
+Joker Death Valley
+Tausch: Mojave und Joshua Tree gegen Death Valley. Für Slot-Fans die spektakulärere Wüste, dafür zwei sehr lange Fahrtage und nur sinnvoll, wenn euer Termin in LA erst ab etwa 16 Uhr ist.
+	•	Fr 25.12.: Grand Canyon → Hoover Dam → Pahrump → Death Valley, ca. 365 Meilen, mit dem Wohnmobil 7 bis 7,5 h. Ankunft knapp vor der Dunkelheit.
+	•	Sa 26.12.: Wählt zwei von drei: Golden Canyon mit Gower Gulch (5 bis 13 km je nach Runde), Badwater mit dem Salzsee, Sidewinder Canyon mit drei Slots, in denen man kriecht und klettert (8,4 km, ca. 480 Hm, Stirnlampe mit). Sonnenuntergang am Zabriskie Point.
+	•	So 27.12.: Sonnenaufgang in den Mesquite Dunes, dann über CA-190, US-395 und CA-14 nach LA, mit dem Wohnmobil 5 bis 5,5 h.
+	•	Vorteil: mildere Nächte (im Tal um 5 °C statt Frost in der Mojave) und Versorgung in Las Vegas unterwegs. Auf dem Weg nach LA seht ihr bei Lone Pine die verschneite Sierra Nevada mit dem Mt. Whitney. Die Alabama Hills direkt daneben erreicht man nur über Schotterpisten, mit dem Miet-Wohnmobil also nicht.
+	•	(S): Furnace Creek nur mit Reservierung. Sunset und Texas Spring waren Anfang November noch in der Saisonpause. Titus Canyon ist bis Mai 2027 gesperrt, Artists Drive nur bis 25 ft. Nach Unwettern sind Straßen oft tagelang zu.
+
+Teil 5: Los Angeles (Tag 11 bis 13)
+Das Wohnmobil bleibt in LA möglichst stehen, in die Stadt geht es mit Uber (von Dockweiler nach Hollywood grob 35 bis 60 USD pro Fahrt) oder Metro. Ruhetage: Griffith Observatory und Getty Center sind montags zu, die Getty Villa dienstags. Der Montag ist deshalb euer Naturtag.
+Tag 12 · Mo 28.12. · Naturtag Malibu und Point Mugu
+Fahrt
+Mit dem Wohnmobil auf dem Pacific Coast Highway nach Westen, ca. 1 h je Richtung
+Plan
+Sycamore Canyon in Point Mugu State Park, eine Runde durch den Canyon und über die Hügel zum Meer. Danach Leo Carrillo Beach mit Felsen und Gezeitentümpeln. Sonnenuntergang (16:48) an einem der Strände in Malibu, z. B. El Matador.
+Alternative
+Sandstone Peak über den Mishe Mokwa Trail (ca. 10 km, höchster Gipfel der Santa Monica Mountains) (S). Die Zufahrt ist schmal und der Parkplatz klein, für ein Wohnmobil eher nichts.
+Bei Regen oder Red Flag Warning
+Getty Villa mit antiker Kunst über dem Meer (montags offen, Reservierung nötig, Wohnmobile dürfen dort nicht parken, also per Uber). Nach Regen sind viele Wege 1 bis 2 Tage geschlossen.
+Nacht
+Dockweiler
+
+Tag 13 · Di 29.12. · Hollywood Sign, Griffith, Getty
+Plan
+Früh per Uber zum Wonder View Trailhead und über den Grat zum Hollywood Sign: Burbank Peak mit dem Wisdom Tree, Cahuenga Peak, Mt. Lee direkt hinter dem Schriftzug. Laut SoCal Hiker ca. 5 km und gut 500 Hm, steil mit losem Untergrund (nicht neu geprüft). Von oben seht ihr über die ganze Stadt bis zum Meer. Am Nachmittag Griffith Observatory (Eintritt frei, bis 22 Uhr offen, zum Sonnenuntergang auf der Terrasse) oder das Getty Center (Zeitticket). Bei gutem Wetter stattdessen zum Sonnenuntergang nach Santa Monica oder Venice.
+Alternative
+Leichter: eine Runde vom Observatory hoch zum Mt. Hollywood, ca. 2 h, mit seitlichem Blick aufs Sign.
+Andrang
+Griffith am Dienstagmittag ist deutlich entspannter als am Wochenende. Bus DASH Observatory ab Metro Vermont/Sunset (B Line).
+Nacht
+Dockweiler
+
+LA-Variante mit zwei Nächten
+Wenn ihr am 29.12. schon losfahrt, gewinnt die Küste einen Tag. Den nutzt ihr am besten, um den langen Küstentag zu teilen (Nacht bei Santa Barbara: Carpinteria, El Capitan oder Refugio State Beach).
+	•	So 27.12.: ankommen, Termin, abends Griffith Observatory (sonntags bis 22 Uhr).
+	•	Mo 28.12.: früh die Gratwanderung zum Hollywood Sign (geht auch montags), nachmittags die Küste bei Malibu.
+	•	Übernachtung: Dockweiler verlangt über die Feiertage 3 Nächte. Bei 2 Nächten also Leo Carrillo State Park oder Point Mugu (beide bis 31 ft, ReserveCalifornia). Von dort dauert Uber nach Hollywood über 1 h je Richtung.
+Joker Kanalinseln (nicht geprüft)
+Tausch: der dritte LA-Tag gegen einen Tag auf Santa Cruz Island im Channel Islands National Park. Ab Ventura (ca. 1,5 h von LA) fahren Boote von Island Packers. Auf der Überfahrt gibt es oft Delfine und im Winter mit Glück Grauwale, auf der Insel Küstenwanderungen und Kajaktouren in Meereshöhlen, und kaum Menschen. Übernachtung danach bei Ventura, dann sind es am 30.12. nur noch ca. 3 h bis Morro Bay. Winterfahrplan und Kajakangebot konnten wir nicht prüfen, bei Seegang fallen die Fahrten oft aus.
+Teil 6: Highway 1 und Silvester an der Küste (Tag 14 bis 18)
+Ihr fahrt nach Norden, das Meer liegt links. Aussichtsbuchten auf der Meerseite nur anfahren, wo ihr sicher abbiegen könnt. Habt ihr mehrere Autos hinter euch, lasst sie in einer Ausweichbucht vorbei.
+Wenn Highway 1 gesperrt ist: Ab 28.12. täglich auf Caltrans QuickMap schauen. Ist Big Sur zu, fahrt ab Morro Bay über die US-101 nach Monterey (Ausweichroute für den Süden über Hwy 46 nach Cambria) und besucht Big Sur von Norden als Tagesausflug bis Pfeiffer. Dann zwei Nächte in Monterey oder Carmel.
+Bei Regen an der Küste: Hearst Castle (30. oder 31.12., am 1.1. zu, vorher buchen), Monterey Bay Aquarium, Elkhorn Slough Safari im überdachten Pontonboot.
+Tag 14 · Mi 30.12. · Santa Barbara, Pismo, Morro Bay
+Fahrt
+LA → Santa Barbara 2 bis 2,5 h, → Pismo ca. 2 h, → Morro Bay 40 min. Mit dem Wohnmobil 4,5 bis 5 h, ein langer Fahrtag.
+Plan
+Um 7:30 Uhr los, durch Santa Barbara nur durchfahren. Fotostopp an der Gaviota-Küste. In Pismo kurz in den Monarch Butterfly Grove, aber nur, wenn ihr vor 14 Uhr dort seid (frei zugänglich, seit Jahren kommen nur wenige Falter). Sonst direkt nach Morro Bay, damit ihr vor Sonnenuntergang (16:54) ankommt. Abends Morro Rock im letzten Licht. Im Hafen von Morro Bay sieht man oft Seeotter.
+Nacht
+Morro Bay State Park, Morro Strand oder Montaña de Oro (S)
+
+Tag 15 · Do 31.12. · See-Elefanten, Big Sur, Silvester
+Fahrt
+Morro Bay → Piedras Blancas ca. 1 h, → Pfeiffer Big Sur ca. 2,5 h. In Morro Bay oder Cambria tanken und einkaufen, in Big Sur ist beides knapp und teuer.
+Plan
+Vormittags Montaña de Oro (S): Bluff Trail an der Steilküste und hinauf auf den Valencia Peak. Oder eine Kajak-Stunde zu den Seeottern in der Morro Bay. Mittags nach Piedras Blancas bei San Simeon: Ab Mitte Dezember kommen dort die See-Elefanten-Jungen zur Welt, der Beobachtungssteg ist kostenlos. Spätestens 13:30 Uhr weiter, die Südküste von Big Sur hinauf bis Pfeiffer.
+Silvester
+Ruhig unter Sternen in Big Sur. Der Mond geht erst gegen 2 Uhr morgens auf, bei klarem Himmel ist der Abend dunkel. Feuerwerk ist im National Forest verboten. Wer lieber Programm will: First Night in Monterey, ein Kunst- und Familienfest in der Innenstadt.
+Nacht
+Pfeiffer Big Sur State Park (bis 32 ft, 2 Nächte). Kirk Creek an der Klippe nur, wenn der Forest Service ihn nach dem Plaskett Fire wieder freigibt (S). Private Rückfälle: Big Sur Campground, Riverside, Fernwood (Zustand nach dem Feuer erfragen).
+
+Tag 16 · Fr 1.1. · Big Sur langsam
+Pausentag
+Zweite Nacht in Pfeiffer. Ausschlafen, River Path und Redwood-Boardwalk in Pfeiffer, Buzzard's Roost, Partington Cove zu einer kleinen Bucht hinunter, McWay Falls (S). Abends Sonnenuntergang an der Küste.
+Ohne Pausentag
+1.1.: nachmittags weiter, Bixby Bridge, Point Lobos (letzte Einfahrt 16:30), Nacht in Monterey. 2.1.: früh Kajak in der Elkhorn Slough, dann Henry Cowell Redwoods, Nacht in Pacifica. 3.1.: ganzer Tag San Francisco, morgens Muir Woods.
+Achtung
+Viele Wege in Big Sur sind nach den Bränden gesperrt, wer sie betritt, zahlt Strafe. Zu Pfeiffer Beach (Sycamore Canyon Road) dürfen keine Wohnmobile.
+Nacht
+Pfeiffer Big Sur
+
+Tag 17 · Sa 2.1. · Point Lobos, Monterey, Elkhorn Slough
+Fahrt
+Big Sur → Carmel 1 h, → Moss Landing 40 min
+Plan
+Früh zur Bixby Bridge und nach Point Lobos. Fahrzeuge über 21 ft dürfen dort weder fahren noch parken. Parken dürft ihr nur in ausgewiesenen Buchten am Highway 1, komplett neben der Fahrbahn und parallel, an mehreren Stellen gilt Parkverbot (Schilder beachten, sonst gibt es Strafzettel). Am besten vor 9:30 Uhr, dann ist noch Platz. Findet ihr nichts Legales: weiterfahren und die Zeit in Monterey nutzen. Von den Klippen sieht man im Winter oft Grauwale. Danach Whale-Watching ab Monterey oder Kajak zu den Seeottern in der Elkhorn Slough bei Moss Landing (mit der Flut fahren, vormittags vor dem Wind).
+Bei Regen
+Monterey Bay Aquarium oder die Elkhorn Slough Safari im Pontonboot (46 USD).
+Nacht
+Monterey Bay (Sunset State Beach, Veterans Memorial Park in Monterey oder privat)
+
+Tag 18 · So 3.1. · Redwoods, Küste, San Francisco
+Fahrt
+Moss Landing → Santa Cruz 40 min, → Half Moon Bay 1,25 h, → Pacifica 30 min. Mit dem Wohnmobil gut 3 h.
+Plan
+Henry Cowell Redwoods bei Felton: Küstenmammutbäume sind die höchste Baumart der Welt. Nehmt euch hier eine längere Runde (2 bis 3 h) auf den Wegen am San Lorenzo River, Karte gibt es am Eingang. Alternative mit mehr Wildnis: Big Basin (S), seit dem Brand 2020 teilweise wieder offen, Parkplatz vorher reservieren. Danach den Highway 1 über Davenport und Pescadero nach Norden.
+Abend
+Wohnmobil in Pacifica abstellen und mit Uber zum Lands End Trail, zum Sonnenuntergang (ca. 17 Uhr) mit Blick auf die Golden Gate Bridge. An Lands End sind die Parkplätze knapp, und in Autos wird oft eingebrochen. Danach packen, putzen, Tanks leeren.
+Nacht
+San Francisco RV Resort in Pacifica
+
+Teil 7: San Francisco und Rückgabe (Tag 19)
+Tag 19 · Mo 4.1. · Rückgabe und Golden Gate
+Rückgabe
+Je nach Vermieter: Road Bear und El Monte in San Leandro (vor 10 Uhr), Cruise America in Newark, Roadsurfer in Millbrae nahe SFO. Montag ist Pendelverkehr, Puffer einplanen.
+Danach
+Mit Abnahme und Weg in die Stadt seid ihr gegen 11:30 Uhr frei. Gepäck einlagern (Apps wie Bounce oder Radical Storage). Mit Leihrädern über die Golden Gate Bridge nach Sausalito und mit der Golden Gate Ferry zurück zum Ferry Building (8,50 USD mit Kontaktloskarte). Das dauert rund 4 h und passt nur, wenn euer Flug gegen 20 Uhr oder später geht. Sonst: zu Fuß ein Stück auf die Brücke ab dem Welcome Center, Crissy Field, Ferry Building.
+Besser, falls möglich
+Fragt den Vermieter, ob eine Rückgabe am So 3.1. geht. Dann eine Hotelnacht in San Francisco, und der 4.1. ist ein freier Stadttag.
+Mit einem ganzen SF-Tag
+Ohne Pausentag in Big Sur habt ihr den 3.1. ganz: morgens Muir Woods mit dem Wohnmobil (Parkslot reservieren), dann Golden Gate mit Rad und Fähre, Lands End. Alcatraz am Vormittag, wenn es noch Tickets gibt.
+
+Pausentage auf einen Blick
+	•	20.12., Zion: langsamer Tag mit Leihrad am Pa'rus Trail. Schön, aber am Sonntag nicht ruhig.
+	•	26.12., Joshua Tree: nur 2 h Fahrt, Nachmittag zwischen den Felsen ohne Programm. Ruhig, wenn ihr ein Stück abseits der Parkplätze geht.
+	•	1.1., Big Sur: unsere Empfehlung. Zwei Nächte in Pfeiffer, Neujahr an der Küste.
+	•	Mit der LA-Variante (zwei Nächte) gewinnt ihr an der Küste noch einen Tag dazu.
+Was wir weglassen würden
+Sequoia, warum nicht: Mit dem Wohnmobil kommt man im Winter praktisch nur nach Grant Grove zum General Grant Tree. Auf dem Generals Highway wird von Fahrzeugen über 22 ft abgeraten, oft gilt Kettenpflicht, und viele Vermieter verbieten Ketten. Es kostet rund 1,5 Tage an der Küste. Die Küstenmammutbäume in Pfeiffer, Henry Cowell und Muir Woods liegen auf dem Weg.
+Sequoia, falls doch: 30.12. LA → Grant Grove (5,5 bis 6 h), 31.12. General Grant Tree und weiter nach Cambria (ca. 5 h). Dafür fallen Santa Barbara, Pismo, Montaña de Oro und der Pausentag weg, und der Nicht-Residenten-Zuschlag gilt auch dort (mit Jahrespass abgedeckt).
+Außerdem weglassen: Sedona (mit Wohnmobil mühsam, über Weihnachten voll, rote Felsen habt ihr schon), Yosemite, Mt. Baldy bei LA (im Winter vereist, im Dezember 2025 gab es tödliche Abstürze), Upper Antelope (im Dezember ohne Lichtstrahlen und teurer), Kajak auf dem Lake Powell (zu kalt, Wasserstand niedrig), Oatman an der Route 66 (enge Kehren).
+Andrang: wann wo wenig los ist
+	•	Am leersten ist es zum Sonnenaufgang: Horseshoe Bend, Fire Wave, Mather Point und Point Lobos sind früh fast leer.
+	•	Wochenenden: 19./20.12. in Zion vor 8 Uhr rein, 26.12. in Joshua Tree nur mit Reservierung, 2./3.1. an der Küste früh los.
+	•	Zwischen Weihnachten und Neujahr ist Hochsaison. Ab 26.12. fährt in Zion der Feiertags-Shuttle, da seid ihr schon weg.
+	•	Antelope Canyon: die erste Tour des Tages buchen oder gleich Canyon X.
+	•	Die ruhigsten Orte der Reise: Kolob Canyons, Toadstools am späten Nachmittag, Hole-in-the-Wall, Big Sur an Neujahr.
+Sterne
+	•	18. bis 21.12.: Der Mond geht nach Mitternacht unter. Wer gegen 5 Uhr rausgeht, hat bis zur Dämmerung einen dunklen Himmel, in Zion, Valley of Fire oder Bryce.
+	•	22. bis 28.12.: Der Mond ist hell (Vollmond am Abend des 23.12.). Gut für Mondspaziergänge, schlecht für die Milchstraße.
+	•	Ab 29.12.: Die Abende sind wieder mondfrei, an Silvester bis etwa 2 Uhr. Gut für Montaña de Oro und Big Sur, falls der Himmel klar ist.
+Winter und Wohnmobil
+	•	Frost: Am Grand Canyon und in Bryce wird es nachts bis −12 °C. Leitungen können einfrieren, Frostschäden zahlt laut den Bedingungen von Road Bear der Mieter, und auch Vollkasko-Pakete schließen sie meist aus. Unsere Empfehlung, die auch DeepSeek und Qwen teilen: das Fahrzeug winterfest übernehmen (Leitungen leer, Frostschutz drin), mit Kanisterwasser leben und die Toiletten der Campingplätze nutzen. Das nimmt das teuerste Risiko der Reise raus und spart Propan. Geht das nicht, gilt Folgendes.
+	•	Heizung nachts durchlaufen lassen, mindestens auf 12 °C. Schranktüren an Spüle und Bad offen, Wasserpumpe nachts aus, Dachluke einen Spalt offen gegen Kondenswasser.
+	•	Wasser am Grand Canyon (Schätzung): Ohne Duschen braucht ihr zu viert rund 120 l für zweieinhalb Tage. Ein Frischtank im C25 fasst etwa 110 bis 150 l, mit 2 bis 3 Kanistern wird es entspannt.
+	•	Propan (Schätzung): Ein Class C hat meist einen Tank um 10 Gallonen (ca. 38 l). Bei −10 °C gehen pro Nacht 8 bis 12 l weg. Zwei Frostnächte schafft ein voller Tank, danach in der Mojave kommt eine dritte kalte Nacht, und an Weihnachten füllt niemand nach. Darum in Page voll machen und am 26.12. in Twentynine Palms nachfüllen.
+	•	Batterie: Das Gebläse der Heizung leert eine Standard-Bordbatterie in etwa einer Frostnacht. Den Generator in jedem erlaubten Zeitfenster laufen lassen und den Fahrzeugtank über halb voll halten, sonst schaltet der Generator ab. Generatorstunden kosten bei vielen Vermietern extra.
+	•	Feiertage: Am 24.12. schließen die Läden früh, am 25.12. sind fast alle zu. Am 1.1. ist das meiste offen. Die Vermietstationen haben am 25.12. und 1.1. geschlossen.
+	•	Zeitzonen: Nevada und Kalifornien haben Pazifik-Zeit, Utah und Arizona (auch die Navajo Nation) im Winter eine Stunde später.
+	•	Gesperrt für euer Wohnmobil: Zion-Tunnel, Hermit Road (ab 22 ft), Valley Drive im Monument Valley, Point Lobos (über 21 ft), Artists Drive (über 25 ft), Sycamore Canyon Road zu Pfeiffer Beach, die Parkplätze an Getty Center und Getty Villa, alle Schotterstraßen laut Mietvertrag.
+	•	Kein Netz in Zion Canyon, auf Navajo-Land, in der Mojave und in Big Sur. Offline-Karten und die NPS-App vorher laden.
+	•	Straßenlage: UDOT (Utah), az511.gov (Arizona), Caltrans QuickMap (Kalifornien).
+Tiere unterwegs
+Tier
+Wo
+Chance
+See-Elefanten mit Jungen
+Piedras Blancas bei San Simeon
+sehr sicher
+Seelöwen
+Monterey, Pier 39 in San Francisco
+sehr sicher
+Seeotter
+Morro Bay, Elkhorn Slough, Monterey
+sehr wahrscheinlich
+Wapitis (Elk)
+Grand Canyon Village, Desert View Drive
+wahrscheinlich
+Grauwale
+Point Lobos, Kirk Creek, Whale-Watching ab Monterey
+möglich, der Bestand ist derzeit sehr niedrig
+Monarchfalter
+Pismo Beach
+wenige
+Kondore
+Big Sur, Grand Canyon
+mit Glück, Fernglas mitnehmen
+
+Sonnenzeiten
+Ortszeit, flacher Horizont. In Canyons wird es früher dunkel.
+Ort
+um den 17.12.
+um den 31.12.
+Las Vegas
+6:46–16:28
+6:51–16:36
+Zion
+7:40–17:17
+7:46–17:25
+Page
+7:33–17:11
+7:39–17:19
+Grand Canyon
+7:33–17:16
+7:39–17:24
+Joshua Tree
+6:44–16:37
+6:50–16:45
+Los Angeles
+6:52–16:46
+6:58–16:54
+Big Sur
+7:13–16:54
+7:18–17:02
+San Francisco
+7:19–16:53
+7:25–17:01
+
+
+Quellen
+Abgerufen Ende Oktober und Anfang November 2026. Öffnungszeiten, Sperrungen und Preise ändern sich, kurz vor der Reise noch einmal prüfen.
+	•	Zion, Regeln für große Fahrzeuge und Tunnel: https://www.nps.gov/zion/planyourvisit/large-vehicles.htm
+	•	Zion, Shuttle-Zeiten: https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm
+	•	Zion, The Narrows: https://www.nps.gov/zion/planyourvisit/thenarrows.htm
+	•	Zion, Angels-Landing-Permits: https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm
+	•	Zion, Watchman Campground: https://www.recreation.gov/camping/campgrounds/232445
+	•	Zion Adventures, Trockenanzüge: https://www.zionadventures.com/narrows.html
+	•	NPS, Gebühren für Nicht-Residenten: https://www.nps.gov/aboutus/nonresident-fees.htm
+	•	NPS, Jahrespässe: https://www.nps.gov/findapark/passes.htm
+	•	Grand Canyon, Wasserlage: https://home.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+	•	Grand Canyon, Mather Campground: https://www.recreation.gov/camping/campgrounds/232490
+	•	Grand Canyon, Hermit Road: https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+	•	Grand Canyon, Grandview Trail: https://www.nps.gov/grca/planyourvisit/upload/GrandviewTrail.pdf
+	•	Grand Canyon, South Kaibab Trail: https://www.nps.gov/grca/planyourvisit/upload/SouthKaibabTrail.pdf
+	•	Bryce, Campingplätze: https://www.nps.gov/brca/planyourvisit/campgrounds.htm
+	•	Valley of Fire, Broschüre: https://parks.nv.gov/uploads/documents/Valley_of_Fire_Brochure_2025.pdf
+	•	Valley of Fire, Sperrung der Westeinfahrt: https://parks.nv.gov/news/temporary-closure-of-the-west-entrance-at-valley-of-fire
+	•	RV Travel, Grand Canyon im September 2026: https://www.rvtravel.com/grand-canyon-water-crisis-leaves-rv-park-closed-dry-camping-restricted/
+	•	BLM, Wire Pass: https://www.blm.gov/visit/wire-pass
+	•	Page, Antelope Canyon: https://www.pagearizona.com/antelope-canyon
+	•	Horseshoe Bend, Parkgebühren: https://horseshoebend.com/parking-fees/
+	•	Monument Valley: https://navajonationparks.org/tribal-parks/monument-valley/
+	•	Mojave, aktuelle Lage: https://www.nps.gov/moja/planyourvisit/conditions.htm
+	•	Mojave, Camping: https://www.nps.gov/moja/planyourvisit/camping.htm
+	•	Mojave, Rings Loop: https://www.nps.gov/moja/planyourvisit/rings-loop.htm
+	•	Joshua Tree, Campingplätze: https://www.nps.gov/jotr/planyourvisit/campgrounds.htm
+	•	Joshua Tree, Ryan Mountain: https://www.nps.gov/thingstodo/hike-ryan-mountain.htm
+	•	Death Valley, aktuelle Lage: https://www.nps.gov/deva/planyourvisit/conditions.htm
+	•	Death Valley, Sidewinder Canyon: https://www.nps.gov/deva/planyourvisit/sidewinder-canyon.htm
+	•	Griffith Observatory: https://griffithobservatory.lacity.gov/visit/
+	•	Getty Center: https://www.getty.edu/visit/center/parking-and-transportation/
+	•	Dockweiler RV Park: https://beaches.lacounty.gov/dockweiler-rv-park/
+	•	Santa Monica Mountains, Schließungen bei Red Flag Warning: https://home.nps.gov/samo/learn/management/park-closures-during-red-flag-warnings.htm
+	•	LA County, Sperrungen nach Bränden: https://trails.lacounty.gov/Alert/4270/eaton-fire-closures-and-palisades-fire-closures
+	•	SoCal Hiker, Burbank Peak bis Mt. Lee: https://socalhiker.net/hiking-burbank-peak-cahuenga-peak-mt-lee-the-hollywood-sign/
+	•	Caltrans, Straßenlage Highway 1: https://roads.dot.ca.gov/?roadnumber=Ca+1
+	•	KSBY, Highway 1 wieder offen: https://www.ksby.com/news/local-news/highway-1-on-big-sur-coast-fully-reopens-after-closures-due-to-fires
+	•	Pfeiffer Big Sur State Park: https://www.parks.ca.gov/?page_id=570
+	•	State Parks, Wiedereröffnung Pfeiffer: https://www.parks.ca.gov/NewsRelease/1594
+	•	Julia Pfeiffer Burns State Park: https://parks.ca.gov/?page_id=578
+	•	Big Sur, gesperrte Wege: https://bigsurtrailmap.net/closure_info.html
+	•	Point Lobos: https://www.pointlobos.org/info/
+	•	Muir Woods, große Fahrzeuge: https://gomuirwoods.com/oversized
+	•	Golden Gate Ferry, Preise: https://www.goldengate.org/ggt--ggf-regional-fares-increase-july-1-2026/
+	•	See-Elefanten Piedras Blancas: https://www.kcbx.org/central-coast-news/2026-01-05/elephant-seal-birthing-mating-season-underway-at-san-simeon-beaches
+	•	Monarchfalter, Zählung 2025: https://xerces.org/press/western-monarch-numbers-remain-at-historic-low
+	•	Sequoia, Fahrzeugbeschränkungen: https://www.nps.gov/seki/planyourvisit/vehicle-restrictions.htm
+	•	Hearst Castle, Tickets: https://hearstcastle.org/reserve/ticket-information/
+	•	Road Bear, Mietbedingungen: https://roadbearrv.com/de/travel-info/rentals-reservations
+	•	Cruise America, Las Vegas: https://www.cruiseamerica.com/rv-rental-locations/nevada/las-vegas
+	•	Roadsurfer, San Francisco: https://roadsurfer.com/rv-rental/usa/california/san-francisco/
+	•	CRFB, Haushaltsfristen 2027: https://www.crfb.org/blogs/appropriations-watch-fy-2027

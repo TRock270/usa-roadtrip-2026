@@ -1,0 +1,2025 @@
+nights:
+  '2026-12-18':
+  - options:
+    - vof-atlatl
+    - lv-echobay
+    - lv-rvpark
+    - lv-sandhollow
+    - lv-mesquite
+    - lv-quailcreek
+    note: 'Wenn ihr Valley of Fire auf den 18.12. legt: Atlatl Rock (reservenevada.com, mindestens 72 h vorher reservieren,
+      also bis 15.12.). Wird die Übernahme spät, bleibt ein RV-Park in Las Vegas (Sam''s Town KOA, Oasis). Fahrt
+      ihr direkt Richtung Zion und es wird dunkel: Sand Hollow (Hurricane) oder Quail Creek.'
+    region: lasvegas
+  - options:
+    - zion-watchman-cg
+    - zion-springdale-private
+    - zion-river-resort
+    - zion-west-rv
+    - lv-sandhollow
+    - zion-blm-hurricane-cliffs
+    note: Watchman auf recreation.gov zuerst versuchen, sonst Zion Canyon Campground (Springdale) oder Zion River
+      Resort. Auf dem Weg von Las Vegas Zions West (Leeds) oder Sand Hollow. BLM nur Notfall, Schotter.
+    region: zion
+  '2026-12-19':
+  - options:
+    - zion-watchman-cg
+    - zion-springdale-private
+    - zion-river-resort
+    - lv-sandhollow
+    - zion-willowwind
+    note: Zwei Nächte am selben Platz sparen Einrichten. Trockenanzüge am Vortag holen.
+    region: zion
+  '2026-12-20':
+  - options:
+    - kanab-rv-corral
+    - kanab-hitch-n-post
+    - kanab-crazy-horse
+    - kanab-coral-pink-cg
+    note: Nur relevant, wenn ihr Zion am 20.12. mit dem Tunnelverbot Richtung Kanab verlasst (ca. 2 h) oder vom
+      Joker Bryce kommt. Sonst übernachtet ihr noch in Zion. Kanab ist bequemer für den 21.12., weil die Slot-Tour
+      dort startet. Alle vier telefonisch bestätigen.
+    region: kanab
+  - options:
+    - zion-watchman-cg
+    - zion-springdale-private
+    - zion-river-resort
+    - bryce-north-cg
+    - bryce-rubys-rv
+    note: Mit Joker Bryce stattdessen North Campground (reservieren) oder Ruby's Winterbereich.
+    region: zion
+  '2026-12-21':
+  - options:
+    - page-wahweap-cg
+    - page-lake-powell-cg
+    - page-lone-rock
+    - page-walmart
+    note: Ankunft nach Toadstools ca. 17:30 in der Dämmerung. Wahweap oder Page Lake Powell vorher anrufen (Rezeption
+      schließt früh). Lone Rock und Walmart als Rückfall ohne Reservierung. Wer in Kanab bleibt, nimmt Kanab RV
+      Corral oder Hitch'n Post.
+    region: kanab
+  - options:
+    - zion-watchman-cg
+    - zion-river-resort
+    - zion-willowwind
+    - bryce-north-cg
+    - lv-sandhollow
+    note: Meist geht es ab dem 21.12. nach Kanab oder Page, die Plätze dort stehen unter Kanab und Page. Hier nur
+      Zion und Bryce, falls ihr verlängert.
+    region: zion
+  '2026-12-22':
+  - options:
+    - gc-cameron-trading-post-rv
+    - gc-flagstaff-koa
+    - gc-camper-village
+    - gc-williams-railway-rv
+    - gc-mather-cg
+    note: Diese Nacht ist am Rand der Region, falls ihr Page früh verlasst. Cameron liegt ein Stück vor dem Desert
+      View und dauert nur 1,5 h bis zum Canyon.
+    region: grandcanyon
+  - options:
+    - page-wahweap-cg
+    - page-lake-powell-cg
+    - page-walmart
+    - page-lone-rock
+    note: 'Zweite Nacht Page: in einem Park mit Strom bleiben, weil ihr Tanks füllt und Propan prüft. Walmart nur
+      nach Rückfrage im Laden.'
+    region: kanab
+  '2026-12-23':
+  - options:
+    - gc-mather-cg
+    - gc-trailer-village
+    - gc-camper-village
+    - gc-williams-railway-rv
+    - gc-kaibab-dispersed
+    note: 'Mather: 15 Plätze ohne Reservierung ab 8 Uhr, besser vorher auf recreation.gov (232490) schauen. Trailer
+      Village hat Vollanschluss, anrufen. Kaibab-Dispersed nur im Notfall.'
+    region: grandcanyon
+  - options:
+    - mv-gouldings-cg
+    - mv-view-cg
+    - page-wahweap-cg
+    - page-lake-powell-cg
+    - page-walmart
+    note: 'Nur wenn der Joker Monument Valley gilt: Goulding''s anrufen (Winter?), The View mit 24 ft vermutlich
+      zu kurz oder zu. Fällt Monument Valley aus, nehmt die Page-Optionen. Normalplan: Mather im Grand Canyon (siehe
+      Region grandcanyon).'
+    region: kanab
+  '2026-12-24':
+  - options:
+    - moj-hitw-cg
+    - moj-needles-desert-view
+    - moj-needles-koa
+    - dv-furnace-creek-cg
+    - jt-black-rock-cg
+    - jt-cottonwood-cg
+    note: 'Heiligabend ist laut Zeitplan am Grand Canyon (Mather), die Wüste kommt erst am 25.12. Falls ihr früher
+      los wollt: Hole-in-the-Wall (29 Plätze frei) oder Needles. Joshua Tree ist ab Grand Canyon 7+ h entfernt,
+      Black Rock hat 15 Plätze frei, Cottonwood 31. Furnace Creek hat nur noch Platz 046 (62 ft). Kostenlose legale
+      Wohnmobil-Option auf Asphalt für diese Nacht nicht gefunden.'
+    region: mojave
+  - options:
+    - gc-mather-cg
+    - gc-trailer-village
+    - gc-camper-village
+    - gc-williams-koa
+    - gc-williams-canyon-motel-rv
+    note: 'Heiligabend: Mather und Trailer Village bleiben ohne Umzug, spätere Ankunft vermeiden. Reserve ist Tusayan
+      (15 min).'
+    region: grandcanyon
+  '2026-12-25':
+  - options:
+    - moj-hitw-cg
+    - moj-needles-desert-view
+    - moj-needles-koa
+    - jt-black-rock-cg
+    - jt-indian-cove-cg
+    - jt-cottonwood-cg
+    - dv-sunset-cg
+    - dv-stovepipe-wells-cg
+    note: 'Standard: Hole-in-the-Wall reservieren (jetzt noch 29 Plätze, recgov 10332664). Fällt die Essex Road
+      aus, Needles. Joshua Tree: Black Rock 12 Plätze, Indian Cove 3, Cottonwood 27. Death Valley nur als Joker:
+      Furnace Creek hat keinen RV-Platz mehr, Sunset und Stovepipe sind FCFS. Kostenlos und legal mit Wohnmobil
+      wurde für diese Nacht nichts auf Asphalt gefunden (Dispersed in der Preserve nur an Schotterstraßen).'
+    region: mojave
+  - options:
+    - gc-williams-railway-rv
+    - gc-williams-koa
+    - gc-flagstaff-koa
+    - gc-cameron-trading-post-rv
+    note: Geplant ist die Mojave (Hole-in-the-Wall), daher gelten diese Plätze nur, wenn ihr am Canyon länger bleibt.
+      Für die Mojave siehe Region mojave.
+    region: grandcanyon
+  '2026-12-26':
+  - options:
+    - jt-black-rock-cg
+    - jt-cottonwood-cg
+    - jt-blm-south
+    - jt-hidden-valley-cg
+    - jt-white-tank-cg
+    - jt-belle-cg
+    - jt-jtlake-rv
+    - jt-29palms-rv-resort
+    - jt-palmsprings-koa
+    - jt-banning-koa
+    - jt-yucaipa-regional-park
+    - jt-tortoise-rock-casino
+    - dv-lone-pine-boulder-creek
+    - dv-ridgecrest-rv
+    - dv-mojave-spaceport-rv
+    note: 'Stand 7.12.: Jumbo Rocks, Ryan, Indian Cove 0 freie Plätze. Black Rock hat noch 3 Standardplätze (043
+      mit 35 ft Pull-through, 004 mit 28 ft, 071), Cottonwood 16 (B02 hat 26 ft, viele nur 20 ft). Jetzt buchen.
+      Für den LAX-Tag am Sonntag: Black Rock oder Cottonwood sind die besten Plätze im Park. Sicherer ist Palm Springs,
+      Banning oder Yucaipa. Death Valley Joker: Lone Pine, Ridgecrest oder Mojave.'
+    region: mojave
+  '2026-12-27':
+  - options:
+    - la-dockweiler-rv
+    - la-hollywood-rv-park
+    - la-sycamore-canyon-cg
+    - la-malibu-surf-outpost
+    - la-bolsa-chica
+    note: 'Zuerst Dockweiler anrufen (310-322-4951, Mo–Fr 9–17 Uhr PT, also heute bis Freitag): 3 Nächte Pflicht
+      über Feiertage, ist 27.–30.12. frei? Das ließe nur 3 Nächte für 30.12.–1.1. (Küste und Bay Area) übrig. Dockweiler
+      hat den Vorteil, dass der Uber zum LAX nur ca. 10–20 min dauert. Ohne Dockweiler: Hollywood RV Park (Van Nuys),
+      Uber zum LAX 45–60 min, dafür näher an Griffith. Sycamore Canyon ist weit vom LAX (ca. 55 Meilen).'
+    region: losangeles
+  '2026-12-28':
+  - options:
+    - cc-el-capitan-sb
+    - cc-refugio-sb
+    - cc-carpinteria-sb
+    - cc-sb-sunrise-rv
+    note: Nur nötig, wenn ihr am 28.12. schon aus LA losfahrt (LA → Carpinteria 2–2,5 h). El Capitán und Refugio
+      sind im Winter ohne Reservierung, mit 25–26 ft knapp (Grenze 30 ft). Carpinteria und Sunrise RV vorab buchen.
+      Gaviota SP ist zu.
+    region: centralcoast
+  - options:
+    - la-sycamore-canyon-cg
+    - la-malibu-surf-outpost
+    - la-malibu-creek-cg
+    - la-dockweiler-rv
+    - la-hollywood-rv-park
+    - la-faria-beach
+    - la-rincon-parkway
+    note: Leo Carrillo und Thornhill Broome sind laut Parkseite geschlossen, Emma Wood (North Beach) ebenfalls.
+      Sycamore Canyon bis 31 ft per ReserveCalifornia 694 ist der Staatsplatz mit der besten Chance. Malibu Creek
+      hat 30 ft Grenze und Lotterie. Bei Variante 1 (weiter Richtung Küste) könnt ihr schon nach Ventura (Faria,
+      Rincon) fahren.
+    region: losangeles
+  '2026-12-29':
+  - options:
+    - bs-kirk-creek-cg
+    - bs-plaskett-creek-cg
+    - bs-pfeiffer-big-sur-cg
+    - bs-big-sur-campground
+    - bs-riverside-campground
+    note: Kirk Creek und Plaskett (USFS) sind wegen des Plaskett Fire unklar, Pfeiffer ist verfügbar solange Plätze
+      offen sind. Kein legales kostenloses Wildcamping an der Küste, Forest Order verbietet es.
+    region: bigsur
+  - options:
+    - cc-pismo-north-beach
+    - cc-pismo-coast-village
+    - cc-oceano-cg
+    - cc-sb-sunrise-rv
+    - cc-el-capitan-sb
+    note: Pismo North Beach (Dump am Eingang) zuerst in ReserveCalifornia versuchen, bei Vollbelegung Pismo Coast
+      Village anrufen. Oceano Dunes Strandcamping fällt wegen Sandfahrt weg.
+    region: centralcoast
+  - options:
+    - la-faria-beach
+    - la-rincon-parkway
+    - la-dockweiler-rv
+    - la-hollywood-rv-park
+    - la-sycamore-canyon-cg
+    note: Nur relevant für Variante 2 (zwei Nächte in LA und am 29.12. noch in LA oder Ventura). Rincon Parkway
+      ohne Anschlüsse, aber günstig, Faria mit teils Hookups. Beide über die Website des Countys buchen, Stand 7.12.
+      keine Verfügbarkeit gesehen.
+    region: losangeles
+  '2026-12-30':
+  - options:
+    - bs-pfeiffer-big-sur-cg
+    - bs-big-sur-campground
+    - bs-riverside-campground
+    - bs-fernwood
+    - mty-marina-dunes-rv
+    - mty-laguna-seca
+    note: Pfeiffer zuerst. Als Rückfall Monterey-Seite. Kein DoD-Platz nutzen.
+    region: bigsur
+  - options:
+    - cc-morro-bay-sp
+    - cc-morro-dunes-rv
+    - cc-morro-strand-sb
+    - cc-islay-creek
+    - cc-pismo-north-beach
+    note: Morro Bay SP (Strom, Dump, 35 ft) ist die erste Wahl, Morro Strand nur mit Elektroplatz, Islay Creek nur
+      wenn die Länge passt. Morro Dunes RV als privater Ersatz. In der Feiertagswoche ohne Reservierung kaum Chancen
+      auf State-Park-Plätze, daher jetzt buchen.
+    region: centralcoast
+  '2026-12-31':
+  - options:
+    - mty-moss-landing-koa
+    - mty-marina-dunes-rv
+    - mty-carmel-river-rv
+    - bs-kirk-creek-cg
+    - bs-riverside-campground
+    - mty-laguna-seca
+    note: Pfeiffer am 31.12. ausgebucht. Monterey-Seite für First Night oder KOA-Silvester. Veterans Park und Monterey
+      Pines fallen aus.
+    region: bigsur
+  - options:
+    - cc-san-simeon-creek
+    - cc-washburn
+    - cc-morro-bay-sp
+    - cc-morro-dunes-rv
+    note: 'Wenn Big Sur (Pfeiffer) zu ist oder Highway 1 gesperrt: Nacht bei San Simeon oder Cambria. Pfeiffer ist
+      die Hauptoption (Region bigsur), hier nur Ausweichplätze.'
+    region: centralcoast
+  '2027-01-01':
+  - options:
+    - sf-pacifica-rv
+    - sc-half-moon-bay-sb
+    - sc-new-brighton-sb
+    - sf-chabot-cg
+    - sc-coyote-valley-rv
+    - sc-costanoa-rv
+    note: Nahe an Newark (Rückgabe 2.1. bis 16:00). Hwy-1-Kette über Pacifica lässt morgens Zeit. Chabot nur Teilbetrieb.
+    region: bigsur
+  - options:
+    - sf-pacifica-rv
+    - sf-candlestick-rv
+    - sf-marin-park-rv
+    - sf-coyote-point-cg
+    note: 'Hauptannahme Rückgabe in Newark: Pacifica oder Candlestick, je ca. 1 h zur Station. Marin Park passt
+      nur, wenn ihr Muir Woods am 1.1. macht. Chabot ist von Nov bis März zu, Coyote Point im Januar wahrscheinlich
+      zu. Für Silvester und Neujahr Plätze telefonisch buchen.'
+    region: sanfrancisco
+day_ideas:
+  '2026-12-16':
+  - date: '2026-12-16'
+    title: Ankunft in Las Vegas
+    options:
+    - label: 'A: Strip am Abend'
+      text: Bellagio-Brunnen, Sphere von außen, Essen im Hotel oder Food Court. Kurze Wege zu Fuß, Taxis für Fremont.
+      place_ids:
+      - lv-strip-abend
+    region: lasvegas
+  '2026-12-17':
+  - date: '2026-12-17'
+    title: Freier Tag in Las Vegas (Do)
+    options:
+    - label: 'A: Valley of Fire per Tagesmietwagen'
+      text: 7-Sitzer ab Strip, 1,25 h hin über die Osteinfahrt (Westeinfahrt Do zu). Fire Wave, Seven Wonders, White
+        Domes, Elephant Rock, Mouse's Tank. Rückfahrt mit Sonnenuntergang um 16:30. Das entlastet den Freitag.
+      place_ids:
+      - lv-vof-mietwagen
+      - vof-firewave
+      - vof-whitedomes
+      - vof-mousestank
+      - vof-elephantrock
+      - vof-osteinfahrt
+    - label: 'B: Valley of Fire per Tour'
+      text: Ca. 99–152 USD p. P., Abholung im Hotel 7–7:30 Uhr. Kein Fahrer nötig, aber weniger Wanderzeit.
+      place_ids:
+      - lv-vof-tour
+    - label: 'C: Red Rock Canyon'
+      text: Zeitfenster-Ticket auf recreation.gov, Calico Tanks, Ice Box Canyon. Näher als Valley of Fire, aber
+        ohne Auto schwerer zu erreichen.
+      place_ids:
+      - lv-redrock
+      - lv-calico-tanks
+    - label: 'D: Hoover Dam'
+      text: Dam Tour 40 USD p. P., 2–3 h. Mit Taxi oder Kombitour.
+      place_ids:
+      - lv-hoover
+    - label: 'E: Stadt und Abend'
+      text: Fremont Street, Sphere, Show. Essen in der Fremont East Area.
+      place_ids:
+      - lv-strip-abend
+      - lv-rei
+    region: lasvegas
+  '2026-12-18':
+  - date: '2026-12-18'
+    title: Übernahme und Weiterfahrt (Fr)
+    options:
+    - label: 'A: Valley of Fire war schon am 17.12.'
+      text: Übernahme 8:30 in Henderson, Einweisung bis ca. 10:30, Einkauf 1 h, Abfahrt ca. 11:30. Henderson bis
+        Hurricane ca. 1,9 h, bis Springdale ca. 2,6 h. Ankunft in Zion ca. 14:30 Utah-Zeit, vor Sonnenuntergang
+        17:17. Pa'rus Trail am Abend.
+      place_ids:
+      - gen-rental-henderson
+      - lv-einkauf
+      - hurricane-stgeorge-einkauf
+    - label: 'B: Valley of Fire nachmittags, Nacht Atlatl Rock'
+      text: Abfahrt ca. 11:30, Henderson bis Westeinfahrt (Exit 75) ca. 1 h, Ankunft ca. 12:30. Fire Wave und White
+        Domes in 3 h, Sonnenuntergang 16:30. Nacht Atlatl Rock mit Reservierung, Zion erst am 19.12. (Narrows verschiebt
+        sich). Ihr müsst am 15.12. buchen.
+      place_ids:
+      - vof-atlatl
+      - vof-firewave
+      - vof-whitedomes
+      - gen-rental-henderson
+    - label: 'C: Valley of Fire auslassen'
+      text: Abfahrt ca. 11:30, Henderson bis Springdale ca. 2,6 h (Utah +1 h), Ankunft ca. 15:15, Sonnenuntergang
+        17:17. Nacht Zion oder bei Hurricane (Sand Hollow). Einkauf im Hurricane Walmart.
+      place_ids:
+      - gen-rental-henderson
+      - hurricane-stgeorge-einkauf
+      - lv-sandhollow
+    region: lasvegas
+  - date: '2026-12-18'
+    title: Anreise Zion, Trockenanzüge, Abendspaziergang
+    options:
+    - label: 'A: Direkt nach Zion'
+      text: Einkauf in Hurricane, Watchman beziehen, Trockenanzüge bis 18 Uhr bei Zion Adventures abholen, dann
+        Pa'rus Trail zum Sonnenuntergang (ca. 17:13).
+      place_ids:
+      - hurricane-stgeorge-einkauf
+      - zion-watchman-cg
+      - zion-adventures-trockenanzug
+      - zion-parus
+    - label: 'B: Kurzer Weg Watchman Trail'
+      text: Stattdessen Watchman Trail ab dem Visitor Center, 2 h.
+      place_ids:
+      - extra-watchman-trail
+    region: zion
+  '2026-12-19':
+  - date: '2026-12-19'
+    title: 'Zion: The Narrows'
+    options:
+    - label: 'A: Narrows bis Wall Street'
+      text: 'Vorher bis 15 Uhr Lotterie für Angels Landing am 20.12. beantragen. Pegel prüfen (7.12.: 77 cfs, Sperrung
+        ab 150). Mit Trockenanzug 5-6 h.'
+      place_ids:
+      - zion-narrows
+      - zion-al-lotterie
+      - zion-riverside-walk
+    - label: 'B: Narrows zu'
+      text: Scout Lookout und Emerald Pools heute, Narrows morgen.
+      place_ids:
+      - zion-scout-lookout
+      - zion-emerald-pools
+    region: zion
+  '2026-12-20':
+  - date: '2026-12-20'
+    title: 'Zion: Angels Landing oder Alternativen'
+    options:
+    - label: 'A: Mit Permit'
+      text: 'Angels Landing, 8,7 km, früh, Spikes. Zeit 4-5 h. Zion mit 3 Nächten: zweiter Tag in Zion.'
+      place_ids:
+      - zion-angels-landing
+    - label: 'B: Ohne Permit'
+      text: Scout Lookout plus Emerald Pools.
+      place_ids:
+      - zion-scout-lookout
+      - zion-emerald-pools
+    - label: 'C: Kolob Canyons'
+      text: Taylor Creek, ruhig, 45 Minuten Anfahrt.
+      place_ids:
+      - zion-kolob-taylor
+      - zion-kanarra
+    - label: 'D: Pausentag'
+      text: Leihräder, Pa'rus Trail, Essen in Springdale.
+      place_ids:
+      - zion-pausentag-springdale
+      - zion-parus
+      - zion-springdale-essen
+    - label: 'E: Joker Bryce'
+      text: Kolob, dann SR-20 nach Bryce, Sunset Point, Nacht im North Campground.
+      place_ids:
+      - zion-kolob-taylor
+      - bryce-sr20
+      - bryce-sunset-point
+      - bryce-north-cg
+    region: zion
+  '2026-12-21':
+  - date: '2026-12-21'
+    title: Zion, Kanab, Toadstools, Page
+    options:
+    - label: 'A: Slot-Tour am Mittag, Toadstools am Nachmittag'
+      text: 'Zion ca. 7:15 los, Kanab ca. 9:30 Uhr (Springdale–Kanab ca. 136 km, 1,9 h Auto, mit Wohnmobil ca. 2–2,25
+        h, wegen Tunnelverbot über La Verkin und SR-59). Ein Teil der Anbieter hat Abfahrten um 14:00, sonst Dreamland
+        anrufen. Danach Toadstools (Kanab–Toadstools 0,9 h, 15:00–16:30), dann 0,7 h nach Page, Ankunft ca. 17:30
+        bei Dämmerung (Sonnenuntergang ca. 17:10). Zeitzonen: Utah und Arizona im Winter gleich (MST).'
+      place_ids:
+      - kanab-peekaboo-tour
+      - kanab-toadstools
+      - page-wahweap-cg
+    - label: 'B: Ohne Tour, mit Pausen in Kanab'
+      text: Moqui Cave, Best Friends (Welcome Center 8–17 Uhr) und Coral Pink Dünen anstelle der Tour, danach Toadstools
+        und Page. Gut bei Regen oder Kälte.
+      place_ids:
+      - kanab-moqui-cave
+      - kanab-best-friends
+      - kanab-coral-pink-dunes
+      - kanab-toadstools
+    - label: 'C: Wire Pass als Tour'
+      text: Nur mit Shuttle/Tour ab Kanab und nur bei trockenem Wetter. House Rock Valley Road laut BLM (Okt. 2026)
+        mit Flutschäden. Vorher BLM Kanab +1 435-644-1200. Permit 6,50 USD p. P. Wenn die Straße zu ist, Variante
+        A oder B.
+      place_ids:
+      - kanab-wirepass
+    - label: 'D: Nacht in Kanab, früh nach Page'
+      text: Kanab übernachten (20. oder 21.12.), am 22.12. morgens 1,5 h nach Page und Horseshoe Bend zum Mittag
+        statt Sonnenaufgang.
+      place_ids:
+      - kanab-rv-corral
+      - kanab-coral-pink-cg
+      - page-horseshoe
+    region: kanab
+  - date: '2026-12-21'
+    title: Weiter nach Kanab oder Bryce-Tag
+    options:
+    - label: 'A: Zion 2 Nächte, Ausfahrt'
+      text: Über Hurricane, SR-59, AZ-389 nach Kanab (2-2,5 h), Toadstools, weiter Page.
+      place_ids:
+      - zion-tunnel-verbot
+    - label: 'B: Mit Bryce'
+      text: Sonnenaufgang Sunrise Point 7:42, Queen's Garden und Navajo Two Bridges, danach über US-89 nach Kanab
+        (ca. 1,75 h) und weiter nach Page.
+      place_ids:
+      - bryce-sunrise-point
+      - bryce-queens-navajo
+      - bryce-peekaboo-loop
+      - bryce-sterne
+    - label: 'C: Zion 3 Nächte, ohne Bryce'
+      text: Dritte Zion-Nacht, Pausentag, Abfahrt 22.12. (Page-Tag entfällt oder wird kürzer).
+      place_ids:
+      - zion-pausentag-springdale
+      - zion-watchman-cg
+    region: zion
+  '2026-12-22':
+  - date: '2026-12-22'
+    title: 'Page: Horseshoe Bend, Antelope, Versorgung'
+    options:
+    - label: 'A: Sonnenaufgang, Lower Antelope, Versorgung, Wahweap'
+      text: Horseshoe Bend zum Sonnenaufgang (ca. 7:35, 10 USD bar), Lower Antelope um ca. 9:30–11:00 (ca. 80–94
+        USD, vorher buchen), Nachmittag Großeinkauf, Dump, Wasser, Propan, Diesel. Zum Sonnenuntergang (ca. 17:10)
+        zum Wahweap Overlook.
+      place_ids:
+      - page-horseshoe
+      - page-lower-antelope
+      - page-safeway
+      - page-versorgung
+      - page-wahweap-overlook
+    - label: 'B: Canyon X statt Lower'
+      text: Weniger Leute, keine Leitern, Offroad-Anfahrt im Tourfahrzeug. Preis ca. 60–80 USD p. P.
+      place_ids:
+      - page-canyon-x
+    - label: 'C: Waterholes oder Rim Trail'
+      text: Waterholes Canyon (ca. 1,5 h, kurze Leitern) für Fans, sonst Rim Trail und Glen Canyon Dam am Nachmittag
+        ohne Kosten.
+      place_ids:
+      - page-waterholes
+      - page-rim-trail
+      - page-glen-canyon-dam
+    - label: 'D: Lone Rock am Abend'
+      text: Kurzer Ausflug zum Strand (22 km), nur bei trockenem Boden, Wohnmobil am festen Rand lassen. Übernachten
+        nur wenn der Tank voll ist.
+      place_ids:
+      - page-lone-rock
+    - label: 'E: Weihnachtseinkauf'
+      text: Safeway und Walmart öffnen am 24.12. früher zu, am 25.12. meist zu (S). Alles Nötige bis 23.12. kaufen,
+        Vorrat bis 26.12. Dump und Wasser vor dem Grand Canyon, dort ist die Entsorgung unklar.
+      place_ids:
+      - page-safeway
+      - page-walmart
+      - page-versorgung
+    region: kanab
+  '2026-12-23':
+  - date: '2026-12-23'
+    title: Desert View Drive zum Mather Point
+    options:
+    - label: 'A: Von Osten über den Desert View Drive'
+      text: 'Cameron/Page kommend ab Desert View: Watchtower (bis 16 Uhr), Navajo Point, Lipan Point mittags, dann
+        Moran und Grandview. Zum Sonnenuntergang (ca. 17:15) an den Yavapai Point oder Mather Point. Vollmond um
+        18:28 Uhr, Mondaufgang ca. zum Sonnenuntergang. Zeitpuffer für die Ankunft am Platz bis 16:30.'
+      place_ids:
+      - gc-desert-view-drive
+      - gc-desert-view-watchtower
+      - gc-lipan-point
+      - gc-mather-yavapai-sunset
+      - gc-vollmond
+      - gc-mather-cg
+    - label: 'B: Bei Schnee oder Sperrung der AZ-64'
+      text: Über Flagstaff und Williams (I-40, AZ-64 vom Süden) zum Platz, Rim Trail am Village statt Desert View.
+        Lieber früh einchecken.
+      place_ids:
+      - gc-rim-trail
+      - gc-trailer-village
+      - gc-camper-village
+    region: grandcanyon
+  - date: '2026-12-23'
+    title: Page oder Monument Valley, dann Grand Canyon
+    options:
+    - label: 'A: Normalplan, Page nach Desert View'
+      text: Page–Cameron 1,7 h (134 km), Cameron–Desert View 0,7 h (53 km), zusammen ca. 2,4 h Auto, mit Wohnmobil
+        ca. 2,75 h. Desert View Watchtower, Lipan Point, Mather (Region grandcanyon).
+      place_ids: []
+    - label: 'B: Joker Monument Valley'
+      text: 'Page–Monument Valley 202 km, 2,7 h Auto, mit Wohnmobil ca. 3 h. Ankunft ca. 12:00, Jeep-Tour nachmittags,
+        Nacht bei Goulding''s. Morgen Sonnenaufgang und weiter zum Grand Canyon: Monument Valley–Desert View 252
+        km, 3,3 h Auto, mit Wohnmobil ca. 3,8 h, nicht 2,5–3 h wie im ersten Plan.'
+      place_ids:
+      - mv-jeeptour
+      - mv-gouldings-cg
+      - mv-sunrise-view
+    region: kanab
+  '2026-12-24':
+  - date: '2026-12-24'
+    title: Heiligabend am Canyon
+    options:
+    - label: 'A: South Kaibab bis Ooh Aah Point oder Cedar Ridge'
+      text: Bus ab 8 Uhr zum Trailhead, Spikes und 1,5 l Wasser pro Person. Zurück bis 13 Uhr.
+      place_ids:
+      - gc-south-kaibab
+    - label: 'B: Grandview Trail bis Horseshoe Mesa oder Bright Angel bis 1,5 Mile'
+      text: Grandview ist eisig und steil, 4–5 h, nur mit Spikes. Bright Angel bis 1,5 Mile Resthouse ist kürzer.
+      place_ids:
+      - gc-grandview
+      - gc-bright-angel
+    - label: 'Nachmittag: Rim Trail oder Räder zum Hopi Point'
+      text: Rim Trail 1–2 h mit Trail of Time. Räder auf der Hermit Road, wenn der Verleih läuft (S). Heli ab Tusayan
+        als Option (ca. 290–450 USD p. P.).
+      place_ids:
+      - gc-rim-trail
+      - gc-hermit-rad
+      - gc-heli
+    - label: Heiligabend abends
+      text: Essen im El Tovar, Harvey House oder Maswik, vorher Reservierung (S). Danach Spaziergang mit Mond am
+        Rand oder Gottesdienst im Shrine of the Ages (S, Termin unklar). Arizona Steak House ist zu.
+      place_ids:
+      - gc-heiligabend
+      - gc-vollmond
+    region: grandcanyon
+  '2026-12-25':
+  - date: '2026-12-25'
+    title: 'Weihnachtstag: Grand Canyon in die Wüste'
+    options:
+    - label: 'A: Mojave, Hole-in-the-Wall'
+      text: 'Ab Mather 8:15, Williams, I-40, Kingman, Essex Road, Hole-in-the-Wall, ca. 300 Meilen, 6–6,5 h reine
+        Fahrt, mit Pausen 7 h. Tank in Williams oder Kingman. Essex Road: Ausspülungen, langsam, GPS nicht auf Schotter
+        folgen. Ankunft nach 15 Uhr, Rings Loop erst am 26.12.'
+      place_ids:
+      - moj-kingman-tanken
+      - moj-i40-fuel
+      - moj-essex-road
+      - moj-hitw-cg
+      - moj-rings-loop
+      - moj-seligman
+    - label: 'B: Rückfall Needles'
+      text: 'Wenn die Essex Road oder der Platz ausfällt: I-40 bis Needles (ca. 5 h ab Mather), RV-Park mit Vollanschluss,
+        Abend Essen im Ort.'
+      place_ids:
+      - moj-needles-desert-view
+      - moj-needles-koa
+    - label: 'C: Direkt nach Joshua Tree'
+      text: Ab Mather 7:45 bis Black Rock oder Indian Cove, ca. 7–7,5 h, dort Reservierungspflicht. Ihr kommt kurz
+        vor Sonnenuntergang an.
+      place_ids:
+      - jt-black-rock-cg
+      - jt-indian-cove-cg
+      - jt-cottonwood-cg
+    - label: 'D: Joker Death Valley'
+      text: Ab Mather 7:15 über Kingman, Hoover Dam, Pahrump nach Furnace Creek/Sunset, 8–9 h. Ankunft grenzwertig.
+      place_ids:
+      - dv-hoover-pahrump
+      - dv-sunset-cg
+      - dv-stovepipe-wells-cg
+      - dv-zabriskie
+    region: mojave
+  - date: '2026-12-25'
+    title: Mather Point Sonnenaufgang, Abfahrt Richtung Mojave
+    options:
+    - label: 'A: Sonnenaufgang 7:35, um 8:15 los, Hole-in-the-Wall'
+      text: Mather Point um 7:15, 8:15 Uhr los, Williams (Dump im KOA, falls offen), Kingman tanken, Hole-in-the-Wall,
+        Ankunft ca. 14:30–15 Uhr kalifornischer Zeit. Alles an Weihnachten leer, Läden meist zu.
+      place_ids:
+      - gc-sunrise-mather
+      - gc-dump-cameron-williams
+    - label: 'B: Needles als Rückfall'
+      text: 'Wenn die Essex Road nicht passierbar ist: bis Needles, ca. 4 h 15 min ab Mather.'
+      place_ids: []
+    - label: 'C: Death Valley über Las Vegas'
+      text: 'Nur als Joker: Grand Canyon bis Las Vegas ca. 4 h 45 min über Kingman und Hoover Dam, dann noch 2,5–3
+        h bis Death Valley. Zu lang für einen Tag im Hellen.'
+      place_ids: []
+    region: grandcanyon
+  '2026-12-26':
+  - date: '2026-12-26'
+    title: 'Samstag: Mojave, Amboy, Joshua Tree'
+    options:
+    - label: 'A: Rings Loop, Amboy, Joshua Tree'
+      text: 8 Uhr Rings Loop (1–1,5 h), dann Essex Road, I-40, Amboy Road nach Amboy (Roy's, Crater ca. 1,5–2 h),
+        weiter über Amboy Road nach Twentynine Palms, ca. 55 Meilen. Zusammen 4,5–5 h Fahrt. Nachmittag Ryan Mountain
+        oder Keys View, Sonnenuntergang ca. 16:50. Nacht Black Rock.
+      place_ids:
+      - moj-rings-loop
+      - moj-amboy
+      - moj-amboy-crater
+      - jt-ryan-mountain
+      - jt-keys-view
+      - jt-black-rock-cg
+    - label: 'B: Kurzer Weg, früher zum LAX'
+      text: Rings Loop auslassen, 8 Uhr los, I-40, Barstow, I-15 und I-10 oder direkt Richtung Palm Springs. Nacht
+        Banning/Yucaipa, Sonntag 2–2,5 h zum LAX.
+      place_ids:
+      - jt-banning-koa
+      - jt-yucaipa-regional-park
+      - jt-westrand-palmsprings
+    - label: 'C: Pausentag Joshua Tree'
+      text: 'Wer einen Platz im Park hat: Jumbo Rocks, Skull Rock, Barker Dam, Bouldern, Sonnenuntergang auf Ryan
+        Mountain. Cholla Cactus Garden und Cottonwood auf dem Weg zum Südausgang.'
+      place_ids:
+      - jt-pausentag
+      - jt-bouldern
+      - jt-skull-rock
+      - jt-barker-dam
+      - jt-cholla
+      - jt-arch-rock
+    - label: 'D: Joker Death Valley'
+      text: Vormittag Golden Canyon/Badwater/Sidewinder (je nach Status), 11:30 los über Panamint Valley nach Lone
+        Pine, Ankunft vor Dunkelheit. Siehe Joker.
+      place_ids:
+      - dv-golden-canyon
+      - dv-badwater
+      - dv-sidewinder
+      - dv-lone-pine
+    region: mojave
+  '2026-12-27':
+  - date: '2026-12-27'
+    title: 'Sonntag: früh zum LAX'
+    options:
+    - label: 'A: Von Black Rock / Cottonwood'
+      text: 'Start 6:30, I-10 West, Ankunft am LAX 10–11:30 bei normalem Verkehr. Rückreiseverkehr baut sich ab
+        9–10 Uhr auf: 11:30 im Stau. Mit Puffer: bis 11 Uhr am Flughafen.'
+      place_ids:
+      - jt-black-rock-cg
+      - jt-cottonwood-cg
+      - jt-westrand-palmsprings
+    - label: 'B: Von Palm Springs / Banning / Yucaipa'
+      text: Start 8:00, Ankunft ca. 10:30–11:30, keine Hektik, Raum für Frühstück.
+      place_ids:
+      - jt-palmsprings-koa
+      - jt-banning-koa
+      - jt-yucaipa-regional-park
+    - label: 'C: Joker: ab Lone Pine / Ridgecrest / Mojave'
+      text: Lone Pine Start 7:00, CA-14, Ankunft ca. 12–12:30, kein Puffer. Ridgecrest 8:00, Ankunft ca. 12:00.
+        Mojave 8:30, Ankunft ca. 11:30.
+      place_ids:
+      - dv-lone-pine
+      - dv-ridgecrest-rv
+      - dv-mojave-spaceport-rv
+    region: mojave
+  - date: '2026-12-27'
+    title: 'So 27.12.: Joshua Tree, LAX, erste Nacht'
+    options:
+    - label: 'Variante 1 (1 Nacht LA): Dockweiler und Uber zum LAX'
+      text: Um 7 Uhr in Joshua Tree los, über die I-10 ca. 3,5–4,5 h (Rückreisewelle am Sonntag nach Weihnachten).
+        Direkt zum Dockweiler RV Park, Wohnmobil abstellen und die abfliegende Person gegen 11:30 per Uber zum LAX
+        (Abflug-Ebene, Absetzen per Taxi/Uber). Danach zu viert Strandspaziergang, ab 15:30 Uber nach Santa Monica
+        oder Venice zum Sonnenuntergang um 16:50. Abends Griffith (bis 22 Uhr).
+      place_ids:
+      - la-lax-dropoff
+      - la-dockweiler-rv
+      - la-santa-monica-venice
+      - la-griffith
+    - label: 'Variante 2 (2 Nächte LA): Dockweiler oder Van Nuys'
+      text: Gleicher Ablauf zum LAX. Nachmittags Hollywood Walk of Fame, Sonnenuntergang auf der Terrasse des Griffith
+        (Eintritt frei, bis 22 Uhr). Nacht in Van Nuys (Hollywood RV Park) oder Dockweiler.
+      place_ids:
+      - la-lax-dropoff
+      - la-hollywood-rv-park
+      - la-walk-of-fame
+      - la-griffith
+    - label: 'Rückfall: Wenn das Wohnmobil nicht zum Dockweiler kann'
+      text: Fahrt zu Hollywood RV Park, dann Uber zum LAX (45–60 min, ca. 60–90 USD, Schätzung). Metro K Line zur
+        Station LAX/Metro Transit Center, dort Bus zum Terminal. Der People Mover ist noch nicht offen.
+      place_ids:
+      - la-hollywood-rv-park
+      - la-lax-metro-apm
+      - la-uber-metro
+    region: losangeles
+  '2026-12-28':
+  - date: '2026-12-28'
+    title: LA nach Santa Barbara
+    options:
+    - label: 'A: Durchfahren und Nacht an der Gaviota-Küste'
+      text: Start gegen 9 Uhr in LA, 101 über Ventura nach Santa Barbara (2–2,5 h mit Wohnmobil). Stopp an Stearns
+        Wharf (Wohnmobil im Garden Street Lot), danach weiter nach El Capitán oder Refugio, Ankunft ist dann erst
+        am Nachmittag, FCFS-Plätze können schon weg sein, Plan B Carpinteria oder Sunrise RV.
+      place_ids:
+      - cc-santa-barbara-stadt
+      - cc-el-capitan-sb
+      - cc-refugio-sb
+    - label: 'B: Santa Barbara mit festem Platz'
+      text: Nacht im Sunrise RV Park (anrufen) oder Carpinteria (Santa Rosa, Vollanschluss, vorher buchen). Abends
+        Funk Zone zu Fuß, nächster Tag früh weiter.
+      place_ids:
+      - cc-sb-sunrise-rv
+      - cc-carpinteria-sb
+      - cc-santa-barbara-stadt
+    - label: 'C: Regentag'
+      text: Auf dem Weg Solvang und La Purísima Mission, danach Nacht in Pismo.
+      place_ids:
+      - cc-solvang-lompoc
+    region: centralcoast
+  - date: '2026-12-28'
+    title: 'Mo 28.12.: Naturtag oder Küste (Griffith und Getty Center zu)'
+    options:
+    - label: 'Variante 1 (1 Nacht LA): früh Hollywood Sign, dann nach Westen und Norden'
+      text: Per Uber 7:30 zum Wonder View Trail (3 Std., Montag offen). Zurück zum Dockweiler, Wohnmobil abholen,
+        Check-out, über die PCH nach Malibu (ca. 1 h, PCH Pacific Palisades ist noch Baustelle). Stopp Sycamore
+        Canyon Wanderung 2–3 h, Nacht bei Sycamore Canyon (31 ft) oder weiter nach Faria/Rincon bei Ventura (ca.
+        1,5 h ab Malibu). Fahrt im Hellen, Sonnenuntergang 16:50.
+      place_ids:
+      - la-hollywood-sign-grat
+      - la-sycamore-canyon
+      - la-sycamore-canyon-cg
+      - la-faria-beach
+      - la-rincon-parkway
+    - label: 'Variante 2 (2 Nächte LA): Naturtag Malibu'
+      text: Mit dem Wohnmobil auf der PCH nach Westen (ca. 1 h). Sycamore Canyon Wanderung, danach Leo Carrillo
+        falls offen (Gezeitentümpel nur früh um 6:00–7:30, Minus-Tide abends nach Dunkelheit). Sonnenuntergang um
+        16:50 bei El Matador oder Zuma. Nacht in Sycamore Canyon Campground (ReserveCalifornia 694) oder Dockweiler.
+      place_ids:
+      - la-sycamore-canyon
+      - la-leo-carrillo
+      - la-el-matador
+      - la-sycamore-canyon-cg
+    - label: Regen oder Red Flag
+      text: Getty Villa per Uber (Mo offen, Zeitticket, Parken 25 USD). Nach Regen sind viele Wege 1–2 Tage zu,
+        bei Red Flag Warning schließen Wege im Point Mugu und Leo Carrillo (Protokoll, Ankündigung meist am Vortag).
+        Beaches bleiben meist offen.
+      place_ids:
+      - la-getty-villa
+    - label: Joker Kanalinseln
+      text: Siehe Joker unten.
+      place_ids:
+      - la-ch-island-packers
+      - la-ch-kajak
+    region: losangeles
+  '2026-12-29':
+  - date: '2026-12-29'
+    title: Santa Barbara nach Pismo und Monarch Grove
+    options:
+    - label: 'A: Küstenfotostopp, Monarch Grove, Pier'
+      text: Gaviota-Küste (Fotostopp), US-101 nach Pismo (ca. 2 h). Vor 14 Uhr im Monarch Grove (ca. 45 min), danach
+        Pier. Nacht North Beach (Dump) oder Pismo Coast Village.
+      place_ids:
+      - cc-gaviota-kueste
+      - cc-pismo-monarch-grove
+      - cc-pismo-pier
+      - cc-pismo-north-beach
+      - cc-pismo-coast-village
+    - label: 'B: Direkt nach Morro Bay'
+      text: Pismo auslassen, Ankunft Morro Bay am frühen Nachmittag, Morro Rock zum Sonnenuntergang um 16:55.
+      place_ids:
+      - cc-morro-rock
+      - cc-morro-bay-sp
+      - cc-morro-dunes-rv
+    - label: 'C: Joker Sequoia (nicht empfohlen)'
+      text: LA direkt nach Grant Grove (5,5–6 h), nur bei trockener Straße und mit Ketten. Siehe Joker.
+      place_ids:
+      - cc-sequoia-grant-grove
+    region: centralcoast
+  - date: '2026-12-29'
+    title: 'Di 29.12.: Hollywood und Getty oder Küste'
+    options:
+    - label: 'Variante 1 (1 Nacht LA): Weiterfahrt Richtung Küste'
+      text: Früh von Sycamore Canyon oder Ventura aus nach Norden. Santa Barbara, Gaviota, Pismo und Morro Bay liegen
+        in anderen Regionen. Das spart einen Tag auf der Küstenstrecke.
+      place_ids:
+      - la-faria-beach
+      - la-rincon-parkway
+    - label: 'Variante 2 (2 Nächte LA): Stadttag'
+      text: Uber zum Wonder View Trail (Grat zum Hollywood Sign, Burbank Peak, Cahuenga Peak, Mt. Lee, Montag oder
+        Dienstag gleich) oder leichter Mt. Hollywood ab Griffith (2 h). Runyon Canyon (S) nur nach Prüfung. Am Nachmittag
+        Getty Center (Di offen) oder Griffith (Di 12–22 Uhr). Sonnenuntergang auf der Terrasse oder Santa Monica.
+        Dienstag ist die Getty Villa zu.
+      place_ids:
+      - la-hollywood-sign-grat
+      - la-mt-hollywood
+      - extra-runyon-canyon
+      - la-griffith
+      - la-getty-center
+      - la-santa-monica-venice
+    region: losangeles
+  '2026-12-30':
+  - date: '2026-12-30'
+    title: San Simeon, Big Sur
+    options:
+    - label: 'A: Piedras Blancas und Hwy 1 nach Norden'
+      text: Frühstück in Cambria oder Morro Bay, tanken und einkaufen. 10:30 Piedras Blancas (See-Elefanten, 30
+        bis 60 min). Danach Hwy 1 mit Ampelstellen bei Fernwood, bis Pfeiffer etwa 2,5 h mit Wohnmobil. Spätestens
+        15:30 ankommen, Sonnenuntergang rund 16:55.
+      place_ids:
+      - cc-piedras-blancas
+      - bs-pfeiffer-big-sur-cg
+      - bs-kirk-creek-cg
+    - label: 'B: Hwy 1 gesperrt'
+      text: Cambria, Hwy 46 nach Paso Robles, US-101 nach Salinas, Hwy 68 oder Hwy 1 nach Monterey (3,5 bis 4 h).
+        Nacht bei Marina Dunes oder Laguna Seca.
+      place_ids:
+      - bs-hwy1-ausweich-101
+      - mty-marina-dunes-rv
+      - mty-laguna-seca
+    region: bigsur
+  - date: '2026-12-30'
+    title: Morro Bay und Montaña de Oro
+    options:
+    - label: 'A: Kajak am Vormittag, Morro Rock zum Abend'
+      text: Vormittags Kajak zu den Seeottern (Anbieter vorher anrufen), Nachmittag Hafen und Morro Rock im letzten
+        Licht (16:55). Nacht in Morro Bay SP.
+      place_ids:
+      - cc-morro-kajak
+      - cc-morro-rock
+      - cc-morro-bay-sp
+    - label: 'B: Montaña de Oro'
+      text: Valencia Peak (ca. 3 h) und Klippenpfad, Nacht in Islay Creek (wenn die Länge passt) oder Morro Bay
+        SP.
+      place_ids:
+      - cc-montana-de-oro-trails
+      - cc-spooners-cove
+      - cc-islay-creek
+      - cc-morro-bay-sp
+    - label: 'C: Regen'
+      text: Hearst Castle (Tour vorab buchen, bis 60 Tage), Nacht San Simeon Creek.
+      place_ids:
+      - cc-hearst-castle
+      - cc-san-simeon-creek
+    region: centralcoast
+  '2026-12-31':
+  - date: '2026-12-31'
+    title: 'Silvester: Big Sur oder Monterey'
+    options:
+    - label: 'A: Big Sur ruhig'
+      text: Nur wenn ein Platz frei wird (Pfeiffer ausgebucht). Vormittag River Path und Buzzard's Roost, Abendessen
+        Nepenthe oder Deetjen's (S). Feuerwerk verboten, Sterne bei klarem Himmel.
+      place_ids:
+      - bs-river-path-boardwalk
+      - bs-buzzards-roost
+      - bs-silvester-sterne
+      - bs-nepenthe
+      - bs-deetjens
+    - label: 'B: Monterey mit First Night'
+      text: Morgens Bixby Bridge und Garrapata, Point Lobos (Parken am Hwy 1), nachmittags Monterey. First Night
+        ab etwa 15 Uhr, Nacht auf KOA Moss Landing oder Marina Dunes.
+      place_ids:
+      - bs-bixby-bridge
+      - bs-point-lobos
+      - bs-garrapata-soberanes
+      - mty-first-night-monterey
+      - mty-moss-landing-koa
+    - label: 'C: Regen'
+      text: Monterey Bay Aquarium (65 USD p. P.), Elkhorn Slough Safari im überdachten Boot.
+      place_ids:
+      - mty-aquarium
+      - mty-elkhorn-safari
+    region: bigsur
+  - date: '2026-12-31'
+    title: Morro Bay nach San Simeon und Big Sur
+    options:
+    - label: 'A: See-Elefanten und weiter nach Big Sur'
+      text: Vormittags Montaña de Oro oder Kajak, mittags Piedras Blancas (frei), spätestens 13:30 Uhr weiter nach
+        Big Sur. Tanken und Einkaufen in Morro Bay oder Cambria. Highway 1 vorher bei Caltrans QuickMap prüfen.
+      place_ids:
+      - cc-montana-de-oro-trails
+      - cc-morro-kajak
+      - cc-piedras-blancas
+      - cc-cambria-tanken
+    - label: 'B: Hearst Castle und Nacht bei San Simeon'
+      text: Tour am Vormittag, Moonstone Beach am Nachmittag, Nacht in Washburn oder San Simeon Creek. Neujahr früh
+        weiter nach Big Sur (1.1. Castle zu).
+      place_ids:
+      - cc-hearst-castle
+      - cc-moonstone-beach
+      - cc-washburn
+      - cc-san-simeon-creek
+    region: centralcoast
+  '2027-01-01':
+  - date: '2027-01-01'
+    title: 'Neujahr: Küste nach Norden'
+    options:
+    - label: 'A: Elkhorn Slough, Santa Cruz, Pacifica'
+      text: Morgens Kajak oder Safari in Moss Landing, mittags Santa Cruz, Henry Cowell, dann Hwy 1 über Davenport
+        nach Pacifica (Nacht am SF RV Resort).
+      place_ids:
+      - mty-elkhorn-kajak
+      - mty-elkhorn-safari
+      - sc-henry-cowell
+      - sc-hwy1-davenport-pescadero
+      - sf-pacifica-rv
+    - label: 'B: Whale-Watching und Monterey'
+      text: Whale-Watching 3 bis 4 h ab Wharf, danach nach Santa Cruz oder Half Moon Bay. Nacht in Half Moon Bay
+        SB oder New Brighton.
+      place_ids:
+      - mty-whale-watching
+      - sc-half-moon-bay-sb
+      - sc-new-brighton-sb
+    - label: 'C: Año Nuevo'
+      text: Geführte See-Elefanten-Tour, nur mit vorheriger Reservierung (S), Nacht Costanoa oder Pacifica.
+      place_ids:
+      - sc-ano-nuevo
+      - sc-costanoa-rv
+    region: bigsur
+  - date: '2027-01-01'
+    title: 'Neujahr: letzter Wohnmobiltag in der Bay Area'
+    options:
+    - label: 'A: Muir Woods mit dem Wohnmobil'
+      text: Parkslot für 22–35 ft (45 USD) am 29.12. um 9 Uhr Pazifik buchen (3-Tage-Fenster), sonst über das 90-Tage-Fenster.
+        Anfahrt ab Pacifica ca. 1 h, 1 h 45 min Parkzeit. Nacht in Marin Park.
+      place_ids:
+      - sf-muir-woods
+      - sf-marin-park-rv
+    - label: 'B: Pacifica, Küste, Lands End per Uber'
+      text: Wohnmobil in Pacifica abstellen, nachmittags mit Uber zu Lands End und zum Sonnenuntergang um ca. 17:05.
+      place_ids:
+      - sf-pacifica-rv
+      - sf-lands-end
+    - label: 'C: Highway 1 durch die Devil''s-Slide-Tunnel'
+      text: Küstenfahrt Richtung Half Moon Bay, Strand und Pause, abends Candlestick oder Pacifica.
+      place_ids:
+      - sf-highway1-pacifica
+      - sf-candlestick-rv
+    region: sanfrancisco
+  '2027-01-02':
+  - date: '2027-01-02'
+    title: Rückgabe Newark
+    options:
+    - label: 'A: Direkt'
+      text: Von Pacifica etwa 1 h nach Newark, Rückgabe bis 16:00. Tanken und Tanks leeren vorher.
+      place_ids:
+      - gen-rental-newark
+      - sf-pacifica-rv
+    region: bigsur
+  - date: '2027-01-02'
+    title: Rückgabe in Newark und Ankunft in der Stadt
+    options:
+    - label: 'A: Newark (Hauptannahme)'
+      text: Rückgabe zwischen 9 und 16 Uhr. Abnahme ca. 45–60 min. Dann Uber XL ins Hotel (ca. 100–160 USD) oder
+        Uber plus BART. Gepäck ggf. am Ferry Building einlagern, Farmers Market bis 14 Uhr, abends Nachttour Alcatraz
+        (Sa möglich) nur bei freiem Slot.
+      place_ids:
+      - gen-rental-newark
+      - sf-newark-nach-sf
+      - sf-ferry-building
+      - sf-gepaeck-bounce
+    - label: 'B: San Leandro oder Millbrae'
+      text: Rückgabe vor 10 Uhr in San Leandro, dann BART in 30 min nach Powell Street. Ab Millbrae genauso.
+      place_ids:
+      - sf-rueckgabe-road-bear-san-leandro
+      - sf-rueckgabe-roadsurfer-millbrae
+      - sf-san-leandro-nach-sf
+    - label: 'C: Nachmittag in der Stadt'
+      text: Cable Car, Chinatown, North Beach, Abendessen. Sonnenuntergang um ca. 17:05 an Twin Peaks.
+      place_ids:
+      - sf-cable-car
+      - sf-chinatown-north-beach
+      - sf-twin-peaks
+    region: sanfrancisco
+  '2027-01-03':
+  - date: '2027-01-03'
+    title: Voller Stadttag (Sonntag)
+    options:
+    - label: 'A: Rad über die Brücke, Fähre zurück'
+      text: Rad ab Wharf, über Golden Gate nach Sausalito, Fähre (8,50 USD mit Clipper) zum Ferry Building. Dann
+        Lands End zum Sonnenuntergang.
+      place_ids:
+      - sf-golden-gate-rad-faehre
+      - sf-ferry-building
+      - sf-lands-end
+    - label: 'B: Alcatraz plus Pier 39'
+      text: Alcatraz-Tagestour (47,95 USD), Seelöwen am Pier 39, Cable Car.
+      place_ids:
+      - sf-alcatraz
+      - sf-pier39
+      - sf-cable-car
+    - label: 'C: Regen: Museen'
+      text: Academy of Sciences und de Young im Golden Gate Park oder Exploratorium.
+      place_ids:
+      - sf-golden-gate-park
+      - sf-exploratorium
+    - label: 'D: Tagesmietwagen'
+      text: Armstrong Redwoods oder Point Reyes, ca. 3 h Fahrt insgesamt.
+      place_ids:
+      - extra-armstrong-redwoods
+      - sf-point-reyes
+    region: sanfrancisco
+  '2027-01-04':
+  - date: '2027-01-04'
+    title: Rückflug ab SFO
+    options:
+    - label: 'A: Flug früh (vor 12 Uhr)'
+      text: Frühstück, dann BART von Powell nach SFO (ca. 30 min, 10–11 USD p. P.). Besser gleich in Millbrae/SFO
+        schlafen.
+      place_ids:
+      - sf-area-millbrae-sfo
+    - label: 'B: Flug mittags bis nachmittags'
+      text: Vormittag Crissy Field und Fußweg auf die Brücke, Koffer in der Gepäckaufbewahrung, BART mit 3 h Puffer.
+      place_ids:
+      - sf-crissy-ferry-building
+      - sf-gepaeck-bounce
+    - label: 'C: Flug spät (ab 19 Uhr)'
+      text: 'Voller Tag: Rad nach Sausalito oder Alcatraz, am Nachmittag Gepäck holen und BART. Am 4.1. gilt eine
+        Muni-Fareänderung (S).'
+      place_ids:
+      - sf-golden-gate-rad-faehre
+      - sf-alcatraz
+      - sf-cable-car
+    region: sanfrancisco
+jokers:
+- id: joker-big-sur-pausentag
+  title: Pausentag Big Sur
+  swap: Zwei Nächte in Big Sur statt einer Nacht plus Monterey.
+  text: 'Variante 1: zwei Nächte Pfeiffer oder Kirk Creek (30.12. und 31.12.), zweite Nacht frei nur wenn Platz.
+    Variante 2: eine Nacht Big Sur, dann Monterey mit First Night. Pfeiffer ist am 31.12. ausgebucht, daher ist
+    die Pausentag-Variante nur mit Kirk Creek, Riverside oder Big Sur Campground realistisch. Bei Hwy-1-Sperrung
+    Variante 2 mit Marina Dunes.'
+  steps:
+  - date: '2026-12-30'
+    text: Ankunft Big Sur, River Path.
+  - date: '2026-12-31'
+    text: Ruhetag oder Weiterfahrt nach Monterey.
+  place_ids:
+  - bs-pfeiffer-big-sur-cg
+  - bs-kirk-creek-cg
+  - bs-riverside-campground
+  - mty-first-night-monterey
+  inventory_ids:
+  - bs-pausentag
+  region: bigsur
+- id: joker-sequoia
+  title: Joker Sequoia / Grant Grove
+  swap: Santa Barbara, Pismo, Montaña de Oro und Pausentag gegen General Grant Tree im Schnee
+  text: 'Ehrliche Bewertung: nicht empfohlen. Der Weg von LA nach Grant Grove dauert 5,5–6 h, die Rückfahrt zur
+    Küste ca. 5 h. Im Winter sind Ketten und Schneeausrüstung Pflicht, viele Vermieter verbieten sie. Der Generals
+    Highway wird ab 22 ft abgeraten. Mit 25 ft nur über Highway 180 und Big Stump, dort Grant Grove, General Grant
+    Tree und Grant Tree Road offen (Stand 7.12.). Zuschlag 100 USD p. P. für Nicht-US-Bürger, Jahrespass 250 USD.
+    Küstenmammutbäume gibt es auch in Big Sur und weiter nördlich.'
+  steps:
+  - date: '2026-12-29'
+    text: LA nach Grant Grove, Straße und Ketten am Morgen prüfen
+  - date: '2026-12-30'
+    text: General Grant Tree, danach Richtung Küste (Cambria ca. 5 h) oder zurück
+  place_ids:
+  - cc-sequoia-grant-grove
+  inventory_ids:
+  - cc-sequoia-optional
+  region: centralcoast
+- id: joker-death-valley
+  title: Joker Death Valley (statt Mojave und Joshua Tree)
+  swap: Mojave und Joshua Tree gegen eine Nacht Death Valley und eine Nacht Lone Pine/Ridgecrest/Mojave
+  text: 'Ehrliche Rechnung: Von Furnace Creek bis LAX am Sonntag um 13–14 Uhr geht es nur mit Abfahrt um 6 Uhr im
+    Dunkeln, ca. 300 Meilen und 5,5–6 h im Wohnmobil, ohne Pausen und mit dem Sonntagsverkehr in Palmdale/Santa
+    Clarita: Ankunft frühestens 12–12:30, realistisch eher 13–14 Uhr. Das ist zu riskant. Deshalb umbauen: Nacht
+    25.12. Death Valley (Sunset oder Stovepipe, Furnace Creek hat keinen RV-Platz mehr), Samstag halber Tag Death
+    Valley, gegen 11:30 weiter und die Nacht 26.12. in Lone Pine (4,5–5 h bis LAX), Ridgecrest (3,5–4 h) oder Mojave
+    (2–2,5 h). Der Preis: 25.12. ist eine 8–9 h lange Fahrt (ca. 410–430 Meilen, der erste Plan hatte 365), Ankunft
+    knapp vor der Dunkelheit. Death Valley bleibt nur ein Nachmittag und ein Vormittag, Zabriskie Point zum Sonnenuntergang
+    und die Mesquite Dunes zum Sonnenaufgang gehen nicht beide. Dazu kommt der Flutschaden vom 1./2.12.: Badwater
+    und Golden Canyon ''tentatively'' ab 11.12. offen, Artists Drive, Dantes View, Texas Spring und fast alle Schotterstraßen
+    zu. Die Alabama Hills sind mit dem Wohnmobil kein Gewinn (Movie Road Schotter). Fazit: Nur wenn ihr mehr Death
+    Valley als Joshua Tree wollt und den Flughafentermin mit Mojave-Stadt oder Ridgecrest absichert.'
+  steps:
+  - date: '2026-12-25'
+    text: Grand Canyon, 7:15 los, Kingman, Hoover Dam, Las Vegas, Pahrump tanken, Sunset oder Stovepipe Wells, ca.
+      8–9 h.
+  - date: '2026-12-26'
+    text: Vormittag Golden Canyon oder Badwater (falls offen), Zabriskie Point, 11:30 los über CA-190 und Panamint
+      Valley nach Lone Pine oder Ridgecrest (3,5–4 h), vor 16:40 ankommen, nicht im Dunkeln fahren; Ridgecrest nur,
+      wenn der Start vor 12 Uhr klappt.
+  - date: '2026-12-27'
+    text: Lone Pine 7:00 oder Ridgecrest 8:00 los, CA-14, Palmdale, LAX bis spätestens 12:30.
+  place_ids:
+  - dv-furnace-creek-cg
+  - dv-sunset-cg
+  - dv-stovepipe-wells-cg
+  - dv-hoover-pahrump
+  - dv-golden-canyon
+  - dv-badwater
+  - dv-sidewinder
+  - dv-zabriskie
+  - dv-mesquite-dunes
+  - dv-lone-pine
+  - dv-alabama-hills
+  - dv-lone-pine-boulder-creek
+  - dv-ridgecrest-rv
+  - dv-mojave-spaceport-rv
+  inventory_ids:
+  - joker-death-valley
+  region: mojave
+- id: joker-mv-desert-view
+  title: 'Joker Monument Valley: Verbindung zum Desert View'
+  swap: Mojave gegen Monument Valley (siehe Joker Monument Valley)
+  text: Aus Monument Valley kommend geht es über Page und Cameron zum Desert View, ca. 2,5–3 h. Damit liegt der
+    Canyon-Tag am 24./25.12. und die Mojave fällt weg.
+  steps:
+  - date: '2026-12-24'
+    text: Monument Valley, dann Cameron und Desert View, abends Mather.
+  - date: '2026-12-25'
+    text: Canyon-Tag, am 26.12. langer Fahrtag Richtung Joshua Tree (über 7 h).
+  place_ids:
+  - gc-desert-view-drive
+  - gc-mather-cg
+  inventory_ids: []
+  region: grandcanyon
+- id: joker-monument-valley
+  title: Joker Monument Valley (statt Mojave)
+  swap: Mojave (Hole-in-the-Wall) gegen Monument Valley, ein Grand-Canyon-Tag weniger
+  text: 'Tausch: Monument Valley am 23.12. statt Grand-Canyon-Ankunft. Das Wohnmobil darf nicht auf den Valley Drive,
+    also Jeep-Tour (ca. 65–85 USD p. P. plus 10 USD Eintritt). 25.12. und 1.1. ist der Park zu. Platzfrage: The
+    View (24 ft, vermutlich zu) und KOA (zu) fallen aus, Goulding''s mit Vollanschluss ist die einzige Option, Winterbetrieb
+    (S) telefonisch klären. Der 26.12. wird danach ein langer Fahrtag. Die Strecke Monument Valley–Desert View ist
+    mit ca. 3,8 h RV länger als im ersten Plan.'
+  steps:
+  - date: '2026-12-23'
+    text: Page nach Monument Valley (ca. 3 h RV), Mittags Ankunft, Jeep-Tour bis zur Dämmerung (Scenic-Drive-Einfahrt
+      bis 14:30), Nacht bei Goulding's.
+  - date: '2026-12-24'
+    text: Sonnenaufgang (ca. 7:30) am View, dann ca. 3,8 h RV über Kayenta, Tuba City, Cameron nach Desert View
+      (Vorsicht vor der Dämmerung, Sonnenuntergang ca. 17:10).
+  - date: '2026-12-25'
+    text: Park zu. Nutzt den Canyon-Tag am Grand Canyon.
+  place_ids:
+  - mv-park
+  - mv-jeeptour
+  - mv-sunrise-view
+  - mv-gouldings-cg
+  - mv-view-cg
+  - mv-koa
+  inventory_ids:
+  - joker-monument-valley
+  region: kanab
+- id: joker-zebra-spooky
+  title: Joker Zebra Slot / Spooky Gulch (nicht empfohlen)
+  swap: Page und Grand Canyon gegen einen Slot-Tag bei Escalante
+  text: Von Kanab ca. 3,4 h (RV 4 h) plus Schotter, im Dezember gefährlich bei Nässe. Nur als Gedanke, praktisch
+    nicht machbar mit Mietwohnmobil.
+  steps: []
+  place_ids:
+  - extra-zebra-spooky
+  inventory_ids: []
+  region: kanab
+- id: joker-little-wild-horse
+  title: Joker Little Wild Horse / Bell Canyon (nicht empfohlen)
+  swap: Ein ganzer Tag Fahrt für 8 mi Slot-Rundweg
+  text: Von Kanab ca. 5,8 h Auto zum Trailhead. Unrealistisch für diese Route.
+  steps: []
+  place_ids:
+  - extra-little-wild-horse
+  inventory_ids: []
+  region: kanab
+- id: joker-kanalinseln
+  title: Joker Kanalinseln, Santa Cruz Island ab Ventura
+  swap: Dritter LA-Tag (oder 28.12.) gegen einen Tag auf Santa Cruz Island
+  text: Island Packers fährt ganzjährig von Ventura Harbor nach Scorpion Anchorage (ca. 1 h). Tagestour 79 USD p.
+    P., für 4 ca. 316 USD. Kajak in die Meereshöhlen mit Channel Islands Adventure Company 219 USD p. P. plus Fähre
+    72 USD, für 4 ca. 1164 USD. Auf der Insel Küstenwanderungen. Auf der Überfahrt Delfine, Grauwale ab Ende Dezember.
+    Ausfallrisiko im Winter hoch, Island Packers entscheidet um 5:30 Uhr am Tag, dann Rückerstattung oder Umbuchung.
+    Kajak läuft nur bei Seegang unter der Grenze. (S) Fahrplan für 27.–29.12. nicht gesehen, Island Packers 805-642-1393
+    anrufen.
+  steps:
+  - date: '2026-12-27'
+    text: Fahrplan und Plätze online prüfen oder anrufen. Platz bei Ventura für 28.12. buchen (Faria, Rincon).
+  - date: '2026-12-28'
+    text: Morgens nach Ventura Harbor, Check-in 45 min vor Abfahrt. Tour nach Scorpion Anchorage, Rückkehr nachmittags.
+  - date: '2026-12-29'
+    text: Weiter nach Norden (Santa Barbara ca. 40 min, Morro Bay ca. 3 h).
+  place_ids:
+  - la-ch-island-packers
+  - la-ch-kajak
+  - la-faria-beach
+  - la-rincon-parkway
+  inventory_ids:
+  - joker-kanalinseln
+  region: losangeles
+- id: joker-sf-mietwagen
+  title: 'Joker Tagesmietwagen: Armstrong Redwoods oder Point Reyes'
+  swap: Ein freier Tag in der Stadt gegen einen Ausflug nach Norden
+  text: Mietwagen zu viert ca. 60–100 USD plus Sprit. Nur sinnvoll, wenn der Flug am 4.1. spät geht oder der 3.1.
+    regenfrei ist.
+  steps:
+  - date: '2027-01-03'
+    text: Mietwagen abholen, nach Guerneville oder Point Reyes fahren, abends zurück und Wagen abgeben.
+  place_ids:
+  - extra-armstrong-redwoods
+  - sf-point-reyes
+  inventory_ids: []
+  region: sanfrancisco
+- id: joker-bryce
+  title: Joker Bryce Canyon
+  swap: Zweiter Zion-Tag und Peek-a-boo-Tour gegen Bryce
+  text: 'Bryce sieht anders aus als Zion, im Winter oft mit Schnee. Es ist deutlich kälter (Hoch ca. 3 °C, Tief
+    ca. -10 °C), die Hauptstraße kann am Mile Marker 3 zeitweise gesperrt sein, der Dump ist geschlossen. Lohnt
+    sich vor allem ohne Angels-Landing-Permit bei stabilem Wetter. Fahrzeiten (Schätzung): Springdale-Kolob 1 h,
+    Kolob-Bryce ca. 2-2,25 h, Bryce-Kanab 1,75 h, Kanab-Page 1,25 h.'
+  steps:
+  - date: '2026-12-20'
+    text: Kolob Taylor Creek, dann I-15, SR-20, US-89 nach Bryce. Sunset Point, Nacht North Campground Loop A.
+  - date: '2026-12-21'
+    text: Sonnenaufgang Sunrise Point, Queen's Garden und Navajo Two Bridges. Danach über Kanab nach Page.
+  place_ids:
+  - bryce-north-cg
+  - bryce-sunset-point
+  - bryce-sunrise-point
+  - bryce-queens-navajo
+  - bryce-peekaboo-loop
+  - bryce-sterne
+  - bryce-sr20
+  - extra-bryce-nachtwanderung
+  inventory_ids:
+  - joker-bryce
+  region: zion
+drives:
+- from: San Simeon
+  to: Pfeiffer Big Sur
+  route: Hwy 1
+  hours_rv: 2–2,5 h
+  km: 110
+  note: Ampelstellen bei Fernwood, Rocky Creek (S).
+  region: bigsur
+- from: Pfeiffer Big Sur
+  to: Carmel
+  route: Hwy 1
+  hours_rv: 1–1,25 h
+  km: 45
+  note: Bixby Bridge unterwegs.
+  region: bigsur
+- from: Carmel
+  to: Moss Landing
+  route: Hwy 1
+  hours_rv: 45 min
+  km: 45
+  note: ''
+  region: bigsur
+- from: Moss Landing
+  to: Santa Cruz
+  route: Hwy 1
+  hours_rv: 45–60 min
+  km: 45
+  note: ''
+  region: bigsur
+- from: Santa Cruz
+  to: Pacifica
+  route: Hwy 1
+  hours_rv: 2–2,5 h
+  km: 115
+  note: Davenport, Pescadero, Half Moon Bay.
+  region: bigsur
+- from: Pacifica
+  to: Newark (Rückgabe)
+  route: Hwy 1, I-280, Hwy 92, I-880
+  hours_rv: 1–1,25 h
+  km: 55
+  note: Samstag 2.1., Rückgabe bis 16:00.
+  region: bigsur
+- from: Santa Cruz
+  to: Newark
+  route: Hwy 17, I-880
+  hours_rv: 1,25 h
+  km: 95
+  note: Hwy 17 kurvig, Wohnmobil langsam.
+  region: bigsur
+- from: Los Angeles
+  to: Santa Barbara
+  route: US-101 über Ventura
+  hours_rv: 2–2,5 h
+  km: 150
+  note: Montag bis Freitag Verkehr bei Ventura, früh los.
+  region: centralcoast
+- from: Santa Barbara
+  to: Pismo Beach
+  route: US-101 über Gaviota und Buellton
+  hours_rv: 2–2,5 h
+  km: 160
+  note: Fahrbahnarbeiten in Buellton ab 7.12. (Caltrans).
+  region: centralcoast
+- from: Pismo Beach
+  to: Morro Bay
+  route: US-101 nach SLO, dann SR-1
+  hours_rv: 40–50 min
+  km: 45
+  note: ''
+  region: centralcoast
+- from: Morro Bay
+  to: San Simeon
+  route: SR-1 über Cayucos und Cambria
+  hours_rv: 50–70 min
+  km: 55
+  note: Zahlen geschätzt.
+  region: centralcoast
+- from: San Simeon
+  to: Pfeiffer Big Sur
+  route: SR-1 Südküste Big Sur
+  hours_rv: 2,5–3 h
+  km: 135
+  note: Zahlen geschätzt. Sperrungen nach Sturm möglich, Caltrans QuickMap prüfen.
+  region: centralcoast
+- from: Grand Canyon (Mather)
+  to: Hole-in-the-Wall
+  route: AZ-64, US-180, I-40, Essex Road, Black Canyon Road
+  hours_rv: 6–6,5 h
+  km: 480
+  note: Williams, Kingman, Needles; Essex Road mit Ausspülungen
+  region: mojave
+- from: Hole-in-the-Wall
+  to: Twentynine Palms (über Amboy)
+  route: Essex Road, I-40 West, Amboy Road, Amboy Road Süd
+  hours_rv: 3–3,5 h
+  km: 210
+  note: Amboy Road Süd einsam, vorher tanken
+  region: mojave
+- from: Black Rock Campground
+  to: LAX
+  route: CA-62, I-10 West, I-405/I-105
+  hours_rv: 3–3,5 h (Sonntag früh)
+  km: 225
+  note: Rückreisewelle ab ca. 9–10 Uhr
+  region: mojave
+- from: Cottonwood
+  to: LAX
+  route: I-10 West
+  hours_rv: 3–3,5 h
+  km: 240
+  note: ''
+  region: mojave
+- from: Twentynine Palms / Indian Cove
+  to: LAX
+  route: CA-62, I-10 West
+  hours_rv: 3,5–4 h
+  km: 240
+  note: Staureserve einplanen
+  region: mojave
+- from: Banning
+  to: LAX
+  route: I-10 West
+  hours_rv: 2–2,5 h
+  km: 145
+  note: Yucaipa 1,5–2 h
+  region: mojave
+- from: Grand Canyon
+  to: Furnace Creek (Death Valley)
+  route: I-40, US-93, Hoover Dam, Las Vegas, NV-160 Pahrump, NV-372/CA-190
+  hours_rv: 8–9 h
+  km: 680
+  note: Schätzung, erster Plan 365 Meilen
+  region: mojave
+- from: Furnace Creek
+  to: Lone Pine
+  route: CA-190, US-395
+  hours_rv: 2,5–3 h
+  km: 170
+  note: Towne Pass, Panamint Valley
+  region: mojave
+- from: Lone Pine
+  to: LAX
+  route: US-395, CA-14, I-5/I-405
+  hours_rv: 4,5–5 h
+  km: 320
+  note: Sonntagmorgen
+  region: mojave
+- from: Furnace Creek
+  to: LAX direkt
+  route: CA-190, US-395, CA-14
+  hours_rv: 5,5–6 h
+  km: 470
+  note: nur mit 6 Uhr Abfahrt, nicht empfohlen
+  region: mojave
+- from: Page
+  to: Desert View
+  route: US-89, AZ-64
+  hours_rv: ca. 2,5 h
+  km: 165
+  note: Navajo-Zeit gleich Arizona-Zeit im Winter.
+  region: grandcanyon
+- from: Cameron
+  to: Grand Canyon Village
+  route: AZ-64
+  hours_rv: ca. 1 h 15 min
+  km: 80
+  note: AZ-64 ist Standardroute, bei Schnee AZ511 prüfen.
+  region: grandcanyon
+- from: Grand Canyon Village
+  to: Williams
+  route: AZ-64, AZ-64/US-180, I-40
+  hours_rv: ca. 1 h 15 min
+  km: 95
+  note: ''
+  region: grandcanyon
+- from: Grand Canyon Village
+  to: Kingman
+  route: AZ-64, I-40
+  hours_rv: ca. 3 h
+  km: 275
+  note: ''
+  region: grandcanyon
+- from: Kingman
+  to: Hole-in-the-Wall (Mojave)
+  route: I-40, Essex Road
+  hours_rv: ca. 3,5 h
+  km: 180
+  note: Zusammen mit Grand Canyon rund 300 Meilen, 6–6,5 h Fahrt, mit Pausen ca. 7 h. Essex Road zuvor prüfen.
+  region: grandcanyon
+- from: Grand Canyon Village
+  to: Needles
+  route: AZ-64, I-40
+  hours_rv: ca. 4 h 15 min
+  km: 390
+  note: Rückfall RV-Park.
+  region: grandcanyon
+- from: Grand Canyon Village
+  to: Las Vegas (über Hoover Dam)
+  route: I-40, US-93
+  hours_rv: ca. 4 h 45 min
+  km: 460
+  note: 'Zeitumstellung: Nevada eine Stunde später.'
+  region: grandcanyon
+- from: Las Vegas
+  to: Death Valley (Furnace Creek)
+  route: US-95, NV-160, Death Valley Junction
+  hours_rv: ca. 2,5–3 h
+  km: 230
+  note: Gesamt ab Canyon über 7,5 h, an einem Tag im Hellen nicht machbar.
+  region: grandcanyon
+- from: Springdale
+  to: Kanab
+  route: SR-9 nach La Verkin/Hurricane, SR-59, AZ-389, US-89A (nicht durch den Zion-Tunnel)
+  hours_rv: ca. 2–2,25 h
+  km: 136
+  note: OSRM 1,9 h Auto
+  region: kanab
+- from: Kanab
+  to: Page
+  route: US-89
+  hours_rv: ca. 1,75 h
+  km: 120
+  note: OSRM 1,5 h Auto
+  region: kanab
+- from: Kanab
+  to: Toadstools
+  route: US-89
+  hours_rv: ca. 1 h
+  km: 70
+  note: ''
+  region: kanab
+- from: Toadstools
+  to: Page
+  route: US-89
+  hours_rv: ca. 0,8 h
+  km: 49
+  note: ''
+  region: kanab
+- from: Kanab
+  to: Coral Pink Sand Dunes
+  route: US-89 Richtung Westen, Hancock Road
+  hours_rv: ca. 0,6 h
+  km: 31
+  note: ''
+  region: kanab
+- from: Page
+  to: Cameron
+  route: US-89
+  hours_rv: ca. 2 h
+  km: 134
+  note: OSRM 1,7 h Auto
+  region: kanab
+- from: Cameron
+  to: Desert View
+  route: AZ-64
+  hours_rv: ca. 0,85 h
+  km: 53
+  note: ''
+  region: kanab
+- from: Page
+  to: Desert View
+  route: US-89, AZ-64
+  hours_rv: ca. 2,75 h
+  km: 186
+  note: OSRM 2,4 h Auto
+  region: kanab
+- from: Page
+  to: Monument Valley
+  route: US-98, US-160, US-163
+  hours_rv: ca. 3 h
+  km: 202
+  note: OSRM 2,7 h Auto
+  region: kanab
+- from: Monument Valley
+  to: Desert View
+  route: US-163, US-160, US-89, AZ-64
+  hours_rv: ca. 3,8 h
+  km: 252
+  note: OSRM 3,3 h Auto, länger als im ersten Plan (2,5–3 h)
+  region: kanab
+- from: Kanab
+  to: Escalante (Zebra)
+  route: US-89, UT-12
+  hours_rv: ca. 4 h
+  km: 214
+  note: plus Schotter
+  region: kanab
+- from: Strip (Hotel)
+  to: Henderson, Station Gibson Rd
+  route: I-15, I-215 / US-95
+  hours_rv: ca. 25–30 min (Taxi)
+  km: 25
+  note: Uber XL oder zwei Taxis für 5 Personen.
+  region: lasvegas
+- from: Henderson
+  to: Valley of Fire (Westeinfahrt, Exit 75)
+  route: I-15 N, Exit 75, Valley of Fire Rd
+  hours_rv: ca. 1–1,25 h
+  km: 80
+  note: Nur Fr–So offen.
+  region: lasvegas
+- from: Henderson
+  to: Valley of Fire (Osteinfahrt, Exit 93)
+  route: I-15 N, Exit 93, SR-169 durch Overton
+  hours_rv: ca. 1,5 h
+  km: 105
+  note: Immer offen. Navi routet oft falsch.
+  region: lasvegas
+- from: Valley of Fire (Ost)
+  to: Springdale
+  route: SR-169, I-15 N, Hurricane, SR-9
+  hours_rv: ca. 2,5–3 h
+  km: 190
+  note: Utah ist +1 h. Zion Sonnenuntergang 17:17.
+  region: lasvegas
+- from: Henderson
+  to: Springdale
+  route: I-15 N, Hurricane, SR-9
+  hours_rv: ca. 2,6 h
+  km: 250
+  note: Direkt, ohne Valley of Fire.
+  region: lasvegas
+- from: Joshua Tree
+  to: Dockweiler RV Park
+  route: I-10 W, I-405 S, Imperial Hwy
+  hours_rv: 3,5–4,5 h
+  km: 250
+  note: Rückreisewelle am So 27.12., um 7 Uhr los.
+  region: losangeles
+- from: Dockweiler RV Park
+  to: LAX Abflug-Ebene (Uber)
+  route: Vista del Mar, Sepulveda
+  hours_rv: 10–20 min Uber
+  km: 5
+  note: Kein Wohnmobil am Terminal.
+  region: losangeles
+- from: Dockweiler RV Park
+  to: Sycamore Canyon Campground
+  route: PCH (CA-1) nach Nordwesten
+  hours_rv: 1,5–2 h
+  km: 80
+  note: PCH in Pacific Palisades/Malibu ist Baustellenbereich.
+  region: losangeles
+- from: Sycamore Canyon Campground
+  to: Faria Beach / Rincon Parkway
+  route: CA-1 und US-101 bei Oxnard/Ventura
+  hours_rv: 1–1,5 h
+  km: 70
+  note: Ventura Harbor liegt unterwegs.
+  region: losangeles
+- from: Dockweiler RV Park
+  to: Griffith Observatory
+  route: I-405, US-101 (Uber)
+  hours_rv: 35–60 min
+  km: 30
+  note: Kein Wohnmobil.
+  region: losangeles
+- from: Pacifica
+  to: Newark
+  route: I-280, CA-92, I-880
+  hours_rv: 1–1,25 h
+  km: 55
+  note: Samstag meist wenig Verkehr, Mautbrücke San Mateo/Dumbarton (S).
+  region: sanfrancisco
+- from: Greenbrae (Marin Park)
+  to: Newark
+  route: I-580, I-880
+  hours_rv: 1,5–2 h
+  km: 95
+  note: Richmond-San-Rafael-Brücke mit Maut (S).
+  region: sanfrancisco
+- from: Pacifica
+  to: Muir Woods
+  route: Highway 1, US-101, Muir Beach Road
+  hours_rv: 1,25 h
+  km: 55
+  note: 30–35 ft nur über Highway 1 und Muir Beach, 25 ft auch über Upper Muir Woods Rd (Limit 30 ft).
+  region: sanfrancisco
+- from: Newark
+  to: San Francisco (Union Square)
+  route: I-880, I-80
+  hours_rv: 0,75–1,25 h (Auto)
+  km: 55
+  note: Uber XL ca. 100–160 USD (Schätzung).
+  region: sanfrancisco
+- from: Springdale
+  to: Kanab
+  route: SR-9, Hurricane, SR-59, AZ-389, US-89A (Tunnelumfahrung)
+  hours_rv: 2-2,5 h
+  km: 150
+  note: Schätzung, nicht auf Karte gemessen.
+  region: zion
+- from: Springdale
+  to: Kolob Canyons
+  route: SR-9, I-15 Nord, Exit 40
+  hours_rv: ca. 1 h
+  km: 60
+  note: Schätzung.
+  region: zion
+- from: Kolob Canyons
+  to: Bryce Canyon
+  route: I-15, SR-20, US-89, SR-12
+  hours_rv: 2-2,25 h
+  km: 170
+  note: Schätzung. Pass auf 2.400 m.
+  region: zion
+- from: Bryce Canyon
+  to: Kanab
+  route: SR-12, US-89 Süd
+  hours_rv: ca. 1,75 h
+  km: 130
+  note: Schätzung.
+  region: zion
+- from: Kanab
+  to: Page
+  route: US-89
+  hours_rv: ca. 1,25 h
+  km: 120
+  note: Schätzung, genauer unter Page.
+  region: zion
+warnings:
+- text: Highway 1 war 18.–20.11. wegen Murgängen gesperrt, seit 20.11. wieder offen, einspurig mit Ampel bei Fernwood
+    (PM 47.5). Weitere Sperrungen bei Regen möglich.
+  source: https://qncnews.com/2026/12/01/highway-1-reopens-through-big-sur-as-crews-clear-storm-debris-and-keep-one-way-traffic-control-at-fernwood/
+  date_checked: '2026-12-07'
+  region: bigsur
+- text: Full-Closure Torre Canyon 9. und 10.12. (8–12, 13–17 Uhr), vor eurer Reise. Rocky Creek einspurig bis 26.2.2027.
+  source: https://esterobaynews.com/news/hwy-1-closed-and-reopened-after-latest-storm/
+  date_checked: '2026-12-07'
+  region: bigsur
+- text: Forest Order 05-07-51-26-12 sperrt das Timber- und Plaskett-Brandgebiet, Monterey Ranger District bis 31.1.2027.
+  source: https://www.fs.usda.gov/r05/lospadres/alerts
+  date_checked: '2026-12-07'
+  region: bigsur
+- text: 'Julia Pfeiffer Burns: Park ab 14.12. wegen Brückenarbeiten zu, McWay Falls und Partington Cove vermutlich
+    unzugänglich.'
+  source: https://www.parks.ca.gov/?page_id=578
+  date_checked: '2026-12-07'
+  region: bigsur
+- text: 'Pfeiffer Big Sur ist für 31.12. ausgebucht. Gesperrte Trails: Pfeiffer Falls, Valley View, Oak Grove, Mt.
+    Manuel, River Gorge, Pine Ridge.'
+  source: https://www.parks.ca.gov/?page_id=570
+  date_checked: '2026-12-07'
+  region: bigsur
+- text: Limekiln nur bis 24 ft, Molera Trail Camp zu bis 1.5.2027, Seacliff Camping zu, Manresa nur Zelt, Big Basin
+    ohne Wohnmobil.
+  source: https://parks.ca.gov/?page_id=577
+  date_checked: '2026-12-07'
+  region: bigsur
+- text: Highway 1 an der Big-Sur-Küste war am 18.–20.11.2026 nach Sturm und Murgängen voll gesperrt (Fernwood bis
+    Regent's Vista). Seit 20.11. wieder offen, mit wechselnder Einbahn-Regelung bei Fernwood. Bei Regen jederzeit
+    wieder Sperrung möglich.
+  source: https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: Highway 1 bei Torre Canyon Bridge (Monterey County) am 9. und 10.12. tagsüber voll gesperrt für Hangnetze
+    nach dem Timber Fire, weitere Sperrungen möglich.
+  source: https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-24-2026
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: Gaviota State Park Campground ist vom 1.10.2026 bis 1.4.2027 geschlossen. El Capitán und Refugio sind im
+    Winter nur ohne Reservierung (FCFS), Länge max. 30 ft laut Staat.
+  source: https://www.parks.ca.gov/?page_id=606
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: San Simeon Creek Campground teilgesperrt, Buchungen werden umgelegt. San Simeon Pier und unterer Hearst-Beach-Parkplatz
+    wegen Brandung geschlossen, einzelne Moonstone-Zugänge zu.
+  source: https://www.parks.ca.gov/?page_id=590
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: 'Spooner''s Cove in Montaña de Oro am 7.12. wegen Brandung gesperrt, Coralina Cove dauerhaft zu. Morro Strand:
+    Parkplätze 24th St und Studios zu.'
+  source: https://www.parks.ca.gov/?page_id=592
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: 'Monarch Grove Pismo: 2025/26 nur 471 Falter, zweitniedrigster Wert, Ergebnis der Zählung 2026/27 nicht
+    gefunden.'
+  source: https://ksby.com/pismo-beach/pismo-beach-monarch-butterfly-numbers-near-record-low-this-season
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: Hearst Castle ist am 25.12. und 1.1. geschlossen. Oceano Dunes Strandcamping nicht mit Mietwohnmobil nutzbar.
+    Fahrbahnarbeiten US-101 in Buellton ab 7.12. (Details nicht geprüft).
+  source: https://hearstcastle.org/reserve/ticket-information/
+  date_checked: '2026-12-07'
+  region: centralcoast
+- text: South Kelbaker Road (Kelso bis I-40) ist seit 16.11.2026 für 12–18 Monate gesperrt. Kelso Depot, Kelso Dunes
+    und die primitiven Camps Kelso Dunes und Granite Pass sind von der I-40 aus nicht erreichbar.
+  source: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: mojave
+- text: Essex Road offen, aber mit Schutt und Ausspülungen nahe der Black Canyon Road. Nicht dem Navi auf Schotter
+    folgen.
+  source: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: mojave
+- text: Mid Hills Campground hat 9 Meilen Schotter und ist laut recreation.gov-Beschreibung nicht für Wohnmobile
+    empfohlen.
+  source: https://www.recreation.gov/camping/campgrounds/10332703
+  date_checked: '2026-12-07'
+  region: mojave
+- text: 'Death Valley: Flut vom 1./2.12. Badwater und Golden Canyon ''tentatively'' offen bis 11.12., Artists Drive,
+    Dantes View zu, Ubehebe bis 20.12., Scotty''s Castle zu, Texas Spring zu, Emigrant zu, Schotterstraßen unpassierbar.
+    SR-190 offen, aber mit Schlamm und Schutt.'
+  source: https://www.nps.gov/deva/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: mojave
+- text: Furnace Creek Campground hat für 25. und 26.12. keinen RV-Platz mehr frei, nur Zeltplätze.
+  source: https://www.recreation.gov/camping/campgrounds/232496
+  date_checked: '2026-12-07'
+  region: mojave
+- text: 'Joshua Tree: Jumbo Rocks, Ryan und Indian Cove haben für 26.12. keine freien Plätze mehr. Black Rock hat
+    3 Standard-Plätze, Cottonwood 16.'
+  source: https://www.recreation.gov/camping/campgrounds/232473
+  date_checked: '2026-12-07'
+  region: mojave
+- text: 'Joshua Tree: Teilsperrung auf dem Barker Dam Trail (NW-Abschnitt) und dem Skull Rock Trail (Ost). Lost
+    Horse, Queen Valley, Geology Tour und Berdoo Canyon Road zu.'
+  source: https://www.nps.gov/jotr/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: mojave
+- text: Titus Canyon Road voraussichtlich bis Mai 2027 gesperrt.
+  source: https://www.nps.gov/deva/learn/news/titus-canyon-closing-oct-2-2026.htm
+  date_checked: '2026-12-07'
+  region: mojave
+- text: 'Route 66 National Trails Highway: zwischen Ludlow und Amboy laut Bericht 2025 offen, östlich Amboy bis
+    Essex wegen Brücken zu. Aktueller Stand Dezember 2026 nicht belegt.'
+  source: https://dpw.sbcounty.gov/?p=1743
+  date_checked: '2026-12-07'
+  region: mojave
+- text: 'Shutdown-Frist 11.12.2026: keine Einigung bis 8.12., Parks bei Lücke teilweise eingeschränkt.'
+  source: https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/
+  date_checked: '2026-12-07'
+  region: general
+- text: 'Grand Canyon South Rim: Stufe 3 der Wasserbeschränkung seit 20.11., Hotels offen, Mather-Status und Trailer
+    Village unbestätigt.'
+  source: https://www.azfamily.com/2026/11/20/south-rim-hotels-reopen-almost-3-months-after-flooding-damaged-trans-canyon-waterline/
+  date_checked: '2026-12-07'
+  region: general
+- text: Highway 1 Big Sur seit 20.11. wieder offen, einspurig bei Fernwood. El-Niño-Regen kann erneut sperren.
+  source: https://dot.ca.gov/caltrans-near-me/district-5/d5-news/d5-news-11-20-2026
+  date_checked: '2026-12-07'
+  region: general
+- text: 'Zion-Großfahrzeug-Regel: 2,39 m Breite, 3,45 m Höhe. Euer C25 darf nicht durch den Tunnel.'
+  source: https://www.nps.gov/zion/planyourvisit/large-vehicles.htm
+  date_checked: '2026-12-07'
+  region: general
+- text: 'Valley of Fire: Park 1.–14.12. zu, Westeinfahrt Mo–Do bis Ende 2026 zu.'
+  source: https://parks.nv.gov/parks/valley-of-fire
+  date_checked: '2026-12-07'
+  region: general
+- text: 'Mojave: South Kelbaker Road seit 16.11. für 12–18 Monate zu. Essex Road offen mit Washouts.'
+  source: https://www.nps.gov/moja/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: general
+- text: Cruise-America-Stationen So geschlossen, Sa 9:00–16:00. Rückgabe Sa 2.1. in Newark bis 16:00 Uhr.
+  source: https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark
+  date_checked: '2026-12-07'
+  region: general
+- text: Sturzflut am 29.8.2026 beschädigte die Trans-Canyon-Wasserleitung. Seit 20.11.2026 sind Bright Angel, El
+    Tovar, Kachina, Maswik, Thunderbird und Yavapai Lodge wieder offen (Wasserstufe 3), Phantom Ranch bleibt bis
+    mindestens 31.1.2027 zu.
+  source: https://www.grandcanyonlodges.com/alerts/
+  date_checked: '2026-12-07'
+  region: grandcanyon
+- text: 'Mather Campground: Parkseite vom 5.12. nennt weiter nur Trockencamping, Camper Services (Duschen, Wäscherei)
+    zu. 15 Plätze ohne Reservierung um 8 Uhr. Trailer Village laut NPS seit 20.11. wieder offen.'
+  source: https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  date_checked: '2026-12-07'
+  region: grandcanyon
+- text: Desert View Campground und Tusayan Montane (Ten-X) sind im Winter zu. Arizona Steak House ist seit 1.12.
+    für die Saison zu, Desert View Trading Post und Deli sind zu.
+  source: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  date_checked: '2026-12-07'
+  region: grandcanyon
+- text: Hermit Road im Winter nur für Fahrzeuge unter 22 ft, kein Shuttle. Wohnmobil (25–26 ft) darf nicht fahren.
+  source: https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+  date_checked: '2026-12-07'
+  region: grandcanyon
+- text: 'Kaibab National Forest meldet Sturmschäden („Heavy storm damages“). Forstwege im Winter oft unpassierbar.
+    Wetter: Rim Dezember ca. 6 °C tags, −8 °C nachts im Mittel, nach Schnee bis unter −12 °C. Schneefall um den
+    14.–22.12. am häufigsten laut Klimadaten. AZ-64 und I-40 Straßenlage nicht eigens geprüft, AZ511 vor jeder Fahrt
+    nutzen.'
+  source: https://www.fs.usda.gov/r03/kaibab/conditions
+  date_checked: '2026-12-07'
+  region: grandcanyon
+- text: 'Zion-Mount-Carmel-Tunnel für euch verboten: Springdale–Kanab nur über La Verkin/Hurricane und SR-59 (ca.
+    136 km, 2 h).'
+  source: https://www.nps.gov/zion/
+  date_checked: '2026-12-07'
+  region: kanab
+- text: 'BLM-Straßenbericht Grand Staircase vom 15.10.2026: House Rock Valley Road 2WD hoher Boden, Flut-/Straßenschäden
+    am Ostzugang, passierbar nur wenn trocken. Dezemberbericht nicht gefunden. BLM Kanab +1 435-644-1200.'
+  source: https://www.blm.gov/sites/default/files/docs/2026-10/2026-10-16_GSENM-Road-Condition-Report.pdf
+  date_checked: '2026-12-07'
+  region: kanab
+- text: 'Monument Valley: alle Navajo-Parks am 25.12. und 1.1. geschlossen, Winterzeiten Scenic Drive 8–17 Uhr,
+    letzte Einfahrt 14:30, Gebührenerhöhung seit 1.1.2026.'
+  source: https://navajonationparks.org/guided-tour-operators/monument-valley-tour-operators/
+  date_checked: '2026-12-07'
+  region: kanab
+- text: The View Campground max. 24 ft und laut Drittseiten nur März bis November, KOA Monument Valley 2.3.–31.10.
+    Nur Goulding's bleibt als Option, Winter (S).
+  source: https://monumentvalleyview.com/campgr
+  date_checked: '2026-12-07'
+  region: kanab
+- text: 'Lone Rock Beach: im Winter nur Vakuumtoiletten, Wasser, Duschen, Dump zu. Sandstrecke ab dem Asphaltende.'
+  source: https://www.nps.gov/glca/planyourvisit/seasonalhours.htm
+  date_checked: '2026-12-07'
+  region: kanab
+- text: Horseshoe Bend 10 USD pro Fahrzeug, an Feiertagen evtl. nur Bargeld, kein Übernachten.
+  source: https://horseshoebend.com/parking-fees/
+  date_checked: '2026-12-07'
+  region: kanab
+- text: 'Wetter Kanab (Coral Pink, 7.12.): klar, bis 12.12. kein Niederschlag, Sonnenaufgang 7:31, Sonnenuntergang
+    17:13.'
+  source: https://stateparks.utah.gov/parks/coral-pink/current-conditions
+  date_checked: '2026-12-07'
+  region: kanab
+- text: Nominatim war blockiert, Koordinaten stammen aus Photon (OSM). Einige Orte (Toadstools-Parkplatz, Waterholes,
+    Upper Antelope, Kayak) sind Schätzungen.
+  source: https://photon.komoot.io/
+  date_checked: '2026-12-07'
+  region: kanab
+- text: Valley of Fire war 1.–14.12.2026 komplett geschlossen und öffnet am 15.12. wieder. Westeinfahrt Mo–Do wegen
+    Bauarbeiten zu, bis Ende 2026 erwartet. Presseberichte widersprechen sich (Mo–Do oder Mo–Fr).
+  source: https://parks.nv.gov/news/temporary-closure-of-the-west-entrance-at-valley-of-fire
+  date_checked: '2026-12-07'
+  region: lasvegas
+- text: 'Atlatl Rock und Arch Rock: laut Parkseite brauchen alle Plätze eine Reservierung, 72 h Vorlauf auf reservenevada.com.'
+  source: https://parks.nv.gov/parks/valley-of-fire
+  date_checked: '2026-12-07'
+  region: lasvegas
+- text: 'Red Rock Canyon Scenic Drive: Zeitfenster-Reservierung 1.10.–31.5. von 8–17 Uhr, Thanksgiving war ausverkauft.'
+  source: https://www.redrockcanyonlv.org/fall-hours-programs-safety/
+  date_checked: '2026-12-07'
+  region: lasvegas
+- text: Leo Carrillo State Park laut Parkseite seit 1.12.2026 wegen Überflutung und Murgang komplett gesperrt, Campingplatz
+    zu. Wiedereröffnung unklar (2021 war er nach einem Hochwasser fast einen Monat zu).
+  source: https://parks.ca.gov/?page_id=616
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: Thornhill Broome Campground (Point Mugu) laut Parkseite seit 8.10.2026 geschlossen, Beachwasser-Warnung
+    für Mugu Beach und Sycamore Cove vom 4.12.2026.
+  source: https://parks.ca.gov/?page_id=630
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: Emma Wood State Beach North Beach (Camping) gesperrt wegen Straßenbau und Caltrans-Überführung, kein Öffnungstermin.
+  source: https://parks.ca.gov/?page_id=604
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: 'Dockweiler RV Park: Über Feiertage 3 Nächte Mindestaufenthalt, Dump geschlossen, keine Walk-ins. Buchung
+    nur online oder per Telefon.'
+  source: https://beaches.lacounty.gov/dockweiler-rv-park/
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: LAX Automated People Mover fährt noch nicht mit Fahrgästen (Start frühestens Januar 2027). Metro-Station
+    LAX/Metro Transit Center ist seit 6.6.2026 offen, Busse verbinden zum Terminal.
+  source: https://abc7.com/post/lax-people-mover-trains-opening-delayed-time-least-january-2027/19871969/
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: Rekord-Atmosphärenfluss in der ersten Dezemberwoche mit Murgangwarnungen für Brandnarben (Palisades, Hurst,
+    Sunset). Nach Regen sind Wege oft 1–2 Tage zu. PCH in Malibu und Pacific Palisades ist Baustellenbereich mit
+    Spurensperren, harte Sperrungen sind möglich. Stand Dezember keine Sperrung gefunden, vor Fahrt auf Caltrans
+    QuickMap prüfen.
+  source: https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/palisades-fire-repairs
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: 'Red Flag Warnings: Santa Monica Mountains schließen Wege (u. a. Sandstone Peak, Backbone Trail, Point Mugu,
+    Leo Carrillo), Beaches und Campingplätze meist offen. Entscheidung am Vortag.'
+  source: https://www.nps.gov/samo/learn/management/park-closures-during-red-flag-warnings.htm
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: Nach Palisades- und Eaton-Fire weiter Sperrungen in Topanga State Park (u. a. Rogers Road, Temescal Canyon
+    Trail), Will Rogers SHP und einigen Malibu-Zugängen (MRCA-Stand Juli 2026). Runyon Canyon und Griffith dort
+    nicht gelistet.
+  source: https://trails.lacounty.gov/Alert/4270/eaton-fire-closures-and-palisades-fire-closures
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: Getty Center schließt ab 15.3.2027 für etwa ein Jahr. Getty Villa bleibt offen, Di zu.
+  source: https://www.getty.edu/news/getty-announces-major-modernization-efforts/
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: 'Gezeitentümpel Ende Dezember: Tagsüber nur Niedrigwasser um 5–7:30 Uhr mit ca. 0,65 m, die tiefen Minus-Ebben
+    liegen nach Sonnenuntergang.'
+  source: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&station=9410840
+  date_checked: '2026-12-07'
+  region: losangeles
+- text: 'Muir Woods: Der Shuttle fährt nur an Wochenenden und Feiertagen von April bis Oktober. Im Januar nur mit
+    reserviertem Parkplatz (Wohnmobil 22–35 ft: 45 USD) oder Tour. Slots 90 bzw. 3 Tage vorher um 9 Uhr Pazifik.'
+  source: https://gomuirwoods.com/muir/faq
+  date_checked: '2026-12-07'
+  region: sanfrancisco
+- text: Anthony Chabot (EBRPD) ist von November bis März geschlossen.
+  source: https://ebparks.org/parks/anthony-chabot/camping
+  date_checked: '2026-12-07'
+  region: sanfrancisco
+- text: 'Road Bear San Leandro: Rückgabe vor 10 Uhr, am 1.1. zu, 2.1. ausnahmsweise Samstag offen. Cruise America
+    Newark: Zeiten nur aus eurer Buchungsinfo, nicht verifiziert.'
+  source: https://roadbearrv.com/rv-rental-locations/san-francisco-california
+  date_checked: '2026-12-07'
+  region: sanfrancisco
+- text: Alcatraz Nachttour nur Dienstag bis Samstag. Am 1.1. laut einer Quelle geschlossen (S). Tickets 90 Tage
+    im Voraus.
+  source: https://www.nps.gov/alca/planyourvisit/fees.htm
+  date_checked: '2026-12-07'
+  region: sanfrancisco
+- text: 'Golden Gate Ferry Sausalito: 14 USD Papier, 8,50 USD Clipper oder kontaktlose Bankkarte (2026). Winterfahrplan
+    vorher prüfen.'
+  source: https://www.goldengate.org/ferry/fares
+  date_checked: '2026-12-07'
+  region: sanfrancisco
+- text: Muni-Fareänderung ab 4.1.2027 laut SFMTA angekündigt, Beträge nicht eindeutig.
+  source: https://www.sfmta.com/ar/node/46055
+  date_checked: '2026-12-07'
+  region: sanfrancisco
+- text: Mount-Carmel-Tunnel für euer Fahrzeug verboten (Breite). Ausfahrt über SR-59/AZ-389.
+  source: https://www.nps.gov/zion/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: 'Scenic Drive: bis 25.12. keine Shuttles, private Fahrzeuge erlaubt (bei vollen Parkplätzen gesperrt). Shuttle
+    26.12.-2.1.'
+  source: https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: East Rim Trail bei Weeping Rock teilweise gesperrt, Hidden Canyon zu, Observation Point ab dem Canyon nicht
+    erreichbar.
+  source: https://www.nps.gov/zion/planyourvisit/conditions.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: South Campground und Lava Point im Winter zu. Nur Watchman hat im Zion Canyon offen.
+  source: https://www.nps.gov/zion/planyourvisit/campgrounds-in-zion.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: 'Bryce: Wall-Street-Seite und Rim Trail Inspiration-Bryce Point im Winter zu. Dump im North Campground zu.'
+  source: https://www.nps.gov/tripideas/hiking-in-winter.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: 'Mond: Untergang 19.12. 2:36, 20.12. 3:47, 21.12. 5:02. Milchstraße nur 19./20.12. morgens sinnvoll. Vollmond
+    24.12. 1:28 UTC.'
+  source: https://www.nps.gov/brca/planyourvisit/fullmoonhikes.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: 'Nicht-US-Einwohner: Zuschlag 100 USD p. P. ab 16 J. oder Jahrespass 250 USD, in Zion und Bryce.'
+  source: https://www.nps.gov/zion/planyourvisit/fees.htm
+  date_checked: '2026-12-07'
+  region: zion
+- text: Koordinaten Bryce, Narrows, Riverside Walk, Zion Adventures, BLM-Schotter und mehrere Orte sind Schätzungen
+    (coord_source estimate), Nominatim/Photon waren zeitweise blockiert.
+  source: https://photon.komoot.io
+  date_checked: '2026-12-07'
+  region: zion

@@ -1,0 +1,1678 @@
+checked_at: 2026-12-07 19:41 PT
+min_length_ft: 25
+places:
+  bs-andrew-molera-sp:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - Andrew Molera SP
+    rc_place_id: 1077
+    nights:
+      '2026-12-18':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-19':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-20':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-21':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-22':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-23':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-24':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-25':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-26':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-27':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-30':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Trail Camp
+    status: geprüft
+  bs-kirk-creek-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-29':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-30':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-31':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+    status: geprüft
+  bs-limekiln-sp:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - Limekiln SP
+    rc_place_id: 666
+    nights:
+      '2026-12-18':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-19':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-20':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-21':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-22':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-23':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-24':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-25':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-26':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-27':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-30':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Redwood Camp (sites 13-29)
+        - Ocean Camp (sites 1-12)
+    status: geprüft
+  bs-pfeiffer-big-sur-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 690
+    nights:
+      '2026-12-29':
+        frei_bereiche:
+        - Main Camp (sites 131-188)
+        frei: true
+        bereiche:
+        - South Camp (sites 1-78)
+        - Weyland Camp (sites 79-130)
+        - Main Camp (sites 131-188)
+      '2026-12-30':
+        frei_bereiche:
+        - Main Camp (sites 131-188)
+        frei: true
+        bereiche:
+        - South Camp (sites 1-78)
+        - Weyland Camp (sites 79-130)
+        - Main Camp (sites 131-188)
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - South Camp (sites 1-78)
+        - Weyland Camp (sites 79-130)
+        - Main Camp (sites 131-188)
+    status: geprüft
+  bryce-north-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-20':
+        frei: 19
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 43
+      '2026-12-21':
+        frei: 18
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 43
+    status: geprüft
+  cc-carpinteria-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 6
+    nights:
+      '2026-12-27':
+        frei_bereiche:
+        - San Miguel (sites 401-460)
+        - Santa Rosa (sites 301-380)
+        frei: true
+        bereiche:
+        - San Miguel (sites 401-460)
+        - Santa Rosa (sites 301-380)
+      '2026-12-28':
+        frei_bereiche:
+        - San Miguel (sites 401-460)
+        - Santa Rosa (sites 301-380)
+        frei: true
+        bereiche:
+        - San Miguel (sites 401-460)
+        - Santa Rosa (sites 301-380)
+    status: geprüft
+  cc-el-capitan-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 8
+    nights:
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Lower Section (sites 1-28)
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Lower Section (sites 1-28)
+    status: geprüft
+  cc-gaviota-sp:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 646
+    nights:
+      '2026-12-18':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-19':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-20':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-21':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-22':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-23':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-24':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-25':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-26':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-27':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-30':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Gaviota Campground
+    status: geprüft
+  cc-islay-creek:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 679
+    nights:
+      '2026-12-29':
+        frei_bereiche:
+        - Islay Creek Campground
+        frei: true
+        bereiche:
+        - Environmental Camping
+        - Horse Camps
+        - Islay Creek Campground
+      '2026-12-30':
+        frei_bereiche:
+        - Islay Creek Campground
+        frei: true
+        bereiche:
+        - Environmental Camping
+        - Horse Camps
+        - Islay Creek Campground
+    status: geprüft
+  cc-morro-bay-sp:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 680
+    nights:
+      '2026-12-29':
+        frei_bereiche:
+        - Upper Section (sites 86-140)
+        frei: true
+        bereiche:
+        - Lower Section (sites 1-85)
+        - Upper Section (sites 86-140)
+        - Morro Lottery sites
+      '2026-12-30':
+        frei_bereiche:
+        - Lower Section (sites 1-85)
+        - Upper Section (sites 86-140)
+        frei: true
+        bereiche:
+        - Lower Section (sites 1-85)
+        - Upper Section (sites 86-140)
+        - Morro Lottery sites
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Lower Section (sites 1-85)
+        - Upper Section (sites 86-140)
+        - Morro Lottery sites
+    status: geprüft
+  cc-morro-strand-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 681
+    nights:
+      '2026-12-29':
+        frei_bereiche:
+        - Morro Strand Campground (sites 19-66)
+        - Morro Strand Campground (sites 1-18, 67-81)
+        frei: true
+        bereiche:
+        - Morro Strand Campground (sites 19-66)
+        - Morro Strand Campground (sites 1-18, 67-81)
+      '2026-12-30':
+        frei_bereiche:
+        - Morro Strand Campground (sites 19-66)
+        - Morro Strand Campground (sites 1-18, 67-81)
+        frei: true
+        bereiche:
+        - Morro Strand Campground (sites 19-66)
+        - Morro Strand Campground (sites 1-18, 67-81)
+    status: geprüft
+  cc-oceano-dunes:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup: []
+    status: nicht geprüft
+    error: 'RuntimeError: PlaceId nicht gefunden'
+  cc-pismo-north-beach:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 691
+    nights:
+      '2026-12-28':
+        frei_bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+        frei: true
+        bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+      '2026-12-29':
+        frei_bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 43-82)
+        frei: true
+        bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+      '2026-12-30':
+        frei_bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+        frei: true
+        bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+    status: geprüft
+  cc-oceano-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - Pismo SB
+    rc_place_id: 691
+    nights:
+      '2026-12-28':
+        frei_bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+        frei: true
+        bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+      '2026-12-29':
+        frei_bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 43-82)
+        frei: true
+        bereiche:
+        - North Beach Campground
+        - Oceano Camp (sites 1-42)
+        - Oceano Camp (sites 43-82)
+    status: geprüft
+  cc-refugio-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 699
+    nights:
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Refugio Campground
+    status: geprüft
+  cc-san-simeon-creek:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 713
+    nights:
+      '2026-12-31':
+        frei_bereiche:
+        - Creek Campground Upper Section (sites 1-35)
+        - Creek Campground Lower Section (sites 36-115)
+        - Washburn Campground (sites 201-268)
+        frei: true
+        bereiche:
+        - Creek Campground Upper Section (sites 1-35)
+        - Creek Campground Lower Section (sites 36-115)
+        - Washburn Campground (sites 201-268)
+    status: geprüft
+  cc-washburn:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 713
+    nights:
+      '2026-12-31':
+        frei_bereiche:
+        - Creek Campground Upper Section (sites 1-35)
+        - Creek Campground Lower Section (sites 36-115)
+        - Washburn Campground (sites 201-268)
+        frei: true
+        bereiche:
+        - Creek Campground Upper Section (sites 1-35)
+        - Creek Campground Lower Section (sites 36-115)
+        - Washburn Campground (sites 201-268)
+    status: geprüft
+  dv-furnace-creek-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-24':
+        frei: 1
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 73
+    status: geprüft
+  gc-desert-view-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-18':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-19':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-20':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-21':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-22':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-23':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-24':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-25':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-26':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-27':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-28':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-29':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-30':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2026-12-31':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+      '2027-01-01':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 38
+    status: geprüft
+  gc-mather-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-22':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 82
+      '2026-12-23':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 82
+      '2026-12-24':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 82
+    status: geprüft
+  jt-black-rock-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-24':
+        frei: 2
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 22
+      '2026-12-25':
+        frei: 3
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 22
+      '2026-12-26':
+        frei: 1
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 22
+    status: geprüft
+  jt-cottonwood-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-24':
+        frei: 22
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 45
+      '2026-12-25':
+        frei: 19
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 45
+      '2026-12-26':
+        frei: 11
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 45
+    status: geprüft
+  jt-indian-cove-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-25':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 7
+    status: geprüft
+  jt-jumbo-rocks-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-18':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-19':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-20':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-21':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-22':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-23':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-24':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-25':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-26':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-27':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-28':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-29':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-30':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2026-12-31':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+      '2027-01-01':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 31
+    status: geprüft
+  jt-ryan-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-18':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-19':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-20':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-21':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-22':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-23':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-24':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-25':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-26':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-27':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-28':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-29':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-30':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2026-12-31':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+      '2027-01-01':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 3
+    status: geprüft
+  la-bolsa-chica:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 619
+    nights:
+      '2026-12-27':
+        frei_bereiche:
+        - Campground (sites 1-31)
+        frei: true
+        bereiche:
+        - Campground (sites 1-31)
+        - Campground (sites 32-57)
+    status: geprüft
+  la-emma-wood:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 642
+    nights:
+      '2026-12-18':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-19':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-20':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-21':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-22':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-23':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-24':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-25':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-26':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-27':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-30':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - North Beach Upper (sites 1-23)
+        - North Beach Lower (sites 24-90)
+    status: geprüft
+  la-leo-carrillo-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 665
+    nights:
+      '2026-12-18':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-19':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-20':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-21':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-22':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-23':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-24':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-25':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-26':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-27':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-30':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+      '2027-01-01':
+        frei_bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+        frei: true
+        bereiche:
+        - Canyon Campground (sites 1-24, 78-133)
+        - Canyon Campground (sites 25-77, 134-139)
+    status: geprüft
+  la-malibu-creek-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 670
+    nights:
+      '2026-12-28':
+        frei_bereiche:
+        - Creek Campground (sites 1-41)
+        frei: true
+        bereiche:
+        - Creek Campground (sites 1-41)
+        - Lower Loop (sites 42-63)
+    status: geprüft
+  la-sycamore-canyon-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 694
+    nights:
+      '2026-12-27':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-28':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-29':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+    status: geprüft
+  la-thornhill-broome:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_place_id: 694
+    nights:
+      '2026-12-18':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-19':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-20':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-21':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-22':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-23':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-24':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-25':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-26':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-27':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-28':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-29':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-30':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+      '2027-01-01':
+        frei_bereiche:
+        - Sycamore Campground
+        frei: true
+        bereiche:
+        - Sycamore Campground
+        - Thornhill Broome Campground
+    status: geprüft
+  moj-hitw-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-24':
+        frei: 29
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 35
+      '2026-12-25':
+        frei: 29
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 35
+    status: geprüft
+  moj-mid-hills-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-18':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-19':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-20':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-21':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-22':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-23':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-24':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-25':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-26':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-27':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-28':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-29':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-30':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2026-12-31':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+      '2027-01-01':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 0
+    status: geprüft
+  sc-butano-sp:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup: []
+    status: nicht geprüft
+    error: 'RuntimeError: PlaceId nicht gefunden'
+  sc-half-moon-bay-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - Half Moon Bay SB
+    rc_place_id: 652
+    nights:
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Francis Beach Campground
+    status: geprüft
+  sc-manresa-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - Manresa SB
+    rc_place_id: 672
+    nights:
+      '2026-12-18':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-19':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-20':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-21':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-22':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-23':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-24':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-25':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-26':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-27':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-28':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-29':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-30':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Willow Camps (sites 1-26)
+        - Bay & Lupine Camps (sites 27-64)
+    status: geprüft
+  sc-new-brighton-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - New Brighton SB
+    rc_place_id: 685
+    nights:
+      '2027-01-01':
+        frei_bereiche:
+        - Campground Northern End (sites 44-111)
+        frei: true
+        bereiche:
+        - Campground Southern End (sites 1-43)
+        - Campground Northern End (sites 44-111)
+    status: geprüft
+  sc-seacliff-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup: []
+    status: nicht geprüft
+    error: 'RuntimeError: PlaceId nicht gefunden'
+  sc-sunset-sb:
+    checked_at: 2026-12-07 19:41 PT
+    system: reservecalifornia
+    rc_lookup:
+    - Sunset SB
+    rc_place_id: 726
+    nights:
+      '2026-12-18':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-19':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-20':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-21':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-22':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-23':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-24':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-25':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-26':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-27':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-28':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-29':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-30':
+        frei_bereiche:
+        - South Camp (sites 1-37)
+        frei: true
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2026-12-31':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+      '2027-01-01':
+        frei_bereiche: []
+        frei: false
+        bereiche:
+        - Pines Hollow and Dunes Camp (Sites 38 – 90)
+        - South Camp (sites 1-37)
+    status: geprüft
+  zion-south-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-18':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-19':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-20':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-21':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-22':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-23':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-24':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-25':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-26':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-27':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-28':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-29':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-30':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2026-12-31':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+      '2027-01-01':
+        frei: 0
+        frei_strom: 0
+        fcfs: 0
+        passend_gesamt: 101
+    status: geprüft
+  zion-watchman-cg:
+    checked_at: 2026-12-07 19:41 PT
+    system: recreation.gov
+    nights:
+      '2026-12-18':
+        frei: 62
+        frei_strom: 62
+        fcfs: 0
+        passend_gesamt: 92
+      '2026-12-19':
+        frei: 54
+        frei_strom: 54
+        fcfs: 0
+        passend_gesamt: 92
+      '2026-12-20':
+        frei: 52
+        frei_strom: 52
+        fcfs: 0
+        passend_gesamt: 92
+      '2026-12-21':
+        frei: 49
+        frei_strom: 49
+        fcfs: 0
+        passend_gesamt: 92
+    status: geprüft

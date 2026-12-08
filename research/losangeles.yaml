@@ -1,0 +1,811 @@
+region: losangeles
+checked_at: "2026-12-07"
+places:
+  # ---------- LAX und Logistik ----------
+  - id: la-lax-dropoff
+    name: "LAX: Absetzen und Anreise ohne Wohnmobil"
+    kind: transport
+    town: "Los Angeles, CA"
+    lat: 33.9416
+    lon: -118.4085
+    coord_source: "estimate"
+    summary: "Empfehlung für So 27.12.: Wohnmobil auf dem Dockweiler RV Park lassen, die Person fährt per Uber/Lyft XL (ca. 3 Meilen, 10–20 min) zum Abflug-Level. Das Wohnmobil kommt nicht an den Terminal-Kreisel."
+    details: "Schriftliche Regeln für Wohnmobile an der Abflug-Ebene nicht gefunden. (S) Stand 7.12. unklar. Die Parkhäuser im Central Terminal Area sind 7 ft 6 in bis 8 ft 2 in hoch, ein C25 ist über 3 m hoch und passt nicht. Economy Parking hat im Erdgeschoss 14 ft, in den Ebenen 2–4 nur 8 ft 1 in. Eine Flylax-Seite nennt Lot E als bis auf Weiteres geschlossen. Also kein Parken am Flughafen. LAX-it ist nur für Abholung per Taxi/Uber/Lyft, nicht zum Absetzen. Abgesetzt wird per Taxi/Uber an der Abflug-Ebene. Zeitplan: Abflug nachmittags, Gruppe bis 13–14 Uhr am LAX, also Uber um 11:30–12:00 ab Dockweiler. LAX Parking Management: 310-646-2911."
+    url: "https://www.flylax.com/parking-at-lax"
+    booking: none
+    rv_fit: nein
+    price: "Uber/Lyft XL Dockweiler zum LAX grob 20–35 USD (Schätzung, nicht geprüft)"
+    uncertain: true
+    uncertain_note: "Regeln für Wohnmobile an den Terminals nicht gefunden, bei LAX Parking Management nachfragen."
+    tags: [rv-tipp, versorgung]
+    sources: ["https://www.flylax.com/parking-at-lax", "https://www.lawa.org/media/28083"]
+    inventory_ids: []
+  - id: la-lax-metro-apm
+    name: "Metro K Line, LAX/Metro Transit Center und People Mover"
+    kind: transport
+    town: "Los Angeles, CA"
+    lat: 33.9283
+    lon: -118.3716
+    coord_source: "estimate"
+    summary: "Die Metro-Station LAX/Metro Transit Center (K und C Line) ist seit 6.6.2026 offen. Der Automated People Mover zum Terminal fährt noch nicht mit Fahrgästen."
+    details: "Laut ABC7 (Sept. 2026) ist die Eröffnung des People Movers auf frühestens Januar 2027 verschoben, NBC LA nennt den 6.1.2027. Bis dahin fahren Busse zwischen Station und Terminals. Für den Abflug am 27.12. ist das zu langsam und mit Gepäck umständlich, Uber ist die bessere Lösung. Von Dockweiler gibt es keinen direkten Bus zur Station. (S) Ob der 6.1.2027 hält, ist offen, das betrifft euch nicht mehr."
+    url: "https://www.metro.net/metrotransitcenter/"
+    booking: none
+    rv_fit: nein
+    price: "Metro-Fahrt ca. 1,75 USD (nicht geprüft)"
+    uncertain: true
+    uncertain_note: "Start des People Movers verschoben, Stand September 2026."
+    tags: [stadt]
+    sources: ["https://abc7.com/post/lax-people-mover-trains-opening-delayed-time-least-january-2027/19871969/", "https://www.nbclosangeles.com/news/local/lax-automated-people-mover-opening-2027/3947154/?amp=1", "https://www.masstransitmag.com/technology/facilities/shelters-stations-fixtures-parking-lighting/press-release/55296014/los-angeles-county-metropolitan-transportation-authority-metro-la-metro-celebrates-opening-of-lax-metro-transit-center-station"]
+    inventory_ids: []
+  - id: la-uber-metro
+    name: "Wohnmobil stehen lassen, Uber/Metro in die Stadt"
+    kind: transport
+    town: "Los Angeles, CA"
+    lat: 34.1016
+    lon: -118.3267
+    coord_source: "estimate"
+    summary: "In Hollywood, zum Griffith und nach Santa Monica fahrt ihr mit Uber oder Metro. Das Wohnmobil bleibt auf dem Platz."
+    details: "Vom Dockweiler RV Park nach Hollywood grob 35–60 USD je Fahrt (Schätzung, nicht neu geprüft), 30–50 min. Santa Monica und Venice sind von Dockweiler 10–20 min entfernt. Von Point Mugu oder Leo Carrillo nach Hollywood über 1 h je Richtung, dann lohnt sich Uber kaum. Zum Griffith: DASH Observatory ab Metro Vermont/Sunset (B Line), nach Hollywood Sign per Uber zum Wonder View Drive. Zum Sonnenuntergang Rückfahrt im Dunkeln einplanen, Uber-Preise steigen abends."
+    url: "https://www.metro.net/"
+    booking: none
+    rv_fit: nein
+    price: "Uber 35–60 USD je Fahrt (4 Personen im XL)"
+    uncertain: true
+    uncertain_note: "Preise geschätzt."
+    tags: [stadt, rv-tipp]
+    sources: ["https://www.metro.net/", "https://griffithobservatory.lacity.gov/visit/"]
+    inventory_ids: [la-uber-metro]
+  # ---------- Stellplätze ----------
+  - id: la-dockweiler-rv
+    name: "Dockweiler RV Park"
+    kind: camp
+    camp_type: county
+    town: "Playa del Rey, CA"
+    lat: 33.92866
+    lon: -118.43458
+    coord_source: nominatim
+    summary: "County-Platz direkt am Strand neben dem Flughafen, 12001 Vista del Mar. Ideal, weil der LAX nur wenige Minuten entfernt ist, aber über die Feiertage gilt ein Mindestaufenthalt."
+    details: "Full Hookup bis 40 ft. Preise pro Nacht: erste Reihe 75 USD, mittlere 70, hintere 65, dazu 10 USD Reservierungsgebühr und 10 USD Feiertagszuschlag pro Tag. Über die Feiertage (Weihnachten, Neujahr, je 3 Tage vor und nach) gilt ein Mindestaufenthalt von 3 Nächten. Für den 27.12. heißt das 27.–30.12. Buchung bis 90 Tage vorher online oder telefonisch (800-950-7275 oder 310-322-4951, Mo–Fr 9–17 Uhr PT), keine Walk-ins. Die Entsorgungsstation ist geschlossen. Duschen vorhanden. Fluglärm. Der Platz schließt laut Berichten im Januar zur Wartung. (S) Freie Plätze unbekannt, sofort anrufen und nach Ausnahme für 1–2 Nächte fragen."
+    url: "https://beaches.lacounty.gov/dockweiler-rv-park/"
+    booking_url: "https://beaches.lacounty.gov/dockweiler-rv-park/"
+    booking: website
+    rc_place_id: null
+    rv_max_ft: 40
+    rv_fit: ok
+    hookups: "Strom, Wasser, Abwasser (Full Hookup)"
+    water: true
+    dump: false
+    showers: true
+    price: "65–75 USD/Nacht plus 10 USD Feiertagszuschlag/Tag und 10 USD Reservierungsgebühr"
+    phone: "+1 310-322-4951"
+    season: "ganzjährig, Wartungspause oft im Januar"
+    suggested_dates: ["2026-12-27"]
+    tags: [strand, rv-tipp, stadt]
+    uncertain: true
+    uncertain_note: "Mindestaufenthalt 3 Nächte und Verfügbarkeit klären."
+    sources: ["https://beaches.lacounty.gov/dockweiler-rv-park/"]
+    inventory_ids: [la-dockweiler]
+  - id: la-hollywood-rv-park
+    name: "Hollywood RV Park (Van Nuys)"
+    kind: camp
+    camp_type: private
+    town: "Van Nuys, CA"
+    lat: 34.21132
+    lon: -118.49925
+    coord_source: nominatim
+    summary: "Privater Platz am Burbank Airport, 7740 Balboa Blvd, Full Hookup. Ausweich für den Raum LA, wenn Dockweiler voll ist."
+    details: "Laut Website 79 USD/Nacht plus Steuer, Full Hookups. Check-in 13 Uhr, Check-out 11 Uhr. Stornierung über 10 Tage vorher 25 USD, danach geht die erste Nacht verloren. Fluglärm. Von dort sind Griffith und Hollywood rund 20–30 min per Uber, zum LAX 45–60 min. (S) Maximale Länge und Feiertagspolitik stehen nicht auf der Seite, telefonisch fragen."
+    url: "http://hollywoodrvpark.com/"
+    booking_url: "http://hollywoodrvpark.com/"
+    booking: phone
+    rv_max_ft: null
+    rv_fit: ok
+    hookups: "Full Hookup (50 A)"
+    water: true
+    dump: true
+    showers: null
+    price: "79 USD/Nacht plus Steuer"
+    phone: "+1 818-785-0949"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-27", "2026-12-28"]
+    tags: [rv-tipp, stadt]
+    uncertain: true
+    uncertain_note: "Länge und Feiertagsregeln unklar."
+    sources: ["http://hollywoodrvpark.com/", "https://www.cruiseamerica.com/trip-inspiration/urban-rural-campgrounds-in-los-angeles-to-check-ou"]
+    inventory_ids: []
+  - id: la-bolsa-chica
+    name: "Bolsa Chica State Beach Campground"
+    kind: camp
+    camp_type: state
+    town: "Huntington Beach, CA"
+    lat: 33.691332
+    lon: -118.0436865
+    coord_source: "estimate"
+    summary: "50 Stellplätze mit Strom und Wasser direkt am Strand, bis 40 ft. Liegt südlich von LA, Nähe Anaheim, nicht auf dem Weg nach Norden."
+    details: "Nur fabrikgefertigte Wohnmobile mit Bad, Dusche und Küche. Sites 20 ft breit, 30–40 ft lang. Preise 60 USD (Straßenseite) und 70 USD (Strandseite). Dump vorhanden. Buchung über ReserveCalifornia (PlaceId 619) oder 800-444-7275. Stand 7.12. 2-Nächte-Fenster frei an den meisten Tagen vom 10.–22.12., 27.12. nicht geprüft. Von hier zum LAX ca. 40 Meilen, 50–70 min, also für den Abflug am 27.12. ungeeignet. Dafür für den 28.12. nur, wenn ihr nach Süden wollt."
+    url: "https://www.parks.ca.gov/?page_id=642"
+    booking_url: "https://www.reservecalifornia.com/park/619"
+    booking: reservecalifornia
+    rc_place_id: 619
+    rv_max_ft: 40
+    rv_fit: ok
+    hookups: "Strom und Wasser, Dump auf dem Platz"
+    water: true
+    dump: true
+    showers: null
+    price: "60–70 USD/Nacht"
+    phone: "+1 714-377-5691"
+    season: "ganzjährig"
+    tags: [strand, rv-tipp]
+    uncertain: false
+    sources: ["https://www.parks.ca.gov/?page_id=642", "https://campflare.com/campground/rc-619-417"]
+    inventory_ids: []
+  - id: la-sycamore-canyon-cg
+    name: "Sycamore Canyon Campground, Point Mugu State Park"
+    kind: camp
+    camp_type: state
+    town: "Malibu/Point Mugu, CA"
+    lat: 34.0900
+    lon: -119.0100
+    coord_source: "estimate"
+    summary: "Staatlicher Platz an der PCH zwischen Malibu und Oxnard, bis 31 ft, Duschen und Dump im Park. Der naheliegendste staatliche Platz, solange Leo Carrillo zu ist."
+    details: "Maximale Länge 31 ft für Wohnmobile. Keine Anschlüsse aufgeführt, Duschen mit Token (nur 1-Dollar-Scheine, kein Wechselgeld). Dump im Park am Sycamore Canyon. Buchung ReserveCalifornia PlaceId 694 (gleich wie Thornhill Broome) oder 800-444-7275. Same-Day-Buchung ist möglich. Das Camp-Tor schließt um 22 Uhr. Beachwasser-Warnung vom 4.12. für Mugu Beach und Sycamore Cove. Pumaspuren gemeldet. Uber nach Hollywood über 1 h je Richtung. Preis nicht auf der Parkseite, Schätzung 35–45 USD (Thornhill Broome 35 USD laut Campflare)."
+    url: "https://parks.ca.gov/?page_id=630"
+    booking_url: "https://www.reservecalifornia.com/park/694"
+    booking: reservecalifornia
+    rc_place_id: 694
+    rv_max_ft: 31
+    rv_fit: knapp
+    hookups: "keine aufgeführt"
+    water: true
+    dump: true
+    showers: true
+    price: "ca. 35–45 USD/Nacht (nicht bestätigt)"
+    phone: "+1 310-457-8144"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-27", "2026-12-28"]
+    tags: [strand, wanderung, rv-tipp]
+    uncertain: true
+    uncertain_note: "Preis und Verfügbarkeit auf ReserveCalifornia prüfen."
+    sources: ["https://parks.ca.gov/?page_id=630", "https://campflare.com/campground/rc-694-2031"]
+    inventory_ids: []
+  - id: la-thornhill-broome
+    name: "Thornhill Broome Campground, Point Mugu"
+    kind: camp
+    camp_type: state
+    town: "Point Mugu, CA"
+    lat: 34.079766
+    lon: -119.029445
+    coord_source: "estimate"
+    summary: "Strandplatz direkt an der PCH, bis 31 ft. Laut Parkseite seit 8.10.2026 geschlossen."
+    details: "Die Parkseite nennt eine Schließung ab 8.10.26 wegen Küstenbedingungen und Hochwasser. Der Platz überflutet oft bei Springflut. Nur als Rückfall, falls er wieder öffnet. Preis laut Campflare 35 USD. PlaceId 694."
+    url: "https://parks.ca.gov/?page_id=630"
+    booking_url: "https://www.reservecalifornia.com/park/694"
+    booking: reservecalifornia
+    rc_place_id: 694
+    rv_max_ft: 31
+    rv_fit: knapp
+    hookups: "keine"
+    water: true
+    dump: false
+    showers: true
+    price: "ca. 35 USD/Nacht"
+    phone: "+1 310-457-8144"
+    season: "geschlossen seit 8.10.2026 (Stand Parkseite 7.12.)"
+    tags: [strand]
+    uncertain: true
+    uncertain_note: "Geschlossen laut Parkseite."
+    sources: ["https://parks.ca.gov/?page_id=630", "https://campflare.com/campground/rc-694-2031"]
+    inventory_ids: []
+  - id: la-leo-carrillo-cg
+    name: "Leo Carrillo State Park, Canyon Campground"
+    kind: camp
+    camp_type: state
+    town: "Malibu, CA"
+    lat: 34.047961
+    lon: -118.934126
+    coord_source: "estimate"
+    summary: "Kleiner Canyon-Platz mit Strom (20/30/50 A) beim Strand, bis 31 ft. Laut Parkseite am 7.12. geschlossen."
+    details: "Die Parkseite meldet: Park seit 1.12. wegen Überflutung und Murgang gesperrt, alle Parkplätze zu, Zufahrt North Beach unter Wasser, Campingplatz für mögliche Überflutung zu. Beachwasser-Warnung vom 4.12. Der Platz wurde schon 2021 nach Hochwasser fast einen Monat gesperrt. Falls er bis 27.12. öffnet: ReserveCalifornia PlaceId 665, Preis laut Campflare 45–60 USD, Duschen mit Token. Park-Info 310-457-8144. Anrufen vor Abfahrt."
+    url: "https://parks.ca.gov/?page_id=616"
+    booking_url: "https://www.reservecalifornia.com/park/665"
+    booking: reservecalifornia
+    rc_place_id: 665
+    rv_max_ft: 31
+    rv_fit: knapp
+    hookups: "Strom 20/30/50 A, kein Wasser/Abwasser am Platz"
+    water: true
+    dump: null
+    showers: true
+    price: "ca. 45–60 USD/Nacht"
+    phone: "+1 310-457-8144"
+    season: "geschlossen seit 1.12.2026 laut Parkseite"
+    tags: [strand]
+    uncertain: true
+    uncertain_note: "Sperrung Stand 7.12., Wiedereröffnung offen."
+    sources: ["https://parks.ca.gov/?page_id=616", "https://campflare.com/campground/canyon-campground-californiastateparks-539"]
+    inventory_ids: []
+  - id: la-malibu-surf-outpost
+    name: "Malibu Beach RV Park (Surf Outpost)"
+    kind: camp
+    camp_type: private
+    town: "Malibu, CA"
+    lat: 34.03480
+    lon: -118.73751
+    coord_source: nominatim
+    summary: "Privater Platz an der PCH in Malibu (25801 Pacific Coast Hwy), große Rigs möglich. Teuer, aber nahe an Stränden und Wanderungen."
+    details: "Laut Listings bis 60–65 ft. Preise je nach Quelle ca. 85–175 USD pro Nacht, dazu 40 USD Feiertagszuschlag pro Tag und 15 Prozent Malibu-Übernachtungssteuer. Telefon 800-622-6052. Buchung kurzfristig (unter 2 Tage) nur per Telefon. Der Platz firmiert laut Listing inzwischen als Surf Outpost. (S) Preise 2026 nicht gefunden."
+    url: "https://surfoutpost.co/faq"
+    booking_url: "https://surfoutpost.co/faq"
+    booking: phone
+    rv_max_ft: 60
+    rv_fit: ok
+    hookups: "Strom, Wasser (Listing)"
+    water: true
+    dump: null
+    showers: null
+    price: "ca. 85–175 USD/Nacht plus 40 USD/Tag Feiertag plus 15 % Steuer"
+    phone: "+1 800-622-6052"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-28"]
+    tags: [strand, rv-tipp]
+    uncertain: true
+    uncertain_note: "Preise und Name nicht bestätigt."
+    sources: ["https://surfoutpost.co/faq", "https://campendium.com/malibu-beach-rv-park/page/2"]
+    inventory_ids: []
+  - id: la-malibu-creek-cg
+    name: "Malibu Creek State Park Campground"
+    kind: camp
+    camp_type: state
+    town: "Calabasas, CA"
+    lat: 34.0990
+    lon: -118.7230
+    coord_source: "estimate"
+    summary: "Staatlicher Platz im Hinterland, Wohnmobile bis 30 ft, Dump im Park. Etwas weiter von der Küste, ruhig."
+    details: "Maximale Länge 30 ft für Wohnmobile und Anhänger, ein C25 ist knapp. Keine Hookups genannt. Buchung ReserveCalifornia PlaceId 670, einige Sites laufen über die monatliche Reservation Draw (Lotterie). Stand 7.12.: Brücke zum MASH-Gelände entfernt. Am Platz 2-Nächte-Fenster 10.–22.12., später nicht geprüft. Gemietete Fahrzeuge können abgewiesen werden, weil der Park keine Vereinbarung mit Vermietern hat. (S) Bei Best Camper vorher fragen."
+    url: "https://www.parks.ca.gov/?page_id=614"
+    booking_url: "https://www.reservecalifornia.com/park/670"
+    booking: reservecalifornia
+    rc_place_id: 670
+    rv_max_ft: 30
+    rv_fit: knapp
+    hookups: "keine genannt"
+    water: true
+    dump: true
+    showers: null
+    price: "nicht ermittelt"
+    phone: "+1 818-451-9642"
+    season: "ganzjährig"
+    tags: [wanderung]
+    uncertain: true
+    uncertain_note: "Mietfahrzeuge können abgewiesen werden."
+    sources: ["https://www.parks.ca.gov/?page_id=614"]
+    inventory_ids: []
+  - id: la-faria-beach
+    name: "Faria Beach Park (Ventura County)"
+    kind: camp
+    camp_type: county
+    town: "Ventura, CA"
+    lat: 34.31847
+    lon: -119.39010
+    coord_source: nominatim
+    summary: "County-Strandplatz an der CA-1 nördlich von Ventura, teils mit Hookups. Reservierung nötig und schwer zu bekommen."
+    details: "Laut County-Seite Strom und Duschen, laut Berichten nur ein Teil der Sites mit Full Hookup, der Rest trocken. Buchung über die Parks-Seite des Countys, ab 1.12.2026 öffnen Buchungen für Rincon Parkway 180 Tage vorher, Stornogebühr 20 USD, Aufenthaltslimit Faria/Hobson/Rincon 7 Tage in der Hauptsaison (1.3.–31.10.). Ein Preis von ca. 32–40 USD/Nacht aus älteren Berichten. Ein Tipp für die Küstenfahrt am 28.12./29.12. Telefon County Parks 805-654-3951."
+    url: "https://parks.venturacounty.gov/county-parks/beach-front-parks-rincon-parkway/"
+    booking_url: "https://parks.venturacounty.gov/county-parks/beach-front-parks-rincon-parkway/"
+    booking: website
+    rv_max_ft: null
+    rv_fit: unklar
+    hookups: "teils Strom/Wasser, teils trocken"
+    water: true
+    dump: null
+    showers: true
+    price: "ca. 32–40 USD/Nacht (älter, nicht bestätigt)"
+    phone: "+1 805-654-3951"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-29"]
+    tags: [strand, rv-tipp]
+    uncertain: true
+    uncertain_note: "Länge und Hookups pro Site klären."
+    sources: ["https://parks.venturacounty.gov/county-parks/beach-front-parks-rincon-parkway/", "https://parks.venturacounty.gov/resources/park-rules/"]
+    inventory_ids: []
+  - id: la-rincon-parkway
+    name: "Rincon Parkway (Ventura County)"
+    kind: camp
+    camp_type: county
+    town: "Ventura, CA"
+    lat: 34.3720
+    lon: -119.4770
+    coord_source: "estimate"
+    summary: "127 Stellplätze für Wohnmobile am Straßenrand der alten CA-1 direkt am Meer, nur für selbstversorgte RVs. Ohne Anschlüsse, aber günstig."
+    details: "Keine Strom-, Wasser-, Dump- oder Sanitäranlagen. Ruhezeit 22–7 Uhr, kein Generator. Max. 6 Personen. Aufenthalt maximal 14 Tage im Winter (1.11.–28.2.). Preis laut County-Partnerseite 32 USD pro Nacht, ältere Berichte 40 USD plus 10 USD Reservierung. Ab 1.12.2026 Buchung 180 Tage im Voraus, Freigabe mittags. Buchung über die Seite des County."
+    url: "https://parks.venturacounty.gov/county-parks/beach-front-parks-rincon-parkway/"
+    booking_url: "https://parks.venturacounty.gov/county-parks/beach-front-parks-rincon-parkway/"
+    booking: website
+    rv_max_ft: null
+    rv_fit: ok
+    hookups: "keine"
+    water: false
+    dump: false
+    showers: false
+    price: "ca. 32–40 USD/Nacht"
+    phone: "+1 805-654-3951"
+    season: "ganzjährig"
+    suggested_dates: ["2026-12-29"]
+    tags: [strand, rv-tipp]
+    uncertain: true
+    uncertain_note: "Preis nicht bestätigt."
+    sources: ["https://parks.venturacounty.gov/county-parks/beach-front-parks-rincon-parkway/"]
+    inventory_ids: []
+  - id: la-emma-wood
+    name: "Emma Wood State Beach (North Beach Campground)"
+    kind: camp
+    camp_type: state
+    town: "Ventura, CA"
+    lat: 34.28422
+    lon: -119.32237
+    coord_source: nominatim
+    summary: "Staatlicher Platz bei Ventura, bis 40 ft, ohne Anschlüsse. North Beach ist wegen Straßenbau gesperrt."
+    details: "Laut Parkseite Stand 7.12.: North Beach Day Use zu seit 25.8.2025, Camping ohne festen Wiedereröffnungstermin. Nur der Ventura River Group Camp (Gruppen, bis 45 ft) ist offen. ReserveCalifornia PlaceId 642. Park 805-585-1850. Nicht einplanen."
+    url: "https://parks.ca.gov/?page_id=604"
+    booking_url: "https://www.reservecalifornia.com/park/642"
+    booking: reservecalifornia
+    rc_place_id: 642
+    rv_max_ft: 40
+    rv_fit: ok
+    hookups: "keine"
+    water: false
+    dump: false
+    showers: false
+    price: null
+    phone: "+1 805-585-1850"
+    season: "geschlossen (North Beach)"
+    tags: [strand]
+    uncertain: true
+    uncertain_note: "Campingplatz geschlossen."
+    sources: ["https://parks.ca.gov/?page_id=604"]
+    inventory_ids: []
+  # ---------- Aktivitäten ----------
+  - id: la-sycamore-canyon
+    name: "Sycamore Canyon, Point Mugu State Park"
+    kind: activity
+    town: "Point Mugu, CA"
+    lat: 34.0900
+    lon: -119.0100
+    coord_source: "estimate"
+    summary: "Wanderung durch den Canyon mit alten Platanen und über die Hügel zum Meer. Gute Naturtag-Option am Montag."
+    details: "Start am Sycamore Canyon Campground, Tagesparken 12 USD (2 h 6 USD). Die Runde ist ungefähr 8–12 km, je nach Route (Länge nicht geprüft). Parkplatz am Strand und am Campground, Wohnmobil kein Problem auf dem Platz. Bei Red Flag Warning schließt der Park Wege und Gate (Protokoll der Santa Monica Mountains). Hunde nicht auf Wegen. Pumas gemeldet."
+    url: "https://parks.ca.gov/?page_id=630"
+    booking: none
+    rv_fit: ok
+    price: "Tagesparken 12 USD pro Fahrzeug"
+    duration: "3–5 h"
+    best_time: "Vormittag"
+    suggested_dates: ["2026-12-28"]
+    tags: [wanderung, strand]
+    uncertain: false
+    sources: ["https://parks.ca.gov/?page_id=630", "https://www.nps.gov/samo/learn/management/park-closures-during-red-flag-warnings.htm"]
+    inventory_ids: [la-sycamore-canyon]
+  - id: la-leo-carrillo
+    name: "Leo Carrillo Beach, Gezeitentümpel"
+    kind: activity
+    town: "Malibu, CA"
+    lat: 34.04444
+    lon: -118.93389
+    coord_source: "wikipedia"
+    summary: "Felsen, Höhlen und Gezeitentümpel am Strand. Laut Parkseite derzeit gesperrt, und die Tide Ende Dezember passt am Tag nicht gut."
+    details: "Tiden (NOAA Santa Monica, ±10 min): So 27.12. Niedrig 04:56 (0,64 m) und 18:13 (minus 0,25 m, dunkel), Mo 28.12. Niedrig 06:06 (0,65 m) und 18:57 (minus 0,05 m), Di 29.12. Niedrig 07:30 (0,64 m). Sonnenuntergang ca. 16:50. Die Tümpel sind also tagsüber kaum frei, gute Minus-Ebben liegen nach Sonnenuntergang. Der Strand ist laut Parkseite seit 1.12. gesperrt (Murgang, Hochwasser). (S) Vor Ort oder per Telefon (310-457-8144) prüfen. Tagesparken 12 USD, Stunde 3 USD."
+    url: "https://parks.ca.gov/?page_id=616"
+    booking: none
+    rv_fit: knapp
+    price: "Tagesparken 12 USD"
+    duration: "1,5–2 h"
+    best_time: "Niedrigwasser, Ende Dezember nur früh um 6:00–7:30"
+    closed_dates: []
+    suggested_dates: ["2026-12-28"]
+    tags: [strand, tiere]
+    uncertain: true
+    uncertain_note: "Park Stand 7.12. gesperrt, Tide tagsüber mäßig."
+    sources: ["https://parks.ca.gov/?page_id=616", "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&station=9410840"]
+    inventory_ids: [la-leo-carrillo]
+  - id: la-el-matador
+    name: "El Matador State Beach, Sonnenuntergang"
+    kind: viewpoint
+    town: "Malibu, CA"
+    lat: 34.03861
+    lon: -118.875
+    coord_source: "wikipedia"
+    summary: "Felsbögen und Strand mit Treppe vom Parkplatz, Sonnenuntergang um 16:50. Parkplatz klein, Wohnmobil an der PCH schwierig."
+    details: "Der Weg vom Parkplatz zum Strand ist eine steile Treppe. Der Parkplatz oben ist klein, für ein C25 ist Parken oft nicht möglich, Straßenparken an der PCH nur an markierten Stellen. (S) Parkgebühr und Zustand der Treppe 2026 nicht geprüft. Mehrere Zugänge in Malibu stehen laut MRCA-Anordnung Stand Juli 2026 auf der Sperrliste, vor Ort schauen. Alternative Strand mit großem Parkplatz: Leo Carrillo (zu), Zuma Beach."
+    url: "https://parks.ca.gov/?page_id=1020"
+    booking: none
+    rv_fit: knapp
+    price: "Parken ca. 12 USD (nicht geprüft)"
+    duration: "1–1,5 h"
+    best_time: "16:00–17:00"
+    suggested_dates: ["2026-12-28"]
+    tags: [sonnenuntergang, strand]
+    uncertain: true
+    uncertain_note: "Parkplatz für Wohnmobil unklar."
+    sources: ["https://trails.lacounty.gov/Alert/4270/eaton-fire-closures-and-palisades-fire-closures"]
+    inventory_ids: [la-el-matador]
+  - id: la-sandstone-peak
+    name: "Sandstone Peak über Mishe Mokwa Trail"
+    kind: activity
+    town: "Thousand Oaks, CA"
+    lat: 34.120314
+    lon: -118.93198
+    coord_source: "wikipedia"
+    summary: "Höchster Gipfel der Santa Monica Mountains (948 m), Runde ca. 10 km. Zufahrt schmal, Parkplatz klein, für ein Wohnmobil eher nicht."
+    details: "Trailhead an der Yerba Buena Road. Bei Red Flag Warning steht der Weg laut Protokoll auf der Schließliste (Backbone Trail und Sandstone Peak). Die NPS-Seite nennt Stand Dezember 2026 keine konkreten Sperrungen. NPS Santa Monica Mountains 805-370-2301. Mit Uber ab Point Mugu oder Malibu ca. 45 min. (S) Parkplatzgröße und Wegzustand nach den Dezemberregen unklar."
+    url: "https://www.nps.gov/samo/planyourvisit/conditions.htm"
+    booking: none
+    rv_fit: nein
+    duration: "3–4 h"
+    distance_km: 10
+    elevation_m: 948
+    best_time: "Vormittag"
+    suggested_dates: ["2026-12-28"]
+    tags: [wanderung, aussicht]
+    uncertain: true
+    uncertain_note: "Zustand nach Regen offen."
+    sources: ["https://www.nps.gov/samo/planyourvisit/conditions.htm", "https://www.nps.gov/samo/learn/management/park-closures-during-red-flag-warnings.htm"]
+    inventory_ids: [la-sandstone-peak]
+  - id: la-getty-villa
+    name: "Getty Villa (Regen/Red Flag)"
+    kind: activity
+    town: "Pacific Palisades, CA"
+    lat: 34.045
+    lon: -118.565
+    coord_source: "wikipedia"
+    summary: "Antikes Museum am Meer, Eintritt frei, aber Zeitticket nötig. Am Dienstag zu, Wohnmobile parken dort nicht."
+    details: "Geöffnet Mi–Mo 10–17 Uhr, Di und an großen Feiertagen zu. Zeitticket online oder 310-440-7300. Parken 25 USD pro Auto (15 USD ab 15 Uhr). Zur Zufahrt gibt es einen Abschnitt Oversize Vehicle auf der Parkseite, Inhalt nicht geprüft. Also per Uber. Die PCH in Pacific Palisades ist wegen Wiederaufbau nach dem Palisades Fire noch Baustellenbereich, mit Spurensperren. (S) Palisades-Zufahrt prüfen."
+    url: "https://www.getty.edu/visit/villa/"
+    booking_url: "https://www.getty.edu/visit/villa/"
+    booking: website
+    rv_fit: nein
+    closed_weekdays: ["Tue"]
+    closed_dates: ["2026-12-25"]
+    price: "Eintritt frei, Parken 25 USD"
+    duration: "2–3 h"
+    booking_needed: true
+    suggested_dates: ["2026-12-28"]
+    tags: [kultur, regen]
+    uncertain: true
+    uncertain_note: "Feiertags- und Oversize-Regeln nicht gesehen."
+    sources: ["https://www.getty.edu/visit/villa/parking-and-transportation/", "https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/palisades-fire-repairs"]
+    inventory_ids: [la-getty-villa]
+  - id: la-getty-center
+    name: "Getty Center (Zeitticket)"
+    kind: activity
+    town: "Los Angeles, CA"
+    lat: 34.0775
+    lon: -118.475
+    coord_source: "wikipedia"
+    summary: "Kunstmuseum auf dem Hügel in Brentwood. Montags zu, und ab 15.3.2027 für etwa ein Jahr geschlossen."
+    details: "Dies ist eine der letzten Gelegenheiten vor der Schließung. Di–So offen, Montag zu. Eintritt frei, Parken 25 USD (15 USD ab 15 Uhr, 10 USD ab 18 Uhr, Preise nicht neu geprüft). Laut FAQ braucht man keine Parkreservierung. Wohnmobil im Parkhaus nicht möglich, also Uber. Sonnenuntergang vom Garten ist gut. (S) Eintrittsticket-Pflicht und Stundenfenster auf getty.edu prüfen."
+    url: "https://www.getty.edu/visit/center/"
+    booking_url: "https://www.getty.edu/visit/center/"
+    booking: website
+    rv_fit: nein
+    closed_weekdays: ["Mon"]
+    closed_dates: ["2026-12-25"]
+    price: "Eintritt frei, Parken 25 USD"
+    duration: "2–3 h"
+    booking_needed: true
+    suggested_dates: ["2026-12-29"]
+    tags: [kultur, aussicht]
+    uncertain: true
+    uncertain_note: "Zeitticket und Feiertagszeiten prüfen."
+    sources: ["https://www.getty.edu/news/getty-announces-major-modernization-efforts/", "https://www.getty.edu/visit/center/parking-and-transportation/"]
+    inventory_ids: [la-getty-center]
+  - id: la-hollywood-sign-grat
+    name: "Wonder View Trail: Burbank Peak, Cahuenga Peak, Mt. Lee"
+    kind: activity
+    town: "Los Angeles, CA"
+    lat: 34.1319
+    lon: -118.3379
+    coord_source: "estimate"
+    summary: "Steiler Grat über dem Lake Hollywood zum Wisdom Tree, zum Cahuenga Peak und hinter den Hollywood Sign. Wohnmobil nicht, Uber ja."
+    details: "Start am Ende der Wonder View Drive, Parken auf der Lake Hollywood Drive, kostenlos. Laut SoCal Hiker ca. 3,25 Meilen (5,2 km) hin und zurück, 960–1700 ft Anstieg (Quellen widersprechen sich). Lose, staubige Stellen. Ganztägig in der Sonne, Wasser mitnehmen. Uber vom Dockweiler 45–60 min. Keine Sperrungen genannt. Gehen auch am Montag."
+    url: "https://socalhiker.net/hiking-burbank-peak-cahuenga-peak-mt-lee-the-hollywood-sign/"
+    booking: none
+    rv_fit: nein
+    duration: "2,5–3,5 h"
+    distance_km: 5.2
+    best_time: "früher Morgen"
+    suggested_dates: ["2026-12-28"]
+    tags: [wanderung, aussicht, stadt]
+    uncertain: false
+    sources: ["https://socalhiker.net/hiking-burbank-peak-cahuenga-peak-mt-lee-the-hollywood-sign/"]
+    inventory_ids: [la-hollywood-sign-grat]
+  - id: la-griffith
+    name: "Griffith Observatory zum Sonnenuntergang"
+    kind: viewpoint
+    town: "Los Angeles, CA"
+    lat: 34.11833
+    lon: -118.30033
+    coord_source: "wikipedia"
+    summary: "Sternwarte mit Terrasse und Blick über die Stadt. Eintritt frei, bis 22 Uhr offen, Montag zu."
+    details: "Öffnungszeiten laut Website: Di–Fr 12–22 Uhr, Sa/So 10–22 Uhr, Mo zu. Gelände und Straße täglich 5:00–22:30 Uhr. Das Parken am Observatorium kostet, die Straße ist am Wochenende überfüllt. Wohnmobil nicht sinnvoll, per Uber oder DASH ab Vermont/Sunset (B Line). Am Montag bleibt das Gelände zugänglich (Terrasse, Trails), nur das Haus ist zu. Weihnachts- und Silvesterzeiten stehen nicht auf der Seite, 213-473-0800."
+    url: "https://griffithobservatory.lacity.gov/visit/"
+    booking: none
+    rv_fit: nein
+    closed_weekdays: ["Mon"]
+    price: "Eintritt frei, Parken kostenpflichtig"
+    duration: "2–3 h"
+    best_time: "16:00–18:00"
+    suggested_dates: ["2026-12-27", "2026-12-29"]
+    tags: [aussicht, sonnenuntergang, stadt, kostenlos]
+    uncertain: false
+    sources: ["https://griffithobservatory.lacity.gov/visit/"]
+    inventory_ids: [la-griffith]
+  - id: la-mt-hollywood
+    name: "Mt. Hollywood ab Observatory"
+    kind: activity
+    town: "Los Angeles, CA"
+    lat: 34.1203
+    lon: -118.3067
+    coord_source: "estimate"
+    summary: "Leichtere Runde vom Observatory zum Gipfel mit Blick aufs Hollywood Sign, ca. 2 h."
+    details: "Trailheads liegen am Observatory-Gelände (Wege zum Mt. Hollywood, Greek Theatre, Fern Dell). Das Gelände ist täglich ab 5:00 Uhr offen, der Weg geht auch am Montag. Kein Wohnmobil. Am Dienstagmittag deutlich ruhiger als am Wochenende. (S) Trail-Zustand nach den Regen Anfang Dezember nicht geprüft."
+    url: "https://griffithobservatory.lacity.gov/visit/"
+    booking: none
+    rv_fit: nein
+    duration: "2 h"
+    best_time: "vormittags"
+    suggested_dates: ["2026-12-29"]
+    tags: [wanderung, aussicht, kostenlos]
+    uncertain: true
+    uncertain_note: "Zustand nach Regen offen."
+    sources: ["https://griffithobservatory.lacity.gov/visit/"]
+    inventory_ids: [la-mt-hollywood]
+  - id: la-santa-monica-venice
+    name: "Sonnenuntergang Santa Monica / Venice"
+    kind: viewpoint
+    town: "Santa Monica, CA"
+    lat: 34.00861
+    lon: -118.49861
+    coord_source: "wikipedia"
+    summary: "Pier, Strandpromenade und Venice Boardwalk, Sonnenuntergang um 16:50. Von Dockweiler nur 15–25 min per Uber."
+    details: "Mit dem Wohnmobil Parken am Strand schwierig und teuer (Strandparkplätze haben Höhenbalken, nicht geprüft). Besser per Uber, Rückfahrt im Dunkeln. Der Weg durch Pacific Palisades ist wegen Wiederaufbau nach dem Palisades Fire Baustelle, Santa Monica und Venice liegen südlich davon und sind nicht betroffen. Eintritt frei."
+    url: "https://www.santamonica.com/"
+    booking: none
+    rv_fit: nein
+    price: "frei"
+    duration: "2–3 h"
+    best_time: "15:30–17:30"
+    suggested_dates: ["2026-12-27", "2026-12-29"]
+    tags: [sonnenuntergang, strand, stadt, kostenlos]
+    uncertain: false
+    sources: ["https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/palisades-fire-repairs"]
+    inventory_ids: [la-santa-monica-venice]
+  - id: la-walk-of-fame
+    name: "Hollywood Walk of Fame"
+    kind: activity
+    town: "Hollywood, CA"
+    lat: 34.10166
+    lon: -118.34343
+    coord_source: nominatim
+    summary: "Sterne im Gehweg am Hollywood Blvd, frei zugänglich. Metro B Line Station Hollywood/Highland."
+    details: "Immer begehbar, am Weihnachtswochenende und zwischen den Jahren voll. Kein Wohnmobil. Zum Abend gut mit Griffith zu kombinieren (Metro B Line bis Vermont/Sunset, dann DASH)."
+    url: "https://walkoffame.com/"
+    booking: none
+    rv_fit: nein
+    price: "frei"
+    duration: "1–2 h"
+    suggested_dates: ["2026-12-29"]
+    tags: [stadt, kostenlos]
+    uncertain: false
+    sources: ["https://walkoffame.com/"]
+    inventory_ids: []
+  - id: extra-runyon-canyon
+    name: "Runyon Canyon Park"
+    kind: activity
+    town: "Hollywood, CA"
+    lat: 34.11
+    lon: -118.35
+    coord_source: "wikipedia"
+    summary: "Stadtpark mit Wegen auf 402 m (Indian Rock) und Blick über Hollywood, Eingang Fuller Ave. Nach dem Brand 2025 teils gesperrt."
+    details: "Der Park wurde nach den Bränden vom Januar 2025 zeitweilig gesperrt und Ende Februar teilweise geöffnet, Teile des Westwegs waren im August 2025 noch zu. (S) Stand Dezember 2026 nicht bestätigt, vor Ort schauen. Runde Star Trail 30–45 min, Hero's Trail 45–60 min. Kein Wohnmobil, Uber zum Fuller-Eingang. Alternative mit mehr Sicherheit: Mt. Hollywood ab Griffith."
+    url: "https://www.laparks.org/runyon-canyon-park"
+    booking: none
+    rv_fit: nein
+    duration: "1–1,5 h"
+    elevation_m: 402
+    best_time: "Vormittag"
+    suggested_dates: ["2026-12-29"]
+    tags: [wanderung, stadt, kostenlos]
+    uncertain: true
+    uncertain_note: "Status Dez. 2026 nicht bestätigt."
+    sources: ["https://en.wikipedia.org/wiki/Runyon_Canyon_Park"]
+    inventory_ids: [extra-runyon-canyon]
+  # ---------- Kanalinseln ----------
+  - id: la-ch-island-packers
+    name: "Island Packers ab Ventura Harbor"
+    kind: tour
+    town: "Ventura, CA"
+    lat: 34.2467
+    lon: -119.2650
+    coord_source: "estimate"
+    summary: "Fähre nach Santa Cruz Island (Scorpion Anchorage), ca. 1 h Überfahrt. Ganzjährig, Fahrplan 5–7 Tage je Woche."
+    details: "Tagestour Santa Cruz Island laut Website 79 USD pro Erwachsener hin und zurück (Kind 3–12 57 USD, Senior 73 USD). Ein anderes Listing nennt 33 USD je Richtung für die Oxnard-Route. Der Fahrplan für 27.–29.12. war online nicht abrufbar, er liegt im Buchungskalender. Beispiel April 2026: Hinfahrt 9:00, Rückfahrt 17:00. Check-in 45 min vorher. Wetterabsage entscheidet Island Packers um 5:30 Uhr am Tag, dann Rückerstattung oder Umbuchung. Nicht wetterbedingte Stornos mindestens 5 Tage vorher. Für 4 Personen rund 316 USD. Telefon 805-642-1393. Im Dezember sind Wale möglich (Grauwal-Saison ab Ende Dezember)."
+    url: "https://islandpackers.com/"
+    booking_url: "https://islandpackers.com/all-tours/"
+    booking: website
+    rv_fit: ok
+    price: "79 USD p. P. (Tagestour Santa Cruz), für 4 ca. 316 USD"
+    phone: "+1 805-642-1393"
+    duration: "ca. 8 h"
+    booking_needed: true
+    best_time: "Vormittag"
+    suggested_dates: ["2026-12-28"]
+    tags: [tour, tiere, joker]
+    uncertain: true
+    uncertain_note: "Fahrplan Dezember nicht gesehen."
+    sources: ["https://islandpackers.com/information/policies/", "https://islandpackers.com/book/ventura/trips/"]
+    inventory_ids: []
+  - id: la-ch-kajak
+    name: "Kajak Meereshöhlen, Channel Islands Adventure Company"
+    kind: tour
+    town: "Santa Cruz Island, CA"
+    lat: 34.0480
+    lon: -119.5700
+    coord_source: "estimate"
+    summary: "Geführte Kajaktour zu den Meereshöhlen bei Scorpion Anchorage, die Adventure Tour läuft ganzjährig täglich."
+    details: "Adventure Sea Caves Tour 219 USD p. P. (Kind 199 USD), 4–4,5 h inkl. 2,5–3 h Paddeln, plus Fähre 72 USD p. P. Für 4 Personen etwa 1164 USD. Discovery und Ultimate laufen im Winter nicht. Telefon 805-884-9283. Neoprenanzug empfohlen, Wasser 55–70 Grad F. NPS warnt, dass die See ohne Vorwarnung gefährlich werden kann. Kein Kajakverleih auf der Insel. (S) Wetterabsagen sind im Winter häufig."
+    url: "https://www.sbadventureco.com/channel-islands-tour-pricing/"
+    booking_url: "https://www.sbadventureco.com/channel-islands-tour-pricing/"
+    booking: website
+    rv_fit: ok
+    price: "219 USD p. P. plus Fähre 72 USD p. P."
+    phone: "+1 805-884-9283"
+    duration: "4–4,5 h Tour"
+    booking_needed: true
+    suggested_dates: ["2026-12-28"]
+    tags: [tour, joker]
+    uncertain: true
+    uncertain_note: "Absageregeln nicht gefunden."
+    sources: ["https://www.sbadventureco.com/channel-islands-tour-pricing/", "https://www.nps.gov/chis/planyourvisit/kayak-scorpion.htm"]
+    inventory_ids: []
+  - id: la-variante-2-naechte
+    name: "LA-Variante mit zwei Nächten"
+    kind: info
+    town: "Los Angeles, CA"
+    lat: 34.0522
+    lon: -118.2437
+    coord_source: "estimate"
+    summary: "Nur 27. und 28.12. in LA, am 29.12. weiter nach Ventura und Santa Barbara. Mit dem Stand 7.12. ist Dockweiler (3 Nächte Pflicht) dafür ungünstig."
+    details: "Platz für 27.12.: Dockweiler nur, wenn der Mindestaufenthalt per Anruf entfällt, sonst Hollywood RV Park (79 USD, 1 Tag zum LAX 45–60 min) oder ein Platz bei Malibu. Platz für 28.12.: Sycamore Canyon (31 ft, ReserveCalifornia 694) oder Rincon/Faria bei Ventura. Mit Leo Carrillo (geschlossen) und Thornhill Broome (geschlossen) kann man derzeit nicht planen. Das Fazit: lieber 1 Nacht LA plus ein Tag Küste."
+    url: "https://parks.ca.gov/?page_id=630"
+    booking: none
+    rv_fit: ok
+    tags: [joker]
+    uncertain: true
+    uncertain_note: "Hängt an Dockweiler-Auskunft."
+    sources: ["https://beaches.lacounty.gov/dockweiler-rv-park/", "https://parks.ca.gov/?page_id=630"]
+    inventory_ids: [la-variante-2-naechte]
+nights:
+  - date: "2026-12-27"
+    options: [la-dockweiler-rv, la-hollywood-rv-park, la-sycamore-canyon-cg, la-malibu-surf-outpost, la-bolsa-chica]
+    note: "Zuerst Dockweiler anrufen (310-322-4951, Mo–Fr 9–17 Uhr PT, also heute bis Freitag): 3 Nächte Pflicht über Feiertage, ist 27.–30.12. frei? Das ließe nur 3 Nächte für 30.12.–1.1. (Küste und Bay Area) übrig. Dockweiler hat den Vorteil, dass der Uber zum LAX nur ca. 10–20 min dauert. Ohne Dockweiler: Hollywood RV Park (Van Nuys), Uber zum LAX 45–60 min, dafür näher an Griffith. Sycamore Canyon ist weit vom LAX (ca. 55 Meilen)."
+  - date: "2026-12-28"
+    options: [la-sycamore-canyon-cg, la-malibu-surf-outpost, la-malibu-creek-cg, la-dockweiler-rv, la-hollywood-rv-park, la-faria-beach, la-rincon-parkway]
+    note: "Leo Carrillo und Thornhill Broome sind laut Parkseite geschlossen, Emma Wood (North Beach) ebenfalls. Sycamore Canyon bis 31 ft per ReserveCalifornia 694 ist der Staatsplatz mit der besten Chance. Malibu Creek hat 30 ft Grenze und Lotterie. Bei Variante 1 (weiter Richtung Küste) könnt ihr schon nach Ventura (Faria, Rincon) fahren."
+  - date: "2026-12-29"
+    options: [la-faria-beach, la-rincon-parkway, la-dockweiler-rv, la-hollywood-rv-park, la-sycamore-canyon-cg]
+    note: "Nur relevant für Variante 2 (zwei Nächte in LA und am 29.12. noch in LA oder Ventura). Rincon Parkway ohne Anschlüsse, aber günstig, Faria mit teils Hookups. Beide über die Website des Countys buchen, Stand 7.12. keine Verfügbarkeit gesehen."
+day_ideas:
+  - date: "2026-12-27"
+    title: "So 27.12.: Joshua Tree, LAX, erste Nacht"
+    options:
+      - label: "Variante 1 (1 Nacht LA): Dockweiler und Uber zum LAX"
+        text: "Um 7 Uhr in Joshua Tree los, über die I-10 ca. 3,5–4,5 h (Rückreisewelle am Sonntag nach Weihnachten). Direkt zum Dockweiler RV Park, Wohnmobil abstellen und die abfliegende Person gegen 11:30 per Uber zum LAX (Abflug-Ebene, Absetzen per Taxi/Uber). Danach zu viert Strandspaziergang, ab 15:30 Uber nach Santa Monica oder Venice zum Sonnenuntergang um 16:50. Abends Griffith (bis 22 Uhr)."
+        place_ids: [la-lax-dropoff, la-dockweiler-rv, la-santa-monica-venice, la-griffith]
+      - label: "Variante 2 (2 Nächte LA): Dockweiler oder Van Nuys"
+        text: "Gleicher Ablauf zum LAX. Nachmittags Hollywood Walk of Fame, Sonnenuntergang auf der Terrasse des Griffith (Eintritt frei, bis 22 Uhr). Nacht in Van Nuys (Hollywood RV Park) oder Dockweiler."
+        place_ids: [la-lax-dropoff, la-hollywood-rv-park, la-walk-of-fame, la-griffith]
+      - label: "Rückfall: Wenn das Wohnmobil nicht zum Dockweiler kann"
+        text: "Fahrt zu Hollywood RV Park, dann Uber zum LAX (45–60 min, ca. 60–90 USD, Schätzung). Metro K Line zur Station LAX/Metro Transit Center, dort Bus zum Terminal. Der People Mover ist noch nicht offen."
+        place_ids: [la-hollywood-rv-park, la-lax-metro-apm, la-uber-metro]
+  - date: "2026-12-28"
+    title: "Mo 28.12.: Naturtag oder Küste (Griffith und Getty Center zu)"
+    options:
+      - label: "Variante 1 (1 Nacht LA): früh Hollywood Sign, dann nach Westen und Norden"
+        text: "Per Uber 7:30 zum Wonder View Trail (3 Std., Montag offen). Zurück zum Dockweiler, Wohnmobil abholen, Check-out, über die PCH nach Malibu (ca. 1 h, PCH Pacific Palisades ist noch Baustelle). Stopp Sycamore Canyon Wanderung 2–3 h, Nacht bei Sycamore Canyon (31 ft) oder weiter nach Faria/Rincon bei Ventura (ca. 1,5 h ab Malibu). Fahrt im Hellen, Sonnenuntergang 16:50."
+        place_ids: [la-hollywood-sign-grat, la-sycamore-canyon, la-sycamore-canyon-cg, la-faria-beach, la-rincon-parkway]
+      - label: "Variante 2 (2 Nächte LA): Naturtag Malibu"
+        text: "Mit dem Wohnmobil auf der PCH nach Westen (ca. 1 h). Sycamore Canyon Wanderung, danach Leo Carrillo falls offen (Gezeitentümpel nur früh um 6:00–7:30, Minus-Tide abends nach Dunkelheit). Sonnenuntergang um 16:50 bei El Matador oder Zuma. Nacht in Sycamore Canyon Campground (ReserveCalifornia 694) oder Dockweiler."
+        place_ids: [la-sycamore-canyon, la-leo-carrillo, la-el-matador, la-sycamore-canyon-cg]
+      - label: "Regen oder Red Flag"
+        text: "Getty Villa per Uber (Mo offen, Zeitticket, Parken 25 USD). Nach Regen sind viele Wege 1–2 Tage zu, bei Red Flag Warning schließen Wege im Point Mugu und Leo Carrillo (Protokoll, Ankündigung meist am Vortag). Beaches bleiben meist offen."
+        place_ids: [la-getty-villa]
+      - label: "Joker Kanalinseln"
+        text: "Siehe Joker unten."
+        place_ids: [la-ch-island-packers, la-ch-kajak]
+  - date: "2026-12-29"
+    title: "Di 29.12.: Hollywood und Getty oder Küste"
+    options:
+      - label: "Variante 1 (1 Nacht LA): Weiterfahrt Richtung Küste"
+        text: "Früh von Sycamore Canyon oder Ventura aus nach Norden. Santa Barbara, Gaviota, Pismo und Morro Bay liegen in anderen Regionen. Das spart einen Tag auf der Küstenstrecke."
+        place_ids: [la-faria-beach, la-rincon-parkway]
+      - label: "Variante 2 (2 Nächte LA): Stadttag"
+        text: "Uber zum Wonder View Trail (Grat zum Hollywood Sign, Burbank Peak, Cahuenga Peak, Mt. Lee, Montag oder Dienstag gleich) oder leichter Mt. Hollywood ab Griffith (2 h). Runyon Canyon (S) nur nach Prüfung. Am Nachmittag Getty Center (Di offen) oder Griffith (Di 12–22 Uhr). Sonnenuntergang auf der Terrasse oder Santa Monica. Dienstag ist die Getty Villa zu."
+        place_ids: [la-hollywood-sign-grat, la-mt-hollywood, extra-runyon-canyon, la-griffith, la-getty-center, la-santa-monica-venice]
+jokers:
+  - id: joker-kanalinseln
+    title: "Joker Kanalinseln, Santa Cruz Island ab Ventura"
+    swap: "Dritter LA-Tag (oder 28.12.) gegen einen Tag auf Santa Cruz Island"
+    text: "Island Packers fährt ganzjährig von Ventura Harbor nach Scorpion Anchorage (ca. 1 h). Tagestour 79 USD p. P., für 4 ca. 316 USD. Kajak in die Meereshöhlen mit Channel Islands Adventure Company 219 USD p. P. plus Fähre 72 USD, für 4 ca. 1164 USD. Auf der Insel Küstenwanderungen. Auf der Überfahrt Delfine, Grauwale ab Ende Dezember. Ausfallrisiko im Winter hoch, Island Packers entscheidet um 5:30 Uhr am Tag, dann Rückerstattung oder Umbuchung. Kajak läuft nur bei Seegang unter der Grenze. (S) Fahrplan für 27.–29.12. nicht gesehen, Island Packers 805-642-1393 anrufen."
+    steps:
+      - date: "2026-12-27"
+        text: "Fahrplan und Plätze online prüfen oder anrufen. Platz bei Ventura für 28.12. buchen (Faria, Rincon)."
+      - date: "2026-12-28"
+        text: "Morgens nach Ventura Harbor, Check-in 45 min vor Abfahrt. Tour nach Scorpion Anchorage, Rückkehr nachmittags."
+      - date: "2026-12-29"
+        text: "Weiter nach Norden (Santa Barbara ca. 40 min, Morro Bay ca. 3 h)."
+    place_ids: [la-ch-island-packers, la-ch-kajak, la-faria-beach, la-rincon-parkway]
+    inventory_ids: [joker-kanalinseln]
+drives:
+  - from: "Joshua Tree"
+    to: "Dockweiler RV Park"
+    route: "I-10 W, I-405 S, Imperial Hwy"
+    hours_rv: "3,5–4,5 h"
+    km: 250
+    note: "Rückreisewelle am So 27.12., um 7 Uhr los."
+  - from: "Dockweiler RV Park"
+    to: "LAX Abflug-Ebene (Uber)"
+    route: "Vista del Mar, Sepulveda"
+    hours_rv: "10–20 min Uber"
+    km: 5
+    note: "Kein Wohnmobil am Terminal."
+  - from: "Dockweiler RV Park"
+    to: "Sycamore Canyon Campground"
+    route: "PCH (CA-1) nach Nordwesten"
+    hours_rv: "1,5–2 h"
+    km: 80
+    note: "PCH in Pacific Palisades/Malibu ist Baustellenbereich."
+  - from: "Sycamore Canyon Campground"
+    to: "Faria Beach / Rincon Parkway"
+    route: "CA-1 und US-101 bei Oxnard/Ventura"
+    hours_rv: "1–1,5 h"
+    km: 70
+    note: "Ventura Harbor liegt unterwegs."
+  - from: "Dockweiler RV Park"
+    to: "Griffith Observatory"
+    route: "I-405, US-101 (Uber)"
+    hours_rv: "35–60 min"
+    km: 30
+    note: "Kein Wohnmobil."
+warnings:
+  - text: "Leo Carrillo State Park laut Parkseite seit 1.12.2026 wegen Überflutung und Murgang komplett gesperrt, Campingplatz zu. Wiedereröffnung unklar (2021 war er nach einem Hochwasser fast einen Monat zu)."
+    source: "https://parks.ca.gov/?page_id=616"
+    date_checked: "2026-12-07"
+  - text: "Thornhill Broome Campground (Point Mugu) laut Parkseite seit 8.10.2026 geschlossen, Beachwasser-Warnung für Mugu Beach und Sycamore Cove vom 4.12.2026."
+    source: "https://parks.ca.gov/?page_id=630"
+    date_checked: "2026-12-07"
+  - text: "Emma Wood State Beach North Beach (Camping) gesperrt wegen Straßenbau und Caltrans-Überführung, kein Öffnungstermin."
+    source: "https://parks.ca.gov/?page_id=604"
+    date_checked: "2026-12-07"
+  - text: "Dockweiler RV Park: Über Feiertage 3 Nächte Mindestaufenthalt, Dump geschlossen, keine Walk-ins. Buchung nur online oder per Telefon."
+    source: "https://beaches.lacounty.gov/dockweiler-rv-park/"
+    date_checked: "2026-12-07"
+  - text: "LAX Automated People Mover fährt noch nicht mit Fahrgästen (Start frühestens Januar 2027). Metro-Station LAX/Metro Transit Center ist seit 6.6.2026 offen, Busse verbinden zum Terminal."
+    source: "https://abc7.com/post/lax-people-mover-trains-opening-delayed-time-least-january-2027/19871969/"
+    date_checked: "2026-12-07"
+  - text: "Rekord-Atmosphärenfluss in der ersten Dezemberwoche mit Murgangwarnungen für Brandnarben (Palisades, Hurst, Sunset). Nach Regen sind Wege oft 1–2 Tage zu. PCH in Malibu und Pacific Palisades ist Baustellenbereich mit Spurensperren, harte Sperrungen sind möglich. Stand Dezember keine Sperrung gefunden, vor Fahrt auf Caltrans QuickMap prüfen."
+    source: "https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/palisades-fire-repairs"
+    date_checked: "2026-12-07"
+  - text: "Red Flag Warnings: Santa Monica Mountains schließen Wege (u. a. Sandstone Peak, Backbone Trail, Point Mugu, Leo Carrillo), Beaches und Campingplätze meist offen. Entscheidung am Vortag."
+    source: "https://www.nps.gov/samo/learn/management/park-closures-during-red-flag-warnings.htm"
+    date_checked: "2026-12-07"
+  - text: "Nach Palisades- und Eaton-Fire weiter Sperrungen in Topanga State Park (u. a. Rogers Road, Temescal Canyon Trail), Will Rogers SHP und einigen Malibu-Zugängen (MRCA-Stand Juli 2026). Runyon Canyon und Griffith dort nicht gelistet."
+    source: "https://trails.lacounty.gov/Alert/4270/eaton-fire-closures-and-palisades-fire-closures"
+    date_checked: "2026-12-07"
+  - text: "Getty Center schließt ab 15.3.2027 für etwa ein Jahr. Getty Villa bleibt offen, Di zu."
+    source: "https://www.getty.edu/news/getty-announces-major-modernization-efforts/"
+    date_checked: "2026-12-07"
+  - text: "Gezeitentümpel Ende Dezember: Tagsüber nur Niedrigwasser um 5–7:30 Uhr mit ca. 0,65 m, die tiefen Minus-Ebben liegen nach Sonnenuntergang."
+    source: "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&station=9410840"
+    date_checked: "2026-12-07"

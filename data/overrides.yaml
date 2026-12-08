@@ -1,0 +1,14 @@
+# Feldkorrekturen nach Prüfung (werden beim Zusammenführen über die Recherche gelegt)
+zion-watchman-cg:
+  rv_fit: ok
+  rv_max_ft: 44
+  uncertain_note: "Laut recreation.gov haben die Stromplätze in Loop A/B Stellflächen bis 44 ft. Am 7.12. waren für 18.–20.12. über 100 Plätze frei."
+moj-seligman:
+  suggested_dates: []
+gc-mather-cg:
+  uncertain: true
+  uncertain_note: "Stand 7.12. abends: Im Winter ist nur der Pine Loop offen. Alle Wohnmobil-Plätze (bis 25 ft) sind für 22.–25.12. belegt, frei sind nur Zeltplätze. Chance nur über Storno-Alarm oder den Verkauf am selben Tag ab 8 Uhr."
+cc-morro-strand-rv:
+  lat: 35.3912
+  lon: -120.8585
+  coord_source: estimate

@@ -1,0 +1,177 @@
+# Inventar aller Aktivitäten, Alternativen, Pausentage, Joker und Buchungen aus dem alten Plan
+# (USA-Roadtrip_Winter_2026-27.docx, Stand 5.11.2026) plus markierte Extras aus DeepSeek/Qwen.
+# Jede ID muss in data/places.yaml (inventory_ids) oder data/variants.yaml/days.yaml vorkommen.
+# validate.py schlägt fehl, wenn eine ID fehlt.
+items:
+  # Las Vegas / Valley of Fire
+  - {id: lv-uebernahme, region: lasvegas, title: "Wohnmobil-Übernahme Las Vegas mit Einweisung"}
+  - {id: lv-einkauf, region: lasvegas, title: "Lebensmittel-Großeinkauf nach Übernahme"}
+  - {id: lv-rvpark, region: lasvegas, title: "RV-Park in Las Vegas als Nacht"}
+  - {id: vof-atlatl, region: valleyoffire, title: "Atlatl Rock Campground (Valley of Fire)"}
+  - {id: vof-firewave, region: valleyoffire, title: "Fire Wave mit Seven Wonders (2,9 km)"}
+  - {id: vof-whitedomes, region: valleyoffire, title: "White Domes mit Slot-Abschnitt (1,8 km)"}
+  - {id: vof-osteinfahrt, region: valleyoffire, title: "Osteinfahrt Overton/SR-169, Westeinfahrt Mo–Do gesperrt"}
+  - {id: hurricane-stgeorge-einkauf, region: zion, title: "Einkauf in Hurricane oder St. George auf dem Weg nach Zion"}
+  # Zion
+  - {id: zion-watchman, region: zion, title: "Watchman Campground Loop A/B mit Strom"}
+  - {id: zion-trockenanzug, region: zion, title: "Trockenanzüge Zion Adventures abholen/leihen"}
+  - {id: zion-parus, region: zion, title: "Pa'rus Trail (Sonnenuntergang / Leihrad)"}
+  - {id: zion-narrows, region: zion, title: "The Narrows von unten bis Wall Street"}
+  - {id: zion-al-lotterie, region: zion, title: "Angels-Landing-Lotterie (Day-before)"}
+  - {id: zion-angels-landing, region: zion, title: "Angels Landing"}
+  - {id: zion-scout-lookout, region: zion, title: "Scout Lookout"}
+  - {id: zion-emerald-pools, region: zion, title: "Emerald Pools"}
+  - {id: zion-kolob-taylor, region: zion, title: "Kolob Canyons, Taylor Creek"}
+  - {id: zion-kanarra, region: zion, title: "Kanarra Falls (Permit)"}
+  - {id: zion-pausentag-springdale, region: zion, title: "Pausentag Springdale mit Leihrädern"}
+  - {id: zion-scenic-drive-privat, region: zion, title: "Scenic Drive mit eigenem Fahrzeug bis 25.12., vor 8 Uhr rein"}
+  - {id: zion-tunnel-verbot, region: zion, title: "Tunnelverbot: Ausfahrt über SR-59/AZ-389"}
+  # Joker Bryce
+  - {id: joker-bryce, region: bryce, title: "Joker Bryce Canyon (2. Zion-Tag + Peek-a-boo gegen Bryce)"}
+  - {id: bryce-sr20, region: bryce, title: "Anfahrt über SR-20 (Pass, UDOT prüfen)"}
+  - {id: bryce-sunset-point, region: bryce, title: "Sonnenuntergang Sunset Point"}
+  - {id: bryce-north-cg, region: bryce, title: "North Campground Loop A"}
+  - {id: bryce-sterne, region: bryce, title: "Milchstraße vor der Dämmerung (Dark-Sky)"}
+  - {id: bryce-sunrise-point, region: bryce, title: "Sonnenaufgang Sunrise Point"}
+  - {id: bryce-queens-navajo, region: bryce, title: "Queen's Garden + Navajo Loop (Two Bridges)"}
+  - {id: bryce-peekaboo-loop, region: bryce, title: "Peekaboo Loop (7,8 km)"}
+  # Kanab / Page
+  - {id: kanab-peekaboo-tour, region: kanab, title: "Peek-a-boo-Slot Jeeptour ab Kanab"}
+  - {id: kanab-toadstools, region: kanab, title: "Toadstools Hoodoos (2,5 km)"}
+  - {id: kanab-wirepass, region: kanab, title: "Wire Pass / Buckskin Gulch (nur Tour/Shuttle)"}
+  - {id: page-wahweap, region: page, title: "Wahweap Campground Lake Powell / Platz in Page"}
+  - {id: page-horseshoe, region: page, title: "Horseshoe Bend zum Sonnenaufgang"}
+  - {id: page-lower-antelope, region: page, title: "Lower Antelope Canyon"}
+  - {id: page-canyon-x, region: page, title: "Canyon X"}
+  - {id: page-waterholes, region: page, title: "Waterholes Canyon"}
+  - {id: page-wahweap-overlook, region: page, title: "Wahweap Overlook Sonnenuntergang"}
+  - {id: page-versorgung, region: page, title: "Großeinkauf Weihnachten, Tanks leeren/füllen, Propan, Diesel"}
+  # Joker Monument Valley
+  - {id: joker-monument-valley, region: monumentvalley, title: "Joker Monument Valley (statt Mojave)"}
+  - {id: mv-jeeptour, region: monumentvalley, title: "Jeep-Tour Valley Drive mit Navajo-Guide"}
+  - {id: mv-sonnenaufgang, region: monumentvalley, title: "Sonnenaufgang Monument Valley"}
+  - {id: mv-camping, region: monumentvalley, title: "Übernachtung The View / KOA Monument Valley"}
+  # Grand Canyon
+  - {id: gc-desert-view-drive, region: grandcanyon, title: "Desert View Drive: Watchtower, Navajo Point, Lipan Point"}
+  - {id: gc-mather-yavapai-sunset, region: grandcanyon, title: "Sonnenuntergang Mather/Yavapai Point"}
+  - {id: gc-mather-cg, region: grandcanyon, title: "Mather Campground (Pine Loop)"}
+  - {id: gc-vollmond, region: grandcanyon, title: "Vollmond 23.12. über dem Canyon"}
+  - {id: gc-south-kaibab, region: grandcanyon, title: "South Kaibab Trail (Ooh Aah, Cedar Ridge, Skeleton Point)"}
+  - {id: gc-grandview, region: grandcanyon, title: "Grandview Trail bis Horseshoe Mesa"}
+  - {id: gc-rim-trail, region: grandcanyon, title: "Rim Trail am Village"}
+  - {id: gc-hermit-rad, region: grandcanyon, title: "Leihräder Hermit Road zum Hopi Point"}
+  - {id: gc-heli, region: grandcanyon, title: "Helikopterflug ab Tusayan"}
+  - {id: gc-heiligabend, region: grandcanyon, title: "Heiligabend am Canyonrand, Mondspaziergang, Arizona Steak House"}
+  - {id: gc-wasser-tanks, region: grandcanyon, title: "Trinkwasser aus Tanks an Trailheads"}
+  - {id: gc-sonnenaufgang-mather, region: grandcanyon, title: "Sonnenaufgang Mather Point 25.12."}
+  - {id: gc-tusayan-williams-rueckfall, region: grandcanyon, title: "Rückfall private Plätze Tusayan/Williams"}
+  # Mojave / Route 66 / Joshua Tree
+  - {id: moj-kingman-tanken, region: mojave, title: "In Kingman volltanken"}
+  - {id: moj-seligman, region: mojave, title: "Seligman (Route 66)"}
+  - {id: moj-hole-in-the-wall, region: mojave, title: "Hole-in-the-Wall Campground"}
+  - {id: moj-rings-loop, region: mojave, title: "Rings Loop"}
+  - {id: moj-needles-rueckfall, region: mojave, title: "Rückfall RV-Park Needles"}
+  - {id: moj-amboy, region: mojave, title: "Route 66 bei Amboy"}
+  - {id: jt-propan-29palms, region: joshuatree, title: "Propan in Twentynine Palms"}
+  - {id: jt-bouldern, region: joshuatree, title: "Bouldern Jumbo Rocks / Hidden Valley"}
+  - {id: jt-barker-dam, region: joshuatree, title: "Barker Dam mit Felszeichnungen"}
+  - {id: jt-ryan-mountain, region: joshuatree, title: "Ryan Mountain zum Sonnenuntergang"}
+  - {id: jt-pausentag, region: joshuatree, title: "Pausentag zwischen den Felsen"}
+  - {id: jt-camping, region: joshuatree, title: "Camping Jumbo Rocks/Ryan/Indian Cove/Black Rock, FCFS Hidden Valley/White Tank"}
+  - {id: jt-westrand-palmsprings, region: joshuatree, title: "Nacht am Westrand / Palm Springs / Banning bei frühem LA-Termin"}
+  # Joker Death Valley
+  - {id: joker-death-valley, region: deathvalley, title: "Joker Death Valley (statt Mojave + Joshua Tree)"}
+  - {id: dv-hoover-pahrump, region: deathvalley, title: "Anfahrt über Hoover Dam und Pahrump"}
+  - {id: dv-golden-canyon, region: deathvalley, title: "Golden Canyon mit Gower Gulch"}
+  - {id: dv-badwater, region: deathvalley, title: "Badwater"}
+  - {id: dv-sidewinder, region: deathvalley, title: "Sidewinder Canyon"}
+  - {id: dv-zabriskie, region: deathvalley, title: "Zabriskie Point Sonnenuntergang"}
+  - {id: dv-mesquite-dunes, region: deathvalley, title: "Mesquite Dunes Sonnenaufgang"}
+  - {id: dv-lone-pine, region: deathvalley, title: "Lone Pine / Sierra-Blick / Mt. Whitney"}
+  - {id: dv-furnace-creek, region: deathvalley, title: "Furnace Creek Campground"}
+  # Los Angeles
+  - {id: la-dockweiler, region: losangeles, title: "Dockweiler RV Park"}
+  - {id: la-uber-metro, region: losangeles, title: "Wohnmobil stehen lassen, Uber/Metro"}
+  - {id: la-sycamore-canyon, region: losangeles, title: "Sycamore Canyon, Point Mugu State Park"}
+  - {id: la-leo-carrillo, region: losangeles, title: "Leo Carrillo Beach, Gezeitentümpel"}
+  - {id: la-el-matador, region: losangeles, title: "Sonnenuntergang El Matador, Malibu"}
+  - {id: la-sandstone-peak, region: losangeles, title: "Sandstone Peak / Mishe Mokwa"}
+  - {id: la-getty-villa, region: losangeles, title: "Getty Villa (Regen/Red Flag)"}
+  - {id: la-hollywood-sign-grat, region: losangeles, title: "Wonder View Trail: Burbank Peak, Cahuenga Peak, Mt. Lee"}
+  - {id: la-griffith, region: losangeles, title: "Griffith Observatory zum Sonnenuntergang"}
+  - {id: la-getty-center, region: losangeles, title: "Getty Center (Zeitticket)"}
+  - {id: la-santa-monica-venice, region: losangeles, title: "Sonnenuntergang Santa Monica / Venice"}
+  - {id: la-mt-hollywood, region: losangeles, title: "Mt. Hollywood ab Observatory"}
+  - {id: la-variante-2-naechte, region: losangeles, title: "LA-Variante mit zwei Nächten (Leo Carrillo / Point Mugu)"}
+  - {id: joker-kanalinseln, region: losangeles, title: "Joker Kanalinseln Santa Cruz Island ab Ventura"}
+  # Central Coast
+  - {id: cc-santa-barbara, region: centralcoast, title: "Santa Barbara (durchfahren / Nacht Carpinteria, El Capitan, Refugio)"}
+  - {id: cc-gaviota, region: centralcoast, title: "Fotostopp Gaviota-Küste"}
+  - {id: cc-pismo-monarch, region: centralcoast, title: "Monarch Butterfly Grove Pismo"}
+  - {id: cc-morro-rock, region: centralcoast, title: "Morro Rock im letzten Licht, Seeotter im Hafen"}
+  - {id: cc-morro-camping, region: centralcoast, title: "Morro Bay SP / Morro Strand / Montaña de Oro Camping"}
+  - {id: cc-montana-de-oro, region: centralcoast, title: "Montaña de Oro Bluff Trail + Valencia Peak"}
+  - {id: cc-morro-kajak, region: centralcoast, title: "Kajak zu Seeottern Morro Bay"}
+  - {id: cc-piedras-blancas, region: centralcoast, title: "See-Elefanten Piedras Blancas"}
+  - {id: cc-hearst-castle, region: centralcoast, title: "Hearst Castle (Regenoption)"}
+  - {id: cc-cambria-tanken, region: centralcoast, title: "Tanken/Einkaufen Morro Bay oder Cambria"}
+  - {id: cc-sequoia-optional, region: centralcoast, title: "Sequoia/Grant Grove (falls doch)"}
+  # Big Sur / Monterey
+  - {id: bs-pfeiffer-cg, region: bigsur, title: "Pfeiffer Big Sur State Park Camping"}
+  - {id: bs-kirk-creek, region: bigsur, title: "Kirk Creek (falls freigegeben)"}
+  - {id: bs-private-cg, region: bigsur, title: "Big Sur Campground, Riverside, Fernwood"}
+  - {id: bs-silvester, region: bigsur, title: "Silvester unter Sternen in Big Sur"}
+  - {id: bs-first-night-monterey, region: bigsur, title: "First Night Monterey"}
+  - {id: bs-pausentag, region: bigsur, title: "Pausentag Big Sur"}
+  - {id: bs-river-path, region: bigsur, title: "River Path + Redwood-Boardwalk Pfeiffer"}
+  - {id: bs-buzzards-roost, region: bigsur, title: "Buzzard's Roost"}
+  - {id: bs-partington-cove, region: bigsur, title: "Partington Cove"}
+  - {id: bs-mcway-falls, region: bigsur, title: "McWay Falls"}
+  - {id: bs-bixby, region: bigsur, title: "Bixby Bridge"}
+  - {id: bs-point-lobos, region: bigsur, title: "Point Lobos (über 21 ft nicht, parken am Hwy 1)"}
+  - {id: bs-grauwale, region: bigsur, title: "Grauwale von den Klippen"}
+  - {id: mty-whale-watching, region: monterey, title: "Whale-Watching ab Monterey"}
+  - {id: mty-elkhorn-kajak, region: monterey, title: "Kajak Elkhorn Slough"}
+  - {id: mty-elkhorn-safari, region: monterey, title: "Elkhorn Slough Safari Pontonboot"}
+  - {id: mty-aquarium, region: monterey, title: "Monterey Bay Aquarium"}
+  - {id: mty-camping, region: monterey, title: "Sunset State Beach / Veterans Memorial Park / privat"}
+  - {id: hwy1-ausweich-101, region: bigsur, title: "Ausweichroute US-101 / Hwy 46, Big Sur von Norden"}
+  # Santa Cruz / SF
+  - {id: sc-henry-cowell, region: santacruz, title: "Henry Cowell Redwoods"}
+  - {id: sc-big-basin, region: santacruz, title: "Big Basin (Parkplatz reservieren)"}
+  - {id: sc-hwy1-davenport-pescadero, region: santacruz, title: "Highway 1 über Davenport und Pescadero"}
+  - {id: sf-pacifica-rv, region: sanfrancisco, title: "San Francisco RV Resort Pacifica"}
+  - {id: sf-lands-end, region: sanfrancisco, title: "Lands End Trail Sonnenuntergang"}
+  - {id: sf-rueckgabe, region: sanfrancisco, title: "Wohnmobil-Rückgabe (San Leandro/Newark/Millbrae)"}
+  - {id: sf-gepaeck, region: sanfrancisco, title: "Gepäck einlagern (Bounce, Radical Storage)"}
+  - {id: sf-golden-gate-rad-faehre, region: sanfrancisco, title: "Golden Gate per Leihrad nach Sausalito, Fähre zurück"}
+  - {id: sf-crissy-ferry-building, region: sanfrancisco, title: "Crissy Field, Ferry Building, zu Fuß auf die Brücke"}
+  - {id: sf-muir-woods, region: sanfrancisco, title: "Muir Woods"}
+  - {id: sf-alcatraz, region: sanfrancisco, title: "Alcatraz"}
+  - {id: sf-pier39, region: sanfrancisco, title: "Seelöwen Pier 39"}
+  # Querschnitt / Buchungen / Infos
+  - {id: x-esta, region: general, title: "ESTA prüfen"}
+  - {id: x-recgov-konto, region: general, title: "Konto recreation.gov"}
+  - {id: x-jahrespass, region: general, title: "Jahrespass Nicht-Residenten 250 USD"}
+  - {id: x-stornoalarm, region: general, title: "Storno-Alarm Campflare/Campnab"}
+  - {id: x-mitbringen, region: general, title: "Microspikes, Stirnlampen, warme Schichten, Schlafsäcke, Fernglas, Trockenbeutel"}
+  - {id: x-winterfest, region: general, title: "Winterfest übernehmen / Frostregeln / Propan / Batterie"}
+  - {id: x-strassenlage, region: general, title: "Straßenlage UDOT, az511, Caltrans QuickMap"}
+  - {id: x-offline-karten, region: general, title: "Offline-Karten und NPS-App"}
+  - {id: x-shutdown, region: general, title: "Shutdown-Risiko"}
+  - {id: x-tiere, region: general, title: "Tiere unterwegs (Tabelle)"}
+  - {id: x-sonnenzeiten, region: general, title: "Sonnenzeiten"}
+  - {id: x-sterne-mond, region: general, title: "Sterne und Mond"}
+  - {id: x-andrang, region: general, title: "Andrang: wann wo wenig los"}
+  - {id: x-weglassen-liste, region: general, title: "Weglassen-Liste: Sedona, Yosemite, Mt. Baldy, Upper Antelope, Lake-Powell-Kajak, Oatman"}
+  # Extras aus DeepSeek/Qwen (als Joker-Ideen)
+  - {id: extra-little-wild-horse, region: extra, title: "Little Wild Horse + Bell Canyon (Goblin Valley) – Joker-Idee DeepSeek"}
+  - {id: extra-bryce-nachtwanderung, region: extra, title: "Nachtwanderung Bryce bei klarem Himmel – DeepSeek"}
+  - {id: extra-zebra-spooky, region: extra, title: "Zebra Slot / Spooky Gulch (Escalante) – Qwen"}
+  - {id: extra-alabama-hills, region: extra, title: "Alabama Hills bei Lone Pine – Qwen (Schotter, nur Rand)"}
+  - {id: extra-armstrong-redwoods, region: extra, title: "Armstrong Redwoods bei Guerneville – Qwen"}
+  - {id: extra-dump-cameron-williams, region: extra, title: "Dump-Stopps Cameron/Williams – Qwen"}
+  - {id: extra-watchman-trail, region: extra, title: "Watchman Trail ab Campingplatz – Qwen"}
+  - {id: extra-runyon-canyon, region: extra, title: "Runyon Canyon LA – Qwen"}
+  - {id: extra-ten-x, region: extra, title: "Ten-X Campground Tusayan – Qwen"}
+  - {id: extra-stovepipe-wells, region: extra, title: "Stovepipe Wells (Death Valley) – Qwen"}

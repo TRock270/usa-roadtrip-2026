@@ -1,0 +1,57 @@
+# Kalender-Rahmen: feste Punkte, Standard-Basisort (für Sonne/Mond/Zeitzone und die „Heute“-Ansicht).
+# Die Basis ist nur der wahrscheinlichste Ort laut Variante „Klassik“, kein fester Plan.
+stand: "2026-12-07"
+group: {persons_until_2712: 5, persons_from_2712: 4}
+rv: {model: "Class C, C25", vendor: "vermutlich Cruise America (über bestCAMPER), bitte in der Buchung prüfen", length_ft: 25, pickup: "2026-12-18", pickup_station: gen-rental-henderson, return: "2027-01-02", return_station: gen-rental-newark, return_note: "Samstag, Station 9–16 Uhr offen (Winterzeiten laut Website)"}
+fixed:
+  - {date: "2026-12-16", text: "Ankunft Las Vegas, Hotel"}
+  - {date: "2026-12-18", text: "Wohnmobil-Übernahme, vermutlich Cruise America Henderson (Station ab 8:30 Uhr)"}
+  - {date: "2026-12-27", text: "Abflug einer Person ab LAX am Nachmittag (bis ca. 13–14 Uhr am Flughafen)"}
+  - {date: "2027-01-02", text: "Wohnmobil-Rückgabe, vermutlich Cruise America Newark, Sa bis 16 Uhr. Danach Hotel San Francisco"}
+  - {date: "2027-01-04", text: "Rückflug ab SFO"}
+days:
+  - {date: "2026-12-16", base: lasvegas, tz: America/Los_Angeles, lat: 36.114, lon: -115.173, part: 1, title: "Ankunft in Las Vegas", rv: false}
+  - {date: "2026-12-17", base: lasvegas, tz: America/Los_Angeles, lat: 36.114, lon: -115.173, part: 1, title: "Freier Tag in Las Vegas", rv: false}
+  - {date: "2026-12-18", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Übernahme, dann Richtung Zion", rv: true}
+  - {date: "2026-12-19", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Zion", rv: true}
+  - {date: "2026-12-20", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Zion oder Joker Bryce", rv: true}
+  - {date: "2026-12-21", base: page, tz: America/Phoenix, lat: 36.914, lon: -111.460, part: 1, title: "Kanab und weiter nach Page", rv: true}
+  - {date: "2026-12-22", base: page, tz: America/Phoenix, lat: 36.914, lon: -111.460, part: 1, title: "Page", rv: true}
+  - {date: "2026-12-23", base: grandcanyon, tz: America/Phoenix, lat: 36.057, lon: -112.124, part: 2, title: "Zum Grand Canyon", rv: true}
+  - {date: "2026-12-24", base: grandcanyon, tz: America/Phoenix, lat: 36.057, lon: -112.124, part: 2, title: "Grand Canyon, Heiligabend", rv: true}
+  - {date: "2026-12-25", base: mojave, tz: America/Los_Angeles, lat: 35.047, lon: -115.395, part: 2, title: "Weihnachten: in die Wüste", rv: true}
+  - {date: "2026-12-26", base: joshuatree, tz: America/Los_Angeles, lat: 33.985, lon: -116.017, part: 2, title: "Route 66 und Joshua Tree", rv: true}
+  - {date: "2026-12-27", base: losangeles, tz: America/Los_Angeles, lat: 33.943, lon: -118.408, part: 3, title: "LAX und Los Angeles", rv: true}
+  - {date: "2026-12-28", base: losangeles, tz: America/Los_Angeles, lat: 34.044, lon: -118.940, part: 3, title: "LA oder Malibu-Küste", rv: true}
+  - {date: "2026-12-29", base: centralcoast, tz: America/Los_Angeles, lat: 34.400, lon: -119.700, part: 4, title: "Küste nach Norden", rv: true}
+  - {date: "2026-12-30", base: centralcoast, tz: America/Los_Angeles, lat: 35.366, lon: -120.850, part: 4, title: "Morro Bay und Umgebung", rv: true}
+  - {date: "2026-12-31", base: bigsur, tz: America/Los_Angeles, lat: 36.250, lon: -121.780, part: 4, title: "Big Sur, Silvester", rv: true}
+  - {date: "2027-01-01", base: monterey, tz: America/Los_Angeles, lat: 36.600, lon: -121.890, part: 4, title: "Neujahr: Big Sur oder Monterey", rv: true}
+  - {date: "2027-01-02", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "Rückgabe, San Francisco", rv: false}
+  - {date: "2027-01-03", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "San Francisco", rv: false}
+  - {date: "2027-01-04", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "Letzter Tag, Rückflug", rv: false}
+parts:
+  - {id: 1, name: "Las Vegas und Canyons", color: c1}
+  - {id: 2, name: "Grand Canyon und Wüste", color: c2}
+  - {id: 3, name: "Los Angeles", color: c3}
+  - {id: 4, name: "Küste und San Francisco", color: c4}
+regions:
+  lasvegas: {name: "Las Vegas", part: 1}
+  valleyoffire: {name: "Valley of Fire", part: 1}
+  zion: {name: "Zion", part: 1}
+  bryce: {name: "Bryce Canyon (Joker)", part: 1}
+  kanab: {name: "Kanab", part: 1}
+  page: {name: "Page", part: 1}
+  monumentvalley: {name: "Monument Valley (Joker)", part: 2}
+  grandcanyon: {name: "Grand Canyon", part: 2}
+  mojave: {name: "Mojave und Route 66", part: 2}
+  joshuatree: {name: "Joshua Tree", part: 2}
+  deathvalley: {name: "Death Valley (Joker)", part: 2}
+  losangeles: {name: "Los Angeles", part: 3}
+  centralcoast: {name: "Central Coast", part: 4}
+  bigsur: {name: "Big Sur", part: 4}
+  monterey: {name: "Monterey Bay", part: 4}
+  santacruz: {name: "Santa Cruz und Halbinsel", part: 4}
+  sanfrancisco: {name: "San Francisco", part: 4}
+  extra: {name: "Extra-Ideen", part: 0}
+  general: {name: "Allgemein", part: 0}

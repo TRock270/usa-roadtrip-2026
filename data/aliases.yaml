@@ -1,0 +1,10 @@
+# Dubletten aus verschiedenen Recherche-Dateien: alias -> kanonische ID
+bs-piedras-blancas: cc-piedras-blancas
+sf-rueckgabe-newark: gen-rental-newark
+sc-return-newark: gen-rental-newark
+lv-uebernahme: gen-rental-henderson
+zion-sand-hollow-sp: lv-sandhollow
+sc-anthony-chabot: sf-chabot-cg
+sc-candlestick-rv: sf-candlestick-rv
+sc-sf-rv-resort-pacifica: sf-pacifica-rv
+zion-hurricane-einkauf: hurricane-stgeorge-einkauf

@@ -1,0 +1,628 @@
+region: lasvegas
+checked_at: "2026-12-07"
+places:
+  # ---------- Valley of Fire ----------
+  - id: vof-osteinfahrt
+    region: valleyoffire
+    name: "Valley of Fire: Osteinfahrt (Overton, SR-169) und Westeinfahrt"
+    kind: info
+    town: "Overton, NV"
+    lat: 36.4185
+    lon: -114.5440
+    coord_source: "nominatim"
+    summary: "Die Westeinfahrt (I-15 Exit 75) ist laut Nevada State Parks seit 3.8.2026 Mo–Do wegen Bauarbeiten zu, Fr–So offen. Donnerstag 17.12. also Osteinfahrt über I-15 Exit 93 und Overton, Freitag 18.12. geht beides."
+    details: "Die Bauarbeiten (neue Einfahrtsspur, zusätzliche Kassenhäuschen) sollen bis Ende 2026 dauern. Ein Pressebericht (KTNV) nennt widersprüchlich auch Fr als Sperrtag, die Parkmitteilung und der spätere Teil des Berichts sagen Mo–Do. Die Position hier ist der Besucherzentrum-Punkt im Park, nicht die Einfahrt. Navi-Apps routen oft falsch zum Exit 93, auch an offenen Tagen: ab Henderson ist Exit 75 (Westeinfahrt) am Freitag kürzer. Der Eintritt ist 10 USD pro Fahrzeug (Nevada) bzw. 15 USD (andere Bundesstaaten), Park offen von Sonnenaufgang bis Sonnenuntergang, Besucherzentrum 9–16 Uhr. Die Straße zwischen beiden Einfahrten (ca. 17 km) ist durchgehend asphaltiert und für das Wohnmobil geeignet. Die jährliche Komplettschließung 1.–14.12. endet am 15.12., zu Reisebeginn ist der Park also wieder offen."
+    url: "https://parks.nv.gov/parks/valley-of-fire"
+    booking: none
+    rv_fit: ok
+    price: "10 USD pro Fahrzeug (Nevada), 15 USD (andere Bundesstaaten); NP-Pass gilt nicht"
+    season: "ganzjährig, 1.–14.12.2026 wegen Wartung ganz geschlossen"
+    closed_dates: []
+    booking_needed: false
+    tags: [versorgung]
+    uncertain: true
+    uncertain_note: "(S) Ob die Westeinfahrt am Freitag 18.12. wirklich offen ist und ob nach dem 15.12. noch Änderungen kommen, am 14./15.12. unter 702-397-2088 oder parks.nv.gov prüfen."
+    sources: ["https://parks.nv.gov/news/temporary-closure-of-the-west-entrance-at-valley-of-fire", "https://www.ktnv.com/news/construction-closes-west-entrance-to-valley-of-fire-for-remainder-of-2026", "https://www.fox5vegas.com/2026/10/20/nevada-state-parks-announces-fall-maintenance-closures/", "https://parks.nv.gov/parks/valley-of-fire"]
+    inventory_ids: [vof-osteinfahrt]
+
+  - id: vof-firewave
+    region: valleyoffire
+    name: "Fire Wave und Seven Wonders (Runde 2,9 km)"
+    kind: activity
+    town: "Valley of Fire, NV"
+    lat: 36.4722
+    lon: -114.5375
+    coord_source: "wikipedia"
+    summary: "Kurze Wanderung zu gestreiften Sandsteinwellen, mit Abstecher zu den Seven Wonders. Das ist die bekannteste Runde im Park."
+    details: "Parkplatz am Ende der Straße zur Fire Wave, Wohnmobil passt auf den Parkplatz, im Winter früh oder spät wird es voll. Die Position ist der Parkmittelpunkt (Wikipedia), nicht der Trailhead. Etwa 1–1,5 h inklusive Fotos. Im Winter sind 10–18 Grad üblich, nachts kalt. Wasser mitnehmen."
+    url: "https://parks.nv.gov/parks/valley-of-fire"
+    booking: none
+    rv_fit: ok
+    duration: "1–1,5 h"
+    distance_km: 2.9
+    cost: "im Parkeintritt enthalten"
+    booking_needed: false
+    best_time: "morgens oder später Nachmittag"
+    suggested_dates: ["2026-12-17", "2026-12-18"]
+    tags: [wanderung, aussicht, sonnenuntergang]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://parks.nv.gov/parks/valley-of-fire", "https://en.wikipedia.org/wiki/Valley_of_Fire_State_Park"]
+    inventory_ids: [vof-firewave]
+
+  - id: vof-whitedomes
+    region: valleyoffire
+    name: "White Domes mit Slot-Abschnitt (1,8 km)"
+    kind: activity
+    town: "Valley of Fire, NV"
+    lat: 36.4722
+    lon: -114.5375
+    coord_source: "wikipedia"
+    summary: "Kurze Runde am Ende der Park-Straße mit einem kleinen Slot Canyon und weißen und roten Felsen."
+    details: "Position ist der Parkmittelpunkt (Wikipedia), nicht der Trailhead. Die Straße zu White Domes ist asphaltiert, der Parkplatz am Ende ist für das Wohnmobil machbar. Von der Westeinfahrt ca. 20–25 min, von der Osteinfahrt ca. 30 min. In der Nähe liegen Rainbow Vista (kurzer Aussichtspunkt, 1 km) und die Pastel Canyon Strecke. Eine Sperrung der White-Domes-Straße gab es in früheren Jahren (parks.nv.gov), für Dezember 2026 wurde keine gefunden."
+    url: "https://parks.nv.gov/parks/valley-of-fire"
+    booking: none
+    rv_fit: ok
+    duration: "1 h"
+    distance_km: 1.8
+    cost: "im Parkeintritt enthalten"
+    booking_needed: false
+    best_time: "Vormittag"
+    suggested_dates: ["2026-12-17", "2026-12-18"]
+    tags: [wanderung, slot, aussicht]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://parks.nv.gov/parks/valley-of-fire"]
+    inventory_ids: [vof-whitedomes]
+
+  - id: vof-mousestank
+    region: valleyoffire
+    name: "Mouse's Tank (Petroglyph Canyon Trail)"
+    kind: activity
+    town: "Valley of Fire, NV"
+    lat: 36.4409577
+    lon: -114.5164742
+    coord_source: "nominatim"
+    summary: "Kurzer Weg durch einen engen Canyon mit Felszeichnungen bis zu einer natürlichen Wasserstelle."
+    details: "Ca. 1 km hin und zurück, leicht, Sand im Weg. Parkplatz an der Hauptstraße, Wohnmobil kein Problem. Kombiniert sich mit Atlatl Rock und Elephant Rock auf einer Fahrt entlang der Hauptstraße."
+    url: "https://parks.nv.gov/parks/valley-of-fire"
+    booking: none
+    rv_fit: ok
+    duration: "30–45 min"
+    distance_km: 1.0
+    cost: "im Parkeintritt enthalten"
+    booking_needed: false
+    suggested_dates: ["2026-12-17", "2026-12-18"]
+    tags: [wanderung, kultur]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://parks.nv.gov/parks/valley-of-fire"]
+    inventory_ids: []
+
+  - id: vof-elephantrock
+    region: valleyoffire
+    name: "Elephant Rock"
+    kind: viewpoint
+    town: "Valley of Fire, NV"
+    lat: 36.4288827
+    lon: -114.4579971
+    coord_source: "nominatim"
+    summary: "Felsformation direkt an der Osteinfahrt, Parkplatz am Straßenrand, kurzer Weg."
+    details: "Liegt ca. 1 km hinter der Osteinfahrt und ist der erste Stopp, wenn ihr über Overton kommt. Der Rundweg dauert etwa 20 min."
+    url: "https://parks.nv.gov/parks/valley-of-fire"
+    booking: none
+    rv_fit: ok
+    duration: "20–30 min"
+    cost: "im Parkeintritt enthalten"
+    booking_needed: false
+    suggested_dates: ["2026-12-17", "2026-12-18"]
+    tags: [aussicht, kostenlos]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://parks.nv.gov/parks/valley-of-fire"]
+    inventory_ids: []
+
+  - id: vof-atlatl
+    region: valleyoffire
+    name: "Atlatl Rock Campground (mit Arch Rock Campground)"
+    kind: camp
+    camp_type: state
+    town: "Valley of Fire, NV"
+    lat: 36.4722
+    lon: -114.5375
+    coord_source: "wikipedia"
+    summary: "Staatlicher Campingplatz im Valley of Fire mit Strom und Wasser an den RV-Plätzen, direkt neben Atlatl Rock. Arch Rock ist die einfachere Alternative ohne Strom."
+    details: "Laut parks.nv.gov (Stand 7.12.) brauchen alle Stellplätze eine Reservierung über reservenevada.com, mindestens 72 h vorher, d. h. für den 18.12. bis spätestens 15.12. buchen. Atlatl Rock: Plätze 23–44 mit Strom und Wasser (Drittquellen), Gebühr 20 USD (Nevada) bzw. 25 USD pro Nacht plus 10 USD für Anschlüsse. Dump Station und Duschen sind vorhanden. Max. Fahrzeuglänge steht nicht auf der Parkseite, Drittquellen nennen 40 ft und mehr, ein 25 ft Class C passt sehr wahrscheinlich. Arch Rock hat ca. 29 Plätze, keinen Strom, Wasserhähne und Plumpsklo. Position ist der Parkmittelpunkt, nicht der Platz. Check-in 14 Uhr, Check-out 11 Uhr, max. 14 Nächte pro 30 Tage. Der Platz liegt nahe der Westeinfahrt (Atlatl), von der Osteinfahrt ca. 20 min. Der Park ist von Sonnenaufgang bis Sonnenuntergang offen, ob die Einfahrt nach Sonnenuntergang geht, beim Buchen oder am Telefon klären."
+    url: "https://parks.nv.gov/parks/valley-of-fire"
+    booking_url: "https://www.reservenevada.com"
+    booking: reservenevada
+    rv_max_ft: 40
+    rv_fit: ok
+    hookups: "Atlatl: Strom und Wasser (Plätze 23–44); Arch Rock: keine"
+    water: true
+    dump: true
+    showers: true
+    price: "20–25 USD/Nacht plus 10 USD Anschlüsse"
+    phone: "+1 702-397-2088"
+    season: "ganzjährig, 1.–14.12.2026 geschlossen, ab 15.12. offen"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp, sterne]
+    uncertain: true
+    uncertain_note: "(S) Verfügbarkeit und maximale Länge am Montag/Dienstag auf reservenevada.com oder per Telefon klären. Ob freie Plätze ohne Reservierung vergeben werden, ist unklar (ältere Quellen: FCFS)."
+    sources: ["https://parks.nv.gov/parks/valley-of-fire", "https://www.hikespeak.com/campgrounds/valley-of-fire-state-park-camping/", "https://www.fox5vegas.com/2026/10/20/nevada-state-parks-announces-fall-maintenance-closures/"]
+    inventory_ids: [vof-atlatl]
+
+  # ---------- Las Vegas: Übernahme, Versorgung ----------
+  - id: lv-uebernahme
+    region: lasvegas
+    name: "Wohnmobil-Übernahme Henderson (Cruise America, 551 N Gibson Rd)"
+    kind: rental
+    town: "Henderson, NV"
+    lat: 36.0436
+    lon: -114.9870
+    coord_source: "estimate"
+    summary: "Vermutete Übernahmestation: Cruise America in Henderson, Mo–Fr 8:30–17:00, Sa 9–16 Uhr. Die Einweisung dauert 1–2 h."
+    details: "Die Koordinate ist geschätzt (Henderson, Gibson Rd), Adresse bitte im Voucher gegenprüfen. Der 18.12. ist ein Freitag, die Station ist also geöffnet. Realistisch: Taxi/Uber vom Strip ca. 25–30 min (ca. 40–55 USD) und Ankunft zur Öffnung um 8:30. Dann Papiere, Kaution, Einweisung (Generator, Wasser, Entsorgung, Propan), Gesamtdauer 1–2 h, Abfahrt also frühestens ca. 10:30. Wenn ihr schon am 17.12. beim Vermieter anruft, fragt nach einer frühen Zeit und ob Gepäck am Vorabend dort bleiben kann. Mit 5 Personen: Uber XL oder zwei Fahrten."
+    booking: phone
+    rv_fit: ok
+    price: null
+    season: "Mo–Fr 8:30–17:00, Sa 9–16 (laut Koordinator, nicht selbst geprüft)"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [versorgung, rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Station und Öffnungszeiten nicht geprüft, Koordinate geschätzt."
+    sources: []
+    inventory_ids: [lv-uebernahme]
+
+  - id: lv-einkauf
+    region: lasvegas
+    name: "Großeinkauf nahe Henderson (Smith's Boulder Hwy, Walmart Boulder Hwy, Costco)"
+    kind: supply
+    town: "Henderson / Las Vegas, NV"
+    lat: 36.0270570
+    lon: -114.9659076
+    coord_source: "nominatim"
+    summary: "Mehrere große Supermärkte liegen auf dem Weg zwischen Henderson und der I-15. Ein Stopp von etwa 1 h reicht für die erste Woche."
+    details: "Smith's, 830 S Boulder Hwy, Henderson, ca. 4 km von der Station. Walmart Supercenter, 5198 Boulder Hwy, Las Vegas (36.10846, -115.06291), ca. 10 km nördlich. Costco in Henderson (Whitney Ranch, 36.06948, -115.03761): Mitgliedskarte nötig. Alles ist ohne Zeitaufwand per Parkplatz für Wohnmobile machbar, am besten Randbereiche der Parkplätze nutzen. Wasser (Trinkwasserkanister), Eis, Brennstoff für Gaskocher und Trockenlebensmittel hier kaufen, weil Springdale teuer ist. Hurricane/St. George als zweite Chance (siehe hurricane-stgeorge-einkauf)."
+    url: null
+    booking: none
+    rv_fit: ok
+    booking_needed: false
+    suggested_dates: ["2026-12-18"]
+    tags: [versorgung]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: [lv-einkauf]
+
+  - id: lv-walmart-boulder
+    region: lasvegas
+    name: "Walmart Supercenter Boulder Highway"
+    kind: supply
+    town: "Las Vegas, NV"
+    lat: 36.1084638
+    lon: -115.0629894
+    coord_source: "nominatim"
+    summary: "Großer Walmart an der Boulder Hwy, nahe Sam's Town."
+    details: "5198 Boulder Hwy. Gut, wenn die Station anders liegt als gedacht und ihr über die Boulder Hwy Richtung I-15 fahrt."
+    booking: none
+    rv_fit: ok
+    booking_needed: false
+    tags: [versorgung]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: []
+
+  - id: lv-rei
+    region: lasvegas
+    name: "REI Las Vegas (Microspikes)"
+    kind: supply
+    town: "Las Vegas, NV"
+    lat: 36.1629988
+    lon: -115.2879363
+    coord_source: "nominatim"
+    summary: "Outdoorladen in Summerlin für Microspikes, Gas, Handschuhe. Liegt aber westlich, nicht auf dem Weg."
+    details: "710 S Rampart Blvd. Vom Strip ca. 20 min, von Henderson ca. 35 min. Realistisch nur am 17.12. per Taxi/Uber, ohne Auto. Microspikes kosten ca. 70–80 USD, Bestand vorher online oder telefonisch prüfen. Wenn ihr Microspikes aus Deutschland mitbringt, ist das nur ein Rückfall."
+    url: "https://www.rei.com/stores/las-vegas.html"
+    booking: none
+    rv_fit: ok
+    booking_needed: false
+    suggested_dates: ["2026-12-17"]
+    tags: [versorgung]
+    uncertain: true
+    uncertain_note: "(S) Preise und Bestand nicht geprüft."
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: []
+
+  - id: lv-propane-dump
+    region: lasvegas
+    name: "Propan und Dump Station in Henderson (Camping World, RV-Parks)"
+    kind: propane
+    town: "Henderson, NV"
+    lat: 35.9501413
+    lon: -115.1780778
+    coord_source: "nominatim"
+    summary: "Camping World an der South Las Vegas Blvd (West Henderson) ist der übliche RV-Laden. Propanfüllung am Vermieter oder dort erfragen."
+    details: "Propan zuerst bei der Einweisung klären, der Vermieter füllt meist selbst oder gibt einen vollen Tank. Camping World (13175 S Las Vegas Blvd) ist ca. 15 min von der Station entfernt, aber nicht auf dem Weg nach Norden. Dump Stations gegen Gebühr haben Las-Vegas-RV-Parks wie Oasis und Sam's Town KOA, die Station des Vermieters nimmt meist die Rückgabe. Beim ersten Tag braucht ihr keine Entleerung."
+    booking: none
+    rv_fit: ok
+    dump: true
+    booking_needed: false
+    tags: [versorgung, rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Propan- und Dump-Verfügbarkeit nicht belegt, vor Ort fragen."
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: []
+
+  - id: lv-rvpark
+    region: lasvegas
+    name: "RV-Park Las Vegas: Sam's Town KOA, Oasis Las Vegas RV Resort"
+    kind: camp
+    camp_type: private
+    town: "Las Vegas, NV"
+    lat: 36.1099209
+    lon: -115.0589069
+    coord_source: "nominatim"
+    summary: "Rückfall für die Nacht 18.12., wenn die Übernahme spät wird: KOA am Sam's Town an der Boulder Hwy, Oasis im Südwesten."
+    details: "Las Vegas KOA Journey at Sam's Town, 5225 Boulder Hwy, ca. 15 min von der Station Henderson (36.10992, -115.05891). Oasis Las Vegas RV Resort, 2711 W Windmill Ln (36.04014, -115.17852), laut Preisseite 89,95 USD (Deluxe Pull-thru) bis 106,95 USD (Big Rig), Preisliste undatiert. Circus Circus RV Park liegt am Strip. Alle haben Vollanschlüsse. Im Winter und zwischen den Feiertagen 2–3 Tage vorher reservieren."
+    url: "https://koa.com/campgrounds/las-vegas/"
+    booking_url: "https://www.oasislasvegasrvresort.com/Rate-And-Reservations.htm"
+    booking: website
+    rv_fit: ok
+    hookups: "Voll (30/50 A, Wasser, Abwasser)"
+    water: true
+    dump: true
+    showers: true
+    price: "ca. 90–107 USD/Nacht (Oasis, undatiert)"
+    season: "ganzjährig"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preise und Verfügbarkeit nicht geprüft."
+    sources: ["https://koa.com/campgrounds/las-vegas/", "https://www.oasislasvegasrvresort.com/Rate-And-Reservations.htm"]
+    inventory_ids: [lv-rvpark]
+
+  # ---------- Las Vegas ohne Auto, 16./17.12. ----------
+  - id: lv-vof-tour
+    region: valleyoffire
+    name: "Valley of Fire per geführter Tour (17.12.)"
+    kind: tour
+    town: "Las Vegas, NV"
+    lat: 36.1127908
+    lon: -115.1741295
+    coord_source: "nominatim"
+    summary: "Halbtagstouren ab Strip kosten ca. 99–152 USD p. P., Abholung im Hotel meist 7:00–7:30 Uhr (im Winter eher früher)."
+    details: "Beispiele aus Listings: Kleingruppe ca. 109 USD pro Erwachsener (Abholung ab 7 Uhr), Kleingruppe 127 USD (9 Uhr Start), geführte Wanderung ca. 129 USD, Kombi mit Red Rock Canyon ca. 148 USD, private Tour ab ca. 2 Personen möglich. Park-Eintritt (10–15 USD pro Fahrzeug) ist nicht immer enthalten. Am Do 17.12. fährt die Tour über die Osteinfahrt. Für 5 Personen kostet das ca. 500–750 USD, ein Mietwagen ist oft billiger. Position ist der Bellagio-Brunnen als Platzhalter für die Hotelzone."
+    booking: tour
+    price: "ca. 99–152 USD p. P."
+    cost: "ca. 99–152 USD p. P."
+    duration: "6–8 h"
+    booking_needed: true
+    best_time: "17.12."
+    suggested_dates: ["2026-12-17"]
+    tags: [tour, wanderung]
+    uncertain: true
+    uncertain_note: "(S) Preise aus Drittlistings, Anbieter direkt prüfen."
+    sources: ["https://www.aaa.com/tripcanvas/thing-to-do/valley-of-fire-tour-169224P2", "https://www.taketours.com/las-vegas-nv/1-day-valley-of-fire-state-park-and-seven-magic-mountains-tour-from-las-vegas-463-19467.html", "https://spurexperiences.com/experiences/valley-of-fire-tour"]
+    inventory_ids: []
+
+  - id: lv-vof-mietwagen
+    region: valleyoffire
+    name: "Valley of Fire per Tagesmietwagen (17.12.)"
+    kind: rental
+    town: "Las Vegas, NV"
+    lat: 36.1127908
+    lon: -115.1741295
+    coord_source: "nominatim"
+    summary: "Ein 7-Sitzer (Minivan oder großer SUV) für 5 Personen ab Strip-Station, ca. 1,25 h Fahrt, 12–16 h Miete."
+    details: "Mietwagenpreise nicht geprüft, ein Minivan/SUV kostet im Dezember erfahrungsgemäß 100–200 USD pro Tag plus Versicherung und Tankfüllung. Stationen bei den großen Hotels (Enterprise, Hertz, Avis, Sixt am Strip) oder am Flughafen. Abholung frühestens 8 Uhr, Rückgabe vor dem Abend. Fahrt Strip bis Osteinfahrt ca. 1,25 h (Do wegen Sperrung der Westeinfahrt). Mindestens eine Person mit Kreditkarte und Alter 25+ ist nötig. Am besten mit kostenloser Stornierung buchen."
+    booking: website
+    price: null
+    booking_needed: true
+    suggested_dates: ["2026-12-17"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preise und Verfügbarkeit nicht geprüft."
+    sources: []
+    inventory_ids: []
+
+  - id: lv-redrock
+    region: lasvegas
+    name: "Red Rock Canyon NCA, Scenic Drive (Zeitfenster-Reservierung)"
+    kind: activity
+    town: "Las Vegas, NV"
+    lat: 36.1355682
+    lon: -115.4279246
+    coord_source: "nominatim"
+    summary: "13-Meilen-Rundstraße mit Wandertrails. Im Winter (1.10.–31.5., 8–17 Uhr) braucht jedes Fahrzeug ein Zeitfenster-Ticket auf recreation.gov."
+    details: "Ticket 1-stündiges Einfahrtfenster, ca. 15 USD pro Fahrzeug plus 2 USD Gebühr (Preis nicht aktuell geprüft), Telefon 877-444-6777. Die Scenic Drive ist Nov–Feb 6–17 Uhr offen. Thanksgiving war ausverkauft, auch Dezember-Feiertage können voll sein, also früh buchen. Besucherzentrum 8–16:30 Uhr. Wanderungen: Calico Tanks ca. 3 Meilen hin und zurück (Aussicht über die Felsen, 2 h), Ice Box Canyon (die BLM-Seite nennt nur Kartennummern, Länge am Visitor Center erfragen), Pine Creek Canyon, Keystone Thrust (ca. 5 Meilen). Anfahrt vom Strip ca. 30 min, mit Taxi/Uber hin und Tour retour schwierig (keine Rückfahrt garantiert)."
+    url: "https://www.blm.gov/visit/red-rock-canyon-national-conservation-area-scenic-drive-timed-entry"
+    booking_url: "https://www.recreation.gov/timed-entry/10075177"
+    booking: recreation.gov
+    price: "ca. 15 USD pro Fahrzeug + 2 USD Gebühr (S)"
+    duration: "halber Tag"
+    booking_needed: true
+    best_time: "früher Vormittag"
+    suggested_dates: ["2026-12-17"]
+    tags: [wanderung, slot, aussicht]
+    uncertain: true
+    uncertain_note: "(S) Preis und Slot-Verfügbarkeit nicht geprüft. Wanderlängen (Ice Box Canyon) nicht belastbar."
+    sources: ["https://www.blm.gov/visit/red-rock-canyon-national-conservation-area-scenic-drive-timed-entry", "https://www.redrockcanyonlv.org/fall-hours-programs-safety/", "https://www.redrockcanyonlv.org/lasvegas/hikes-trails/"]
+    inventory_ids: []
+
+  - id: lv-calico-tanks
+    region: lasvegas
+    name: "Calico Tanks Trail (Red Rock Canyon)"
+    kind: activity
+    town: "Las Vegas, NV"
+    lat: 36.1652267
+    lon: -115.4457916
+    coord_source: "nominatim"
+    summary: "Kurze Wanderung (ca. 3 Meilen hin und zurück) mit Kraxelstück zu einem Wasserbecken und Blick über das Tal."
+    details: "Startet am Sandstone Quarry Parkplatz an der Scenic Drive, also mit dem Slot-Ticket. Je nach Regen kann Wasser im Tank sein. Bei Feuchte Felsen glatt."
+    url: "https://www.redrockcanyonlv.org/lasvegas/hikes-trails/"
+    booking: recreation.gov
+    duration: "2–3 h"
+    distance_km: 4.8
+    booking_needed: true
+    suggested_dates: ["2026-12-17"]
+    tags: [wanderung]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://www.redrockcanyonlv.org/lasvegas/hikes-trails/"]
+    inventory_ids: []
+
+  - id: lv-hoover
+    region: lasvegas
+    name: "Hoover Dam"
+    kind: activity
+    town: "Boulder City, NV"
+    lat: 36.0161557
+    lon: -114.7393133
+    coord_source: "nominatim"
+    summary: "Staumauer ca. 50 min vom Strip. Dam Tour 40 USD p. P. (nur vor Ort), Power Plant Tour 25 USD, Besucherzentrum 15 USD."
+    details: "Offen 9–17 Uhr (letzter Einlass 16:15), geschlossen am 25.12. Wohnmobile müssen auf der Arizona-Seite parken (Lot 13/14 gratis). Mit Tour: 2–3 h. Ohne Auto: Taxi/Uber (ca. 100 USD hin und zurück) oder Kombitour. Die Staumauer selbst (Bypass-Brücke) ist frei zu sehen. Henderson liegt nahe an der Strecke, auch als Stopp am 18.12. denkbar."
+    url: "https://www.usbr.gov/lc/hooverdam/service/index.html"
+    booking: website
+    price: "Dam Tour 40 USD p. P., Power Plant 25 USD, Visitor Center 15 USD"
+    duration: "2–3 h"
+    booking_needed: false
+    suggested_dates: ["2026-12-17"]
+    tags: [kultur]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://www.usbr.gov/lc/hooverdam/service/index.html"]
+    inventory_ids: []
+
+  - id: lv-strip-abend
+    region: lasvegas
+    name: "Strip am Abend: Bellagio-Brunnen, Sphere, Fremont Street"
+    kind: activity
+    town: "Las Vegas, NV"
+    lat: 36.1127908
+    lon: -115.1741295
+    coord_source: "nominatim"
+    summary: "Bellagio-Brunnen sind gratis (alle 15–30 min am Abend). Sphere (36.1212, -115.1621) liegt hinter dem Venetian, Fremont Street (36.1705, -115.1435) ca. 20 min nördlich."
+    details: "Sphere im Dezember: Eagles-Termine waren 4., 5., 11., 12.12., also nicht an euren Tagen. Laufende Shows (z. B. The Wizard of Oz bis 31.12.) ab ca. 99 USD, aktuelles Programm bei Sphere und Ticketmaster prüfen. Fremont Street: überdachte Fußgängerzone mit Lichtshow Viva Vision am Abend, Eintritt frei, mit Taxi ca. 20 min vom Strip. Shows, Essen und Bellagio-Conservatory (Winterschau) sind im Hotel buchbar. Genaue Brunnenzeiten nicht geprüft."
+    url: "https://www.fremontstreet.com"
+    booking: none
+    cost: "Brunnen und Fremont gratis, Sphere ab ca. 99 USD (S)"
+    booking_needed: false
+    suggested_dates: ["2026-12-16", "2026-12-17"]
+    tags: [stadt, essen, kultur, kostenlos]
+    uncertain: true
+    uncertain_note: "(S) Showzeiten und Preise nicht geprüft."
+    sources: ["https://www.jambase.com/article/eagles-sphere-las-vegas-december-2026", "https://vegasshow.guide/december/the-sphere/"]
+    inventory_ids: []
+
+  # ---------- Nächte ----------
+  - id: lv-echobay
+    region: valleyoffire
+    name: "Lake Mead RV Village at Echo Bay (bei Overton)"
+    kind: camp
+    camp_type: private
+    town: "Overton, NV"
+    lat: 36.3100172
+    lon: -114.4329680
+    coord_source: "nominatim"
+    summary: "Vollanschluss-RV-Park am Lake Mead, ca. 25 min von der Valley-of-Fire-Osteinfahrt."
+    details: "Adresse 600 Echo Bay Rd, Overton. Telefon 702-394-4000. Berichte nennen ca. 32 USD pro Nacht, Vollanschluss, für große Rigs geeignet. Der Park liegt im Lake Mead NRA, es gibt eine Gebührenstation (Parkgebühr). Alternative: Echo Bay Campground (NPS, ohne Anschlüsse)."
+    url: "https://www.nps.gov/lake/planyourvisit/lake-mead-campgrounds.htm"
+    booking: phone
+    rv_fit: ok
+    hookups: "Voll (laut Drittquellen)"
+    water: true
+    dump: true
+    price: "ca. 32 USD/Nacht (S)"
+    phone: "+1 702-394-4000"
+    season: "ganzjährig"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Preis und Anschlüsse nicht geprüft."
+    sources: ["https://www.nps.gov/lake/planyourvisit/lake-mead-campgrounds.htm", "https://campendium.com/lake-mead-rv-village-echo-bay"]
+    inventory_ids: []
+
+  - id: lv-mesquite
+    region: valleyoffire
+    name: "CasaBlanca Resort Mesquite (RV-Park, Rückfall nach Norden)"
+    kind: camp
+    camp_type: casino
+    town: "Mesquite, NV"
+    lat: 36.8021269
+    lon: -114.1008786
+    coord_source: "nominatim"
+    summary: "Casino mit RV-Park an der I-15, ca. 1,25 h von Zion. Mesquite hat auch einen Walmart (36.8052, -114.1072)."
+    details: "950 W Mesquite Blvd. RV-Park-Verfügbarkeit und Preise sind nicht geprüft. Gut als Zwischenstopp, wenn die Übernahme spät wird und ihr noch nach Norden wollt. Mesquite hat noch Nevada-Zeit, hinter der Grenze in Utah ist es eine Stunde später."
+    booking: phone
+    rv_fit: unklar
+    price: null
+    season: "ganzjährig"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) RV-Park nicht belegt, anrufen."
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: []
+
+  - id: hurricane-stgeorge-einkauf
+    region: zion
+    name: "Einkauf in Hurricane oder St. George"
+    kind: supply
+    town: "Hurricane / St. George, UT"
+    lat: 37.1726404
+    lon: -113.3646174
+    coord_source: "nominatim"
+    summary: "Walmart Supercenter in Hurricane (180 N 3400 W) und Costco in St. George (835 N 3050 E) liegen auf dem Weg nach Zion."
+    details: "Hurricane Walmart 37.17264, -113.36462, Costco St. George 37.12273, -113.52342. Von Hurricane nach Springdale sind es ca. 45 min. Wer in Nevada schon eingekauft hat, holt hier nur Frisches und Wasser. Springdale hat kleine und teure Läden. Die Zeitzone wechselt auf Utah (+1 h), plant also eine Stunde weniger Tageslicht."
+    url: null
+    booking: none
+    rv_fit: ok
+    booking_needed: false
+    suggested_dates: ["2026-12-18", "2026-12-19"]
+    tags: [versorgung]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: [hurricane-stgeorge-einkauf]
+
+  - id: lv-sandhollow
+    region: lasvegas
+    name: "Sand Hollow State Park, Westside Campground (Hurricane)"
+    kind: camp
+    camp_type: state
+    town: "Hurricane, UT"
+    lat: 37.1129578
+    lon: -113.3747975
+    coord_source: "nominatim"
+    summary: "Staatspark mit Vollanschluss-Plätzen, ca. 45 min von Zion. Westside 50 USD pro Nacht, Sandpit ohne Anschlüsse ab 35 USD."
+    details: "Campingplätze ganzjährig offen, Reservierung empfohlen (Telefon 800-322-3770, Online-Reservierung Utah State Parks). Winter-Torzeiten 7–21 Uhr, kein Wiedereintritt nach Torschluss. Duschen 4 USD pro Person, Dump 10 USD. Das Angelturnier am 5.12. ist vorbei."
+    url: "https://stateparks.utah.gov/parks/sand-hollow/"
+    booking: utahstateparks
+    rv_fit: ok
+    hookups: "Westside: Voll; Sandpit: teils Strom/Wasser"
+    water: true
+    dump: true
+    showers: true
+    price: "50 USD (Westside), 35–45 USD (Sandpit)"
+    phone: "+1 800-322-3770"
+    season: "ganzjährig"
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp]
+    uncertain: false
+    uncertain_note: ""
+    sources: ["https://stateparks.utah.gov/parks/sand-hollow/park-fees", "https://stateparks.utah.gov/parks/sand-hollow/current-conditions/"]
+    inventory_ids: []
+
+  - id: lv-quailcreek
+    region: lasvegas
+    name: "Quail Creek State Park (Hurricane)"
+    kind: camp
+    camp_type: state
+    town: "Hurricane, UT"
+    lat: 37.1903583
+    lon: -113.3868583
+    coord_source: "nominatim"
+    summary: "Zweiter Staatspark bei Hurricane. Rückfall, wenn Sand Hollow voll ist."
+    details: "Preise, Plätze und Länge nicht geprüft, bitte unter 435-879-2378 oder bei Utah State Parks prüfen."
+    booking: utahstateparks
+    rv_fit: unklar
+    price: null
+    booking_needed: true
+    suggested_dates: ["2026-12-18"]
+    tags: [rv-tipp]
+    uncertain: true
+    uncertain_note: "(S) Nicht recherchiert, Rückfall."
+    sources: ["https://nominatim.openstreetmap.org"]
+    inventory_ids: []
+
+nights:
+  - date: "2026-12-18"
+    options: [vof-atlatl, lv-echobay, lv-rvpark, lv-sandhollow, lv-mesquite, lv-quailcreek]
+    note: "Wenn ihr Valley of Fire auf den 18.12. legt: Atlatl Rock (reservenevada.com, mindestens 72 h vorher reservieren, also bis 15.12.). Wird die Übernahme spät, bleibt ein RV-Park in Las Vegas (Sam's Town KOA, Oasis). Fahrt ihr direkt Richtung Zion und es wird dunkel: Sand Hollow (Hurricane) oder Quail Creek."
+day_ideas:
+  - date: "2026-12-16"
+    title: "Ankunft in Las Vegas"
+    options:
+      - label: "A: Strip am Abend"
+        text: "Bellagio-Brunnen, Sphere von außen, Essen im Hotel oder Food Court. Kurze Wege zu Fuß, Taxis für Fremont."
+        place_ids: [lv-strip-abend]
+  - date: "2026-12-17"
+    title: "Freier Tag in Las Vegas (Do)"
+    options:
+      - label: "A: Valley of Fire per Tagesmietwagen"
+        text: "7-Sitzer ab Strip, 1,25 h hin über die Osteinfahrt (Westeinfahrt Do zu). Fire Wave, Seven Wonders, White Domes, Elephant Rock, Mouse's Tank. Rückfahrt mit Sonnenuntergang um 16:30. Das entlastet den Freitag."
+        place_ids: [lv-vof-mietwagen, vof-firewave, vof-whitedomes, vof-mousestank, vof-elephantrock, vof-osteinfahrt]
+      - label: "B: Valley of Fire per Tour"
+        text: "Ca. 99–152 USD p. P., Abholung im Hotel 7–7:30 Uhr. Kein Fahrer nötig, aber weniger Wanderzeit."
+        place_ids: [lv-vof-tour]
+      - label: "C: Red Rock Canyon"
+        text: "Zeitfenster-Ticket auf recreation.gov, Calico Tanks, Ice Box Canyon. Näher als Valley of Fire, aber ohne Auto schwerer zu erreichen."
+        place_ids: [lv-redrock, lv-calico-tanks]
+      - label: "D: Hoover Dam"
+        text: "Dam Tour 40 USD p. P., 2–3 h. Mit Taxi oder Kombitour."
+        place_ids: [lv-hoover]
+      - label: "E: Stadt und Abend"
+        text: "Fremont Street, Sphere, Show. Essen in der Fremont East Area."
+        place_ids: [lv-strip-abend, lv-rei]
+  - date: "2026-12-18"
+    title: "Übernahme und Weiterfahrt (Fr)"
+    options:
+      - label: "A: Valley of Fire war schon am 17.12."
+        text: "Übernahme 8:30 in Henderson, Einweisung bis ca. 10:30, Einkauf 1 h, Abfahrt ca. 11:30. Henderson bis Hurricane ca. 1,9 h, bis Springdale ca. 2,6 h. Ankunft in Zion ca. 14:30 Utah-Zeit, vor Sonnenuntergang 17:17. Pa'rus Trail am Abend."
+        place_ids: [lv-uebernahme, lv-einkauf, hurricane-stgeorge-einkauf]
+      - label: "B: Valley of Fire nachmittags, Nacht Atlatl Rock"
+        text: "Abfahrt ca. 11:30, Henderson bis Westeinfahrt (Exit 75) ca. 1 h, Ankunft ca. 12:30. Fire Wave und White Domes in 3 h, Sonnenuntergang 16:30. Nacht Atlatl Rock mit Reservierung, Zion erst am 19.12. (Narrows verschiebt sich). Ihr müsst am 15.12. buchen."
+        place_ids: [vof-atlatl, vof-firewave, vof-whitedomes, lv-uebernahme]
+      - label: "C: Valley of Fire auslassen"
+        text: "Abfahrt ca. 11:30, Henderson bis Springdale ca. 2,6 h (Utah +1 h), Ankunft ca. 15:15, Sonnenuntergang 17:17. Nacht Zion oder bei Hurricane (Sand Hollow). Einkauf im Hurricane Walmart."
+        place_ids: [lv-uebernahme, hurricane-stgeorge-einkauf, lv-sandhollow]
+jokers: []
+drives:
+  - from: "Strip (Hotel)"
+    to: "Henderson, Station Gibson Rd"
+    route: "I-15, I-215 / US-95"
+    hours_rv: "ca. 25–30 min (Taxi)"
+    km: 25
+    note: "Uber XL oder zwei Taxis für 5 Personen."
+  - from: "Henderson"
+    to: "Valley of Fire (Westeinfahrt, Exit 75)"
+    route: "I-15 N, Exit 75, Valley of Fire Rd"
+    hours_rv: "ca. 1–1,25 h"
+    km: 80
+    note: "Nur Fr–So offen."
+  - from: "Henderson"
+    to: "Valley of Fire (Osteinfahrt, Exit 93)"
+    route: "I-15 N, Exit 93, SR-169 durch Overton"
+    hours_rv: "ca. 1,5 h"
+    km: 105
+    note: "Immer offen. Navi routet oft falsch."
+  - from: "Valley of Fire (Ost)"
+    to: "Springdale"
+    route: "SR-169, I-15 N, Hurricane, SR-9"
+    hours_rv: "ca. 2,5–3 h"
+    km: 190
+    note: "Utah ist +1 h. Zion Sonnenuntergang 17:17."
+  - from: "Henderson"
+    to: "Springdale"
+    route: "I-15 N, Hurricane, SR-9"
+    hours_rv: "ca. 2,6 h"
+    km: 250
+    note: "Direkt, ohne Valley of Fire."
+warnings:
+  - text: "Valley of Fire war 1.–14.12.2026 komplett geschlossen und öffnet am 15.12. wieder. Westeinfahrt Mo–Do wegen Bauarbeiten zu, bis Ende 2026 erwartet. Presseberichte widersprechen sich (Mo–Do oder Mo–Fr)."
+    source: "https://parks.nv.gov/news/temporary-closure-of-the-west-entrance-at-valley-of-fire"
+    date_checked: "2026-12-07"
+  - text: "Atlatl Rock und Arch Rock: laut Parkseite brauchen alle Plätze eine Reservierung, 72 h Vorlauf auf reservenevada.com."
+    source: "https://parks.nv.gov/parks/valley-of-fire"
+    date_checked: "2026-12-07"
+  - text: "Red Rock Canyon Scenic Drive: Zeitfenster-Reservierung 1.10.–31.5. von 8–17 Uhr, Thanksgiving war ausverkauft."
+    source: "https://www.redrockcanyonlv.org/fall-hours-programs-safety/"
+    date_checked: "2026-12-07"

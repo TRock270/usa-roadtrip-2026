@@ -1,0 +1,57 @@
+[server]
+enableStaticServing = true
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+baseRadius = "10px"
+buttonRadius = "999px"
+font = "Overpass"
+headingFont = "Overpass"
+codeFont = "Overpass Mono"
+headingFontWeights = [800, 800, 800, 700, 600, 600]
+showWidgetBorder = true
+linkUnderline = false
+
+[[theme.fontFaces]]
+family = "Overpass"
+url = "app/static/fonts/Overpass.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Overpass Mono"
+url = "app/static/fonts/OverpassMono.woff2"
+weight = "100 900"
+style = "normal"
+
+[theme.light]
+primaryColor = "#1B7681"
+backgroundColor = "#F3F5F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2629"
+borderColor = "#D6DDDC"
+linkColor = "#1B7681"
+redColor = "#B4482A"
+orangeColor = "#A97A12"
+violetColor = "#87407A"
+blueColor = "#1B7681"
+grayColor = "#5B686B"
+
+[theme.dark]
+primaryColor = "#46B5BF"
+backgroundColor = "#111719"
+secondaryBackgroundColor = "#182124"
+textColor = "#E3EAEA"
+borderColor = "#2C383C"
+linkColor = "#46B5BF"
+redColor = "#E2714F"
+orangeColor = "#DDB043"
+violetColor = "#C97DB8"
+blueColor = "#46B5BF"
+grayColor = "#9AA9AC"
