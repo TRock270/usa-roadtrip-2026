@@ -150,11 +150,11 @@ variants:
         date: "2026-12-27"
         title: "Zum LAX, Nachmittag in LA"
         text: |
-          Um 7 Uhr los, Uber XL zum Abflug-Level, Wohnmobil auf dem Platz. Nachmittags Griffith Observatory (sonntags bis 22 Uhr, zum Sonnenuntergang auf die Terrasse) oder Santa Monica und Venice.
-          Dockweiler verlangt über die Feiertage 3 Nächte. Fragt vorher an, ob eine Nacht geht (310-322-4951, Mo–Fr 9–17 Uhr). Sonst Hollywood RV Park in Van Nuys oder Bolsa Chica.
+          Um 7 Uhr los, Uber XL zum Abflug-Level, Wohnmobil auf dem Platz. Ohne Platz in Dockweiler: Das Wohnmobil passt in kein Parkhaus am LAX. Haltet in El Segundo oder Westchester auf einem großen Parkplatz und schickt die Person mit Uber XL die letzten Kilometer zum Terminal (S). Nachmittags Griffith Observatory (sonntags bis 22 Uhr, zum Sonnenuntergang auf die Terrasse) oder Santa Monica und Venice.
+          Dockweiler verlangt über die Feiertage 3 Nächte. Fragt vorher an, ob eine Nacht geht (310-322-4951, Mo–Fr 9–17 Uhr). Sonst Sycamore Canyon in Point Mugu (am 7.12. frei, liegt schon auf dem Weg nach Westen) oder Hollywood RV Park in Van Nuys. Bolsa Chica liegt in der falschen Richtung.
         places: [la-lax-dropoff, la-uber-metro, la-griffith, la-santa-monica-venice, la-walk-of-fame]
         night: "Los Angeles"
-        night_options: [la-dockweiler-rv, la-hollywood-rv-park, la-bolsa-chica, la-malibu-surf-outpost]
+        night_options: [la-dockweiler-rv, la-sycamore-canyon-cg, la-hollywood-rv-park, la-malibu-surf-outpost, la-bolsa-chica]
         route: [jt-black-rock-cg, la-lax-dropoff, la-dockweiler-rv]
       - &k1228
         date: "2026-12-28"
@@ -217,7 +217,7 @@ variants:
       - date: "2026-12-20"
         title: "Kolob Canyons, über die SR-20 nach Bryce"
         text: |
-          Über die I-15 zu den Kolob Canyons (Taylor Creek, 8 km, wenig Höhenmeter), dann SR-20 und US-89 nach Bryce, insgesamt ca. 4–4,5 h Fahrt. Um 8 Uhr in Springdale los. Die SR-20 führt über einen Pass auf rund 2.400 m: morgens bei UDOT die Straßenlage prüfen. Sonnenuntergang am Sunset Point. North Campground Loop A hat keinen Strom, die Dump ist im Winter zu.
+          Über die I-15 zu den Kolob Canyons (Taylor Creek, 8 km, wenig Höhenmeter), dann SR-20 und US-89 nach Bryce, insgesamt ca. 4,5–5 h Fahrt. Um 8 Uhr in Springdale los. Die SR-20 führt über einen Pass auf rund 2.400 m: morgens bei UDOT die Straßenlage prüfen. Sonnenuntergang am Sunset Point. North Campground Loop A hat keinen Strom, die Dump ist im Winter zu.
         places: [zion-kolob-taylor, bryce-sr20, bryce-sunset-point]
         night: "Bryce, North Campground"
         night_options: [bryce-north-cg, bryce-rubys-rv, kanab-rv-corral, kanab-hitch-n-post]
@@ -225,7 +225,7 @@ variants:
       - date: "2026-12-21"
         title: "Bryce zum Sonnenaufgang, Toadstools, Page"
         text: |
-          Wer früh rausgeht, sieht vor der Dämmerung noch die Milchstraße (Mond geht gegen 5 Uhr unter). Sonnenaufgang am Sunrise Point, dann Queen's Garden und Navajo Loop über die Two-Bridges-Seite (4,6 km, ca. 180 Hm) oder der längere Peekaboo Loop (7,8 km). Danach über Kanab zu den Toadstools und nach Page, ca. 3 h.
+          Wer früh rausgeht, sieht vor der Dämmerung noch die Milchstraße (Mond geht gegen 5 Uhr unter). Sonnenaufgang am Sunrise Point, dann Queen's Garden und Navajo Loop über die Two-Bridges-Seite (4,6 km, ca. 180 Hm) oder der längere Peekaboo Loop (7,8 km). Danach über Kanab zu den Toadstools und nach Page, ca. 3,5–4 h.
         places: [bryce-sterne, extra-bryce-nachtwanderung, bryce-sunrise-point, bryce-queens-navajo, bryce-peekaboo-loop, kanab-toadstools]
         night: "Page"
         night_options: [page-wahweap-cg, page-lake-powell-cg, page-lone-rock, page-walmart]
@@ -265,7 +265,7 @@ variants:
       - date: "2026-12-27"
         title: "LAX, dann nach Ventura"
         text: |
-          Nach dem Abschied am LAX über den Pacific Coast Highway nach Westen: Santa Monica, Malibu, Sycamore Canyon. Sonnenuntergang an El Matador, Nacht am Meer bei Ventura (Rincon Parkway oder Faria Beach, County-Plätze, vorher buchen). Wer noch Stadt will: Griffith Observatory am Nachmittag, dann wird es abends eine Fahrt im Dunkeln.
+          Um 7 Uhr in Joshua Tree los: bis LAX 3–3,5 h, danach noch ca. 2 h bis Ventura, zusammen gut 5,5 h Fahrt. Das Wohnmobil passt in kein Parkhaus am LAX: Haltet in El Segundo oder Westchester auf einem großen Parkplatz und schickt die Person mit Uber XL die letzten Kilometer zum Terminal (S). Nach dem Abschied über den Pacific Coast Highway nach Westen: Santa Monica, Malibu, Sycamore Canyon. Sonnenuntergang an El Matador, Nacht am Meer bei Ventura (Rincon Parkway oder Faria Beach, County-Plätze, vorher buchen). Wer noch Stadt will: Griffith Observatory am Nachmittag, dann wird es abends eine Fahrt im Dunkeln.
         places: [la-lax-dropoff, la-santa-monica-venice, la-sycamore-canyon, la-el-matador, la-griffith, la-getty-center]
         night: "Ventura"
         night_options: [la-rincon-parkway, la-faria-beach, la-sycamore-canyon-cg, cc-carpinteria-sb]
@@ -347,7 +347,7 @@ booking_priority:
     text: "Am 7.12. noch über 100 Plätze frei, aber jetzt buchen, ein Wochenende ist dabei."
     place_id: zion-watchman-cg
   - title: "LA-Nacht 27.12. klären"
-    text: "Dockweiler anrufen (310-322-4951, Mo–Fr 9–17 Uhr PT): geht eine Nacht trotz 3-Nächte-Regel? Sonst Hollywood RV Park oder Bolsa Chica (am 7.12. frei)."
+    text: "Dockweiler anrufen (310-322-4951, Mo–Fr 9–17 Uhr PT): geht eine Nacht trotz 3-Nächte-Regel? Sonst Sycamore Canyon in Point Mugu oder Bolsa Chica (beide am 7.12. frei), oder Hollywood RV Park."
     place_id: la-dockweiler-rv
   - title: "Küste 28.–31.12."
     text: "Am 7.12. frei: Carpinteria (28.12.), Oceano (29.12.), Morro Bay SP, Morro Strand und Islay Creek (30.12.), Washburn und San Simeon Creek (31.12.). Pfeiffer ist an Silvester voll (am 30.12. noch frei, Variante Mehr Küste). Für Silvester in Big Sur die privaten Plätze bis 23.12. anrufen. Sonst Washburn oder San Simeon Creek bei Cambria."
