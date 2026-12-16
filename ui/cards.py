@@ -55,7 +55,7 @@ def badges(p: dict, date: str | None = None, trip: Trip | None = None) -> str:
             b.append('<span class="b">ohne Reservierung</span>')
     if is_costco(p):
         co = p.get("costco") or {}
-        b.append('<span class="b costco">Costco, Mitgliedskarte nötig</span>')
+        b.append('<span class="b costco">Costco</span>')
         if co.get("gas"):
             b.append('<span class="b ok">Tankstelle</span>')
         elif co.get("gas") is False:
@@ -180,6 +180,12 @@ def place_card(trip: Trip, p: dict, date: str | None = None, compact: bool = Fal
         if p.get("details"):
             body.append(f'<div class="det">{md_block(p["details"])}</div>')
         body.append(facts(p))
+    elif is_costco(p):
+        # Auch kompakt (Heute, Tage, Listen): Zeiten, Feiertage und Adresse, die braucht man unterwegs
+        rows = costco_rows(p)
+        if p.get("season"):
+            rows.append(f"<dt>Feiertage</dt><dd>{md_inline(p['season'])}</dd>")
+        body.append('<dl class="facts">' + "".join(rows) + "</dl>" if rows else "")
     body.append(avail_html(trip, p, only_date=date if compact else None))
     if p.get("uncertain") and p.get("uncertain_note"):
         body.append(f'<p class="note">(S) {md_inline(p["uncertain_note"])}</p>')

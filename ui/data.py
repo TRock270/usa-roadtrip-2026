@@ -170,7 +170,10 @@ class Trip:
         out = [p for p in self.places if is_costco(p)]
         if date:
             out = [p for p in out if date in [str(x) for x in ((p.get("costco") or {}).get("route_dates") or [])]]
-        return sorted(out, key=lambda p: ((p.get("costco") or {}).get("route_km") or 99, p.get("name", "")))
+        def km(p):
+            v = (p.get("costco") or {}).get("route_km")
+            return 99.0 if v is None else v
+        return sorted(out, key=lambda p: (km(p), p.get("name", "")))
 
     def availability(self, pid: str) -> dict | None:
         return (self.avail.get("places") or {}).get(pid)

@@ -137,7 +137,7 @@ details[open]>summary{{border-bottom:1px solid var(--line);margin-bottom:8px}}
 .f3{{fill:var(--c3)}} .f4{{fill:var(--c4)}} .ring{{fill:var(--panel);stroke-width:1.8}} .s0{{stroke:var(--joker)}}
 .s1{{stroke:var(--c1)}} .s2{{stroke:var(--c2)}} .s3{{stroke:var(--c3)}} .s4{{stroke:var(--c4)}} .small{{fill:var(--muted)}}
 .costco{{fill:var(--ink)}} .costco.gas{{stroke:var(--ok);stroke-width:1.6}}
-.top{{font-size:12px}} .hint{{font-size:13px;color:var(--muted)}} .full .pin{{stroke-width:.5}}
+.top{{font-size:12px}} .hint{{font-size:13px;color:var(--muted)}} .full .pin{{stroke-width:.5}} .full .costco.gas{{stroke-width:1.4}}
 :target{{outline:3px solid var(--c4);outline-offset:2px}}
 """
 
