@@ -1798,6 +1798,138 @@ places:
   inventory_ids: []
   region: centralcoast
   maps_url: https://www.google.com/maps/search/?api=1&query=Dump-Station+Pismo+North+Beach+%2810+USD%29%2C+Pismo+Beach%2C+CA
+- id: costco-goleta-ca
+  name: Costco Goleta
+  kind: supply
+  region: centralcoast
+  town: Goleta, CA
+  lat: 34.42833
+  lon: -119.87437
+  coord_source: official
+  summary: Costco ohne Tankstelle, 0,6 km Luftlinie von der Route am 28.12. („Santa Barbara, Gaviota, Pismo“). Bei
+    Santa Barbara, aber ohne Tankstelle.
+  details: 'Adresse: 7095 Market Place Dr, Goleta, CA 93117. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Keine
+    Tankstelle. Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m):
+    Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel
+    nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 28.12. und 29.12.; am nächsten an der Etappe vom
+    28.12. „Santa Barbara, Gaviota, Pismo“ (0,6 km).'
+  url: https://www.costco.com/w/-/ca/goleta/474
+  booking: none
+  phone: +1 805-685-3199
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/goleta/474
+  inventory_ids: []
+  costco:
+    number: 474
+    address: 7095 Market Place Dr, Goleta, CA 93117
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 0.6
+    route_dates:
+    - '2026-12-28'
+    - '2026-12-29'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Goleta%2C+Goleta%2C+CA
+- id: costco-san-luis-obispo-ca
+  name: Costco San Luis Obispo
+  kind: supply
+  region: centralcoast
+  town: San Luis Obispo, CA
+  lat: 35.25204
+  lon: -120.69063
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,3 km Luftlinie von der Route am 29.12. („Morro Bay, Kajak, Montaña de Oro“).
+    Am Weg entlang der Küste bei San Luis Obispo und Morro Bay.
+  details: 'Adresse: 1540 Froom Ranch Way, San Luis Obispo, CA 93405. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    28.12., 29.12., 30.12. und 31.12.; am nächsten an der Etappe vom 29.12. „Morro Bay, Kajak, Montaña de Oro“ (0,3
+    km). Am 31.12. hat der Laden nur 10–18 Uhr offen.'
+  url: https://www.costco.com/w/-/ca/san-luis-obispo/741
+  booking: none
+  phone: +1 805-541-7000
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-luis-obispo/741
+  inventory_ids: []
+  costco:
+    number: 741
+    address: 1540 Froom Ranch Way, San Luis Obispo, CA 93405
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.3
+    route_dates:
+    - '2026-12-28'
+    - '2026-12-29'
+    - '2026-12-30'
+    - '2026-12-31'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Luis+Obispo%2C+San+Luis+Obispo%2C+CA
+- id: costco-santa-maria-ca
+  name: Costco Santa Maria
+  kind: supply
+  region: centralcoast
+  town: Santa Maria, CA
+  lat: 34.92711
+  lon: -120.4194
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,2 km Luftlinie von der Route am 29.12. („Gaviota-Küste, Pismo, Morro Bay“).
+    Direkt an der US-101 in Santa Maria, Richtung Pismo.
+  details: 'Adresse: 1700 S Bradley Rd, Santa Maria, CA 93454. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 28.12. und
+    29.12.; am nächsten an der Etappe vom 29.12. „Gaviota-Küste, Pismo, Morro Bay“ (0,2 km).'
+  url: https://www.costco.com/w/-/ca/santa-maria/1275
+  booking: none
+  phone: +1 805-928-8459
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/santa-maria/1275
+  inventory_ids: []
+  costco:
+    number: 1275
+    address: 1700 S Bradley Rd, Santa Maria, CA 93454
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.2
+    route_dates:
+    - '2026-12-28'
+    - '2026-12-29'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Santa+Maria%2C+Santa+Maria%2C+CA
 - id: cc-cambria-tanken
   name: 'Tanken und Einkaufen: Morro Bay und Cambria'
   kind: supply
@@ -5176,6 +5308,174 @@ places:
   inventory_ids:
   - jt-westrand-palmsprings
   maps_url: https://www.google.com/maps/search/?api=1&query=Chiriaco+Summit+%28Truckstop+und+Museum%29%2C+Chiriaco+Summit%2C+CA
+- id: costco-highland-ca
+  name: Costco Highland
+  kind: supply
+  region: joshuatree
+  town: Highland, CA
+  lat: 34.10946
+  lon: -117.19177
+  coord_source: official
+  summary: Costco mit Tankstelle, 4,9 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 28000 Greenspot Rd, Highland, CA 92346. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 4,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/highland/1715
+  booking: none
+  phone: +1 909-863-4762
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/highland/1715
+  inventory_ids: []
+  costco:
+    number: 1715
+    address: 28000 Greenspot Rd, Highland, CA 92346
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 4.9
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Highland%2C+Highland%2C+CA
+- id: costco-moreno-valley-ca
+  name: Costco Moreno Valley
+  kind: supply
+  region: joshuatree
+  town: Moreno Valley, CA
+  lat: 33.93543
+  lon: -117.27638
+  coord_source: official
+  summary: Costco mit Tankstelle, 14,3 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 12700 Day St, Moreno Valley, CA 92553. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 14,3 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/moreno-valley/455
+  booking: none
+  phone: +1 951-697-8900
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/moreno-valley/455
+  inventory_ids: []
+  costco:
+    number: 455
+    address: 12700 Day St, Moreno Valley, CA 92553
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 14.3
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Moreno+Valley%2C+Moreno+Valley%2C+CA
+- id: costco-palm-desert-ca
+  name: Costco Palm Desert
+  kind: supply
+  region: joshuatree
+  town: Palm Desert, CA
+  lat: 33.80408
+  lon: -116.3898
+  coord_source: official
+  summary: Costco mit Tankstelle, 23,4 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Erste
+    Filiale nach Joshua Tree, gut 23 km abseits der Route.
+  details: 'Adresse: 72800 Dinah Shore Dr, Palm Desert, CA 92211. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 23,4 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/palm-desert/441
+  booking: none
+  phone: +1 760-770-2810
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/palm-desert/441
+  inventory_ids: []
+  costco:
+    number: 441
+    address: 72800 Dinah Shore Dr, Palm Desert, CA 92211
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 23.4
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Palm+Desert%2C+Palm+Desert%2C+CA
+- id: costco-san-bernardino-ca
+  name: Costco San Bernardino
+  kind: supply
+  region: joshuatree
+  town: San Bernardino, CA
+  lat: 34.06821
+  lon: -117.26304
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,4 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 1099 E Hospitality Ln, San Bernardino, CA 92408. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX,
+    Nachmittag in LA“, 0,4 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/san-bernardino/478
+  booking: none
+  phone: +1 909-478-3445
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-bernardino/478
+  inventory_ids: []
+  costco:
+    number: 478
+    address: 1099 E Hospitality Ln, San Bernardino, CA 92408
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.4
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Bernardino%2C+San+Bernardino%2C+CA
 - id: jt-cholla
   name: Cholla Cactus Garden
   kind: viewpoint
@@ -5998,6 +6298,260 @@ places:
   - https://nominatim.openstreetmap.org
   inventory_ids: []
   maps_url: https://www.google.com/maps/search/?api=1&query=Propan+und+Dump+Station+in+Henderson+%28Camping+World%2C+RV-Parks%29%2C+Henderson%2C+NV
+- id: costco-las-vegas-nv-n-decatur-blvd
+  name: Costco Centennial
+  kind: supply
+  region: lasvegas
+  town: Las Vegas, NV
+  lat: 36.2783
+  lon: -115.2093
+  coord_source: official
+  summary: Costco mit Tankstelle, 12,0 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 6555 N Decatur Blvd, Las Vegas, NV 89131. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme in Henderson,
+    nach Zion“, 12,0 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/nv/las-vegas/737
+  booking: none
+  phone: +1 702-415-2300
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/nv/las-vegas/737
+  inventory_ids: []
+  costco:
+    number: 737
+    address: 6555 N Decatur Blvd, Las Vegas, NV 89131
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 12.0
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Centennial%2C+Las+Vegas%2C+NV
+- id: costco-henderson-nv-marks-st
+  name: Costco Henderson
+  kind: supply
+  region: lasvegas
+  town: Henderson, NV
+  lat: 36.06917
+  lon: -115.03736
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 0,2 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Nächster Costco zur Wohnmobil-Übernahme in Henderson: Großeinkauf und Volltanken vor der Fahrt nach Zion.'
+  details: 'Adresse: 791 Marks St, Henderson, NV 89014. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme in Henderson,
+    nach Zion“, 0,2 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/nv/henderson/673
+  booking: none
+  phone: +1 702-352-2000
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/nv/henderson/673
+  inventory_ids: []
+  costco:
+    number: 673
+    address: 791 Marks St, Henderson, NV 89014
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 0.2
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Henderson%2C+Henderson%2C+NV
+- id: costco-las-vegas-nv-s-martin-l-king-blvd
+  name: Costco Las Vegas Business Center
+  kind: supply
+  region: lasvegas
+  town: Las Vegas, NV
+  lat: 36.17165
+  lon: -115.16206
+  coord_source: official
+  summary: Costco Business Center mit Tankstelle, 6,6 km Luftlinie von der Route am 18.12. („Übernahme in Henderson,
+    nach Zion“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S). Mit Tankstelle.
+  details: 'Adresse: 222 S Martin L. King Blvd, Las Vegas, NV 89106. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme in Henderson,
+    nach Zion“, 6,6 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/nv/las-vegas/bd/563
+  booking: none
+  phone: +1 702-384-6247
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/nv/las-vegas/bd/563
+  inventory_ids: []
+  costco:
+    number: 563
+    address: 222 S Martin L. King Blvd, Las Vegas, NV 89106
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 6.6
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Las+Vegas+Business+Center%2C+Las+Vegas%2C+NV
+- id: costco-henderson-nv-saint-rose-pkwy
+  name: Costco SW Henderson
+  kind: supply
+  region: lasvegas
+  town: Henderson, NV
+  lat: 35.98758
+  lon: -115.13806
+  coord_source: official
+  summary: Costco mit Tankstelle, 12,1 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Einzige Filiale im Korridor, für die costco.com Propan listet.
+  details: 'Adresse: 3411 Saint Rose Pkwy, Henderson, NV 89052. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: costco.com listet hier Propan, ob Befüllung
+    oder Flaschentausch ist unklar (S), vorher anrufen. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m):
+    Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel
+    nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme in Henderson, nach Zion“, 12,1 km Luftlinie von
+    der Route.'
+  url: https://www.costco.com/w/-/nv/henderson/1320
+  booking: none
+  phone: +1 702-803-7044
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: true
+  uncertain_note: Art des Propan-Angebots unklar
+  sources:
+  - https://www.costco.com/w/-/nv/henderson/1320
+  inventory_ids: []
+  costco:
+    number: 1320
+    address: 3411 Saint Rose Pkwy, Henderson, NV 89052
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: angeboten, ob Befüllung oder Flaschentausch ist unklar (S)
+    route_km: 12.1
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+SW+Henderson%2C+Henderson%2C+NV
+- id: costco-las-vegas-nv-s-buffalo-dr
+  name: Costco Spring Valley
+  kind: supply
+  region: lasvegas
+  town: Las Vegas, NV
+  lat: 36.06233
+  lon: -115.26065
+  coord_source: official
+  summary: Costco mit Tankstelle, 16,7 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 6880 S Buffalo Dr, Las Vegas, NV 89113. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme in Henderson,
+    nach Zion“, 16,7 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/nv/las-vegas/1709
+  booking: none
+  phone: +1 725-332-8741
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/nv/las-vegas/1709
+  inventory_ids: []
+  costco:
+    number: 1709
+    address: 6880 S Buffalo Dr, Las Vegas, NV 89113
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 16.7
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Spring+Valley%2C+Las+Vegas%2C+NV
+- id: costco-las-vegas-nv-s-pavilion-center-dr
+  name: Costco Summerlin
+  kind: supply
+  region: lasvegas
+  town: Las Vegas, NV
+  lat: 36.1626
+  lon: -115.33319
+  coord_source: official
+  summary: Costco mit Tankstelle, 21,8 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 801 S Pavilion Center Dr, Las Vegas, NV 89144. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme
+    in Henderson, nach Zion“, 21,8 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/nv/las-vegas/685
+  booking: none
+  phone: +1 702-352-2053
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/nv/las-vegas/685
+  inventory_ids: []
+  costco:
+    number: 685
+    address: 801 S Pavilion Center Dr, Las Vegas, NV 89144
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 21.8
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Summerlin%2C+Las+Vegas%2C+NV
 - id: lv-einkauf
   region: lasvegas
   name: Großeinkauf nahe Henderson (Smith's Boulder Hwy, Walmart Boulder Hwy, Costco)
@@ -6009,10 +6563,11 @@ places:
   summary: Mehrere große Supermärkte liegen auf dem Weg zwischen Henderson und der I-15. Ein Stopp von etwa 1 h
     reicht für die erste Woche.
   details: 'Smith''s, 830 S Boulder Hwy, Henderson, ca. 4 km von der Station. Walmart Supercenter, 5198 Boulder
-    Hwy, Las Vegas (36.10846, -115.06291), ca. 10 km nördlich. Costco in Henderson (Whitney Ranch, 36.06948, -115.03761):
-    Mitgliedskarte nötig. Alles ist ohne Zeitaufwand per Parkplatz für Wohnmobile machbar, am besten Randbereiche
-    der Parkplätze nutzen. Wasser (Trinkwasserkanister), Eis, Brennstoff für Gaskocher und Trockenlebensmittel hier
-    kaufen, weil Springdale teuer ist. Hurricane/St. George als zweite Chance (siehe hurricane-stgeorge-einkauf).'
+    Hwy, Las Vegas (36.10846, -115.06291), ca. 10 km nördlich. Costco Henderson, 791 Marks St: Mitgliedskarte nötig,
+    Tankstelle vorhanden (Pin und Zeiten in der Karte unter Filter Costco). Alles ist ohne Zeitaufwand per Parkplatz
+    für Wohnmobile machbar, am besten Randbereiche der Parkplätze nutzen. Wasser (Trinkwasserkanister), Eis, Brennstoff
+    für Gaskocher und Trockenlebensmittel hier kaufen, weil Springdale teuer ist. Hurricane/St. George als zweite
+    Chance (siehe hurricane-stgeorge-einkauf).'
   url: null
   booking: none
   rv_fit: ok
@@ -6818,6 +7373,1659 @@ places:
   - la-variante-2-naechte
   region: losangeles
   maps_url: https://www.google.com/maps/search/?api=1&query=LA-Variante+mit+zwei+N%C3%A4chten%2C+Los+Angeles%2C+CA
+- id: costco-alhambra-ca
+  name: Costco Alhambra
+  kind: supply
+  region: losangeles
+  town: Alhambra, CA
+  lat: 34.0893
+  lon: -118.14818
+  coord_source: official
+  summary: Costco mit Tankstelle, 11,9 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 2207 W Commonwealth Ave, Alhambra, CA 91803. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 11,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/alhambra/428
+  booking: none
+  phone: +1 626-289-7164
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/alhambra/428
+  inventory_ids: []
+  costco:
+    number: 428
+    address: 2207 W Commonwealth Ave, Alhambra, CA 91803
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 11.9
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Alhambra%2C+Alhambra%2C+CA
+- id: costco-azusa-ca
+  name: Costco Azusa
+  kind: supply
+  region: losangeles
+  town: Azusa, CA
+  lat: 34.13208
+  lon: -117.92609
+  coord_source: official
+  summary: Costco mit Tankstelle, 6,6 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 1220 W Foothill Blvd, Azusa, CA 91702. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 6,6 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/azusa/412
+  booking: none
+  phone: +1 626-812-7911
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/azusa/412
+  inventory_ids: []
+  costco:
+    number: 412
+    address: 1220 W Foothill Blvd, Azusa, CA 91702
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 6.6
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Azusa%2C+Azusa%2C+CA
+- id: costco-burbank-ca
+  name: Costco Burbank
+  kind: supply
+  region: losangeles
+  town: Burbank, CA
+  lat: 34.18532
+  lon: -118.32377
+  coord_source: official
+  summary: Costco mit Tankstelle, 24,3 km Luftlinie von der Route am 28.12. („Hollywood Sign früh, Malibu, Santa
+    Barbara“). Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 1051 W Burbank Blvd, Burbank, CA 91506. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 28.12. „Hollywood Sign früh, Malibu, Santa Barbara“ (24,3 km).'
+  url: https://www.costco.com/w/-/ca/burbank/677
+  booking: none
+  phone: +1 818-557-3783
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/burbank/677
+  inventory_ids: []
+  costco:
+    number: 677
+    address: 1051 W Burbank Blvd, Burbank, CA 91506
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 24.3
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Burbank%2C+Burbank%2C+CA
+- id: costco-north-hollywood-ca
+  name: Costco Burbank Business Center
+  kind: supply
+  region: losangeles
+  town: North Hollywood, CA
+  lat: 34.20002
+  lon: -118.37993
+  coord_source: official
+  summary: Costco Business Center ohne Tankstelle, 23,0 km Luftlinie von der Route am 27.12. („LAX, dann nach Ventura“).
+    Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder (S).
+  details: 'Adresse: 11428 Sherman Way, North Hollywood, CA 91605. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Keine Tankstelle.
+    Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich
+    des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt
+    (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und 28.12.; am nächsten an der Etappe vom 27.12. „LAX, dann
+    nach Ventura“ (23,0 km).'
+  url: https://www.costco.com/w/-/ca/north-hollywood/bd/653
+  booking: none
+  phone: +1 818-423-7082
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/north-hollywood/bd/653
+  inventory_ids: []
+  costco:
+    number: 653
+    address: 11428 Sherman Way, North Hollywood, CA 91605
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 23.0
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Burbank+Business+Center%2C+North+Hollywood%2C+CA
+- id: costco-camarillo-ca
+  name: Costco Camarillo
+  kind: supply
+  region: losangeles
+  town: Camarillo, CA
+  lat: 34.218
+  lon: -119.08079
+  coord_source: official
+  summary: Costco mit Tankstelle, 5,7 km Luftlinie von der Route am 28.12. („Hollywood Sign früh, Malibu, Santa
+    Barbara“). Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 431 W Ventura Blvd, Camarillo, CA 93010. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 28.12. „Hollywood Sign früh, Malibu, Santa Barbara“ (5,7 km).'
+  url: https://www.costco.com/w/-/ca/camarillo/1680
+  booking: none
+  phone: +1 805-465-2873
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/camarillo/1680
+  inventory_ids: []
+  costco:
+    number: 1680
+    address: 431 W Ventura Blvd, Camarillo, CA 93010
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 5.7
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Camarillo%2C+Camarillo%2C+CA
+- id: costco-chino-hills-ca
+  name: Costco Chino Hills
+  kind: supply
+  region: losangeles
+  town: Chino Hills, CA
+  lat: 34.01454
+  lon: -117.74202
+  coord_source: official
+  summary: Costco mit Tankstelle, 6,7 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 13111 Peyton Dr, Chino Hills, CA 91709. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 6,7 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/chino-hills/473
+  booking: none
+  phone: +1 909-464-2900
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/chino-hills/473
+  inventory_ids: []
+  costco:
+    number: 473
+    address: 13111 Peyton Dr, Chino Hills, CA 91709
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 6.7
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Chino+Hills%2C+Chino+Hills%2C+CA
+- id: costco-city-of-industry-ca
+  name: Costco City Of Industry
+  kind: supply
+  region: losangeles
+  town: City of Industry, CA
+  lat: 33.99415
+  lon: -117.92193
+  coord_source: official
+  summary: Costco mit Tankstelle, 8,7 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 17550 Castleton St, City of Industry, CA 91748. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX,
+    Nachmittag in LA“, 8,7 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/city-of-industry/679
+  booking: none
+  phone: +1 626-839-3053
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/city-of-industry/679
+  inventory_ids: []
+  costco:
+    number: 679
+    address: 17550 Castleton St, City of Industry, CA 91748
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 8.7
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+City+Of+Industry%2C+City+of+Industry%2C+CA
+- id: costco-commerce-ca
+  name: Costco Commerce Business Center
+  kind: supply
+  region: losangeles
+  town: Commerce, CA
+  lat: 33.99474
+  lon: -118.1409
+  coord_source: official
+  summary: Costco Business Center mit Tankstelle, 6,1 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag
+    in LA“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S). Mit Tankstelle.
+  details: 'Adresse: 6333 Telegraph Rd, Commerce, CA 90040. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Tankstelle: Mo–Fr
+    6–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“, 6,1 km Luftlinie
+    von der Route.'
+  url: https://www.costco.com/w/-/ca/commerce/bd/569
+  booking: none
+  phone: +1 323-767-2640
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/commerce/bd/569
+  inventory_ids: []
+  costco:
+    number: 569
+    address: 6333 Telegraph Rd, Commerce, CA 90040
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 6.1
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Commerce+Business+Center%2C+Commerce%2C+CA
+- id: costco-corona-ca
+  name: Costco Corona
+  kind: supply
+  region: losangeles
+  town: Corona, CA
+  lat: 33.88645
+  lon: -117.52419
+  coord_source: official
+  summary: Costco mit Tankstelle, 20,1 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 480 N Mckinley St, Corona, CA 92879. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 20,1 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/corona/432
+  booking: none
+  phone: +1 951-279-1190
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/corona/432
+  inventory_ids: []
+  costco:
+    number: 432
+    address: 480 N Mckinley St, Corona, CA 92879
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 20.1
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Corona%2C+Corona%2C+CA
+- id: costco-marina-del-rey-ca
+  name: Costco Culver City
+  kind: supply
+  region: losangeles
+  town: Marina Del Rey, CA
+  lat: 33.99267
+  lon: -118.44646
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,3 km Luftlinie von der Route am 27.12. („LAX, dann nach Ventura“). Gut zum Tanken
+    und für den Großeinkauf.
+  details: 'Adresse: 13463 Washington Blvd, Marina Del Rey, CA 90292. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    27.12. und 28.12.; am nächsten an der Etappe vom 27.12. „LAX, dann nach Ventura“ (0,3 km).'
+  url: https://www.costco.com/w/-/ca/marina-del-rey/479
+  booking: none
+  phone: +1 310-754-2003
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/marina-del-rey/479
+  inventory_ids: []
+  costco:
+    number: 479
+    address: 13463 Washington Blvd, Marina Del Rey, CA 90292
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 0.3
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Culver+City%2C+Marina+Del+Rey%2C+CA
+- id: costco-cypress-ca
+  name: Costco Cypress
+  kind: supply
+  region: losangeles
+  town: Cypress, CA
+  lat: 33.80402
+  lon: -118.03876
+  coord_source: official
+  summary: Costco mit Tankstelle, 14,1 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 5401 Katella Ave, Cypress, CA 90720. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 14,1 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/cypress/748
+  booking: none
+  phone: +1 562-668-5150
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/cypress/748
+  inventory_ids: []
+  costco:
+    number: 748
+    address: 5401 Katella Ave, Cypress, CA 90720
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 14.1
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Cypress%2C+Cypress%2C+CA
+- id: costco-eastvale-ca
+  name: Costco Eastvale
+  kind: supply
+  region: losangeles
+  town: Eastvale, CA
+  lat: 33.99669
+  lon: -117.55607
+  coord_source: official
+  summary: Costco mit Tankstelle, 7,9 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 5030 Hamner Ave, Eastvale, CA 91752. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 7,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/eastvale/1317
+  booking: none
+  phone: +1 951-749-7182
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/eastvale/1317
+  inventory_ids: []
+  costco:
+    number: 1317
+    address: 5030 Hamner Ave, Eastvale, CA 91752
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 7.9
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Eastvale%2C+Eastvale%2C+CA
+- id: costco-fontana-ca
+  name: Costco Fontana
+  kind: supply
+  region: losangeles
+  town: Fontana, CA
+  lat: 34.1378
+  lon: -117.44255
+  coord_source: official
+  summary: Costco mit Tankstelle, 7,9 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 16505 Sierra Lakes Pkwy, Fontana, CA 92336. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 7,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/fontana/627
+  booking: none
+  phone: +1 909-770-5639
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/fontana/627
+  inventory_ids: []
+  costco:
+    number: 627
+    address: 16505 Sierra Lakes Pkwy, Fontana, CA 92336
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 7.9
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Fontana%2C+Fontana%2C+CA
+- id: costco-fountain-valley-ca
+  name: Costco Fountain Valley
+  kind: supply
+  region: losangeles
+  town: Fountain Valley, CA
+  lat: 33.70309
+  lon: -117.93187
+  coord_source: official
+  summary: Costco mit Tankstelle im Großraum Los Angeles, 28,9 km Luftlinie von der Route. Gut zum Tanken und für
+    den Großeinkauf.
+  details: 'Adresse: 17900 Newhope St, Fountain Valley, CA 92708. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt nicht im 25-km-Korridor; nächste Etappe ist
+    die vom 27.12. (28,9 km).'
+  url: https://www.costco.com/w/-/ca/fountain-valley/411
+  booking: none
+  phone: +1 714-338-2183
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/fountain-valley/411
+  inventory_ids: []
+  costco:
+    number: 411
+    address: 17900 Newhope St, Fountain Valley, CA 92708
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 28.9
+    route_dates: []
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Fountain+Valley%2C+Fountain+Valley%2C+CA
+- id: costco-fullerton-ca
+  name: Costco Fullerton
+  kind: supply
+  region: losangeles
+  town: Fullerton, CA
+  lat: 33.86214
+  lon: -117.92246
+  coord_source: official
+  summary: Costco mit Tankstelle, 18,1 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 900 S Harbor Blvd, Fullerton, CA 92832. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 18,1 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/fullerton/418
+  booking: none
+  phone: +1 714-738-7521
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/fullerton/418
+  inventory_ids: []
+  costco:
+    number: 418
+    address: 900 S Harbor Blvd, Fullerton, CA 92832
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 18.1
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Fullerton%2C+Fullerton%2C+CA
+- id: costco-garden-grove-ca
+  name: Costco Garden Grove
+  kind: supply
+  region: losangeles
+  town: Garden Grove, CA
+  lat: 33.77291
+  lon: -117.94119
+  coord_source: official
+  summary: Costco mit Tankstelle, 22,4 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 11000 Garden Grove Blvd, Garden Grove, CA 92843. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX,
+    Nachmittag in LA“, 22,4 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/garden-grove/126
+  booking: none
+  phone: +1 714-638-6308
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/garden-grove/126
+  inventory_ids: []
+  costco:
+    number: 126
+    address: 11000 Garden Grove Blvd, Garden Grove, CA 92843
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 22.4
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Garden+Grove%2C+Garden+Grove%2C+CA
+- id: costco-hawthorne-ca-hindry-ave
+  name: Costco Hawthorne
+  kind: supply
+  region: losangeles
+  town: Hawthorne, CA
+  lat: 33.899
+  lon: -118.3729
+  coord_source: official
+  summary: Costco mit Tankstelle, 3,5 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 14501 Hindry Ave, Hawthorne, CA 90250. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“ (3,5 km).'
+  url: https://www.costco.com/w/-/ca/hawthorne/671
+  booking: none
+  phone: +1 310-727-0403
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/hawthorne/671
+  inventory_ids: []
+  costco:
+    number: 671
+    address: 14501 Hindry Ave, Hawthorne, CA 90250
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 3.5
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Hawthorne%2C+Hawthorne%2C+CA
+- id: costco-hawthorne-ca-prairie-ave
+  name: Costco Hawthorne Business Center
+  kind: supply
+  region: losangeles
+  town: Hawthorne, CA
+  lat: 33.91864
+  lon: -118.34312
+  coord_source: official
+  summary: Costco Business Center mit Tankstelle, 1,0 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag
+    in LA“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S). Mit Tankstelle.
+  details: 'Adresse: 12530 Prairie Ave, Hawthorne, CA 90250. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Tankstelle: Mo–Fr
+    6–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und 28.12.; am nächsten an
+    der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“ (1,0 km).'
+  url: https://www.costco.com/w/-/ca/hawthorne/bd/564
+  booking: none
+  phone: +1 310-220-8826
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/hawthorne/bd/564
+  inventory_ids: []
+  costco:
+    number: 564
+    address: 12530 Prairie Ave, Hawthorne, CA 90250
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 1.0
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Hawthorne+Business+Center%2C+Hawthorne%2C+CA
+- id: costco-huntington-beach-ca
+  name: Costco Huntington Beach
+  kind: supply
+  region: losangeles
+  town: Huntington Beach, CA
+  lat: 33.73313
+  lon: -117.9962
+  coord_source: official
+  summary: Costco mit Tankstelle, 22,9 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 7562 Center Ave, Huntington Beach, CA 92647. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 22,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/huntington-beach/1110
+  booking: none
+  phone: +1 714-372-7510
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/huntington-beach/1110
+  inventory_ids: []
+  costco:
+    number: 1110
+    address: 7562 Center Ave, Huntington Beach, CA 92647
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 22.9
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Huntington+Beach%2C+Huntington+Beach%2C+CA
+- id: costco-inglewood-ca
+  name: Costco Inglewood
+  kind: supply
+  region: losangeles
+  town: Inglewood, CA
+  lat: 33.94345
+  lon: -118.33394
+  coord_source: official
+  summary: Costco mit Tankstelle, 1,8 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 3560 W Century Blvd, Inglewood, CA 90303. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“ (1,8 km).'
+  url: https://www.costco.com/w/-/ca/inglewood/769
+  booking: none
+  phone: +1 310-242-2777
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/inglewood/769
+  inventory_ids: []
+  costco:
+    number: 769
+    address: 3560 W Century Blvd, Inglewood, CA 90303
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 1.8
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Inglewood%2C+Inglewood%2C+CA
+- id: costco-la-habra-ca
+  name: Costco La Habra
+  kind: supply
+  region: losangeles
+  town: La Habra, CA
+  lat: 33.9327
+  lon: -117.96979
+  coord_source: official
+  summary: Costco mit Tankstelle, 11,1 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 101 N Beach Blvd, La Habra, CA 90631. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 11,1 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/la-habra/777
+  booking: none
+  phone: +1 562-524-0001
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/la-habra/777
+  inventory_ids: []
+  costco:
+    number: 777
+    address: 101 N Beach Blvd, La Habra, CA 90631
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 11.1
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+La+Habra%2C+La+Habra%2C+CA
+- id: costco-lakewood-ca
+  name: Costco Lakewood
+  kind: supply
+  region: losangeles
+  town: Lakewood, CA
+  lat: 33.84988
+  lon: -118.13718
+  coord_source: official
+  summary: Costco mit Tankstelle, 7,0 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 340 Lakewood Center Mall, Lakewood, CA 90712. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX,
+    Nachmittag in LA“, 7,0 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/lakewood/1050
+  booking: none
+  phone: +1 562-295-1508
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/lakewood/1050
+  inventory_ids: []
+  costco:
+    number: 1050
+    address: 340 Lakewood Center Mall, Lakewood, CA 90712
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 7.0
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Lakewood%2C+Lakewood%2C+CA
+- id: costco-los-angeles-ca
+  name: Costco Los Feliz
+  kind: supply
+  region: losangeles
+  town: Los Angeles, CA
+  lat: 34.12848
+  lon: -118.26394
+  coord_source: official
+  summary: Costco ohne Tankstelle, 22,2 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut
+    für den Großeinkauf; tanken müsst ihr woanders.
+  details: 'Adresse: 2901 Los Feliz Blvd, Los Angeles, CA 90039. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Keine
+    Tankstelle. Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m):
+    Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel
+    nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und 28.12.; am nächsten an der Etappe vom
+    27.12. „Zum LAX, Nachmittag in LA“ (22,2 km).'
+  url: https://www.costco.com/w/-/ca/los-angeles/130
+  booking: none
+  phone: +1 323-644-5201
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/los-angeles/130
+  inventory_ids: []
+  costco:
+    number: 130
+    address: 2901 Los Feliz Blvd, Los Angeles, CA 90039
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 22.2
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Los+Feliz%2C+Los+Angeles%2C+CA
+- id: costco-montclair-ca
+  name: Costco Montclair
+  kind: supply
+  region: losangeles
+  town: Montclair, CA
+  lat: 34.08304
+  lon: -117.69022
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,2 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 9404 Central Ave, Montclair, CA 91763. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 0,2 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/montclair/686
+  booking: none
+  phone: +1 909-575-5004
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/montclair/686
+  inventory_ids: []
+  costco:
+    number: 686
+    address: 9404 Central Ave, Montclair, CA 91763
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.2
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Montclair%2C+Montclair%2C+CA
+- id: costco-monterey-park-ca
+  name: Costco Monterey Park
+  kind: supply
+  region: losangeles
+  town: Monterey Park, CA
+  lat: 34.0375
+  lon: -118.10441
+  coord_source: official
+  summary: Costco mit Tankstelle, 5,2 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 2000 Market Place Dr, Monterey Park, CA 91755. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX,
+    Nachmittag in LA“, 5,2 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/monterey-park/1318
+  booking: none
+  phone: +1 323-890-1904
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/monterey-park/1318
+  inventory_ids: []
+  costco:
+    number: 1318
+    address: 2000 Market Place Dr, Monterey Park, CA 91755
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 5.2
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Monterey+Park%2C+Monterey+Park%2C+CA
+- id: costco-northridge-ca
+  name: Costco Northridge
+  kind: supply
+  region: losangeles
+  town: Northridge, CA
+  lat: 34.23044
+  lon: -118.55074
+  coord_source: official
+  summary: Costco mit Tankstelle, 21,0 km Luftlinie von der Route am 28.12. („Hollywood Sign früh, Malibu, Santa
+    Barbara“). Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 8810 Tampa Ave, Northridge, CA 91324. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 28.12. „Hollywood Sign früh, Malibu, Santa Barbara“ (21,0 km).'
+  url: https://www.costco.com/w/-/ca/northridge/437
+  booking: none
+  phone: +1 818-775-1860
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/northridge/437
+  inventory_ids: []
+  costco:
+    number: 437
+    address: 8810 Tampa Ave, Northridge, CA 91324
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 21.0
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Northridge%2C+Northridge%2C+CA
+- id: costco-norwalk-ca
+  name: Costco Norwalk
+  kind: supply
+  region: losangeles
+  town: Norwalk, CA
+  lat: 33.91966
+  lon: -118.10264
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,4 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 12324 Hoxie Ave, Norwalk, CA 90650. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 0,4 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/norwalk/410
+  booking: none
+  phone: +1 562-929-0826
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/norwalk/410
+  inventory_ids: []
+  costco:
+    number: 410
+    address: 12324 Hoxie Ave, Norwalk, CA 90650
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.4
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Norwalk%2C+Norwalk%2C+CA
+- id: costco-ontario-ca
+  name: Costco Ontario Business Center
+  kind: supply
+  region: losangeles
+  town: Ontario, CA
+  lat: 34.06393
+  lon: -117.57291
+  coord_source: official
+  summary: Costco Business Center mit Tankstelle, 0,4 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag
+    in LA“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S). Mit Tankstelle.
+  details: 'Adresse: 3680 E Guasti Rd, Ontario, CA 91761. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Tankstelle: Mo–Fr
+    6–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“, 0,4 km Luftlinie
+    von der Route.'
+  url: https://www.costco.com/w/-/ca/ontario/bd/947
+  booking: none
+  phone: +1 909-789-1221
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/ontario/bd/947
+  inventory_ids: []
+  costco:
+    number: 947
+    address: 3680 E Guasti Rd, Ontario, CA 91761
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.4
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Ontario+Business+Center%2C+Ontario%2C+CA
+- id: costco-oxnard-ca
+  name: Costco Oxnard
+  kind: supply
+  region: losangeles
+  town: Oxnard, CA
+  lat: 34.22492
+  lon: -119.14841
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,3 km Luftlinie von der Route am 28.12. („Hollywood Sign früh, Malibu, Santa
+    Barbara“). Direkt an der US-101 in Oxnard, Richtung Santa Barbara.
+  details: 'Adresse: 2001 E Ventura Blvd, Oxnard, CA 93036. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 28.12. „Hollywood Sign früh, Malibu, Santa Barbara“ (0,3 km).'
+  url: https://www.costco.com/w/-/ca/oxnard/420
+  booking: none
+  phone: +1 805-983-4200
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/oxnard/420
+  inventory_ids: []
+  costco:
+    number: 420
+    address: 2001 E Ventura Blvd, Oxnard, CA 93036
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.3
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Oxnard%2C+Oxnard%2C+CA
+- id: costco-pacoima-ca
+  name: Costco Pacoima
+  kind: supply
+  region: losangeles
+  town: Pacoima, CA
+  lat: 34.27174
+  lon: -118.42585
+  coord_source: official
+  summary: Costco mit Tankstelle im Großraum Los Angeles, 28,2 km Luftlinie von der Route. Gut zum Tanken und für
+    den Großeinkauf.
+  details: 'Adresse: 13550 Paxton St, Pacoima, CA 91331. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt nicht im 25-km-Korridor; nächste Etappe ist
+    die vom 27.12. (28,2 km).'
+  url: https://www.costco.com/w/-/ca/pacoima/1071
+  booking: none
+  phone: +1 818-272-2700
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/pacoima/1071
+  inventory_ids: []
+  costco:
+    number: 1071
+    address: 13550 Paxton St, Pacoima, CA 91331
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 28.2
+    route_dates: []
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Pacoima%2C+Pacoima%2C+CA
+- id: costco-rancho-cucamonga-ca
+  name: Costco Rancho Cucamonga
+  kind: supply
+  region: losangeles
+  town: Rancho Cucamonga, CA
+  lat: 34.07842
+  lon: -117.5473
+  coord_source: official
+  summary: Costco mit Tankstelle, 1,2 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 11800 4th St, Rancho Cucamonga, CA 91730. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 1,2 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/rancho-cucamonga/678
+  booking: none
+  phone: +1 909-581-1703
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/rancho-cucamonga/678
+  inventory_ids: []
+  costco:
+    number: 678
+    address: 11800 4th St, Rancho Cucamonga, CA 91730
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 1.2
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Rancho+Cucamonga%2C+Rancho+Cucamonga%2C+CA
+- id: costco-san-dimas-ca
+  name: Costco San Dimas
+  kind: supply
+  region: losangeles
+  town: San Dimas, CA
+  lat: 34.11238
+  lon: -117.82664
+  coord_source: official
+  summary: Costco mit Tankstelle, 5,0 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 520 N Lone Hill Ave, San Dimas, CA 91773. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 5,0 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/san-dimas/1015
+  booking: none
+  phone: +1 909-962-5507
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-dimas/1015
+  inventory_ids: []
+  costco:
+    number: 1015
+    address: 520 N Lone Hill Ave, San Dimas, CA 91773
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 5.0
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Dimas%2C+San+Dimas%2C+CA
+- id: costco-signal-hill-ca
+  name: Costco Signal Hill
+  kind: supply
+  region: losangeles
+  town: Signal Hill, CA
+  lat: 33.80344
+  lon: -118.16481
+  coord_source: official
+  summary: Costco mit Tankstelle, 12,1 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 2200 E Willow St, Signal Hill, CA 90755. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 6–21:30, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag
+    in LA“, 12,1 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/signal-hill/424
+  booking: none
+  phone: +1 562-427-2537
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/signal-hill/424
+  inventory_ids: []
+  costco:
+    number: 424
+    address: 2200 E Willow St, Signal Hill, CA 90755
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 6–21:30, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 12.1
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Signal+Hill%2C+Signal+Hill%2C+CA
+- id: costco-torrance-ca
+  name: Costco Torrance
+  kind: supply
+  region: losangeles
+  town: Torrance, CA
+  lat: 33.80673
+  lon: -118.3343
+  coord_source: official
+  summary: Costco mit Tankstelle, 13,3 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 2640 Lomita Blvd, Torrance, CA 90505. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“ (13,3 km).'
+  url: https://www.costco.com/w/-/ca/torrance/1202
+  booking: none
+  phone: +1 310-891-1020
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/torrance/1202
+  inventory_ids: []
+  costco:
+    number: 1202
+    address: 2640 Lomita Blvd, Torrance, CA 90505
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 13.3
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Torrance%2C+Torrance%2C+CA
+- id: costco-van-nuys-ca
+  name: Costco Van Nuys
+  kind: supply
+  region: losangeles
+  town: Van Nuys, CA
+  lat: 34.18181
+  lon: -118.46396
+  coord_source: official
+  summary: Costco mit Tankstelle, 17,6 km Luftlinie von der Route am 28.12. („Hollywood Sign früh, Malibu, Santa
+    Barbara“). Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 6100 Sepulveda Blvd, Van Nuys, CA 91411. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit
+    dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und
+    28.12.; am nächsten an der Etappe vom 28.12. „Hollywood Sign früh, Malibu, Santa Barbara“ (17,6 km).'
+  url: https://www.costco.com/w/-/ca/van-nuys/48
+  booking: none
+  phone: +1 818-989-5132
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/van-nuys/48
+  inventory_ids: []
+  costco:
+    number: 48
+    address: 6100 Sepulveda Blvd, Van Nuys, CA 91411
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 17.6
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Van+Nuys%2C+Van+Nuys%2C+CA
+- id: costco-westlake-village-ca
+  name: Costco Westlake Village
+  kind: supply
+  region: losangeles
+  town: Westlake Village, CA
+  lat: 34.15245
+  lon: -118.79709
+  coord_source: official
+  summary: Costco ohne Tankstelle, 14,1 km Luftlinie von der Route am 28.12. („Hollywood Sign früh, Malibu, Santa
+    Barbara“). Gut für den Großeinkauf; tanken müsst ihr woanders.
+  details: 'Adresse: 5700 Lindero Canyon Rd, Westlake Village, CA 91362. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Keine Tankstelle. Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca.
+    3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der
+    Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 27.12. und 28.12.; am nächsten an der Etappe
+    vom 28.12. „Hollywood Sign früh, Malibu, Santa Barbara“ (14,1 km).'
+  url: https://www.costco.com/w/-/ca/westlake-village/117
+  booking: none
+  phone: +1 818-597-3901
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/westlake-village/117
+  inventory_ids: []
+  costco:
+    number: 117
+    address: 5700 Lindero Canyon Rd, Westlake Village, CA 91362
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 14.1
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Westlake+Village%2C+Westlake+Village%2C+CA
+- id: costco-westminster-ca
+  name: Costco Westminster Business Center
+  kind: supply
+  region: losangeles
+  town: Westminster, CA
+  lat: 33.76906
+  lon: -117.99285
+  coord_source: official
+  summary: Costco Business Center ohne Tankstelle, 19,7 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag
+    in LA“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S).
+  details: 'Adresse: 13225 Beach Blvd, Westminster, CA 92683. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Keine Tankstelle.
+    Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich
+    des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt
+    (S). Liegt an der Etappe vom 27.12. „Zum LAX, Nachmittag in LA“, 19,7 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/westminster/bd/943
+  booking: none
+  phone: +1 657-400-7006
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/westminster/bd/943
+  inventory_ids: []
+  costco:
+    number: 943
+    address: 13225 Beach Blvd, Westminster, CA 92683
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 19.7
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Westminster+Business+Center%2C+Westminster%2C+CA
+- id: costco-woodland-hills-ca
+  name: Costco Woodland Hills
+  kind: supply
+  region: losangeles
+  town: Woodland Hills, CA
+  lat: 34.18629
+  lon: -118.60299
+  coord_source: official
+  summary: Costco mit Tankstelle, 16,3 km Luftlinie von der Route am 27.12. („LAX, dann nach Ventura“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 21800 Victory Blvd, Woodland Hills, CA 91367. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    27.12. und 28.12.; am nächsten an der Etappe vom 27.12. „LAX, dann nach Ventura“ (16,3 km).'
+  url: https://www.costco.com/w/-/ca/woodland-hills/1205
+  booking: none
+  phone: +1 818-884-9099
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/woodland-hills/1205
+  inventory_ids: []
+  costco:
+    number: 1205
+    address: 21800 Victory Blvd, Woodland Hills, CA 91367
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 16.3
+    route_dates:
+    - '2026-12-27'
+    - '2026-12-28'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Woodland+Hills%2C+Woodland+Hills%2C+CA
+- id: costco-yorba-linda-ca
+  name: Costco Yorba Linda
+  kind: supply
+  region: losangeles
+  town: Yorba Linda, CA
+  lat: 33.8755
+  lon: -117.74395
+  coord_source: official
+  summary: Costco mit Tankstelle, 21,9 km Luftlinie von der Route am 27.12. („Zum LAX, Nachmittag in LA“). Gut zum
+    Tanken und für den Großeinkauf.
+  details: 'Adresse: 22633 Savi Ranch Pkwy, Yorba Linda, CA 92887. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 27.12. „Zum LAX,
+    Nachmittag in LA“, 21,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/yorba-linda/445
+  booking: none
+  phone: +1 714-282-6650
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/yorba-linda/445
+  inventory_ids: []
+  costco:
+    number: 445
+    address: 22633 Savi Ranch Pkwy, Yorba Linda, CA 92887
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 5:30–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 21.9
+    route_dates:
+    - '2026-12-27'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Yorba+Linda%2C+Yorba+Linda%2C+CA
 - id: la-ch-island-packers
   name: Island Packers ab Ventura Harbor
   kind: tour
@@ -7930,6 +10138,134 @@ places:
   inventory_ids:
   - mty-camping
   maps_url: https://www.google.com/maps/search/?api=1&query=Veterans+Memorial+Park+Campground%2C+Monterey%2C+CA
+- id: costco-gilroy-ca
+  name: Costco Gilroy
+  kind: supply
+  region: monterey
+  town: Gilroy, CA
+  lat: 37.00808
+  lon: -121.55556
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 23,0 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 7251 Camino Arroyo, Gilroy, CA 95020. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam,
+    dann nach Norden“, 23,0 km Luftlinie von der Route. Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/gilroy/760
+  booking: none
+  phone: +1 408-848-0700
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/gilroy/760
+  inventory_ids: []
+  costco:
+    number: 760
+    address: 7251 Camino Arroyo, Gilroy, CA 95020
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 23.0
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Gilroy%2C+Gilroy%2C+CA
+- id: costco-salinas-ca
+  name: Costco Salinas
+  kind: supply
+  region: monterey
+  town: Salinas, CA
+  lat: 36.70379
+  lon: -121.66835
+  coord_source: official
+  summary: 'Costco ohne Tankstelle, 10,3 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut für den Großeinkauf; tanken müsst ihr woanders.'
+  details: 'Adresse: 1339 N Davis Rd, Salinas, CA 93907. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Keine Tankstelle.
+    Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich
+    des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt
+    (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“, 10,3 km Luftlinie von der Route.
+    Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/salinas/472
+  booking: none
+  phone: +1 831-424-4242
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/salinas/472
+  inventory_ids: []
+  costco:
+    number: 472
+    address: 1339 N Davis Rd, Salinas, CA 93907
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 10.3
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Salinas%2C+Salinas%2C+CA
+- id: costco-sand-city-ca
+  name: Costco Sand City
+  kind: supply
+  region: monterey
+  town: Sand City, CA
+  lat: 36.6175
+  lon: -121.8448
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 0,4 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Costco für Monterey und Big Sur.'
+  details: 'Adresse: 801 Tioga Ave, Sand City, CA 93955. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 31.12. und
+    1.1.; am nächsten an der Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“ (0,4 km). Am 1.1. sind
+    Laden und Tankstelle zu. Am 31.12. hat der Laden nur 10–18 Uhr offen.'
+  url: https://www.costco.com/w/-/ca/sand-city/131
+  booking: none
+  phone: +1 831-899-1255
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/sand-city/131
+  inventory_ids: []
+  costco:
+    number: 131
+    address: 801 Tioga Ave, Sand City, CA 93955
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 0.4
+    route_dates:
+    - '2026-12-31'
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Sand+City%2C+Sand+City%2C+CA
 - id: mty-elkhorn-safari
   name: Elkhorn Slough Safari (Pontonboot)
   kind: tour
@@ -9506,6 +11842,562 @@ places:
   inventory_ids: []
   region: sanfrancisco
   maps_url: https://www.google.com/maps/search/?api=1&query=Roadsurfer+Bay+Area%2C+200+El+Camino+Real%2C+Millbrae+%28Alternative%29%2C+Millbrae%2C+CA
+- id: costco-concord-ca
+  name: Costco Concord
+  kind: supply
+  region: sanfrancisco
+  town: Concord, CA
+  lat: 37.95773
+  lon: -122.03328
+  coord_source: official
+  summary: Costco mit Tankstelle im Großraum Bay Area, 35,5 km Luftlinie von der Route. Gut zum Tanken und für den
+    Großeinkauf.
+  details: 'Adresse: 2400 Monument Blvd, Concord, CA 94520. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt nicht im 25-km-Korridor; nächste Etappe ist
+    die vom 2.1. (35,5 km).'
+  url: https://www.costco.com/w/-/ca/concord/663
+  booking: none
+  phone: +1 925-566-4003
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/concord/663
+  inventory_ids: []
+  costco:
+    number: 663
+    address: 2400 Monument Blvd, Concord, CA 94520
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 35.5
+    route_dates: []
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Concord%2C+Concord%2C+CA
+- id: costco-danville-ca
+  name: Costco Danville
+  kind: supply
+  region: sanfrancisco
+  town: Danville, CA
+  lat: 37.78239
+  lon: -121.97267
+  coord_source: official
+  summary: Costco mit Tankstelle, 18,9 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 3150 Fostoria Way, Danville, CA 94526. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 2.1. „Rückgabe Newark, dann
+    San Francisco“, 18,9 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/danville/21
+  booking: none
+  phone: +1 925-277-0407
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/danville/21
+  inventory_ids: []
+  costco:
+    number: 21
+    address: 3150 Fostoria Way, Danville, CA 94526
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 18.9
+    route_dates:
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Danville%2C+Danville%2C+CA
+- id: costco-south-san-francisco-ca-el-camino-real
+  name: Costco El Camino
+  kind: supply
+  region: sanfrancisco
+  town: South San Francisco, CA
+  lat: 37.66538
+  lon: -122.44842
+  coord_source: official
+  summary: Costco mit Tankstelle, 2,6 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 1600 El Camino Real, South San Francisco, CA 94080. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Tankstelle: Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken
+    mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    1.1. und 2.1.; am nächsten an der Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“ (2,6 km). Am 1.1. sind
+    Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/south-san-francisco/475
+  booking: none
+  phone: +1 650-757-3003
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/south-san-francisco/475
+  inventory_ids: []
+  costco:
+    number: 475
+    address: 1600 El Camino Real, South San Francisco, CA 94080
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 2.6
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+El+Camino%2C+South+San+Francisco%2C+CA
+- id: costco-foster-city-ca
+  name: Costco Foster City
+  kind: supply
+  region: sanfrancisco
+  town: Foster City, CA
+  lat: 37.56175
+  lon: -122.27426
+  coord_source: official
+  summary: Costco ohne Tankstelle, 0,2 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut für den Großeinkauf; tanken müsst ihr woanders.
+  details: 'Adresse: 1001 Metro Center Blvd, Foster City, CA 94404. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Keine Tankstelle. Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca.
+    3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der
+    Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der Etappe vom
+    2.1. „Rückgabe Newark, dann San Francisco“ (0,2 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/foster-city/147
+  booking: none
+  phone: +1 650-286-0739
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/foster-city/147
+  inventory_ids: []
+  costco:
+    number: 147
+    address: 1001 Metro Center Blvd, Foster City, CA 94404
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 0.2
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Foster+City%2C+Foster+City%2C+CA
+- id: costco-hayward-ca-hesperian-blvd
+  name: Costco Hayward
+  kind: supply
+  region: sanfrancisco
+  town: Hayward, CA
+  lat: 37.61543
+  lon: -122.08966
+  coord_source: official
+  summary: Costco mit Tankstelle, 1,3 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 28505 Hesperian Blvd, Hayward, CA 94545. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 5–22, Sa 5–21, So 5–21 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der
+    Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“ (1,3 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/hayward/1061
+  booking: none
+  phone: +1 510-921-3128
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/hayward/1061
+  inventory_ids: []
+  costco:
+    number: 1061
+    address: 28505 Hesperian Blvd, Hayward, CA 94545
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–21, So 5–21
+    propane: auf costco.com nicht angegeben
+    route_km: 1.3
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Hayward%2C+Hayward%2C+CA
+- id: costco-hayward-ca-hathaway-ave
+  name: Costco Hayward Business Center
+  kind: supply
+  region: sanfrancisco
+  town: Hayward, CA
+  lat: 37.66759
+  lon: -122.10304
+  coord_source: official
+  summary: Costco Business Center mit Tankstelle, 2,9 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann
+    San Francisco“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S). Mit Tankstelle.
+  details: 'Adresse: 22330 Hathaway Ave, Hayward, CA 94541. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Tankstelle: Mo–Fr
+    5–22, Sa 5–20:30, So 5–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“, 2,9
+    km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/hayward/bd/823
+  booking: none
+  phone: +1 510-259-6600
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/hayward/bd/823
+  inventory_ids: []
+  costco:
+    number: 823
+    address: 22330 Hathaway Ave, Hayward, CA 94541
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–20:30, So 5–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 2.9
+    route_dates:
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Hayward+Business+Center%2C+Hayward%2C+CA
+- id: costco-livermore-ca
+  name: Costco Livermore
+  kind: supply
+  region: sanfrancisco
+  town: Livermore, CA
+  lat: 37.70265
+  lon: -121.81177
+  coord_source: official
+  summary: Costco mit Tankstelle, 24,8 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 2800 Independence Dr, Livermore, CA 94551. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 2.1. „Rückgabe Newark, dann
+    San Francisco“, 24,8 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/livermore/146
+  booking: none
+  phone: +1 925-443-6306
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/livermore/146
+  inventory_ids: []
+  costco:
+    number: 146
+    address: 2800 Independence Dr, Livermore, CA 94551
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 24.8
+    route_dates:
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Livermore%2C+Livermore%2C+CA
+- id: costco-pleasanton-ca
+  name: Costco Pleasanton
+  kind: supply
+  region: sanfrancisco
+  town: Pleasanton, CA
+  lat: 37.69472
+  lon: -121.91744
+  coord_source: official
+  summary: Costco mit Tankstelle, 16,3 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 7200 Johnson Dr, Pleasanton, CA 94588. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 2.1. „Rückgabe Newark, dann
+    San Francisco“, 16,3 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ca/pleasanton/1341
+  booking: none
+  phone: +1 925-475-4000
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/pleasanton/1341
+  inventory_ids: []
+  costco:
+    number: 1341
+    address: 7200 Johnson Dr, Pleasanton, CA 94588
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 16.3
+    route_dates:
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Pleasanton%2C+Pleasanton%2C+CA
+- id: costco-richmond-ca
+  name: Costco Richmond
+  kind: supply
+  region: sanfrancisco
+  town: Richmond, CA
+  lat: 37.89842
+  lon: -122.32064
+  coord_source: official
+  summary: Costco mit Tankstelle im Großraum Bay Area, 30,7 km Luftlinie von der Route. Gut zum Tanken und für den
+    Großeinkauf.
+  details: 'Adresse: 4801 Central Ave, Richmond, CA 94804. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt nicht im 25-km-Korridor; nächste Etappe ist
+    die vom 2.1. (30,7 km).'
+  url: https://www.costco.com/w/-/ca/richmond/482
+  booking: none
+  phone: +1 510-898-2003
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/richmond/482
+  inventory_ids: []
+  costco:
+    number: 482
+    address: 4801 Central Ave, Richmond, CA 94804
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 30.7
+    route_dates: []
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Richmond%2C+Richmond%2C+CA
+- id: costco-san-francisco-ca
+  name: Costco San Francisco
+  kind: supply
+  region: sanfrancisco
+  town: San Francisco, CA
+  lat: 37.7706
+  lon: -122.41089
+  coord_source: official
+  summary: Costco ohne Tankstelle, 14,8 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut für den Großeinkauf; tanken müsst ihr woanders.
+  details: 'Adresse: 450 10th St, San Francisco, CA 94103. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Keine Tankstelle.
+    Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich
+    des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt
+    (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der Etappe vom 2.1. „Rückgabe Newark,
+    dann San Francisco“ (14,8 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-francisco/144
+  booking: none
+  phone: +1 415-626-4388
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-francisco/144
+  inventory_ids: []
+  costco:
+    number: 144
+    address: 450 10th St, San Francisco, CA 94103
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 14.8
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Francisco%2C+San+Francisco%2C+CA
+- id: costco-san-leandro-ca
+  name: Costco San Leandro
+  kind: supply
+  region: sanfrancisco
+  town: San Leandro, CA
+  lat: 37.7203
+  lon: -122.18219
+  coord_source: official
+  summary: Costco mit Tankstelle, 11,5 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 1900 Davis St, San Leandro, CA 94577. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und
+    2.1.; am nächsten an der Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“ (11,5 km). Am 1.1. sind Laden
+    und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-leandro/118
+  booking: none
+  phone: +1 510-562-6708
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-leandro/118
+  inventory_ids: []
+  costco:
+    number: 118
+    address: 1900 Davis St, San Leandro, CA 94577
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 11.5
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Leandro%2C+San+Leandro%2C+CA
+- id: costco-south-san-francisco-ca-s-airport-blvd
+  name: Costco South San Francisco
+  kind: supply
+  region: sanfrancisco
+  town: South San Francisco, CA
+  lat: 37.64221
+  lon: -122.40102
+  coord_source: official
+  summary: Costco mit Tankstelle, 1,5 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 451 S Airport Blvd, South San Francisco, CA 94080. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Tankstelle: Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken
+    mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    1.1. und 2.1.; am nächsten an der Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“ (1,5 km). Am 1.1. sind
+    Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/south-san-francisco/422
+  booking: none
+  phone: +1 650-872-2021
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/south-san-francisco/422
+  inventory_ids: []
+  costco:
+    number: 422
+    address: 451 S Airport Blvd, South San Francisco, CA 94080
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 1.5
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+South+San+Francisco%2C+South+San+Francisco%2C+CA
+- id: costco-south-san-francisco-ca-dubuque-ave
+  name: Costco South San Francisco Business Center
+  kind: supply
+  region: sanfrancisco
+  town: South San Francisco, CA
+  lat: 37.6611
+  lon: -122.4011
+  coord_source: official
+  summary: Costco Business Center ohne Tankstelle, 3,4 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann
+    San Francisco“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle Mitglieder
+    (S).
+  details: 'Adresse: 900 Dubuque Ave, South San Francisco, CA 94080. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Keine
+    Tankstelle. Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m):
+    Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel
+    nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der Etappe vom 2.1.
+    „Rückgabe Newark, dann San Francisco“ (3,4 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/south-san-francisco/bd/654
+  booking: none
+  phone: +1 650-784-4047
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/south-san-francisco/bd/654
+  inventory_ids: []
+  costco:
+    number: 654
+    address: 900 Dubuque Ave, South San Francisco, CA 94080
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 3.4
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+South+San+Francisco+Business+Center%2C+South+San+Francisco%2C+CA
 - id: sf-alcatraz
   name: Alcatraz (Tagestour und Nachttour)
   kind: tour
@@ -10097,6 +12989,521 @@ places:
   - https://www.parks.ca.gov/?page_id=544
   inventory_ids: []
   maps_url: https://www.google.com/maps/search/?api=1&query=Sunset+State+Beach+Campground%2C+Watsonville%2C+CA
+- id: costco-san-jose-ca-almaden-expy
+  name: Costco Almaden
+  kind: supply
+  region: santacruz
+  town: San Jose, CA
+  lat: 37.25312
+  lon: -121.87955
+  coord_source: official
+  summary: 'Costco ohne Tankstelle, 7,3 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut für den Großeinkauf; tanken müsst ihr woanders.'
+  details: 'Adresse: 5301 Almaden Expy, San Jose, CA 95118. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Keine Tankstelle.
+    Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich
+    des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt
+    (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“, 7,3 km Luftlinie von der Route.
+    Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-jose/470
+  booking: none
+  phone: +1 408-723-0964
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-jose/470
+  inventory_ids: []
+  costco:
+    number: 470
+    address: 5301 Almaden Expy, San Jose, CA 95118
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 7.3
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Almaden%2C+San+Jose%2C+CA
+- id: costco-fremont-ca
+  name: Costco Fremont
+  kind: supply
+  region: santacruz
+  town: Fremont, CA
+  lat: 37.50249
+  lon: -121.97309
+  coord_source: official
+  summary: Costco mit Tankstelle, 3,0 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Gut zum Tanken und für den Großeinkauf.
+  details: 'Adresse: 43621 Pacific Commons Blvd, Fremont, CA 94538. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Tankstelle: Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken
+    mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    1.1. und 2.1.; am nächsten an der Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“ (3,0 km). Am 1.1. sind
+    Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/fremont/778
+  booking: none
+  phone: +1 510-897-1092
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/fremont/778
+  inventory_ids: []
+  costco:
+    number: 778
+    address: 43621 Pacific Commons Blvd, Fremont, CA 94538
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 3.0
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Fremont%2C+Fremont%2C+CA
+- id: costco-san-jose-ca-raleigh-rd
+  name: Costco Great Oaks
+  kind: supply
+  region: santacruz
+  town: San Jose, CA
+  lat: 37.24384
+  lon: -121.78611
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 15,6 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 6898 Raleigh Rd, San Jose, CA 95119. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam,
+    dann nach Norden“, 15,6 km Luftlinie von der Route. Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-jose/1267
+  booking: none
+  phone: +1 408-908-7929
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-jose/1267
+  inventory_ids: []
+  costco:
+    number: 1267
+    address: 6898 Raleigh Rd, San Jose, CA 95119
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 15.6
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Great+Oaks%2C+San+Jose%2C+CA
+- id: costco-mountain-view-ca
+  name: Costco Mountain View
+  kind: supply
+  region: santacruz
+  town: Mountain View, CA
+  lat: 37.42068
+  lon: -122.09509
+  coord_source: official
+  summary: 'Costco ohne Tankstelle, 6,4 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut für den Großeinkauf; tanken müsst ihr woanders.'
+  details: 'Adresse: 1000 N Rengstorff Ave, Mountain View, CA 94043. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Keine Tankstelle. Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca.
+    3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen ist in der
+    Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der Etappe vom
+    1.1. „Neujahr: Big Sur langsam, dann nach Norden“ (6,4 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/mountain-view/143
+  booking: none
+  phone: +1 650-988-1841
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/mountain-view/143
+  inventory_ids: []
+  costco:
+    number: 143
+    address: 1000 N Rengstorff Ave, Mountain View, CA 94043
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: false
+    gas_hours: null
+    propane: auf costco.com nicht angegeben
+    route_km: 6.4
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Mountain+View%2C+Mountain+View%2C+CA
+- id: costco-san-jose-ca-automation-pkwy
+  name: Costco NE San Jose
+  kind: supply
+  region: santacruz
+  town: San Jose, CA
+  lat: 37.38996
+  lon: -121.88434
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 16,3 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 1709 Automation Pkwy, San Jose, CA 95131. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 5–22, Sa 5–21, So 5–21 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der
+    Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“ (16,3 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-jose/1004
+  booking: none
+  phone: +1 408-678-2150
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-jose/1004
+  inventory_ids: []
+  costco:
+    number: 1004
+    address: 1709 Automation Pkwy, San Jose, CA 95131
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–21, So 5–21
+    propane: auf costco.com nicht angegeben
+    route_km: 16.3
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+NE+San+Jose%2C+San+Jose%2C+CA
+- id: costco-newark-ca
+  name: Costco Newark
+  kind: supply
+  region: santacruz
+  town: Newark, CA
+  lat: 37.52612
+  lon: -121.9989
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 0,2 km Luftlinie von der Route am 2.1. („Rückgabe Newark, dann San Francisco“).
+    Liegt neben der Rückgabe in Newark am 2.1.: praktisch zum Volltanken vor der Abgabe.'
+  details: 'Adresse: 350 Newpark Mall, Newark, CA 94560. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der
+    Etappe vom 2.1. „Rückgabe Newark, dann San Francisco“ (0,2 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/newark/1660
+  booking: none
+  phone: +1 510-493-2945
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/newark/1660
+  inventory_ids: []
+  costco:
+    number: 1660
+    address: 350 Newpark Mall, Newark, CA 94560
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 0.2
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Newark%2C+Newark%2C+CA
+- id: costco-redwood-city-ca
+  name: Costco Redwood City
+  kind: supply
+  region: santacruz
+  town: Redwood City, CA
+  lat: 37.47926
+  lon: -122.21646
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 5,2 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 2300 Middlefield Rd, Redwood City, CA 94063. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und
+    2.1.; am nächsten an der Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“ (5,2 km). Am 1.1. sind
+    Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/redwood-city/1042
+  booking: none
+  phone: +1 650-568-4040
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/redwood-city/1042
+  inventory_ids: []
+  costco:
+    number: 1042
+    address: 2300 Middlefield Rd, Redwood City, CA 94063
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 5.2
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Redwood+City%2C+Redwood+City%2C+CA
+- id: costco-san-jose-ca-senter-rd
+  name: Costco San Jose
+  kind: supply
+  region: santacruz
+  town: San Jose, CA
+  lat: 37.30987
+  lon: -121.8514
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 11,7 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 2201 Senter Rd, San Jose, CA 95112. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 5–22, Sa 5–20:30, So 5:30–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam,
+    dann nach Norden“, 11,7 km Luftlinie von der Route. Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-jose/148
+  booking: none
+  phone: +1 408-275-0199
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-jose/148
+  inventory_ids: []
+  costco:
+    number: 148
+    address: 2201 Senter Rd, San Jose, CA 95112
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–20:30, So 5:30–20
+    propane: auf costco.com nicht angegeben
+    route_km: 11.7
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Jose%2C+San+Jose%2C+CA
+- id: costco-san-jose-ca-s-evergreen-loop
+  name: Costco San Jose Business Center
+  kind: supply
+  region: santacruz
+  town: San Jose, CA
+  lat: 37.31796
+  lon: -121.81131
+  coord_source: official
+  summary: 'Costco Business Center mit Tankstelle, 15,3 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam,
+    dann nach Norden“). Sortiment für Gewerbe mit Großpackungen, früher offen (ab 7 Uhr); einkaufen dürfen alle
+    Mitglieder (S). Mit Tankstelle.'
+  details: 'Adresse: 2376 S Evergreen Loop, San Jose, CA 95122. Laden: Mo–Fr 7–18, Sa 7–18, So 7–18. Tankstelle:
+    Mo–Fr 5–22, Sa 5–20:30, So 5–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam,
+    dann nach Norden“, 15,3 km Luftlinie von der Route. Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/san-jose/bd/848
+  booking: none
+  phone: +1 669-236-4679
+  season: ganzjährig; 24.12. 7–17 Uhr, 25.12. zu, 31.12. 7–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/san-jose/bd/848
+  inventory_ids: []
+  costco:
+    number: 848
+    address: 2376 S Evergreen Loop, San Jose, CA 95122
+    hours: Mo–Fr 7–18, Sa 7–18, So 7–18
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–20:30, So 5–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 15.3
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+San+Jose+Business+Center%2C+San+Jose%2C+CA
+- id: costco-santa-clara-ca
+  name: Costco Santa Clara
+  kind: supply
+  region: santacruz
+  town: Santa Clara, CA
+  lat: 37.35695
+  lon: -121.93856
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 10,4 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 1601 Coleman Ave, Santa Clara, CA 95050. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 5–22, Sa 5–21, So 5–21 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem Wohnmobil
+    (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten auf Costco-Parkplätzen
+    ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 1.1. und 2.1.; am nächsten an der
+    Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“ (10,4 km). Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/santa-clara/129
+  booking: none
+  phone: +1 408-567-9000
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/santa-clara/129
+  inventory_ids: []
+  costco:
+    number: 129
+    address: 1601 Coleman Ave, Santa Clara, CA 95050
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–21, So 5–21
+    propane: auf costco.com nicht angegeben
+    route_km: 10.4
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Santa+Clara%2C+Santa+Clara%2C+CA
+- id: costco-santa-cruz-ca
+  name: Costco Santa Cruz
+  kind: supply
+  region: santacruz
+  town: Santa Cruz, CA
+  lat: 36.98455
+  lon: -122.03335
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 1,7 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Am Weg von Monterey nach Norden über Santa Cruz.'
+  details: 'Adresse: 220 Sylvania Ave, Santa Cruz, CA 95060. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 1.1. „Neujahr: Big Sur langsam,
+    dann nach Norden“, 1,7 km Luftlinie von der Route. Am 1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/santa-cruz/149
+  booking: none
+  phone: +1 831-469-0961
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/santa-cruz/149
+  inventory_ids: []
+  costco:
+    number: 149
+    address: 220 Sylvania Ave, Santa Cruz, CA 95060
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 1.7
+    route_dates:
+    - '2027-01-01'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Santa+Cruz%2C+Santa+Cruz%2C+CA
+- id: costco-sunnyvale-ca
+  name: Costco Sunnyvale
+  kind: supply
+  region: santacruz
+  town: Sunnyvale, CA
+  lat: 37.37245
+  lon: -121.99503
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 7,2 km Luftlinie von der Route am 1.1. („Neujahr: Big Sur langsam, dann nach
+    Norden“). Gut zum Tanken und für den Großeinkauf.'
+  details: 'Adresse: 150 Lawrence Station Rd, Sunnyvale, CA 94086. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19.
+    Tankstelle: Mo–Fr 5–22, Sa 5–20:30, So 5–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken
+    mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom
+    1.1. und 2.1.; am nächsten an der Etappe vom 1.1. „Neujahr: Big Sur langsam, dann nach Norden“ (7,2 km). Am
+    1.1. sind Laden und Tankstelle zu.'
+  url: https://www.costco.com/w/-/ca/sunnyvale/423
+  booking: none
+  phone: +1 408-730-1892
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ca/sunnyvale/423
+  inventory_ids: []
+  costco:
+    number: 423
+    address: 150 Lawrence Station Rd, Sunnyvale, CA 94086
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–19
+    gas: true
+    gas_hours: Mo–Fr 5–22, Sa 5–20:30, So 5–20
+    propane: auf costco.com nicht angegeben
+    route_km: 7.2
+    route_dates:
+    - '2027-01-01'
+    - '2027-01-02'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+Sunnyvale%2C+Sunnyvale%2C+CA
 - id: sc-ano-nuevo
   name: Año Nuevo See-Elefanten Touren
   kind: tour
@@ -11171,6 +14578,93 @@ places:
   inventory_ids:
   - zion-trockenanzug
   maps_url: https://www.google.com/maps/search/?api=1&query=Zion+Adventures%3A+Narrows-Trockenanzug+leihen%2C+Springdale%2C+UT
+- id: costco-st-george-ut-south-desert-color-pkwy
+  name: Costco S St. George
+  kind: supply
+  region: zion
+  town: St. George, UT
+  lat: 37.02754
+  lon: -113.60245
+  coord_source: official
+  summary: Costco mit Tankstelle, 0,2 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Die beiden Filialen in St. George sind die letzten an der Route bis zum 27.12.; diese liegt im Süden der Stadt.
+  details: 'Adresse: 4700 South Desert Color Pkwy, St. George, UT 84790. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18.
+    Tankstelle: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet.
+    Parken mit dem Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander;
+    Übernachten auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt an der Etappe vom 18.12. „Übernahme
+    in Henderson, nach Zion“, 0,2 km Luftlinie von der Route.'
+  url: https://www.costco.com/w/-/ut/st-george/1764
+  booking: none
+  phone: +1 435-215-1079
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ut/st-george/1764
+  inventory_ids: []
+  costco:
+    number: 1764
+    address: 4700 South Desert Color Pkwy, St. George, UT 84790
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–19:30
+    propane: auf costco.com nicht angegeben
+    route_km: 0.2
+    route_dates:
+    - '2026-12-18'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+S+St.+George%2C+St.+George%2C+UT
+- id: costco-st-george-ut-n-3050-e
+  name: Costco St. George
+  kind: supply
+  region: zion
+  town: St. George, UT
+  lat: 37.1223
+  lon: -113.52249
+  coord_source: official
+  summary: 'Costco mit Tankstelle, 0,8 km Luftlinie von der Route am 18.12. („Übernahme in Henderson, nach Zion“).
+    Die beiden Filialen in St. George sind die letzten an der Route bis zum 27.12.: hier für Zion, Kanab, Page und
+    Grand Canyon einkaufen.'
+  details: 'Adresse: 835 N 3050 E, St. George, UT 84790. Laden: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18. Tankstelle:
+    Mo–Fr 6–22, Sa 6–20:30, So 6–20 (25.12. und 1.1. zu). Propan: auf costco.com nicht gelistet. Parken mit dem
+    Wohnmobil (C25, ca. 7,6 m, Höhe ca. 3,7 m): Randbereich des Parkplatzes, zwei Plätze hintereinander; Übernachten
+    auf Costco-Parkplätzen ist in der Regel nicht erlaubt (S). Liegt im 25-km-Korridor der Etappen vom 18.12., 20.12.
+    und 21.12.; am nächsten an der Etappe vom 18.12. „Übernahme in Henderson, nach Zion“ (0,8 km).'
+  url: https://www.costco.com/w/-/ut/saint-george/672
+  booking: none
+  phone: +1 435-256-0003
+  season: ganzjährig; 24.12. 10–17 Uhr, 25.12. zu, 31.12. 10–18 Uhr, 1.1. zu
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  tags:
+  - costco
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.costco.com/w/-/ut/saint-george/672
+  inventory_ids: []
+  costco:
+    number: 672
+    address: 835 N 3050 E, St. George, UT 84790
+    hours: Mo–Fr 10–20:30, Sa 9:30–19, So 10–18
+    gas: true
+    gas_hours: Mo–Fr 6–22, Sa 6–20:30, So 6–20
+    propane: auf costco.com nicht angegeben
+    route_km: 0.8
+    route_dates:
+    - '2026-12-18'
+    - '2026-12-20'
+    - '2026-12-21'
+  maps_url: https://www.google.com/maps/search/?api=1&query=Costco+St.+George%2C+St.+George%2C+UT
 - id: hurricane-stgeorge-einkauf
   region: zion
   name: Einkauf in Hurricane oder St. George

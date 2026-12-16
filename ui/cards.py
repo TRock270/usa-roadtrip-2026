@@ -60,7 +60,8 @@ def badges(p: dict, date: str | None = None, trip: Trip | None = None) -> str:
             b.append('<span class="b ok">Tankstelle</span>')
         elif co.get("gas") is False:
             b.append('<span class="b">ohne Tankstelle</span>')
-        if co.get("propane") and str(co["propane"]).lower() not in ("keins", "nein", "keine"):
+        prop = str(co.get("propane") or "").lower()
+        if prop and "nicht" not in prop and prop not in ("keins", "nein", "keine"):
             b.append('<span class="b">Propan</span>')
     if p.get("booking_needed") and p.get("kind") != "camp":
         b.append('<span class="b">vorher buchen</span>')

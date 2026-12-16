@@ -216,6 +216,16 @@ checklist:
   urgency: sofort
   inventory_ids:
   - x-shutdown
+- id: chk-costco
+  title: Costco-Mitgliedschaft bis So 20.12. online abschließen
+  text: 'Nur online auf costco.com, die Aktion endet am 20.12.2026. Gold Star 65 USD plus Sales Tax, dazu eine Digital
+    Costco Shop Card über 45 USD, effektiv also 20 USD. Abschließen muss die Person mit US-Adresse, mit Auto-Renewal
+    auf eine Visa-Karte (Kredit oder Debit) oder eine Mastercard-Debitkarte. Danach am Mitglieder-Schalter der ersten
+    Filiale mit Bestätigungsmail und Reisepass die Karte mit Foto holen. Alles Weitere unter Infos, „Costco: Mitgliedschaft
+    und Einkauf“.'
+  url: https://www.costco.com/f/-/join-costco
+  urgency: sofort
+  inventory_ids: []
 - id: chk-esta
   title: ESTA prüfen oder beantragen
   text: Nur auf der offiziellen Seite. Die Entscheidung kommt meist innerhalb von Minuten, kann aber bis zu 72 h
@@ -405,16 +415,101 @@ info_sections:
   title: Feiertage 24./25.12. und 31.12./1.1.
   text: '- 24.12. (Do): Läden schließen früh (oft 18 Uhr oder früher). Einkaufen und tanken vormittags.
 
-    - 25.12. (Fr): fast alles zu, auch viele Supermärkte (Walmart, Costco normalerweise zu, (S)), Besucherzentren
-    und Restaurants. Tankstellen großer Ketten (Love''s, Pilot, Chevron) meist auf. Mietstationen wohl zu.
+    - 25.12. (Fr): fast alles zu, auch viele Supermärkte (Walmart, (S)), Besucherzentren und Restaurants. Costco
+    ist zu, Laden und Tankstelle (laut Filialseiten). Tankstellen großer Ketten (Love''s, Pilot, Chevron) meist
+    auf. Mietstationen wohl zu.
 
     - 31.12. (Do): normal, Läden schließen früher. Silvester-Feuerwerk ist im Wald verboten.
 
-    - 1.1. (Fr): das meiste ist offen, Mietstationen wohl zu, Parks offen.
+    - 1.1. (Fr): das meiste ist offen, Mietstationen wohl zu, Parks offen. Costco ist zu, Laden und Tankstelle.
+
+    - Costco am 24.12. meist 10–17 Uhr, am 31.12. meist 10–18 Uhr (laut Filialseiten, Stand 16.12.). Ob die Tankstellen
+    an diesen Tagen früher schließen, steht dort nicht (S).
 
     - Cruise America (Annahme): Sonntags geschlossen, Sa 9:00–16:00. Rückgabe Sa 2.1. also nur bis 16:00 Uhr.
 
     - Ab 26.12. fährt in Zion der Feiertags-Shuttle, ihr seid dann weg.
+
+    '
+  inventory_ids: []
+- id: info-costco
+  title: 'Costco: Mitgliedschaft und Einkauf'
+  text: 'Bei Costco kaufen und tanken geht nur mit Mitgliedskarte. Bis zu 2 Gäste dürfen mit in den Laden, zahlen
+    muss das Mitglied.
+
+    Der Plan „erste Mitgliedschaft über die Zufriedenheitsgarantie kündigen, dann eine zweite mit Gutschein abschließen“
+    klappt nicht: Die Aktion gilt nur für Leute, die in den letzten 18 Monaten kein Mitglied waren, auch nicht als
+    Haushalts- oder Zusatzkarte. Wer kündigt, ist danach also ausgeschlossen.
+
+    # So geht es (Stand 16.12.2026)
+
+    - Bis So 20.12.2026 online auf costco.com Gold Star abschließen: 65 USD plus Sales Tax. Die Aktion gibt es nur
+    online.
+
+    - Voraussetzung: US-Adresse und Auto-Renewal auf eine Visa-Karte (Kredit oder Debit) oder eine Mastercard-Debitkarte.
+    Ohne Auto-Renewal gibt es keinen Gutschein.
+
+    - Ihr bekommt eine Digital Costco Shop Card über 45 USD per Mail, innerhalb von 2 Wochen, also spätestens um
+    den 3.1. Effektiv kostet die Mitgliedschaft 20 USD plus Tax.
+
+    - Die Mitgliedsnummer kommt sofort per Mail, eine Karte per Post gibt es nicht. Am Mitglieder-Schalter der ersten
+    Filiale bekommt ihr gegen Bestätigungsmail und Ausweis (Reisepass geht) die Karte mit Foto. Die digitale Karte
+    in der Costco-App kann eine Identitätsprüfung verlangen, (S) ob sie vor dem ersten Schalterbesuch funktioniert,
+    ist unklar.
+
+    - Eine Haushaltskarte ist dabei, aber nur für eine Person ab 16 mit derselben Adresse.
+
+    # Shop Card einlösen
+
+    - An jeder Kasse in den USA: Nummer und PIN aus der Mail eingeben lassen oder die Karte im Costco Wallet der
+    App hinterlegen. Nicht am Food Court. An der US-Zapfsäule ist sie laut Bedingungen nicht ausgeschlossen, (S)
+    ob das technisch klappt, ist unklar. Am sichersten an einer bedienten Kasse.
+
+    # Kündigen und Geld zurück
+
+    - Costco gibt auf die Mitgliedschaft eine Zufriedenheitsgarantie: Beitrag zurück, am Mitglieder-Schalter sofort
+    oder telefonisch unter +1 800-774-2678.
+
+    - (S) Ob Costco bei einer Kündigung die 45 USD abzieht, steht nicht in den Bedingungen. Wer kündigen will: erst
+    die Shop Card aufbrauchen, dann am Schalter kündigen. Nach einer Kündigung kann die Shop Card im Costco Wallet
+    gesperrt sein.
+
+    - Wer die Mitgliedschaft behält, aber 2027 nicht verlängern will: Auto-Renewal spätestens 72 h vor dem Verlängerungsmonat
+    abschalten.
+
+    # Bezahlen und Tanken
+
+    - Im Laden: alle Visa-Karten, Debitkarten, Bargeld, Shop Card. Mastercard-Kreditkarten und American Express
+    gehen nicht. Ob ausländische Karten gehen, regelt Costco nicht ausdrücklich (S).
+
+    - Tankstelle: nur mit Mitgliedskarte, die ihr an der Säule einsteckt. Zahlen mit Visa, PIN-Debitkarte oder Shop
+    Card, kein Bargeld.
+
+    - Ohne Mitgliedschaft geht offiziell nur die Apotheke, in manchen Staaten auch Alkohol (S).
+
+    # Feiertage
+
+    - Laden: 24.12. meist 10–17 Uhr, 25.12. zu, 31.12. meist 10–18 Uhr, 1.1. zu. Tankstelle: 25.12. und 1.1. zu,
+    für 24.12. und 31.12. stehen keine Sonderzeiten auf den Filialseiten (S).
+
+    - Mit dem Gold-Star-Tarif kommt ihr nicht früher hinein, früher öffnet Costco nur für Executive-Mitglieder.
+
+    # Mit dem Wohnmobil
+
+    - Am Rand des Parkplatzes zwei Plätze hintereinander nehmen, nicht direkt vor dem Eingang.
+
+    - Übernachten regelt Costco nicht offiziell, jede Filiale entscheidet selbst (S). Ohne ausdrückliche Erlaubnis
+    der Filiale nicht über Nacht stehen.
+
+    - Eine Durchfahrtshöhe für die Tankstellen nennt Costco nirgends. Der C25 ist ca. 3,7 m hoch: vor der Einfahrt
+    auf das Höhenschild schauen (S).
+
+    - Tankstelle, Propan und Öffnungszeiten je Filiale stehen in der Karte (Filter Costco).
+
+    Quellen: [Join Costco](https://www.costco.com/f/-/join-costco), [Member Privileges and Conditions](https://www.costco.com/f/-/member-privileges-conditions),
+    [Costco Shop Card](https://www.costco.com/p/-/costco-shop-card/10024438), [Gasoline](https://www.costco.com/f/-/gasoline),
+    [Gasoline Q&A](https://www.costco.com/f/-/gasoline-qanda), [Costco App](https://www.costco.com/f/-/costco-app),
+    [Kündigung](https://customerservice.costco.com/app/answers/answer_view/a_id/1308), [Filiale Henderson mit Feiertagszeiten](https://www.costco.com/w/-/nv/henderson/673)
 
     '
   inventory_ids: []
@@ -642,3 +737,5 @@ info_sections:
 
     '
   inventory_ids: []
+costco_hint: Costco nur mit Mitgliedskarte. Bis So 20.12. online Gold Star abschließen (65 USD, dazu 45 USD Shop
+  Card, effektiv 20 USD). 25.12. und 1.1. geschlossen.
