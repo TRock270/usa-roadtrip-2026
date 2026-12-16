@@ -8,6 +8,7 @@ Eine App zum Anschauen auf dem Handy: alle Optionen, Stellplätze, Joker und Ide
 - **Karte**: alle Orte als Pins, eingefärbt nach Abschnitt. Ein Tipp auf einen Pin zeigt eine Kurzinfo, darunter steht die ganze Beschreibung mit Website, Google Maps und Buchungslink.
 - **Tage**: alle Tage zum Aufklappen.
 - **Stellplätze**: Optionen je Nacht, mit Filter nach Art und danach, ob ein C25 passt. Bei Plätzen auf recreation.gov und ReserveCalifornia steht, wie viele Plätze beim letzten Abruf frei waren und wann das war.
+- **Costco**: 82 Filialen entlang der Route als eigene Pins (Filter „Costco“ auf der Karte, Schalter „nur mit Tankstelle“), Öffnungszeiten, Feiertage, Tankstelle. Auf „Heute“ steht, welche Filialen an der Etappe liegen. Unter Infos steht, wie ihr die Mitgliedschaft günstig abschließt.
 - **Ideen**: Joker (Tauschgeschäfte über mehrere Tage) und alle Aktivitäten nach Region.
 - **Buchen**: was zuerst reserviert werden muss, und die Checkliste.
 - **Infos**: aktuelle Lage (Shutdown, Wasser am Grand Canyon, Highway 1), Vermietung, Winter und Wohnmobil, Warnungen.
@@ -36,6 +37,7 @@ Die App liest nur `data/*.yaml`.
 | `data/variants.yaml` | Routenvarianten, Tagestexte, Joker, Buchungsliste | von Hand |
 | `data/aliases.yaml`, `data/overrides.yaml` | doppelte Orte zusammenlegen, einzelne Felder korrigieren | von Hand |
 | `research/*.yaml` | Recherche je Region (Orte, Nächte, Ideen) | von Hand |
+| `research/costco.yaml` | Costco-Filialen entlang der Route (Daten von costco.com, Stand 16.12.2026) | per Skript aus dem costco.com-Filialverzeichnis, dann von Hand |
 | `data/places.yaml`, `plan.yaml`, `general.yaml`, `astro.yaml` | zusammengeführt | `tools/merge.py` |
 | `data/availability.yaml` | freie Plätze | `tools/availability.py` |
 | `data/routes.yaml` | Fahrstrecken | `tools/routes.py` |
