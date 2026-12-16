@@ -109,7 +109,7 @@ def main() -> int:
         for w in d.get("warnings") or []:
             w["region"] = file_region
             warnings.append(w)
-        for key in ("status", "rental", "checklist", "info_sections"):
+        for key in ("status", "rental", "checklist", "info_sections", "costco_hint"):
             if d.get(key):
                 general[key] = d[key]
 

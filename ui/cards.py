@@ -4,7 +4,7 @@ from __future__ import annotations
 import html
 import re
 
-from .data import CAMP_TYPE_LABEL, FIT_LABEL, KIND_LABEL, Trip, fmt_date
+from .data import CAMP_TYPE_LABEL, FIT_LABEL, KIND_LABEL, Trip, fmt_date, is_costco
 
 esc = html.escape
 
@@ -53,6 +53,15 @@ def badges(p: dict, date: str | None = None, trip: Trip | None = None) -> str:
             b.append('<span class="b">Strom</span>')
         if p.get("booking") == "fcfs":
             b.append('<span class="b">ohne Reservierung</span>')
+    if is_costco(p):
+        co = p.get("costco") or {}
+        b.append('<span class="b costco">Costco, Mitgliedskarte nötig</span>')
+        if co.get("gas"):
+            b.append('<span class="b ok">Tankstelle</span>')
+        elif co.get("gas") is False:
+            b.append('<span class="b">ohne Tankstelle</span>')
+        if co.get("propane") and str(co["propane"]).lower() not in ("keins", "nein", "keine"):
+            b.append('<span class="b">Propan</span>')
     if p.get("booking_needed") and p.get("kind") != "camp":
         b.append('<span class="b">vorher buchen</span>')
     if p.get("uncertain"):
@@ -102,7 +111,27 @@ def facts(p: dict) -> str:
         rows.append(f"<dt>Entsorgung</dt><dd>{yn.get(p.get('dump'), 'unklar')}</dd>")
         if p.get("showers") is not None:
             rows.append(f"<dt>Duschen</dt><dd>{yn.get(p.get('showers'), 'unklar')}</dd>")
+    rows += costco_rows(p)
     return '<dl class="facts">' + "".join(rows) + "</dl>" if rows else ""
+
+
+def costco_rows(p: dict) -> list[str]:
+    co = p.get("costco") or {}
+    if not is_costco(p) or not co:
+        return []
+    rows = []
+    gas = {True: "ja", False: "nein", None: "unklar"}.get(co.get("gas"), "unklar")
+    if co.get("gas") and co.get("gas_hours"):
+        gas += f", {co['gas_hours']}"
+    km = co.get("route_km")
+    dates = ", ".join(fmt_date(str(d)) for d in co.get("route_dates") or [])
+    route = (f"{str(km).replace('.', ',')} km Luftlinie" if km is not None else "") + (f", Etappe {dates}" if dates else "")
+    for label, v in (("Adresse", co.get("address")), ("Laden", co.get("hours")), ("Tankstelle", gas),
+                     ("Propan", co.get("propane") or "unklar"), ("Zur Route", route),
+                     ("Filiale Nr.", co.get("number"))):
+        if v not in (None, "", []):
+            rows.append(f"<dt>{label}</dt><dd>{md_inline(str(v))}</dd>")
+    return rows
 
 
 def avail_html(trip: Trip, p: dict, only_date: str | None = None) -> str:

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from ui.cards import esc, md_block, md_inline, place_card, sun_line, warning_html  # noqa: E402
-from ui.data import KIND_LABEL, load_trip, fmt_date  # noqa: E402
+from ui.data import KIND_LABEL, fmt_date, is_costco, load_trip  # noqa: E402
 from ui.style import DARK, LIGHT, css  # noqa: E402
 
 BASE = json.loads((ROOT / "tools" / "basemap.json").read_text())
@@ -83,7 +83,12 @@ def svg_map(trip, places, box=None, label="Karte der Route"):
         part = trip.part_of(p)
         kind = p.get("kind")
         title = f"<title>{esc(p.get('name', ''))} ({esc(KIND_LABEL.get(kind, ''))})</title>"
-        if kind == "camp":
+        if is_costco(p):
+            gas = (p.get("costco") or {}).get("gas")
+            title = f"<title>{esc(p.get('name', ''))} (Costco{', Tankstelle' if gas else ''})</title>"
+            shape = (f'<rect x="{x - 2.6 * k:.1f}" y="{y - 2.6 * k:.1f}" width="{5.2 * k:.1f}" height="{5.2 * k:.1f}" '
+                     f'rx="{.8 * k:.1f}" class="pin costco{' gas' if gas else ''}"/>')
+        elif kind == "camp":
             shape = (f'<path d="M{x:.1f} {y - 5 * k:.1f}l{4.5 * k:.1f} {8 * k:.1f}h{-9 * k:.1f}z" '
                      f'class="pin f{part}"/>')
         elif kind in ("activity", "tour"):
@@ -131,6 +136,7 @@ details[open]>summary{{border-bottom:1px solid var(--line);margin-bottom:8px}}
 .pin{{stroke:var(--panel);stroke-width:1.2}} .map + .map{{margin-top:10px}} .maplab{{font-weight:700;margin:14px 0 4px}} .f0{{fill:var(--joker)}} .f1{{fill:var(--c1)}} .f2{{fill:var(--c2)}}
 .f3{{fill:var(--c3)}} .f4{{fill:var(--c4)}} .ring{{fill:var(--panel);stroke-width:1.8}} .s0{{stroke:var(--joker)}}
 .s1{{stroke:var(--c1)}} .s2{{stroke:var(--c2)}} .s3{{stroke:var(--c3)}} .s4{{stroke:var(--c4)}} .small{{fill:var(--muted)}}
+.costco{{fill:var(--ink)}} .costco.gas{{stroke:var(--ok);stroke-width:1.6}}
 .top{{font-size:12px}} .hint{{font-size:13px;color:var(--muted)}} .full .pin{{stroke-width:.5}}
 :target{{outline:3px solid var(--c4);outline-offset:2px}}
 """
@@ -150,7 +156,7 @@ def main():
            "Pin springt zur Beschreibung. Links zu Websites und Google Maps brauchen Netz. Verfügbarkeiten sind ein "
            "Schnappschuss vom Zeitpunkt des Exports. (S) heißt: unsicher oder ändert sich oft, kurz vorher auf der offiziellen Seite nachsehen.</p>",
            "<nav class='toc'><a href='#karte'>Karte</a><a href='#tage'>Tage</a><a href='#naechte'>Stellplätze</a>"
-           "<a href='#joker'>Joker</a><a href='#orte'>Alle Orte</a><a href='#buchen'>Buchen</a><a href='#infos'>Infos</a></nav>"]
+           "<a href='#joker'>Joker</a><a href='#orte'>Alle Orte</a><a href='#costco'>Costco</a><a href='#buchen'>Buchen</a><a href='#infos'>Infos</a></nav>"]
 
     out.append("<h2 id='karte'>Karte</h2>")
     out.append(svg_map(trip, trip.places))
@@ -159,7 +165,8 @@ def main():
                "<span><i style='background:var(--c3)'></i>Los Angeles</span>"
                "<span><i style='background:var(--c4)'></i>Küste und SF</span>"
                "<span><i style='background:var(--joker)'></i>Joker</span>"
-               "<span>Dreieck = Stellplatz, Punkt = Aktivität, Ring = Aussicht</span></div>")
+               "<span>Dreieck = Stellplatz, Punkt = Aktivität, Ring = Aussicht</span>"
+               "<span><i class='costco'></i>Costco</span><span><i class='costco gas'></i>Costco mit Tankstelle</span></div>")
     out.append("<p class='hint'>Die Übersicht ist klein. Darunter vier Ausschnitte mit größeren Pins. Die Küstenlinie ist grob gezeichnet, Pins direkt an der Küste können im Meer liegen.</p>")
     for lab, box in INSETS:
         out.append(f"<p class='maplab'>{esc(lab)}</p>")
@@ -225,14 +232,33 @@ def main():
     out.append("<h2 id='orte'>Alle Orte</h2><p class='lede'>Nach Region. Zurück zur <a href='#karte'>Karte</a>.</p>")
     regions = []
     for p in trip.places:
+        if is_costco(p):
+            continue
         if p.get("region") not in regions:
             regions.append(p.get("region"))
     regions.sort(key=lambda r: (trip.regions.get(r, {}).get("part", 0) or 9, r))
     for r in regions:
         out.append(f"<h3 id='r-{esc(r)}'>{esc(trip.region_name(r))}</h3>")
-        for p in [x for x in trip.places if x.get("region") == r]:
+        for p in [x for x in trip.places if x.get("region") == r and not is_costco(x)]:
             out.append(place_card(trip, p, anchor=True))
             out.append("<p class='top'><a href='#karte'>zur Karte</a> • <a href='#tage'>zu den Tagen</a></p>")
+
+    cos = trip.costcos()
+    if cos:
+        out.append("<h2 id='costco'>Costco an der Strecke</h2>")
+        hint = (trip.general.get("costco_hint") or "").strip()
+        if hint:
+            out.append(f"<div class='warn'>{md_inline(hint)} Alles zur Mitgliedschaft unter <a href='#infos'>Infos</a>.</div>")
+        first = lambda p: (str(((p.get("costco") or {}).get("route_dates") or ["9999"])[0]), p.get("name", ""))  # noqa: E731
+        groups = {}
+        for p in sorted(cos, key=first):
+            groups.setdefault(trip.region_name(p.get("region", "")), []).append(p)
+        for name, lst in groups.items():
+            n_gas = sum(1 for p in lst if (p.get("costco") or {}).get("gas"))
+            out.append(f"<h3>{esc(name)} ({len(lst)}, davon {n_gas} mit Tankstelle)</h3>")
+            for p in lst:
+                out.append(place_card(trip, p, anchor=True))
+            out.append("<p class='top'><a href='#karte'>zur Karte</a> • <a href='#costco'>zum Anfang Costco</a></p>")
 
     out.append("<h2 id='buchen'>Buchen und erledigen</h2>")
     for i, u in enumerate(trip.variants.get("booking_priority") or [], 1):

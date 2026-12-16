@@ -5,7 +5,7 @@ import html
 
 import folium
 
-from .data import KIND_LABEL, Trip
+from .data import KIND_LABEL, Trip, is_costco
 from .style import map_css, palette
 
 esc = html.escape
@@ -13,6 +13,8 @@ SMALL = {"supply", "dump", "propane", "fuel", "transport", "info"}
 
 
 def pin_class(p: dict) -> str:
+    if is_costco(p):
+        return "costco" + (" gas" if (p.get("costco") or {}).get("gas") else "")
     k = p.get("kind")
     if k == "camp":
         return "camp"
@@ -32,6 +34,12 @@ def popup_html(trip: Trip, p: dict) -> str:
         meta += " • " + fit.get(p.get("rv_fit") or "unklar", "")
         if p.get("price"):
             meta += " • " + str(p["price"])
+    if is_costco(p):
+        co = p.get("costco") or {}
+        meta = "Costco • " + ("mit Tankstelle" if co.get("gas") else "ohne Tankstelle" if co.get("gas") is False
+                              else "Tankstelle unklar")
+        if co.get("hours"):
+            meta += " • " + str(co["hours"])
     a = []
     if p.get("booking_url"):
         a.append(f'<a href="{esc(p["booking_url"])}" target="_blank">Buchen</a>')
@@ -71,8 +79,9 @@ def build_map(trip: Trip, places: list[dict], theme: str = "light", route_varian
             continue
         color = colors.get(trip.part_of(p), c["ink"])
         cls = pin_class(p) + (" hot" if p["id"] in hot else "")
-        size = (16, 14) if cls.startswith("camp") else (14, 14)
-        icon = folium.DivIcon(html=f'<div class="pin {cls}" style="--pc:{color}"></div>', icon_size=size,
+        size = (16, 14) if cls.startswith("camp") else (16, 16) if cls.startswith("costco") else (14, 14)
+        inner = "C" if cls.startswith("costco") else ""
+        icon = folium.DivIcon(html=f'<div class="pin {cls}" style="--pc:{color}">{inner}</div>', icon_size=size,
                               icon_anchor=(size[0] // 2, size[1] // 2), class_name="pinwrap")
         folium.Marker([p["lat"], p["lon"]], icon=icon,
                       popup=folium.Popup(popup_html(trip, p), max_width=270)).add_to(m)

@@ -30,7 +30,20 @@ GROUPS = {
     "Aussicht": {"viewpoint"},
     "Versorgung": {"supply", "dump", "propane", "fuel"},
     "Stadt & Verkehr": {"hotel-area", "transport", "rental", "food", "info"},
+    "Costco": set(),  # über das Tag „costco“, nicht über kind
 }
+
+
+def is_costco(p: dict) -> bool:
+    return "costco" in (p.get("tags") or [])
+
+
+def in_groups(p: dict, groups: list[str] | None) -> bool:
+    """Gehört ein Ort zu einer der gewählten Gruppen? Costco-Filialen nur über die Gruppe „Costco“."""
+    groups = groups or []
+    if is_costco(p):
+        return "Costco" in groups
+    return any(p.get("kind") in GROUPS[g] for g in groups if g in GROUPS)
 
 
 def _load(name):
@@ -151,6 +164,13 @@ class Trip:
     def warnings_for(self, region: str | None = None) -> list[dict]:
         ws = self.plan.get("warnings") or []
         return [w for w in ws if region is None or w.get("region") == region]
+
+    def costcos(self, date: str | None = None) -> list[dict]:
+        """Costco-Filialen, optional nur die an der Strecke eines Tages, sortiert nach Abstand zur Route."""
+        out = [p for p in self.places if is_costco(p)]
+        if date:
+            out = [p for p in out if date in [str(x) for x in ((p.get("costco") or {}).get("route_dates") or [])]]
+        return sorted(out, key=lambda p: ((p.get("costco") or {}).get("route_km") or 99, p.get("name", "")))
 
     def availability(self, pid: str) -> dict | None:
         return (self.avail.get("places") or {}).get(pid)

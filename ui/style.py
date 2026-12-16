@@ -50,6 +50,9 @@ h1, h2, h3 {{ letter-spacing: -.01em; }}
 .b.nein {{ color: var(--bad); border-color: var(--bad); }} .b.s {{ color: var(--warn); border-color: var(--warn); }}
 .b.kind {{ color: var(--ink); background: var(--soft); border-color: var(--soft); }}
 .b.closed {{ color: var(--bad); border-color: var(--bad); }}
+.b.costco {{ color: var(--paper); background: var(--ink); border-color: var(--ink); }}
+.legend i.costco {{ border-radius: 2px; background: var(--ink); }}
+.legend i.costco.gas {{ box-shadow: 0 0 0 2px var(--ok); }}
 .links {{ display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px; }}
 .links a {{ font: 600 13px/1 inherit; text-decoration: none !important; color: var(--ink) !important;
   border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px 7px; background: var(--paper); }}
@@ -99,6 +102,10 @@ def map_css(theme: str) -> str:
 .pin.viewpoint {{ background: {c['panel']}; border: 3px solid var(--pc); }}
 .pin.small {{ width: 9px; height: 9px; border-radius: 2px; background: {c['muted']}; }}
 .pin.city {{ width: 11px; height: 11px; border-radius: 2px; background: var(--pc); }}
+.pin.costco {{ box-sizing: border-box; width: 16px; height: 16px; border-radius: 3px; background: {c['ink']}; border: 2px solid var(--pc);
+  box-shadow: 0 0 0 1px {c['panel']}; color: {c['panel']}; font: 800 10px/12px Overpass, Helvetica, Arial, sans-serif;
+  text-align: center; }}
+.pin.costco.gas {{ box-shadow: 0 0 0 1px {c['panel']}, 0 0 0 3px {c['ok']}; }}
 .pin.hot {{ transform: scale(1.35); }}
 .pop h5 {{ font: 800 14px/1.2 Overpass, Helvetica, Arial, sans-serif; margin: 0 0 4px; }}
 .pop p {{ font: 13px/1.35 Overpass, Helvetica, Arial, sans-serif; margin: 0 0 6px; }}

@@ -8,7 +8,7 @@ import streamlit as st
 from streamlit_folium import st_folium
 
 from .cards import esc, md_block, md_inline, place_card, sun_line, warning_html
-from .data import CAMP_TYPE_LABEL, GROUPS, KIND_LABEL, Trip, fmt_date
+from .data import CAMP_TYPE_LABEL, GROUPS, KIND_LABEL, Trip, fmt_date, in_groups, is_costco
 from .mapview import build_map, nearest
 
 
@@ -46,6 +46,14 @@ def trip_today(trip: Trip) -> str:
     if now > dates[-1]:
         return dates[-1]
     return now
+
+
+def costco_hint(trip: Trip) -> str:
+    """Kurzer Hinweis zur Mitgliedschaft, Text aus general.costco_hint, Details unter Infos."""
+    t = (trip.general.get("costco_hint") or "").strip()
+    if not t:
+        return ""
+    return (f'<div class="warn">{md_inline(t)} <a href="infos" target="_self">Mehr unter Infos</a></div>')
 
 
 # --------------------------------------------------------------------------- Heute
@@ -130,6 +138,13 @@ def render_day(trip: Trip, date: str, vid: str | None, with_map: bool = False):
         for o in nights:
             html(place_card(trip, o["place"], date=date, compact=True))
 
+    cos = trip.costcos(date)
+    if cos:
+        with st.expander(f"Costco an der Strecke ({len(cos)})"):
+            html(costco_hint(trip))
+            for p in cos:
+                html(place_card(trip, p, date=date, compact=True))
+
     ws = [w for w in trip.warnings_for(day.get("base")) if w]
     if ws:
         with st.expander(f"Hinweise für {trip.region_name(day.get('base', ''))} ({len(ws)})"):
@@ -163,15 +178,19 @@ def page_map(trip: Trip):
         sel_regions = st.multiselect("Regionen", regions, format_func=trip.region_name, key="m_regions")
         only_fit = st.toggle("Nur Stellplätze, auf die ein C25 passt", value=False, key="m_fit")
         show_jokers = st.toggle("Joker und Extra-Ideen zeigen", value=True, key="m_jokers")
+        only_gas = st.toggle("Costco: nur Filialen mit Tankstelle", value=False, key="m_costco_gas")
         vid = variant_picker(trip, "v_map")
         show_route = st.toggle("Route der Variante zeigen", value=True, key="m_route")
-    kinds = set().union(*(GROUPS[g] for g in (groups or [])))
     pl = []
     day_ids = trip.places_for_date(date) if date != "alle" else None
+    if day_ids is not None:
+        day_ids |= {p["id"] for p in trip.costcos(date)}
     for p in trip.places:
-        if p.get("kind") not in kinds:
+        if not in_groups(p, groups):
             continue
         if day_ids is not None and p["id"] not in day_ids:
+            continue
+        if only_gas and is_costco(p) and not (p.get("costco") or {}).get("gas"):
             continue
         if sel_regions and p.get("region") not in sel_regions:
             continue
@@ -185,7 +204,10 @@ def page_map(trip: Trip):
          '<span><i style="background:var(--c3)"></i>Los Angeles</span>'
          '<span><i style="background:var(--c4)"></i>Küste und SF</span>'
          '<span><i style="background:var(--joker)"></i>Joker</span>'
-         '<span>Dreieck = Stellplatz, Punkt = Aktivität, Ring = Aussicht</span></div>')
+         '<span>Dreieck = Stellplatz, Punkt = Aktivität, Ring = Aussicht</span>'
+         '<span><i class="costco"></i>Costco</span><span><i class="costco gas"></i>Costco mit Tankstelle</span></div>')
+    if "Costco" in (groups or []):
+        html(costco_hint(trip))
     st.caption(f"{len(pl)} Orte auf der Karte. Tippt auf einen Pin für die Kurzinfo, darunter erscheinen alle Details.")
     m = build_map(trip, pl, theme(), route_variant=vid if show_route else None)
     out = st_folium(m, height=420, use_container_width=True, returned_objects=["last_object_clicked"],
@@ -272,7 +294,7 @@ def page_ideas(trip: Trip):
              f'{steps}<div class="chips">{chips}</div></div>')
 
     st.subheader("Alle Aktivitäten nach Region")
-    tags = sorted({t for p in trip.places for t in (p.get("tags") or [])})
+    tags = sorted({t for p in trip.places for t in (p.get("tags") or []) if t != "costco"})
     sel = st.pills("Stichwort", tags, selection_mode="multi", key="i_tags")
     regions = []
     for p in trip.places:
