@@ -217,8 +217,10 @@ checklist:
   inventory_ids:
   - x-shutdown
 - id: chk-costco
-  title: Costco-Mitgliedschaft bis So 20.12. online abschließen
-  text: 'Nur online auf costco.com, die Aktion endet am 20.12.2026. Gold Star 65 USD plus Sales Tax, dazu eine Digital
+  title: Costco-Mitgliedschaft sofort online abschließen (Aktion bis So 20.12.)
+  text: 'Nur online auf costco.com, die Aktion endet am 20.12.2026. Am besten sofort, denn die Mitgliedsnummer kann
+    laut Costco bis zu 2 Werktage dauern und die nächsten Costcos an der Route sind Henderson am 18.12. und St.
+    George am 18.–21.12., danach erst wieder ab 26./27.12. (S). Gold Star 65 USD plus Sales Tax, dazu eine Digital
     Costco Shop Card über 45 USD, effektiv also 20 USD. Abschließen muss die Person mit US-Adresse, mit Auto-Renewal
     auf eine Visa-Karte (Kredit oder Debit) oder eine Mastercard-Debitkarte. Danach am Mitglieder-Schalter der ersten
     Filiale mit Bestätigungsmail und Reisepass die Karte mit Foto holen. Alles Weitere unter Infos, „Costco: Mitgliedschaft
@@ -434,8 +436,9 @@ info_sections:
   inventory_ids: []
 - id: info-costco
   title: 'Costco: Mitgliedschaft und Einkauf'
-  text: 'Bei Costco kaufen und tanken geht nur mit Mitgliedskarte. Bis zu 2 Gäste dürfen mit in den Laden, zahlen
-    muss das Mitglied.
+  text: 'Bei Costco kaufen und tanken geht nur mit Mitgliedskarte. Ausnahme: Wer mit einer Costco Shop Card (Guthabenkarte)
+    bezahlt, braucht für bestimmte Einkäufe und an der Tankstelle keine Mitgliedschaft. Bis zu 2 Gäste dürfen mit
+    in den Laden, zahlen muss das Mitglied.
 
     Der Plan „erste Mitgliedschaft über die Zufriedenheitsgarantie kündigen, dann eine zweite mit Gutschein abschließen“
     klappt nicht: Die Aktion gilt nur für Leute, die in den letzten 18 Monaten kein Mitglied waren, auch nicht als
@@ -443,8 +446,9 @@ info_sections:
 
     # So geht es (Stand 16.12.2026)
 
-    - Bis So 20.12.2026 online auf costco.com Gold Star abschließen: 65 USD plus Sales Tax. Die Aktion gibt es nur
-    online.
+    - Sofort online auf costco.com Gold Star abschließen, die Aktion endet am So 20.12.2026: 65 USD plus Sales Tax.
+    Die Aktion gibt es nur online. Sofort deshalb, weil die nächsten Costcos an der Route Henderson (18.12.) und
+    St. George (18.–21.12.) sind. Danach kommt bis Palm Desert und dem Großraum LA (26./27.12.) keine Filiale mehr.
 
     - Voraussetzung: US-Adresse und Auto-Renewal auf eine Visa-Karte (Kredit oder Debit) oder eine Mastercard-Debitkarte.
     Ohne Auto-Renewal gibt es keinen Gutschein.
@@ -452,10 +456,10 @@ info_sections:
     - Ihr bekommt eine Digital Costco Shop Card über 45 USD per Mail, innerhalb von 2 Wochen, also spätestens um
     den 3.1. Effektiv kostet die Mitgliedschaft 20 USD plus Tax.
 
-    - Die Mitgliedsnummer kommt sofort per Mail, eine Karte per Post gibt es nicht. Am Mitglieder-Schalter der ersten
-    Filiale bekommt ihr gegen Bestätigungsmail und Ausweis (Reisepass geht) die Karte mit Foto. Die digitale Karte
-    in der Costco-App kann eine Identitätsprüfung verlangen, (S) ob sie vor dem ersten Schalterbesuch funktioniert,
-    ist unklar.
+    - Die Mitgliedsnummer kommt per Mail, meist schnell, laut Costco aber erst innerhalb von bis zu 2 Werktagen
+    (S). Eine Karte per Post gibt es nicht. Am Mitglieder-Schalter der ersten Filiale bekommt ihr gegen Bestätigungsmail
+    und Ausweis (Reisepass geht) die Karte mit Foto. Die digitale Karte in der Costco-App kann eine Identitätsprüfung
+    verlangen, (S) ob sie vor dem ersten Schalterbesuch funktioniert, ist unklar.
 
     - Eine Haushaltskarte ist dabei, aber nur für eine Person ab 16 mit derselben Adresse.
 
@@ -464,6 +468,9 @@ info_sections:
     - An jeder Kasse in den USA: Nummer und PIN aus der Mail eingeben lassen oder die Karte im Costco Wallet der
     App hinterlegen. Nicht am Food Court. An der US-Zapfsäule ist sie laut Bedingungen nicht ausgeschlossen, (S)
     ob das technisch klappt, ist unklar. Am sichersten an einer bedienten Kasse.
+
+    - Kommt die Shop Card erst zum Ende der Reise, könnt ihr sie auch auf costco.com einlösen (Lieferung an eure
+    US-Adresse).
 
     # Kündigen und Geld zurück
 
@@ -482,15 +489,17 @@ info_sections:
     - Im Laden: alle Visa-Karten, Debitkarten, Bargeld, Shop Card. Mastercard-Kreditkarten und American Express
     gehen nicht. Ob ausländische Karten gehen, regelt Costco nicht ausdrücklich (S).
 
-    - Tankstelle: nur mit Mitgliedskarte, die ihr an der Säule einsteckt. Zahlen mit Visa, PIN-Debitkarte oder Shop
-    Card, kein Bargeld.
+    - Tankstelle: mit Mitgliedskarte, die ihr an der Säule einsteckt. Zahlen mit Visa, PIN-Debitkarte oder Shop
+    Card, kein Bargeld. Wer mit einer Shop Card zahlt, braucht dort laut Costco keine Mitgliedschaft.
 
-    - Ohne Mitgliedschaft geht offiziell nur die Apotheke, in manchen Staaten auch Alkohol (S).
+    - Ohne Mitgliedschaft gehen offiziell die Apotheke, Einkäufe mit einer Shop Card und in manchen Staaten Alkohol
+    (S).
 
     # Feiertage
 
     - Laden: 24.12. meist 10–17 Uhr, 25.12. zu, 31.12. meist 10–18 Uhr, 1.1. zu. Tankstelle: 25.12. und 1.1. zu,
-    für 24.12. und 31.12. stehen keine Sonderzeiten auf den Filialseiten (S).
+    für 24.12. und 31.12. stehen keine Sonderzeiten auf den Filialseiten (S). Business Center öffnen früher und
+    haben teils eigene Feiertagszeiten, auch an der Tankstelle: siehe Filialseite.
 
     - Mit dem Gold-Star-Tarif kommt ihr nicht früher hinein, früher öffnet Costco nur für Executive-Mitglieder.
 
@@ -737,5 +746,5 @@ info_sections:
 
     '
   inventory_ids: []
-costco_hint: Costco nur mit Mitgliedskarte. Bis So 20.12. online Gold Star abschließen (65 USD, dazu 45 USD Shop
-  Card, effektiv 20 USD). 25.12. und 1.1. geschlossen.
+costco_hint: 'Costco nur mit Mitgliedskarte (Ausnahme: Zahlung mit Shop Card). Gold Star sofort online abschließen,
+  Aktion bis So 20.12. (65 USD, dazu 45 USD Shop Card, effektiv 20 USD). 25.12. und 1.1. geschlossen.'
