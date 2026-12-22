@@ -364,8 +364,9 @@ checklist:
   inventory_ids: []
 - id: chk-versorgung
   title: Versorgung vor Weihnachten planen
-  text: Am 24.12. früh einkaufen und tanken, am 25.12. sind fast alle Läden zu. Propan vor 24.12. voll machen (Page,
-    ggf. Williams/Tusayan). Grauwasser und Schwarzwasser vor Wochenenden und Feiertagen entleeren.
+  text: 'Am 24.12. früh einkaufen und tanken, am 25.12. sind fast alle Läden zu. Propan gibt es in Tusayan nicht:
+    nächste Füllstation Love''s in Williams (24 h), am 25.12. auf der Route. Grauwasser und Schwarzwasser vor Wochenenden
+    und Feiertagen entleeren.'
   url: ''
   urgency: unterwegs
   inventory_ids: []
@@ -378,7 +379,7 @@ info_sections:
     - Nicht-Residenten-Zuschlag ohne Pass: 100 USD pro Person und Park. Bei 5 sind das 500 USD je Park.
 
     - Jahrespass: 250 USD für die ganze Gruppe, also 50 USD p. P. bei 5. Ab 27.12. keine Änderung am Preis, aber
-    der Pass lohnt sich mit 4 Personen weiter (400 USD ohne Pass je Park).
+    der Pass lohnt sich mit 3 Personen weiter (300 USD ohne Pass je Park).
 
     - Reguläre Eintritte (Zion, Grand Canyon, Bryce) sind pro Fahrzeug, die Personenzahl ändert nichts.
 
@@ -430,8 +431,8 @@ info_sections:
     Propan
 
     - Tank des C25: 12,2 gal (46 l), nutzbar ca. 37 l. Bei −10 °C gehen pro Nacht 8–12 l weg, zwei bis drei Frostnächte
-    schafft ein voller Tank. Nachfüllen in Page vor Grand Canyon und am 26.12. in Twentynine Palms. An Weihnachten
-    füllt kaum jemand nach.
+    schafft ein voller Tank. Nachfüllen in Williams (Love''s, 24 h) am Morgen des 25.12. und bei Bedarf an der Küste;
+    vorher prüfen, was davon noch zutrifft: 26.12. in Twentynine Palms. An Weihnachten füllt kaum jemand nach.
 
 
     Batterie und Generator
@@ -445,7 +446,7 @@ info_sections:
     Wasser
 
     - Frischwasser 40 gal (151 l), Grau 92 l, Schwarz 92 l. Am Grand Canyon mit Wasserkrise 2–3 Kanister mitnehmen.
-    Ohne Duschen reichen für 4–5 Personen ca. 120–150 l für zweieinhalb Tage.
+    Ohne Duschen reichen für 5 Personen (ab 27.12. für 3) ca. 120–150 l für zweieinhalb Tage.
 
     - Grau- und Schwarzwasser nur an Entsorgungsstationen leeren, nie im Gelände.
 

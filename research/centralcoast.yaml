@@ -1,888 +1,1191 @@
 region: centralcoast
-checked_at: "2026-12-07"
+checked_at: '2026-12-07'
 places:
-  # ---------- Santa Barbara und Gaviota-Küste ----------
-  - id: cc-carpinteria-sb
-    name: "Carpinteria State Beach Campground"
-    kind: camp
-    camp_type: state
-    town: "Carpinteria, CA"
-    lat: 34.39042
-    lon: -119.51851
-    coord_source: "wikipedia"
-    summary: "Staatlicher Strandcampingplatz 20 Autominuten vor Santa Barbara, mit Dump-Station und Vollanschluss in der Santa-Rosa-Schleife."
-    details: "Nur die Santa-Rosa-Schleife hat Vollanschluss (Wasser, 30 A, Abwasser), die Plätze dort sind 21–30 ft lang. San Miguel hat bei Plätzen 420–446 Wasser und Strom, Anacapa und Santa Cruz keinen Anschluss. Für 25–26 ft unbedingt in ReserveCalifornia die Länge des einzelnen Platzes prüfen. Stand 7.12. zeigt die Parkseite Plätze für Mitte Dezember als frei, für 28.–30.12. ist es eine Stichprobe wert. Aufenthalt max. 15 Nächte am Stück im Winter. Wegen Wartung sind alle Schleifen vom 15.2. bis 13.3.2027 zu, das betrifft euch nicht."
-    url: "https://www.parks.ca.gov/?page_id=599"
-    booking_url: "https://www.reservecalifornia.com/park/6"
-    booking: reservecalifornia
-    rc_place_id: 6
-    rv_max_ft: 30
-    rv_fit: knapp
-    hookups: "Santa Rosa: Wasser, 30 A, Abwasser; San Miguel teils Wasser und Strom; Rest keine"
-    water: true
-    dump: true
-    showers: true
-    price: "(S) Preis in ReserveCalifornia prüfen; Vollanschluss ist die teuerste Kategorie, Zusatzfahrzeug 10 USD/Nacht"
-    phone: "+1 805-566-2494"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-28", "2026-12-29"]
-    tags: [strand, rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei vom 28.12. bis 1.1. (28.–31.12. Santa Rosa Loop 301–380 und San Miguel 401–460, am 1.1. nur Santa Rosa). Preis und Anschlusstyp je Platz erst im Buchungsvorgang sichtbar. Santa Rosa hat Wasser, 30 A und Abwasser."
-    sources: ["https://www.parks.ca.gov/?page_id=599", "https://www.parks.ca.gov/?page_id=30711", "https://campflare.com/campground/carpinteria-sb-campground-californiastateparks-357"]
-    inventory_ids: [cc-santa-barbara]
-
-  - id: cc-el-capitan-sb
-    name: "El Capitán State Beach Campground"
-    kind: camp
-    camp_type: state
-    town: "Goleta, CA (Gaviota-Küste)"
-    lat: 34.46170
-    lon: -120.02632
-    coord_source: "official"
-    summary: "Strandcamping unter Eukalyptus und Sykomoren, 30 Autominuten westlich von Santa Barbara. Von 1.12. bis 30.3. ganz ohne Reservierung."
-    details: "Laut Parkseite (Stand 7.12.) ist der ganze Park vom 1.12.26 bis 30.3.27 offen nach dem Prinzip „wer zuerst kommt“, keine Reservierung möglich. Keine Anschlüsse, die Dump-Station gibt es nicht mehr. Länge: offizielle und Campflare-Daten nennen 30 ft für Wohnmobile in den meisten Schleifen (eine Drittquelle sagt 42 ft). Für 25–26 ft ist das knapp. Ankunft möglichst vormittags, in der Feiertagswoche füllt sich der Platz mittags. Frischwasser an Zapfstellen."
-    url: "https://www.parks.ca.gov/?page_id=601"
-    booking_url: "https://www.reservecalifornia.com/park/8"
-    booking: fcfs
-    rc_place_id: 8
-    rv_max_ft: 30
-    rv_fit: knapp
-    hookups: "keine"
-    water: true
-    dump: false
-    showers: true
-    price: "ab ca. 45 USD/Nacht (S), Campflare"
-    phone: "+1 805-968-1033"
-    season: "ganzjährig, 1.12.–30.3. nur FCFS"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: false
-    best_time: "bis 12 Uhr ankommen"
-    suggested_dates: ["2026-12-28", "2026-12-29"]
-    tags: [strand, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): keine buchbaren Plätze, im Winter nur ohne Reservierung (FCFS). Mit 25 ft an der Grenze von 30 ft, Ankunft vor Mittag, sonst Carpinteria."
-    sources: ["https://www.parks.ca.gov/?page_id=601", "https://campflare.com/campground/rc-8-379"]
-    inventory_ids: [cc-santa-barbara]
-
-  - id: cc-refugio-sb
-    name: "Refugio State Beach Campground"
-    kind: camp
-    camp_type: state
-    town: "Goleta, CA (Gaviota-Küste)"
-    lat: 34.46432
-    lon: -120.07058
-    coord_source: "official"
-    summary: "Palmengesäumter Strand mit Zeltwiese und Stellplätzen, 40 Autominuten westlich von Santa Barbara. Im Winter nur FCFS."
-    details: "Parkseite: 66 Plätze plus 3 Gruppenplätze. Von 1.12. bis 31.3. sind die normalen Plätze nur ohne Reservierung zu bekommen. Keine Anschlüsse. Maximale Länge laut Staat 30 ft (einige Drittseiten sagen 35 ft), für 25–26 ft knapp. Ältere Drittseiten melden eine Sperrung nach Sturmschäden, die Parkseite führt den Platz im Dezember 2026 wieder als offen, vor der Fahrt anrufen. Dump-Station gibt es nicht."
-    url: "https://www.parks.ca.gov/?page_id=603"
-    booking_url: "https://www.reservecalifornia.com/park/699"
-    booking: fcfs
-    rc_place_id: 699
-    rv_max_ft: 30
-    rv_fit: knapp
-    hookups: "keine"
-    water: true
-    dump: false
-    showers: true
-    price: "(S) in ReserveCalifornia prüfen"
-    phone: "+1 805-968-1033"
-    season: "ganzjährig, 1.12.–31.3. nur FCFS"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: false
-    best_time: "bis 12 Uhr ankommen"
-    suggested_dates: ["2026-12-28", "2026-12-29"]
-    tags: [strand, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): keine buchbaren Plätze, im Winter nur ohne Reservierung (FCFS). Ankunft vor Mittag, Rückfall Carpinteria."
-    sources: ["https://www.parks.ca.gov/?page_id=603", "https://www.parks.ca.gov/?page_id=31742", "https://campflare.com/campground/refugio-campground-californiastateparks-177"]
-    inventory_ids: [cc-santa-barbara]
-
-  - id: cc-gaviota-sp
-    name: "Gaviota State Park Campground (im Winter zu)"
-    kind: camp
-    camp_type: state
-    town: "Gaviota, CA"
-    lat: 34.47243
-    lon: -120.22849
-    coord_source: "official"
-    summary: "Der Campingplatz ist vom 1.10.2026 bis 1.4.2027 geschlossen. Ihr könnt dort im Dezember nicht übernachten."
-    details: "Die Tagesbesucherzone ist wieder offen (10 USD pro Fahrzeug, 7 Uhr bis Sonnenuntergang). Der Campground mit maximal 24 ft Fahrzeuglänge wäre ohnehin zu kurz für euer Wohnmobil. Der Gaviota Pier ist wegen Sturmschäden gesperrt, ein Wiedereröffnungstermin ist nicht bestätigt."
-    url: "https://www.parks.ca.gov/?page_id=606"
-    booking_url: "https://www.reservecalifornia.com/park/646"
-    booking: reservecalifornia
-    rc_place_id: 646
-    rv_max_ft: 24
-    rv_fit: nein
-    hookups: "keine"
-    water: null
-    dump: false
-    showers: null
-    price: "Campflare: 10–45 USD, im Winter nicht buchbar"
-    phone: "+1 805-968-1033"
-    season: "1.4.–30.9.; im Winter geschlossen"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: false
-    tags: [strand]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.parks.ca.gov/?page_id=606", "https://campflare.com/campground/gaviota-sp-campground-californiastateparks-175"]
-    inventory_ids: [cc-gaviota]
-    status: "geschlossen"
-    status_note: "Campingplatz laut Staatspark bis 1.4.2027 zu, am 22.12. keine Plätze in ReserveCalifornia."
-
-  - id: cc-sb-sunrise-rv
-    name: "Santa Barbara Sunrise RV Park"
-    kind: camp
-    camp_type: private
-    town: "Santa Barbara, CA"
-    lat: 34.42181
-    lon: -119.66664
-    coord_source: "official"
-    summary: "Kleiner privater Platz mit Vollanschluss an der US-101, zu Fuß etwa 20 Minuten zum Strand, mit dem Fahrrad nah an der Innenstadt."
-    details: "516 South Salinas Street. 30/50 A, Wasser, Abwasser, rund 31 Plätze, davon wenige Durchfahrplätze. Listings nennen 45–47 ft Maximum, aber enge Plätze, mit 25–26 ft kein Problem. Preis laut Verzeichnis 60–70 USD, Nutzer berichten 70–80 USD. In der Feiertagswoche vorher anrufen, Stand 7.12. nicht geprüft. Straßenlärm von der 101."
-    url: "https://www.santabarbararv.com"
-    booking_url: "https://www.santabarbararv.com"
-    booking: phone
-    rc_place_id: null
-    rv_max_ft: 45
-    rv_fit: ok
-    hookups: "Strom 30/50 A, Wasser, Abwasser"
-    water: true
-    dump: true
-    showers: null
-    price: "ca. 60–80 USD/Nacht (S)"
-    phone: "+1 805-966-9954"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-28"]
-    tags: [rv-tipp, stadt, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Kein öffentliches Buchungssystem gefunden, Verfügbarkeit am 22.12. nicht prüfbar. Telefonisch fragen (+1 805-966-9954), Silvester-Zuschlag oder Mindestaufenthalt möglich."
-    sources: ["https://santabarbaraca.com/businesses/santa-barbara-sunrise-rv-park/", "https://roverpass.com/c/sunrise-rv-park-santa-barbara-ca"]
-    inventory_ids: [cc-santa-barbara]
-
-  - id: cc-santa-barbara-stadt
-    name: "Santa Barbara: Stearns Wharf, Mission, Funk Zone"
-    kind: activity
-    town: "Santa Barbara, CA"
-    lat: 34.40995
-    lon: -119.68580
-    coord_source: "osm"
-    summary: "Kurzbesuch in Santa Barbara, wenn ihr Zeit habt: Pier, Altstadt und Mission. Mit dem Wohnmobil nur an wenigen Stellen sinnvoll parkbar."
-    details: "Auf Stearns Wharf dürfen keine Fahrzeuge über 20 ft, die Wharf-Parkplatz-Liste hat 0 Wohnmobilplätze. Der Garden Street Lot der Stadt hat 6 Plätze für Wohnmobile (gelb markiert). Das Hafengebiet kennt Stellplätze für Übergrößen bis 33 ft (6 USD/Stunde, max. 36 USD/Tag, Stand Fee-Liste 2024). Beste Lösung: Wohnmobil im Sunrise RV Park oder Garden Street abstellen, Funk Zone und Wharf zu Fuß (ca. 1,5 km), Mission Santa Barbara liegt 4 km nördlich der Innenstadt und hat eigene Parkplätze (Höhe und RV (S) nicht geprüft). Wer nur durchfährt: 101 direkt am Meer, kein Stopp nötig."
-    url: "https://santabarbaraca.gov/node/1846"
-    booking: none
-    rv_fit: knapp
-    duration: "2–3 h"
-    booking_needed: false
-    best_time: "Vormittag"
-    suggested_dates: ["2026-12-28", "2026-12-29"]
-    tags: [stadt, kultur, essen]
-    uncertain: true
-    uncertain_note: "Parkgebühren und Höhenbegrenzungen der Hafenparkplätze nicht bestätigt, Waterfront Dept. (805) 564-5531."
-    sources: ["https://santabarbaraca.gov/sites/default/files/documents/Waterfront/Parking%20Lots/Stearns%20Wharf%20Parking%20Lot.pdf", "https://santabarbaraca.gov/sites/default/files/documents/Waterfront/Parking Lots/Garden Street Parking Lot.pdf"]
-    inventory_ids: [cc-santa-barbara]
-
-  - id: cc-gaviota-kueste
-    name: "Gaviota-Küste, Fotostopp"
-    kind: viewpoint
-    town: "Gaviota, CA"
-    lat: 34.47243
-    lon: -120.22849
-    coord_source: "official"
-    summary: "Unverbaute Küste zwischen Santa Barbara und Point Conception. Der Fotostopp lohnt sich an der Küste bei Refugio und El Capitán oder im Gaviota-Tagesbereich."
-    details: "Der Gaviota-Tagesbereich ist offen (7 Uhr bis Sonnenuntergang, 10 USD pro Fahrzeug). Der Pier ist gesperrt. Auf der Fahrt nach Norden liegt die 101 hier landeinwärts, Meerblick gibt es von den Abfahrten zu den State Beaches. In Buellton laufen ab 7.12. Fahrbahnarbeiten auf der US-101, plant Verzögerungen ein."
-    url: "https://www.parks.ca.gov/?page_id=606"
-    booking: none
-    rv_fit: ok
-    duration: "30–45 min"
-    booking_needed: false
-    best_time: "Morgen"
-    suggested_dates: ["2026-12-29", "2026-12-30"]
-    tags: [aussicht, strand, kostenlos]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.parks.ca.gov/?page_id=606", "https://dot.ca.gov/caltrans-near-me/district-5/d5-news"]
-    inventory_ids: [cc-gaviota]
-
-  - id: cc-solvang-lompoc
-    name: "Solvang und Lompoc (Regenoption)"
-    kind: activity
-    town: "Solvang, CA"
-    lat: 34.59389
-    lon: -120.13972
-    coord_source: "wikipedia"
-    summary: "Dänisch geprägte Kleinstadt mit Bäckereien und Läden, 30 Minuten von der 101 abseits. Daneben die Mission La Purísima bei Lompoc."
-    details: "Von Buellton sind es etwa 10 Minuten nach Solvang über die SR-246. Innenstadt zu Fuß, Wohnmobil in den Seitenstraßen oder an den Parkplätzen am Rand abstellen (Länge 25 ft, Plätze begrenzt in der Feiertagswoche). La Purísima Mission State Historic Park liegt 25 Autominuten westlich bei Lompoc, mit Gärten und Gebäuden aus den 1820ern. Öffnungszeiten und Eintritt (S) nicht geprüft. Sinnvoll als Regentag auf der Fahrt von LA nach Pismo, kostet etwa 2–3 h mehr."
-    url: "https://www.parks.ca.gov/?page_id=597"
-    booking: none
-    rv_fit: knapp
-    duration: "3–4 h"
-    booking_needed: false
-    suggested_dates: ["2026-12-28", "2026-12-30"]
-    tags: [regen, kultur, essen]
-    uncertain: true
-    uncertain_note: "Öffnungszeiten La Purísima und Parken in Solvang nicht geprüft."
-    sources: ["https://en.wikipedia.org/wiki/Solvang,_California", "https://en.wikipedia.org/wiki/La_Pur%C3%ADsima_Mission"]
-    inventory_ids: [cc-gaviota]
-
-  # ---------- Pismo / Oceano ----------
-  - id: cc-pismo-north-beach
-    name: "Pismo State Beach North Beach Campground"
-    kind: camp
-    camp_type: state
-    town: "Pismo Beach, CA"
-    lat: 35.13081
-    lon: -120.63496
-    coord_source: "official"
-    summary: "Staatlicher Platz am Strand direkt neben dem Monarch Grove. Keine Anschlüsse, aber mit Dump-Station am Eingang."
-    details: "Laut Parkseite gibt es keine Hookup-Plätze. Maximal 36 ft Wohnmobil (31 ft Anhänger), 2 Fahrzeuge je Platz. Dump 10 USD, nur Kreditkarte, am Platzeingang. Buchung über ReserveCalifornia bis 48 h vor Anreise, sechs Monate im Voraus. Parkseite meldet Stand 7.12. keine Sperrungen. Duschen mit Münzen. Für die Feiertagswoche ist Reservierung wahrscheinlich nötig, dann Plätze selbst prüfen. Der Monarch Grove ist zu Fuß erreichbar."
-    url: "https://www.parks.ca.gov/?page_id=595"
-    booking_url: "https://www.reservecalifornia.com/park/691"
-    booking: reservecalifornia
-    rc_place_id: 691
-    rv_max_ft: 36
-    rv_fit: ok
-    hookups: "keine"
-    water: true
-    dump: true
-    showers: true
-    price: "ab ca. 25 USD/Nacht (Campflare), (S)"
-    phone: "+1 805-473-7220"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-29", "2026-12-30"]
-    tags: [strand, rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12. (North Beach und Oceano Camp), 31.12. nur Oceano Camp (Sites 1–42), 1.1. nur North Beach. Ohne Strom, heiße Duschen."
-    sources: ["https://www.parks.ca.gov/?page_id=595", "https://campflare.com/campground/pismo-sb-north-beach-campground-californiastateparks-615"]
-    inventory_ids: [cc-pismo-monarch]
-
-  - id: cc-oceano-cg
-    name: "Pismo State Beach Oceano Campground"
-    kind: camp
-    camp_type: state
-    town: "Oceano, CA"
-    lat: 35.10900
-    lon: -120.62725
-    coord_source: "osm"
-    summary: "Der Platz mit Anschlussplätzen im Pismo State Beach, nahe am Besucherzentrum und am Oceano-Dunes-Zugang."
-    details: "Laut Parkseite hat Oceano Plätze mit Hookup für Wohnmobile, maximal 36 ft. Preise und genaue Anschlussart (Strom/Wasser) nicht geprüft. Reservierung über ReserveCalifornia. Zum Strand und Dunes etwa 5 Minuten. Dump-Station am Platz North Beach oder an der Le Sage Drive."
-    url: "https://www.parks.ca.gov/?page_id=595"
-    booking_url: "https://www.reservecalifornia.com"
-    booking: reservecalifornia
-    rc_place_id: null
-    rv_max_ft: 36
-    rv_fit: ok
-    hookups: "Plätze mit Hookup (Art (S) unklar)"
-    water: true
-    dump: null
-    showers: null
-    price: "(S) nicht geprüft"
-    phone: "+1 805-473-7220"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-29", "2026-12-30"]
-    tags: [strand, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): gleicher Staatspark wie North Beach (Pismo SB). Frei 28.–30.12. in Sites 1–42 und 43–82, am 31.12. nur Sites 1–42. Anschlüsse je Platz im Buchungsvorgang prüfen."
-    sources: ["https://www.parks.ca.gov/?page_id=595"]
-    inventory_ids: [cc-pismo-monarch]
-
-  - id: cc-pismo-coast-village
-    name: "Pismo Coast Village RV Resort"
-    kind: camp
-    camp_type: private
-    town: "Pismo Beach, CA"
-    lat: 35.1318
-    lon: -120.6355
-    coord_source: "estimate"
-    summary: "Großer privater Resortplatz mit 400 Vollanschlussplätzen an der Dolliver Street, zu Fuß etwa 15 Minuten zum Strand."
-    details: "165 S Dolliver St. Rund 400 Plätze mit 30/50 A, Wasser, Abwasser. Max. 40 ft (AAA, RVezy). Nutzerpreise 101–125 USD (2025), (S) Feiertagszuschlag und Mindestaufenthalt nicht bestätigt. Vorab anrufen oder auf der Resort-Seite buchen. Der Monarch Grove liegt in Laufweite."
-    url: "https://www.visitpcv.com/"
-    booking_url: "https://www.visitpcv.com/"
-    booking: website
-    rc_place_id: null
-    rv_max_ft: 40
-    rv_fit: ok
-    hookups: "Strom 30/50 A, Wasser, Abwasser"
-    water: true
-    dump: true
-    showers: true
-    price: "ca. 100–125 USD/Nacht (S)"
-    phone: "+1 805-773-1811"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-29", "2026-12-30"]
-    tags: [rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Privater Park, Buchung per Telefon (+1 805-773-1811) oder Website, am 22.12. nicht online prüfbar. In der Feiertagswoche oft voll, Mindestaufenthalt möglich. Vollanschluss, Duschen."
-    sources: ["https://www.visitpcv.com/", "https://www.aaa.com/travelinfo/california/pismo-beach/campgrounds/pismo-coast-village-rv-resort-250972.html"]
-    inventory_ids: [cc-pismo-monarch]
-
-  - id: cc-oceano-dunes
-    name: "Oceano Dunes SVRA Strandcamping"
-    kind: camp
-    camp_type: state
-    town: "Oceano, CA"
-    lat: 35.1040
-    lon: -120.6290
-    coord_source: "estimate"
-    summary: "Primitives Camping direkt auf dem Sand, nur mit 4WD empfohlen. Für ein Mietwohnmobil nicht geeignet."
-    details: "Camping auf dem Strand ohne feste Plätze, 4WD empfohlen, Fahren auf Sand ist im Mietvertrag fast sicher verboten. Camping wurde im Frühjahr 2026 sechs Wochen wegen einer Klage gesperrt und läuft seit 21.5. wieder. Strandzugang kann durch Hochwasser, Brandung und den Arroyo Grande Creek blockiert sein. Dump-Station an der Le Sage Drive nahe Grand Avenue (10 USD). Als Übernachtung abhaken, Dump nutzen ist möglich."
-    url: "https://ohv.parks.ca.gov/?page_id=1207"
-    booking_url: "https://www.reservecalifornia.com"
-    booking: reservecalifornia
-    rc_place_id: null
-    rv_max_ft: null
-    rv_fit: nein
-    hookups: "keine"
-    water: false
-    dump: true
-    showers: false
-    price: "ca. 10 USD/Nacht (S) plus Tagesgebühr 5 USD"
-    phone: "+1 805-773-7170"
-    season: "ganzjährig, mit kurzfristigen Sperrungen"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    tags: [strand]
-    uncertain: true
-    uncertain_note: "Koordinate geschätzt."
-    sources: ["https://ohv.parks.ca.gov/?page_id=1207", "https://www.santamariasun.com/news-2/news/ride-on-after-being-closed-for-more-than-a-month-the-oceano-dunes-reopened-to-vehicles-and-camping/"]
-    inventory_ids: [cc-pismo-monarch]
-
-  - id: cc-pismo-monarch-grove
-    name: "Monarch Butterfly Grove Pismo Beach"
-    kind: activity
-    town: "Pismo Beach, CA"
-    lat: 35.12975
-    lon: -120.63261
-    coord_source: "osm"
-    summary: "Eukalyptushain, in dem Monarchfalter überwintern. In den letzten Jahren kamen nur noch wenige hundert Tiere."
-    details: "Der Hain ist täglich von Sonnenaufgang bis Sonnenuntergang frei zugänglich. Zählung 2025/26: 471 Falter im Hain, zweitniedrigster Wert dort, landesweit nur 12.260 Falter (drittniedrigster Wert seit 1997). Das Ergebnis der Thanksgiving-Zählung 2026 nicht gefunden (S). Falter hängen in Trauben in den Bäumen und sind am besten bei Sonne zwischen 10 und 14 Uhr zu sehen. Docent-Zeiten (S) nicht gefunden, nachfragen unter +1 805-473-7220. Wohnmobilparkplatz am Hain nicht geprüft, North Beach Campground ist nebenan."
-    url: "https://www.parks.ca.gov/?page_id=595"
-    booking: none
-    rv_fit: unklar
-    duration: "45–60 min"
-    booking_needed: false
-    best_time: "10–14 Uhr bei Sonne"
-    suggested_dates: ["2026-12-29", "2026-12-30"]
-    tags: [tiere, kostenlos]
-    uncertain: true
-    uncertain_note: "Zählung 2026/27 und Docent-Zeiten nicht gefunden, Falterzahl sehr niedrig."
-    sources: ["https://ksby.com/pismo-beach/pismo-beach-monarch-butterfly-numbers-near-record-low-this-season", "https://www.parks.ca.gov/?page_id=595"]
-    inventory_ids: [cc-pismo-monarch]
-
-  - id: cc-pismo-pier
-    name: "Pismo Pier und Strandpromenade"
-    kind: activity
-    town: "Pismo Beach, CA"
-    lat: 35.13831
-    lon: -120.64460
-    coord_source: "osm"
-    summary: "Holzpier mit Aussicht auf die Küste, Clam Chowder in der Stadt, Spaziergang am Wasser."
-    details: "Der Pier ist frei zugänglich. Parken mit 25 ft am Strand eng, besser am Rand der Innenstadt oder von den Campingplätzen mit Rad. Kurzer Stopp, etwa 45 min."
-    url: "https://en.wikipedia.org/wiki/Pismo_Beach,_California"
-    booking: none
-    rv_fit: knapp
-    duration: "45–60 min"
-    booking_needed: false
-    suggested_dates: ["2026-12-30"]
-    tags: [strand, essen, kostenlos]
-    uncertain: true
-    uncertain_note: "Parken mit Wohnmobil nicht geprüft."
-    sources: ["https://en.wikipedia.org/wiki/Pismo_Beach,_California"]
-    inventory_ids: []
-
-  # ---------- Morro Bay ----------
-  - id: cc-morro-bay-sp
-    name: "Morro Bay State Park Campground"
-    kind: camp
-    camp_type: state
-    town: "Morro Bay, CA"
-    lat: 35.34712
-    lon: -120.83904
-    coord_source: "official"
-    summary: "Größter staatlicher Platz der Gegend, mit Strom an einem Teil der Plätze, Dump-Station und Duschen."
-    details: "Über 140 Plätze, Wohnmobile bis 35 ft, Strom auf einigen Plätzen (ca. 27–28), kein Abwasseranschluss. Dump-Station mit Gebühr (ca. 10 USD, (S)) und Wasserfüllstation. Duschen mit Münzen. Preis laut Campflare 35–50 USD. Die Parkseite zeigt im Dezember keine Sperrung. Ab hier 10 min nach Morro Bay Stadt und zum Rock. Wirklich beliebt in der Feiertagswoche, deshalb früh in ReserveCalifornia schauen."
-    url: "https://www.parks.ca.gov/?page_id=594"
-    booking_url: "https://www.reservecalifornia.com/park/680"
-    booking: reservecalifornia
-    rc_place_id: 680
-    rv_max_ft: 35
-    rv_fit: ok
-    hookups: "Strom und Wasser an einem Teil der Plätze, kein Abwasser"
-    water: true
-    dump: true
-    showers: true
-    price: "ca. 35–50 USD/Nacht"
-    phone: "+1 805-772-6101"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-30", "2026-12-29"]
-    tags: [rv-tipp, versorgung, tiere]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12. in Lower, Upper und Lottery-Sites, am 31.12. und 1.1. in Lower (1–85) und Upper (86–140). Strom und Wasser nur an einem Teil der Plätze, im Buchungsvorgang filtern."
-    sources: ["https://www.parks.ca.gov/?page_id=594", "https://campflare.com/campground/morro-bay-sp-campground-californiastateparks-582"]
-    inventory_ids: [cc-morro-camping]
-
-  - id: cc-morro-strand-sb
-    name: "Morro Strand State Beach Campground"
-    kind: camp
-    camp_type: state
-    town: "Morro Bay, CA"
-    lat: 35.40031
-    lon: -120.86681
-    coord_source: "osm"
-    summary: "Schmaler Campground hinter den Dünen zwischen Morro Bay und Cayucos mit Strom auf einem Teil der Plätze."
-    details: "Plätze ohne Anschluss nur bis 24 ft, Plätze mit Strom bis 40 ft. Für euch also nur ein Elektroplatz. Die Parkseite zeigt am 7.12. für die Nächte 10.–22.12. Verfügbarkeit, für 28.–30.12. in ReserveCalifornia prüfen. Zwei Parkplätze am 24th St. und Studios sind wegen Brandung gesperrt (nur Tagesparken). Keine Zusatzparkplätze für Übernachtungsgäste."
-    url: "https://www.parks.ca.gov/?page_id=593"
-    booking_url: "https://www.reservecalifornia.com/park/681"
-    booking: reservecalifornia
-    rc_place_id: 681
-    rv_max_ft: 40
-    rv_fit: ok
-    hookups: "Strom auf Elektroplätzen bis 40 ft"
-    water: true
-    dump: false
-    showers: null
-    price: "(S) in ReserveCalifornia prüfen"
-    phone: "+1 805-772-8812"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-30"]
-    tags: [strand, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12. in beiden Bereichen, am 31.12. ausgebucht, am 1.1. nur Sites 1–18 und 67–81. Strom nur auf Elektroplätzen."
-    sources: ["https://www.parks.ca.gov/?page_id=593", "https://www.parks.ca.gov/RVlength"]
-    inventory_ids: [cc-morro-camping]
-
-  - id: cc-islay-creek
-    name: "Montaña de Oro Islay Creek Campground"
-    kind: camp
-    camp_type: state
-    town: "Los Osos, CA"
-    lat: 35.27471
-    lon: -120.88208
-    coord_source: "official"
-    summary: "Schlichter Platz im Tal hinter dem Spooner's Cove, ohne Strom und ohne Dump. 47 Plätze."
-    details: "Max. 27 ft laut Staat, aber Plätze sind schmal und es gibt keine großen Wendeplätze auf der Pecho Valley Road, mit 25–26 ft knapp. Kein Strom, keine Dusche, kein Dump, Wasserzapfstellen. Preis ab 25 USD. Dump vorher in Morro Bay State Park. Zufahrt von Los Osos etwa 10 Minuten, schmale Straße. Dafür Ruhe, dunkler Sternenhimmel."
-    url: "https://www.parks.ca.gov/?page_id=592"
-    booking_url: "https://www.reservecalifornia.com/park/679"
-    booking: reservecalifornia
-    rc_place_id: 679
-    rv_max_ft: 27
-    rv_fit: knapp
-    hookups: "keine"
-    water: true
-    dump: false
-    showers: false
-    price: "ab 25 USD/Nacht"
-    phone: "+1 805-772-6101"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-30"]
-    tags: [sterne, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 29.–31.12., am 28.12. voll. Max. 27 ft, ohne Anschlüsse, keine Duschen, mit C25 knapp."
-    sources: ["https://www.parks.ca.gov/?page_id=592", "https://campflare.com/campground/islay-creek-campground-californiastateparks-577"]
-    inventory_ids: [cc-morro-camping]
-
-  - id: cc-morro-dunes-rv
-    name: "Morro Dunes RV Park"
-    kind: camp
-    camp_type: private
-    town: "Morro Bay, CA"
-    lat: 35.37898
-    lon: -120.86199
-    coord_source: "official"
-    summary: "Privater Platz an der Embarcadero Road mit Vollanschluss, nur ein paar Minuten bis zum Morro Rock."
-    details: "1700 Embarcadero. 30/50 A, Wasser, Abwasser. Länge laut Verzeichnissen 35–40 ft (Campendium: 38 ft). Preis zuletzt etwa 72–75 USD (Mai 2026, Nutzerberichte). Plätze sind schnell weg, vorher anrufen. Gute Reserve, wenn die State Parks voll sind."
-    url: "https://morrodunes.com"
-    booking_url: "https://morrodunes.com"
-    booking: phone
-    rc_place_id: null
-    rv_max_ft: 38
-    rv_fit: ok
-    hookups: "Strom 30/50 A, Wasser, Abwasser"
-    water: true
-    dump: true
-    showers: null
-    price: "ca. 70–75 USD/Nacht (S)"
-    phone: "+1 805-772-2722"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-30", "2026-12-29"]
-    tags: [rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Privater Park, Buchung per Telefon (+1 805-772-2722), am 22.12. nicht online prüfbar. Vollanschluss, Silvester oft voll."
-    sources: ["https://maps.campendium.com/us/morro-bay-ca/services/morro-dunes-rv-park-morro-bay"]
-    inventory_ids: [cc-morro-camping]
-
-  - id: cc-morro-strand-rv
-    name: "Morro Strand RV Park (privat)"
-    kind: camp
-    camp_type: private
-    town: "Morro Bay, CA"
-    lat: null
-    lon: null
-    coord_source: "estimate"
-    summary: "Kleiner privater RV-Park bei Morro Bay, als zusätzliche Ausweichoption."
-    details: "(S) Stand 7.12. nicht geprüft: Preis, Länge und Verfügbarkeit unklar. Nur als Ausweichoption mit Anruf, Verzeichnis bei Campendium."
-    url: "https://campendium.com/morro-strand-rv-park"
-    booking: phone
-    rc_place_id: null
-    rv_max_ft: null
-    rv_fit: unklar
-    hookups: "(S) unklar"
-    water: null
-    dump: null
-    showers: null
-    price: null
-    booking_needed: true
-    suggested_dates: ["2026-12-30"]
-    tags: [rv-tipp]
-    uncertain: true
-    uncertain_note: "Nicht geprüft, Koordinate fehlt."
-    sources: ["https://campendium.com/morro-strand-rv-park"]
-    inventory_ids: []
-
-  - id: cc-morro-rock
-    name: "Morro Rock und Embarcadero im letzten Licht"
-    kind: viewpoint
-    town: "Morro Bay, CA"
-    lat: 35.36967
-    lon: -120.86770
-    coord_source: "osm"
-    summary: "Der 176 m hohe Vulkanfelsen am Hafeneingang, Spaziergang am Strand und am Embarcadero. Im Hafen schwimmen oft Seeotter."
-    details: "Kostenlose Parkplätze am Morro Rock (Straße zur Felsbasis), mit 25 ft meist gut machbar, Dezember ruhig. Besteigen ist verboten (Falkenschutz). Seeotter liegen im Hafen im Seetang nahe den Dockanlagen am Embarcadero und im Tidelands Park. Sonnenuntergang um 16:55, also ab 16 Uhr dort sein. Gute Kombination: Spaziergang um 15:30, danach Essen am Embarcadero."
-    url: "https://en.wikipedia.org/wiki/Morro_Rock"
-    booking: none
-    rv_fit: ok
-    duration: "1–2 h"
-    booking_needed: false
-    best_time: "16–17 Uhr"
-    suggested_dates: ["2026-12-30"]
-    tags: [aussicht, sonnenuntergang, tiere, kostenlos]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://en.wikipedia.org/wiki/Morro_Rock"]
-    inventory_ids: [cc-morro-rock]
-
-  - id: cc-morro-kajak
-    name: "Kajak zu den Seeottern in der Morro Bay"
-    kind: tour
-    town: "Morro Bay, CA"
-    lat: 35.3700
-    lon: -120.8570
-    coord_source: "estimate"
-    summary: "Kajak mieten oder mit Guide in der geschützten Bucht, Seeotter und Seehunde auf Armlänge."
-    details: "Anbieter laut Verzeichnissen: Rock Kayak, Kayak Horizons, Sub Sea Tours and Kayaks, Wild Heart Coastal Adventures. Preise (Drittbuchungsportal): Einzelkajak ab ca. 31 USD, Tandem ca. 37 USD, geführte Seeotter-Tour ca. 84–85 USD pro Kajak (S) nicht beim Anbieter geprüft. Gezeiten: bei ablaufendem Wasser ist der Rückweg gegen den Strom, deshalb mit auflaufender Flut starten; Wind wird nachmittags stärker, also morgens fahren. Wasser im Dezember kalt, Jacke und Wechselsachen mitnehmen."
-    url: "https://www.morrobay.org/directory/sub-sea-tours-kayaks/"
-    booking: website
-    rv_fit: ok
-    duration: "1,5–2 h"
-    cost: "ca. 31 USD (Einzel) bis ca. 85 USD (geführt) p. P. (S)"
-    booking_needed: true
-    best_time: "Vormittag bei auflaufender Flut"
-    suggested_dates: ["2026-12-30"]
-    tags: [tiere, tour]
-    uncertain: true
-    uncertain_note: "Preise und Dezember-Öffnungszeiten der Anbieter nicht bestätigt, Gezeitenzeiten am Tag selbst bei NOAA prüfen."
-    sources: ["https://www.greetwell.com/us/direct/morro-bay-single-kayak-rental", "https://www.morrobay.org/directory/sub-sea-tours-kayaks/"]
-    inventory_ids: [cc-morro-kajak]
-
-  - id: cc-montana-de-oro-trails
-    name: "Montaña de Oro: Bluff Trail und Valencia Peak"
-    kind: activity
-    town: "Los Osos, CA"
-    lat: 35.2748
-    lon: -120.8890
-    coord_source: "estimate"
-    summary: "Steilküste mit Klippenpfad, dazu ein Gipfel mit Blick über Morro Bay bis zum Meer. Der Park ist die schönste Küstenwanderung der Gegend."
-    details: "Bluff Trail: flacher Klippenweg ab Spooner's Cove, lang genug, um einen Teil zu laufen (Länge je nach Abschnitt, (S) nicht geprüft). Valencia Peak: der Gipfel ist 1.347 ft (ca. 410 m) hoch, Rundweg ca. 6–7 km und rund 400 Hm, 3 h. Am 7.12. ist Spooner's Cove wegen Brandung geschlossen, Coralina Cove dauerhaft zu. Am 1.1. gibt es ein Event am Valencia Peak (Neujahrsaufstieg). Parken am Spooner's Cove mit 25 ft möglich, voll am Wochenende. Tagesgebühr (S) nicht geprüft."
-    url: "https://www.parks.ca.gov/?page_id=592"
-    booking: none
-    rv_fit: knapp
-    duration: "3–4 h"
-    distance_km: 7
-    elevation_m: 410
-    booking_needed: false
-    best_time: "Vormittag"
-    suggested_dates: ["2026-12-31"]
-    tags: [wanderung, aussicht]
-    uncertain: true
-    uncertain_note: "Spooner's Cove am 7.12. wegen Brandung gesperrt, Weglänge Bluff Trail nicht geprüft."
-    sources: ["https://www.parks.ca.gov/?page_id=592"]
-    inventory_ids: [cc-montana-de-oro]
-
-  - id: cc-spooners-cove
-    name: "Spooner's Cove"
-    kind: viewpoint
-    town: "Los Osos, CA"
-    lat: 35.2748
-    lon: -120.8890
-    coord_source: "estimate"
-    summary: "Kleine Bucht mit Strand, Startpunkt der Wege in Montaña de Oro."
-    details: "Am 7.12. wegen Brandung gesperrt (Park prüft täglich neu). Hunde an der Leine erlaubt. Als Fotostopp nur, wenn offen."
-    url: "https://www.parks.ca.gov/?page_id=592"
-    booking: none
-    rv_fit: knapp
-    duration: "30–60 min"
-    booking_needed: false
-    suggested_dates: ["2026-12-31"]
-    tags: [strand, aussicht]
-    uncertain: true
-    uncertain_note: "Sperrung wegen Brandung."
-    sources: ["https://www.parks.ca.gov/?page_id=592"]
-    inventory_ids: []
-
-  # ---------- Cayucos, Cambria, San Simeon ----------
-  - id: cc-san-simeon-creek
-    name: "San Simeon Creek Campground (Hearst San Simeon SP)"
-    kind: camp
-    camp_type: state
-    town: "Cambria, CA"
-    lat: 35.59438
-    lon: -121.11705
-    coord_source: nominatim
-    summary: "Staatlicher Platz direkt an der Küste mit Dump-Station, Wasser und Duschen, ohne Strom. 134 Plätze."
-    details: "Max. 35 ft. Sanitär- und Wasserstation am Platz (Automat, Gebühr (S) für Nichtgäste ca. 5 USD laut Nutzern). Stand 7.12.: Teilsperrung einzelner Bereiche, bestehende und neue Buchungen werden auf andere Plätze umgelegt. Pier und unterer Hearst-Beach-Parkplatz sind wegen Brandung geschlossen. Preis (S) nicht geprüft. Gute Basis für Hearst Castle (10 Min) und Piedras Blancas."
-    url: "https://www.parks.ca.gov/?page_id=590"
-    booking_url: "https://www.reservecalifornia.com/park/713"
-    booking: reservecalifornia
-    rc_place_id: 713
-    rv_max_ft: 35
-    rv_fit: ok
-    hookups: "keine"
-    water: true
-    dump: true
-    showers: true
-    price: "(S) nicht geprüft"
-    phone: "+1 805-927-2035"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-31", "2026-12-30"]
-    tags: [strand, rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.12. bis 1.1. in Creek Upper (1–35) und Lower (36–115), ohne Anschlüsse, heiße Duschen. Am 7.12. war der Platz teilgesperrt, ReserveCalifornia zeigt aktuell freie Plätze."
-    sources: ["https://www.parks.ca.gov/?page_id=590", "https://campflare.com/campground/rc-713-787"]
-    inventory_ids: [cc-morro-camping]
-
-  - id: cc-washburn
-    name: "Washburn Campground (Hearst San Simeon SP)"
-    kind: camp
-    camp_type: state
-    town: "Cambria, CA"
-    lat: 35.59486
-    lon: -121.11112
-    coord_source: "official"
-    summary: "Einfacher Platz auf der Hügelseite, 68 Plätze, nur Chemie-Toiletten, ca. 1,6 km vom Strand."
-    details: "Max. 35 ft laut Park (keine Durchfahrplätze). Kein Strom, keine Duschen, Wasserstellen am Platz. Dump und Duschen am San Simeon Creek (Zufahrt nur über dessen Eingang). Preis ca. 20 USD. Im Winter reservierbar, März bis September nur mit Reservierung."
-    url: "https://www.parks.ca.gov/?page_id=590"
-    booking_url: "https://www.reservecalifornia.com/park/713"
-    booking: reservecalifornia
-    rc_place_id: 713
-    rv_max_ft: 35
-    rv_fit: ok
-    hookups: "keine"
-    water: true
-    dump: false
-    showers: false
-    price: "ca. 20 USD/Nacht"
-    phone: "+1 805-927-2035"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: ["2026-12-31", "2026-12-30"]
-    tags: [rv-tipp, sterne]
-    uncertain: true
-    uncertain_note: "(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12., am 31.12. und 1.1. nicht mehr. Ohne Strom und Duschen, Wasser am Platz."
-    sources: ["https://www.parks.ca.gov/?page_id=590", "https://campflare.com/campground/rc-713-787"]
-    inventory_ids: [cc-morro-camping]
-
-  - id: cc-moonstone-beach
-    name: "Moonstone Beach Cambria"
-    kind: viewpoint
-    town: "Cambria, CA"
-    lat: 35.57491
-    lon: -121.11370
-    coord_source: "osm"
-    summary: "Strandpromenade mit Holzsteg an der Moonstone Beach Drive, Treibholz, Steine, Brandung."
-    details: "Stand 7.12. sind einzelne Strandzugänge wegen hoher Brandung vorübergehend geschlossen. Parkplätze an der Straße, mit 25 ft machbar, voll am Wochenende. Kurzer Stopp, 30–60 Minuten. Abends Cambria Main Street für Essen."
-    url: "https://www.parks.ca.gov/?page_id=590"
-    booking: none
-    rv_fit: knapp
-    duration: "30–60 min"
-    booking_needed: false
-    suggested_dates: ["2026-12-31"]
-    tags: [strand, aussicht, kostenlos]
-    uncertain: true
-    uncertain_note: "Zugänge teils gesperrt."
-    sources: ["https://www.parks.ca.gov/?page_id=590"]
-    inventory_ids: []
-
-  - id: cc-piedras-blancas
-    name: "Piedras Blancas See-Elefanten"
-    kind: viewpoint
-    town: "San Simeon, CA"
-    lat: 35.6610
-    lon: -121.2840
-    coord_source: "estimate"
-    summary: "Kolonie am Highway 1, 7 km nördlich von Hearst Castle. Kostenloser Steg, im Dezember und Januar werden die Jungen geboren."
-    details: "Der Aussichtspunkt ist täglich und kostenlos offen, 4,5 Meilen nördlich von Hearst Castle am Highway 1, mit barrierefreien Stegen. Geburten von Mitte Dezember bis Anfang Februar, Januar ist der Höhepunkt, 2026 wurden rund 4.000 Jungen erwartet. Docents sind meist vor Ort (Zeiten (S) nicht gefunden). Geführte Touren gab es 2026 nur im Februar (13 USD p. P.), im Dezember keine. Wohnmobilparkplatz (S) nicht geprüft, das Gelände hat einen großen Parkplatz am Highway."
-    url: "https://www.parks.ca.gov/?page_id=31187"
-    booking: none
-    rv_fit: unklar
-    duration: "45–60 min"
-    booking_needed: false
-    best_time: "Vormittag, Weibchen und Junge am Strand"
-    suggested_dates: ["2026-12-31"]
-    tags: [tiere, kostenlos]
-    uncertain: true
-    uncertain_note: "Koordinate geschätzt, Parkplatzgröße nicht geprüft."
-    sources: ["https://www.parks.ca.gov/?page_id=31187", "https://www.kcbx.org/central-coast-news/2026-01-05/elephant-seal-birthing-mating-season-underway-at-san-simeon-beaches"]
-    inventory_ids: [cc-piedras-blancas]
-
-  - id: cc-hearst-castle
-    name: "Hearst Castle"
-    kind: tour
-    town: "San Simeon, CA"
-    lat: 35.68528
-    lon: -121.16778
-    coord_source: "wikipedia"
-    summary: "Landsitz mit Führungen über einen Shuttle, die einzige echte Regenoption der Küste. 1.1. geschlossen."
-    details: "Standardtour 70 Minuten, 25 Minuten vorher da sein, Shuttle 15 Minuten. Preise inkl. 5,50 USD Gebühr: Grand Rooms, Upstairs Suites, Cottages 35 USD Erwachsene, Kinder 18 USD. Holiday Twilight Tour (Abend, bis Ende Dezember) 40 USD. Buchung bis 60 Tage im Voraus auf hearstcastle.org oder +1 800-444-4445, Änderung bis 1 h vorher. Zu an Thanksgiving, 25.12. und 1.1. Großer Parkplatz für Wohnmobile am Besucherzentrum. Starts ab 9 Uhr."
-    url: "https://hearstcastle.org/reserve/ticket-information/"
-    booking_url: "https://hearstcastle.org/reserve/ticket-information/"
-    booking: tour
-    rv_fit: ok
-    duration: "2–3 h inkl. Shuttle"
-    cost: "35 USD p. P. (Erwachsene), 18 USD Kinder 5–12"
-    booking_needed: true
-    closed_dates: ["2026-12-25", "2027-01-01"]
-    suggested_dates: ["2026-12-30", "2026-12-31"]
-    tags: [kultur, regen, tour]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://hearstcastle.org/reserve/ticket-information/", "https://hearstcastle.org/plan/faqs/"]
-    inventory_ids: [cc-hearst-castle]
-
-  - id: cc-cambria-tanken
-    name: "Tanken und Einkaufen: Morro Bay und Cambria"
-    kind: supply
-    town: "Morro Bay / Cambria, CA"
-    lat: 35.38005
-    lon: -120.85447
-    coord_source: "osm"
-    summary: "Letzte Möglichkeit zum Volltanken und Einkaufen vor Big Sur, wo Sprit und Lebensmittel knapp und teuer sind."
-    details: "In Morro Bay gibt es eine Chevron-Tankstelle an der Main Street (Koordinate hier) und Supermärkte im Ort. Cambria hat ebenfalls Tankstellen, Lebensmittelgeschäfte und nach Verzeichnissen Propan, Details nicht geprüft (S). Dump: Morro Bay State Park und San Simeon Creek. Propan: Cambria (S), Los Osos/Morro Bay nicht gefunden, notfalls in San Luis Obispo suchen. Tank voll, Wasser voll, Einkauf für 2 Tage vor Big Sur."
-    url: "https://campendium.com/morro-bay-state-park"
-    booking: none
-    rv_fit: ok
-    duration: "1 h"
-    booking_needed: false
-    suggested_dates: ["2026-12-31"]
-    tags: [versorgung, rv-tipp]
-    uncertain: true
-    uncertain_note: "Läden und Propan nicht einzeln geprüft."
-    sources: ["https://deeparrival.com/destinations/morro-bay-rv-parks-campgrounds-guide/", "https://www.sanidumps.com/california-cambria-rv-dumpsite"]
-    inventory_ids: [cc-cambria-tanken]
-
-  - id: cc-dump-pismo
-    name: "Dump-Station Pismo North Beach (10 USD)"
-    kind: dump
-    town: "Pismo Beach, CA"
-    lat: 35.13081
-    lon: -120.63496
-    coord_source: "official"
-    summary: "Dump-Station im Eingangsbereich des North Beach Campgrounds."
-    details: "10 USD, nur Kreditkarte, kein Bargeld. Alternative: Le Sage Drive nahe Grand Avenue am Oceano Dunes Eingang (ebenfalls 10 USD)."
-    url: "https://www.parks.ca.gov/?page_id=595"
-    booking: none
-    booking_needed: false
-    tags: [versorgung]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.parks.ca.gov/?page_id=595"]
-    inventory_ids: []
-
-  - id: cc-sequoia-grant-grove
-    name: "Sequoia / Kings Canyon: Grant Grove (Joker)"
-    kind: activity
-    town: "Grant Grove, CA"
-    lat: 36.7488
-    lon: -118.9709
-    coord_source: "wikipedia"
-    summary: "Mammutbäume im Schnee, aber 5,5–6 h Fahrt von LA und mit dem Wohnmobil im Winter wenig Spielraum. Eher nicht."
-    details: "Straßenlage am 7.12.: Highway 180 vom Big Stump Eingang bis Hume Lake Road offen (kann bei Schnee zu sein), Highway 180 nach Cedar Grove im Winter zu. Generals Highway ab Hospital Rock offen, aber Wohnmobile über 22 ft werden abgeraten und alle Fahrzeuge müssen Schneeketten dabeihaben (Schneeausrüstung auf Teilen des Highways verpflichtend). Für 25 ft nur über Highway 180 und Big Stump nach Grant Grove, General Grant Tree und Grant Tree Road sind offen. Crescent Meadow und Moro Rock für Autos zu. Eintritt 35 USD pro Fahrzeug plus 100 USD pro Person Zuschlag für Nicht-US-Bürger ab 16 (Jahrespass 250 USD deckt den Zuschlag ab). Kein Bargeld. Kosten: ca. 1,5 Tage Küste, Santa Barbara, Pismo und Montaña de Oro fallen weg. Ehrliche Bewertung: nur bei gutem Wetter, Mietvertrag mit Ketten, sonst lassen. Straßenstand täglich: +1 559-565-3341."
-    url: "https://www.nps.gov/seki/planyourvisit/road-conditions.htm"
-    booking: none
-    rv_fit: knapp
-    duration: "ganzer Tag"
-    cost: "35 USD pro Fahrzeug plus 100 USD p. P. Zuschlag (Nicht-US-Bürger)"
-    booking_needed: false
-    suggested_dates: ["2026-12-29"]
-    tags: [joker, redwoods, wanderung]
-    uncertain: true
-    uncertain_note: "Straßenlage ändert sich mit Schnee täglich; Mietvertrag zu Ketten klären."
-    sources: ["https://www.nps.gov/seki/planyourvisit/road-conditions.htm", "https://www.nps.gov/seki/planyourvisit/fees.htm", "https://www.nps.gov/seki/planyourvisit/vehicle-restrictions.htm"]
-    inventory_ids: [cc-sequoia-optional]
-    status: "gestrichen"
-    status_note: "Ab 28.12. nicht mehr machbar: kein Start in LA, ab Santa Barbara über 5 h Fahrt, Winter mit Ketten. Nur als Reserve im Datenbestand."
-
-  - id: cc-essen-kueste
-    name: "Günstig essen mit Cola-Refill: Santa Barbara bis Morro Bay"
-    kind: "food"
-    town: "San Luis Obispo, CA"
-    lat: 35.25204
-    lon: -120.69063
-    coord_source: "official"
-    summary: "Costco-Foodcourt und In-N-Out sind die günstigsten Stopps an der Küste, beide mit Getränke-Refill."
-    details: "Costco San Luis Obispo (1540 Froom Ranch Way), Costco Santa Maria und Costco Goleta haben einen Foodcourt, Hot Dog mit Getränk ca. 1,50 USD (S), Refill am Spender. Ob ohne Mitgliedskarte gegessen werden darf, siehe Costco-Hinweis in der App. Öffnungszeiten laut Costco: 31.12. nur 10–18 Uhr, 1.1. zu. In-N-Out gibt es in San Luis Obispo und Santa Maria (Filiale vor Ort in der Karten-App suchen), Getränke im Restaurant mit Gratis-Refill. In-N-Out ist an Weihnachten zu und an Neujahr meist mit leicht verkürzten Zeiten offen (S, Zeiten pro Filiale prüfen). Beide Ketten sind Wohnmobil-tauglich zu parken: Costco am Rand des Parkplatzes, In-N-Out nur mit Platz am Randstreifen (S)."
-    booking_url: null
-    booking: "none"
-    rv_fit: "knapp"
-    price: "ca. 6–12 USD p. P."
-    season: "Costco 31.12. 10–18 Uhr, 1.1. zu"
-    closed_dates: ["2027-01-01"]
-    tags: ["essen"]
-    uncertain: true
-    uncertain_note: "(S) Preise und Feiertagszeiten pro Filiale nicht einzeln geprüft."
-    url: "https://www.costco.com/w/-/ca/san-luis-obispo/741"
-    sources: ["https://www.costco.com/w/-/ca/san-luis-obispo/741", "https://www.aol.com/articles/n-open-years-eve-years-121000104.html"]
-    inventory_ids: []
-
+- id: cc-carpinteria-sb
+  name: Carpinteria State Beach Campground
+  kind: camp
+  camp_type: state
+  town: Carpinteria, CA
+  lat: 34.39042
+  lon: -119.51851
+  coord_source: wikipedia
+  summary: Staatlicher Strandcampingplatz 20 Autominuten vor Santa Barbara, mit Dump-Station und Vollanschluss in
+    der Santa-Rosa-Schleife.
+  details: Nur die Santa-Rosa-Schleife hat Vollanschluss (Wasser, 30 A, Abwasser), die Plätze dort sind 21–30 ft
+    lang. San Miguel hat bei Plätzen 420–446 Wasser und Strom, Anacapa und Santa Cruz keinen Anschluss. Für 25–26
+    ft unbedingt in ReserveCalifornia die Länge des einzelnen Platzes prüfen. Stand 7.12. zeigt die Parkseite Plätze
+    für Mitte Dezember als frei, für 28.–30.12. ist es eine Stichprobe wert. Aufenthalt max. 15 Nächte am Stück
+    im Winter. Wegen Wartung sind alle Schleifen vom 15.2. bis 13.3.2027 zu, das betrifft euch nicht.
+  url: https://www.parks.ca.gov/?page_id=599
+  booking_url: https://www.reservecalifornia.com/park/6
+  booking: reservecalifornia
+  rc_place_id: 6
+  rv_max_ft: 30
+  rv_fit: knapp
+  hookups: 'Santa Rosa: Wasser, 30 A, Abwasser; San Miguel teils Wasser und Strom; Rest keine'
+  water: true
+  dump: true
+  showers: true
+  price: (S) Preis in ReserveCalifornia prüfen; Vollanschluss ist die teuerste Kategorie, Zusatzfahrzeug 10 USD/Nacht
+  phone: +1 805-566-2494
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-28'
+  - '2026-12-29'
+  tags:
+  - strand
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei vom 28.12. bis 1.1. (28.–31.12. Santa
+    Rosa Loop 301–380 und San Miguel 401–460, am 1.1. nur Santa Rosa). Preis und Anschlusstyp je Platz erst im Buchungsvorgang
+    sichtbar. Santa Rosa hat Wasser, 30 A und Abwasser.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=599
+  - https://www.parks.ca.gov/?page_id=30711
+  - https://campflare.com/campground/carpinteria-sb-campground-californiastateparks-357
+  inventory_ids:
+  - cc-santa-barbara
+- id: cc-el-capitan-sb
+  name: El Capitán State Beach Campground
+  kind: camp
+  camp_type: state
+  town: Goleta, CA (Gaviota-Küste)
+  lat: 34.4617
+  lon: -120.02632
+  coord_source: official
+  summary: Strandcamping unter Eukalyptus und Sykomoren, 30 Autominuten westlich von Santa Barbara. Von 1.12. bis
+    30.3. ganz ohne Reservierung.
+  details: 'Laut Parkseite (Stand 7.12.) ist der ganze Park vom 1.12.26 bis 30.3.27 offen nach dem Prinzip „wer
+    zuerst kommt“, keine Reservierung möglich. Keine Anschlüsse, die Dump-Station gibt es nicht mehr. Länge: offizielle
+    und Campflare-Daten nennen 30 ft für Wohnmobile in den meisten Schleifen (eine Drittquelle sagt 42 ft). Für
+    25–26 ft ist das knapp. Ankunft möglichst vormittags, in der Feiertagswoche füllt sich der Platz mittags. Frischwasser
+    an Zapfstellen.'
+  url: https://www.parks.ca.gov/?page_id=601
+  booking_url: https://www.reservecalifornia.com/park/8
+  booking: fcfs
+  rc_place_id: 8
+  rv_max_ft: 30
+  rv_fit: knapp
+  hookups: keine
+  water: true
+  dump: false
+  showers: true
+  price: ab ca. 45 USD/Nacht (S), Campflare
+  phone: +1 805-968-1033
+  season: ganzjährig, 1.12.–30.3. nur FCFS
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: false
+  best_time: bis 12 Uhr ankommen
+  suggested_dates:
+  - '2026-12-28'
+  - '2026-12-29'
+  tags:
+  - strand
+  - rv-tipp
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): keine buchbaren Plätze, im Winter nur ohne
+    Reservierung (FCFS). Mit 25 ft an der Grenze von 30 ft, Ankunft vor Mittag, sonst Carpinteria.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=601
+  - https://campflare.com/campground/rc-8-379
+  inventory_ids:
+  - cc-santa-barbara
+- id: cc-refugio-sb
+  name: Refugio State Beach Campground
+  kind: camp
+  camp_type: state
+  town: Goleta, CA (Gaviota-Küste)
+  lat: 34.46432
+  lon: -120.07058
+  coord_source: official
+  summary: Palmengesäumter Strand mit Zeltwiese und Stellplätzen, 40 Autominuten westlich von Santa Barbara. Im
+    Winter nur FCFS.
+  details: 'Parkseite: 66 Plätze plus 3 Gruppenplätze. Von 1.12. bis 31.3. sind die normalen Plätze nur ohne Reservierung
+    zu bekommen. Keine Anschlüsse. Maximale Länge laut Staat 30 ft (einige Drittseiten sagen 35 ft), für 25–26 ft
+    knapp. Ältere Drittseiten melden eine Sperrung nach Sturmschäden, die Parkseite führt den Platz im Dezember
+    2026 wieder als offen, vor der Fahrt anrufen. Dump-Station gibt es nicht.'
+  url: https://www.parks.ca.gov/?page_id=603
+  booking_url: https://www.reservecalifornia.com/park/699
+  booking: fcfs
+  rc_place_id: 699
+  rv_max_ft: 30
+  rv_fit: knapp
+  hookups: keine
+  water: true
+  dump: false
+  showers: true
+  price: (S) in ReserveCalifornia prüfen
+  phone: +1 805-968-1033
+  season: ganzjährig, 1.12.–31.3. nur FCFS
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: false
+  best_time: bis 12 Uhr ankommen
+  suggested_dates:
+  - '2026-12-28'
+  - '2026-12-29'
+  tags:
+  - strand
+  - rv-tipp
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): keine buchbaren Plätze, im Winter nur ohne
+    Reservierung (FCFS). Ankunft vor Mittag, Rückfall Carpinteria.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=603
+  - https://www.parks.ca.gov/?page_id=31742
+  - https://campflare.com/campground/refugio-campground-californiastateparks-177
+  inventory_ids:
+  - cc-santa-barbara
+- id: cc-gaviota-sp
+  name: Gaviota State Park Campground (im Winter zu)
+  kind: camp
+  camp_type: state
+  town: Gaviota, CA
+  lat: 34.47243
+  lon: -120.22849
+  coord_source: official
+  summary: Der Campingplatz ist vom 1.10.2026 bis 1.4.2027 geschlossen. Ihr könnt dort im Dezember nicht übernachten.
+  details: Die Tagesbesucherzone ist wieder offen (10 USD pro Fahrzeug, 7 Uhr bis Sonnenuntergang). Der Campground
+    mit maximal 24 ft Fahrzeuglänge wäre ohnehin zu kurz für euer Wohnmobil. Der Gaviota Pier ist wegen Sturmschäden
+    gesperrt, ein Wiedereröffnungstermin ist nicht bestätigt.
+  url: https://www.parks.ca.gov/?page_id=606
+  booking_url: https://www.reservecalifornia.com/park/646
+  booking: reservecalifornia
+  rc_place_id: 646
+  rv_max_ft: 24
+  rv_fit: nein
+  hookups: keine
+  water: null
+  dump: false
+  showers: null
+  price: 'Campflare: 10–45 USD, im Winter nicht buchbar'
+  phone: +1 805-968-1033
+  season: 1.4.–30.9.; im Winter geschlossen
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: false
+  tags:
+  - strand
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.parks.ca.gov/?page_id=606
+  - https://campflare.com/campground/gaviota-sp-campground-californiastateparks-175
+  inventory_ids:
+  - cc-gaviota
+  status: geschlossen
+  status_note: Campingplatz laut Staatspark bis 1.4.2027 zu, am 22.12. keine Plätze in ReserveCalifornia.
+- id: cc-sb-sunrise-rv
+  name: Santa Barbara Sunrise RV Park
+  kind: camp
+  camp_type: private
+  town: Santa Barbara, CA
+  lat: 34.42181
+  lon: -119.66664
+  coord_source: official
+  summary: Kleiner privater Platz mit Vollanschluss an der US-101, zu Fuß etwa 20 Minuten zum Strand, mit dem Fahrrad
+    nah an der Innenstadt.
+  details: 516 South Salinas Street. 30/50 A, Wasser, Abwasser, rund 31 Plätze, davon wenige Durchfahrplätze. Listings
+    nennen 45–47 ft Maximum, aber enge Plätze, mit 25–26 ft kein Problem. Preis laut Verzeichnis 60–70 USD, Nutzer
+    berichten 70–80 USD. In der Feiertagswoche vorher anrufen, Stand 7.12. nicht geprüft. Straßenlärm von der 101.
+  url: https://www.santabarbararv.com
+  booking_url: https://www.santabarbararv.com
+  booking: phone
+  rc_place_id: null
+  rv_max_ft: 45
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: null
+  price: ca. 60–80 USD/Nacht (S)
+  phone: +1 805-966-9954
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-28'
+  tags:
+  - rv-tipp
+  - stadt
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Kein öffentliches Buchungssystem gefunden, Verfügbarkeit am 22.12. nicht prüfbar. Telefonisch
+    fragen (+1 805-966-9954), Silvester-Zuschlag oder Mindestaufenthalt möglich.
+  sources:
+  - https://santabarbaraca.com/businesses/santa-barbara-sunrise-rv-park/
+  - https://roverpass.com/c/sunrise-rv-park-santa-barbara-ca
+  inventory_ids:
+  - cc-santa-barbara
+- id: cc-santa-barbara-stadt
+  name: 'Santa Barbara: Stearns Wharf, Mission, Funk Zone'
+  kind: activity
+  town: Santa Barbara, CA
+  lat: 34.40995
+  lon: -119.6858
+  coord_source: osm
+  summary: 'Kurzbesuch in Santa Barbara, wenn ihr Zeit habt: Pier, Altstadt und Mission. Mit dem Wohnmobil nur an
+    wenigen Stellen sinnvoll parkbar.'
+  details: 'Auf Stearns Wharf dürfen keine Fahrzeuge über 20 ft, die Wharf-Parkplatz-Liste hat 0 Wohnmobilplätze.
+    Der Garden Street Lot der Stadt hat 6 Plätze für Wohnmobile (gelb markiert). Das Hafengebiet kennt Stellplätze
+    für Übergrößen bis 33 ft (6 USD/Stunde, max. 36 USD/Tag, Stand Fee-Liste 2024). Beste Lösung: Wohnmobil im Sunrise
+    RV Park oder Garden Street abstellen, Funk Zone und Wharf zu Fuß (ca. 1,5 km), Mission Santa Barbara liegt 4
+    km nördlich der Innenstadt und hat eigene Parkplätze (Höhe und RV (S) nicht geprüft). Wer nur durchfährt: 101
+    direkt am Meer, kein Stopp nötig.'
+  url: https://santabarbaraca.gov/node/1846
+  booking: none
+  rv_fit: knapp
+  duration: 2–3 h
+  booking_needed: false
+  best_time: Vormittag
+  suggested_dates:
+  - '2026-12-28'
+  - '2026-12-29'
+  tags:
+  - stadt
+  - kultur
+  - essen
+  uncertain: true
+  uncertain_note: Parkgebühren und Höhenbegrenzungen der Hafenparkplätze nicht bestätigt, Waterfront Dept. (805)
+    564-5531.
+  sources:
+  - https://santabarbaraca.gov/sites/default/files/documents/Waterfront/Parking%20Lots/Stearns%20Wharf%20Parking%20Lot.pdf
+  - https://santabarbaraca.gov/sites/default/files/documents/Waterfront/Parking Lots/Garden Street Parking Lot.pdf
+  inventory_ids:
+  - cc-santa-barbara
+- id: cc-gaviota-kueste
+  name: Gaviota-Küste, Fotostopp
+  kind: viewpoint
+  town: Gaviota, CA
+  lat: 34.47243
+  lon: -120.22849
+  coord_source: official
+  summary: Unverbaute Küste zwischen Santa Barbara und Point Conception. Der Fotostopp lohnt sich an der Küste bei
+    Refugio und El Capitán oder im Gaviota-Tagesbereich.
+  details: Der Gaviota-Tagesbereich ist offen (7 Uhr bis Sonnenuntergang, 10 USD pro Fahrzeug). Der Pier ist gesperrt.
+    Auf der Fahrt nach Norden liegt die 101 hier landeinwärts, Meerblick gibt es von den Abfahrten zu den State
+    Beaches. In Buellton laufen ab 7.12. Fahrbahnarbeiten auf der US-101, plant Verzögerungen ein.
+  url: https://www.parks.ca.gov/?page_id=606
+  booking: none
+  rv_fit: ok
+  duration: 30–45 min
+  booking_needed: false
+  best_time: Morgen
+  suggested_dates:
+  - '2026-12-29'
+  - '2026-12-30'
+  tags:
+  - aussicht
+  - strand
+  - kostenlos
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.parks.ca.gov/?page_id=606
+  - https://dot.ca.gov/caltrans-near-me/district-5/d5-news
+  inventory_ids:
+  - cc-gaviota
+- id: cc-solvang-lompoc
+  name: Solvang und Lompoc (Regenoption)
+  kind: activity
+  town: Solvang, CA
+  lat: 34.59389
+  lon: -120.13972
+  coord_source: wikipedia
+  summary: Dänisch geprägte Kleinstadt mit Bäckereien und Läden, 30 Minuten von der 101 abseits. Daneben die Mission
+    La Purísima bei Lompoc.
+  details: Von Buellton sind es etwa 10 Minuten nach Solvang über die SR-246. Innenstadt zu Fuß, Wohnmobil in den
+    Seitenstraßen oder an den Parkplätzen am Rand abstellen (Länge 25 ft, Plätze begrenzt in der Feiertagswoche).
+    La Purísima Mission State Historic Park liegt 25 Autominuten westlich bei Lompoc, mit Gärten und Gebäuden aus
+    den 1820ern. Öffnungszeiten und Eintritt (S) nicht geprüft. Sinnvoll als Regentag auf der Fahrt von LA nach
+    Pismo, kostet etwa 2–3 h mehr.
+  url: https://www.parks.ca.gov/?page_id=597
+  booking: none
+  rv_fit: knapp
+  duration: 3–4 h
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-28'
+  - '2026-12-30'
+  tags:
+  - regen
+  - kultur
+  - essen
+  uncertain: true
+  uncertain_note: Öffnungszeiten La Purísima und Parken in Solvang nicht geprüft.
+  sources:
+  - https://en.wikipedia.org/wiki/Solvang,_California
+  - https://en.wikipedia.org/wiki/La_Pur%C3%ADsima_Mission
+  inventory_ids:
+  - cc-gaviota
+- id: cc-pismo-north-beach
+  name: Pismo State Beach North Beach Campground
+  kind: camp
+  camp_type: state
+  town: Pismo Beach, CA
+  lat: 35.13081
+  lon: -120.63496
+  coord_source: official
+  summary: Staatlicher Platz am Strand direkt neben dem Monarch Grove. Keine Anschlüsse, aber mit Dump-Station am
+    Eingang.
+  details: Laut Parkseite gibt es keine Hookup-Plätze. Maximal 36 ft Wohnmobil (31 ft Anhänger), 2 Fahrzeuge je
+    Platz. Dump 10 USD, nur Kreditkarte, am Platzeingang. Buchung über ReserveCalifornia bis 48 h vor Anreise, sechs
+    Monate im Voraus. Parkseite meldet Stand 7.12. keine Sperrungen. Duschen mit Münzen. Für die Feiertagswoche
+    ist Reservierung wahrscheinlich nötig, dann Plätze selbst prüfen. Der Monarch Grove ist zu Fuß erreichbar.
+  url: https://www.parks.ca.gov/?page_id=595
+  booking_url: https://www.reservecalifornia.com/park/691
+  booking: reservecalifornia
+  rc_place_id: 691
+  rv_max_ft: 36
+  rv_fit: ok
+  hookups: keine
+  water: true
+  dump: true
+  showers: true
+  price: ab ca. 25 USD/Nacht (Campflare), (S)
+  phone: +1 805-473-7220
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-29'
+  - '2026-12-30'
+  tags:
+  - strand
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12. (North Beach und Oceano Camp),
+    31.12. nur Oceano Camp (Sites 1–42), 1.1. nur North Beach. Ohne Strom, heiße Duschen.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=595
+  - https://campflare.com/campground/pismo-sb-north-beach-campground-californiastateparks-615
+  inventory_ids:
+  - cc-pismo-monarch
+- id: cc-oceano-cg
+  name: Pismo State Beach Oceano Campground
+  kind: camp
+  camp_type: state
+  town: Oceano, CA
+  lat: 35.109
+  lon: -120.62725
+  coord_source: osm
+  summary: Der Platz mit Anschlussplätzen im Pismo State Beach, nahe am Besucherzentrum und am Oceano-Dunes-Zugang.
+  details: Laut Parkseite hat Oceano Plätze mit Hookup für Wohnmobile, maximal 36 ft. Preise und genaue Anschlussart
+    (Strom/Wasser) nicht geprüft. Reservierung über ReserveCalifornia. Zum Strand und Dunes etwa 5 Minuten. Dump-Station
+    am Platz North Beach oder an der Le Sage Drive.
+  url: https://www.parks.ca.gov/?page_id=595
+  booking_url: https://www.reservecalifornia.com
+  booking: reservecalifornia
+  rc_place_id: null
+  rv_max_ft: 36
+  rv_fit: ok
+  hookups: Plätze mit Hookup (Art (S) unklar)
+  water: true
+  dump: null
+  showers: null
+  price: (S) nicht geprüft
+  phone: +1 805-473-7220
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-29'
+  - '2026-12-30'
+  tags:
+  - strand
+  - rv-tipp
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): gleicher Staatspark wie North Beach (Pismo
+    SB). Frei 28.–30.12. in Sites 1–42 und 43–82, am 31.12. nur Sites 1–42. Anschlüsse je Platz im Buchungsvorgang
+    prüfen.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=595
+  inventory_ids:
+  - cc-pismo-monarch
+- id: cc-pismo-coast-village
+  name: Pismo Coast Village RV Resort
+  kind: camp
+  camp_type: private
+  town: Pismo Beach, CA
+  lat: 35.1318
+  lon: -120.6355
+  coord_source: estimate
+  summary: Großer privater Resortplatz mit 400 Vollanschlussplätzen an der Dolliver Street, zu Fuß etwa 15 Minuten
+    zum Strand.
+  details: 165 S Dolliver St. Rund 400 Plätze mit 30/50 A, Wasser, Abwasser. Max. 40 ft (AAA, RVezy). Nutzerpreise
+    101–125 USD (2025), (S) Feiertagszuschlag und Mindestaufenthalt nicht bestätigt. Vorab anrufen oder auf der
+    Resort-Seite buchen. Der Monarch Grove liegt in Laufweite.
+  url: https://www.visitpcv.com/
+  booking_url: https://www.visitpcv.com/
+  booking: website
+  rc_place_id: null
+  rv_max_ft: 40
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: ca. 100–125 USD/Nacht (S)
+  phone: +1 805-773-1811
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-29'
+  - '2026-12-30'
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Privater Park, Buchung per Telefon (+1 805-773-1811) oder Website, am 22.12. nicht online
+    prüfbar. In der Feiertagswoche oft voll, Mindestaufenthalt möglich. Vollanschluss, Duschen.
+  sources:
+  - https://www.visitpcv.com/
+  - https://www.aaa.com/travelinfo/california/pismo-beach/campgrounds/pismo-coast-village-rv-resort-250972.html
+  inventory_ids:
+  - cc-pismo-monarch
+- id: cc-oceano-dunes
+  name: Oceano Dunes SVRA Strandcamping
+  kind: camp
+  camp_type: state
+  town: Oceano, CA
+  lat: 35.104
+  lon: -120.629
+  coord_source: estimate
+  summary: Primitives Camping direkt auf dem Sand, nur mit 4WD empfohlen. Für ein Mietwohnmobil nicht geeignet.
+  details: Camping auf dem Strand ohne feste Plätze, 4WD empfohlen, Fahren auf Sand ist im Mietvertrag fast sicher
+    verboten. Camping wurde im Frühjahr 2026 sechs Wochen wegen einer Klage gesperrt und läuft seit 21.5. wieder.
+    Strandzugang kann durch Hochwasser, Brandung und den Arroyo Grande Creek blockiert sein. Dump-Station an der
+    Le Sage Drive nahe Grand Avenue (10 USD). Als Übernachtung abhaken, Dump nutzen ist möglich.
+  url: https://ohv.parks.ca.gov/?page_id=1207
+  booking_url: https://www.reservecalifornia.com
+  booking: reservecalifornia
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: nein
+  hookups: keine
+  water: false
+  dump: true
+  showers: false
+  price: ca. 10 USD/Nacht (S) plus Tagesgebühr 5 USD
+  phone: +1 805-773-7170
+  season: ganzjährig, mit kurzfristigen Sperrungen
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  tags:
+  - strand
+  uncertain: true
+  uncertain_note: Koordinate geschätzt.
+  sources:
+  - https://ohv.parks.ca.gov/?page_id=1207
+  - https://www.santamariasun.com/news-2/news/ride-on-after-being-closed-for-more-than-a-month-the-oceano-dunes-reopened-to-vehicles-and-camping/
+  inventory_ids:
+  - cc-pismo-monarch
+- id: cc-pismo-monarch-grove
+  name: Monarch Butterfly Grove Pismo Beach
+  kind: activity
+  town: Pismo Beach, CA
+  lat: 35.12975
+  lon: -120.63261
+  coord_source: osm
+  summary: Eukalyptushain, in dem Monarchfalter überwintern. In den letzten Jahren kamen nur noch wenige hundert
+    Tiere.
+  details: 'Der Hain ist täglich von Sonnenaufgang bis Sonnenuntergang frei zugänglich. Zählung 2025/26: 471 Falter
+    im Hain, zweitniedrigster Wert dort, landesweit nur 12.260 Falter (drittniedrigster Wert seit 1997). Das Ergebnis
+    der Thanksgiving-Zählung 2026 nicht gefunden (S). Falter hängen in Trauben in den Bäumen und sind am besten
+    bei Sonne zwischen 10 und 14 Uhr zu sehen. Docent-Zeiten (S) nicht gefunden, nachfragen unter +1 805-473-7220.
+    Wohnmobilparkplatz am Hain nicht geprüft, North Beach Campground ist nebenan.'
+  url: https://www.parks.ca.gov/?page_id=595
+  booking: none
+  rv_fit: unklar
+  duration: 45–60 min
+  booking_needed: false
+  best_time: 10–14 Uhr bei Sonne
+  suggested_dates:
+  - '2026-12-29'
+  - '2026-12-30'
+  tags:
+  - tiere
+  - kostenlos
+  uncertain: true
+  uncertain_note: Zählung 2026/27 und Docent-Zeiten nicht gefunden, Falterzahl sehr niedrig.
+  sources:
+  - https://ksby.com/pismo-beach/pismo-beach-monarch-butterfly-numbers-near-record-low-this-season
+  - https://www.parks.ca.gov/?page_id=595
+  inventory_ids:
+  - cc-pismo-monarch
+- id: cc-pismo-pier
+  name: Pismo Pier und Strandpromenade
+  kind: activity
+  town: Pismo Beach, CA
+  lat: 35.13831
+  lon: -120.6446
+  coord_source: osm
+  summary: Holzpier mit Aussicht auf die Küste, Clam Chowder in der Stadt, Spaziergang am Wasser.
+  details: Der Pier ist frei zugänglich. Parken mit 25 ft am Strand eng, besser am Rand der Innenstadt oder von
+    den Campingplätzen mit Rad. Kurzer Stopp, etwa 45 min.
+  url: https://en.wikipedia.org/wiki/Pismo_Beach,_California
+  booking: none
+  rv_fit: knapp
+  duration: 45–60 min
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-30'
+  tags:
+  - strand
+  - essen
+  - kostenlos
+  uncertain: true
+  uncertain_note: Parken mit Wohnmobil nicht geprüft.
+  sources:
+  - https://en.wikipedia.org/wiki/Pismo_Beach,_California
+  inventory_ids: []
+- id: cc-morro-bay-sp
+  name: Morro Bay State Park Campground
+  kind: camp
+  camp_type: state
+  town: Morro Bay, CA
+  lat: 35.34712
+  lon: -120.83904
+  coord_source: official
+  summary: Größter staatlicher Platz der Gegend, mit Strom an einem Teil der Plätze, Dump-Station und Duschen.
+  details: Über 140 Plätze, Wohnmobile bis 35 ft, Strom auf einigen Plätzen (ca. 27–28), kein Abwasseranschluss.
+    Dump-Station mit Gebühr (ca. 10 USD, (S)) und Wasserfüllstation. Duschen mit Münzen. Preis laut Campflare 35–50
+    USD. Die Parkseite zeigt im Dezember keine Sperrung. Ab hier 10 min nach Morro Bay Stadt und zum Rock. Wirklich
+    beliebt in der Feiertagswoche, deshalb früh in ReserveCalifornia schauen.
+  url: https://www.parks.ca.gov/?page_id=594
+  booking_url: https://www.reservecalifornia.com/park/680
+  booking: reservecalifornia
+  rc_place_id: 680
+  rv_max_ft: 35
+  rv_fit: ok
+  hookups: Strom und Wasser an einem Teil der Plätze, kein Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: ca. 35–50 USD/Nacht
+  phone: +1 805-772-6101
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-30'
+  - '2026-12-29'
+  tags:
+  - rv-tipp
+  - versorgung
+  - tiere
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12. in Lower, Upper und Lottery-Sites,
+    am 31.12. und 1.1. in Lower (1–85) und Upper (86–140). Strom und Wasser nur an einem Teil der Plätze, im Buchungsvorgang
+    filtern.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=594
+  - https://campflare.com/campground/morro-bay-sp-campground-californiastateparks-582
+  inventory_ids:
+  - cc-morro-camping
+- id: cc-morro-strand-sb
+  name: Morro Strand State Beach Campground
+  kind: camp
+  camp_type: state
+  town: Morro Bay, CA
+  lat: 35.40031
+  lon: -120.86681
+  coord_source: osm
+  summary: Schmaler Campground hinter den Dünen zwischen Morro Bay und Cayucos mit Strom auf einem Teil der Plätze.
+  details: Plätze ohne Anschluss nur bis 24 ft, Plätze mit Strom bis 40 ft. Für euch also nur ein Elektroplatz.
+    Die Parkseite zeigt am 7.12. für die Nächte 10.–22.12. Verfügbarkeit, für 28.–30.12. in ReserveCalifornia prüfen.
+    Zwei Parkplätze am 24th St. und Studios sind wegen Brandung gesperrt (nur Tagesparken). Keine Zusatzparkplätze
+    für Übernachtungsgäste.
+  url: https://www.parks.ca.gov/?page_id=593
+  booking_url: https://www.reservecalifornia.com/park/681
+  booking: reservecalifornia
+  rc_place_id: 681
+  rv_max_ft: 40
+  rv_fit: ok
+  hookups: Strom auf Elektroplätzen bis 40 ft
+  water: true
+  dump: false
+  showers: null
+  price: (S) in ReserveCalifornia prüfen
+  phone: +1 805-772-8812
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-30'
+  tags:
+  - strand
+  - rv-tipp
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12. in beiden Bereichen, am 31.12.
+    ausgebucht, am 1.1. nur Sites 1–18 und 67–81. Strom nur auf Elektroplätzen.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=593
+  - https://www.parks.ca.gov/RVlength
+  inventory_ids:
+  - cc-morro-camping
+- id: cc-islay-creek
+  name: Montaña de Oro Islay Creek Campground
+  kind: camp
+  camp_type: state
+  town: Los Osos, CA
+  lat: 35.27471
+  lon: -120.88208
+  coord_source: official
+  summary: Schlichter Platz im Tal hinter dem Spooner's Cove, ohne Strom und ohne Dump. 47 Plätze.
+  details: Max. 27 ft laut Staat, aber Plätze sind schmal und es gibt keine großen Wendeplätze auf der Pecho Valley
+    Road, mit 25–26 ft knapp. Kein Strom, keine Dusche, kein Dump, Wasserzapfstellen. Preis ab 25 USD. Dump vorher
+    in Morro Bay State Park. Zufahrt von Los Osos etwa 10 Minuten, schmale Straße. Dafür Ruhe, dunkler Sternenhimmel.
+  url: https://www.parks.ca.gov/?page_id=592
+  booking_url: https://www.reservecalifornia.com/park/679
+  booking: reservecalifornia
+  rc_place_id: 679
+  rv_max_ft: 27
+  rv_fit: knapp
+  hookups: keine
+  water: true
+  dump: false
+  showers: false
+  price: ab 25 USD/Nacht
+  phone: +1 805-772-6101
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-30'
+  tags:
+  - sterne
+  - rv-tipp
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 29.–31.12., am 28.12. voll. Max. 27
+    ft, ohne Anschlüsse, keine Duschen, mit C25 knapp.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=592
+  - https://campflare.com/campground/islay-creek-campground-californiastateparks-577
+  inventory_ids:
+  - cc-morro-camping
+- id: cc-morro-dunes-rv
+  name: Morro Dunes RV Park
+  kind: camp
+  camp_type: private
+  town: Morro Bay, CA
+  lat: 35.37898
+  lon: -120.86199
+  coord_source: official
+  summary: Privater Platz an der Embarcadero Road mit Vollanschluss, nur ein paar Minuten bis zum Morro Rock.
+  details: '1700 Embarcadero. 30/50 A, Wasser, Abwasser. Länge laut Verzeichnissen 35–40 ft (Campendium: 38 ft).
+    Preis zuletzt etwa 72–75 USD (Mai 2026, Nutzerberichte). Plätze sind schnell weg, vorher anrufen. Gute Reserve,
+    wenn die State Parks voll sind.'
+  url: https://morrodunes.com
+  booking_url: https://morrodunes.com
+  booking: phone
+  rc_place_id: null
+  rv_max_ft: 38
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: null
+  price: ca. 70–75 USD/Nacht (S)
+  phone: +1 805-772-2722
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-30'
+  - '2026-12-29'
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Privater Park, Buchung per Telefon (+1 805-772-2722), am 22.12. nicht online prüfbar. Vollanschluss,
+    Silvester oft voll.
+  sources:
+  - https://maps.campendium.com/us/morro-bay-ca/services/morro-dunes-rv-park-morro-bay
+  inventory_ids:
+  - cc-morro-camping
+- id: cc-morro-strand-rv
+  name: Morro Strand RV Park (privat)
+  kind: camp
+  camp_type: private
+  town: Morro Bay, CA
+  lat: null
+  lon: null
+  coord_source: estimate
+  summary: Kleiner privater RV-Park bei Morro Bay, als zusätzliche Ausweichoption.
+  details: '(S) Stand 7.12. nicht geprüft: Preis, Länge und Verfügbarkeit unklar. Nur als Ausweichoption mit Anruf,
+    Verzeichnis bei Campendium.'
+  url: https://campendium.com/morro-strand-rv-park
+  booking: phone
+  rc_place_id: null
+  rv_max_ft: null
+  rv_fit: unklar
+  hookups: (S) unklar
+  water: null
+  dump: null
+  showers: null
+  price: null
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-30'
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: Nicht geprüft, Koordinate fehlt.
+  sources:
+  - https://campendium.com/morro-strand-rv-park
+  inventory_ids: []
+- id: cc-morro-rock
+  name: Morro Rock und Embarcadero im letzten Licht
+  kind: viewpoint
+  town: Morro Bay, CA
+  lat: 35.36967
+  lon: -120.8677
+  coord_source: osm
+  summary: Der 176 m hohe Vulkanfelsen am Hafeneingang, Spaziergang am Strand und am Embarcadero. Im Hafen schwimmen
+    oft Seeotter.
+  details: 'Kostenlose Parkplätze am Morro Rock (Straße zur Felsbasis), mit 25 ft meist gut machbar, Dezember ruhig.
+    Besteigen ist verboten (Falkenschutz). Seeotter liegen im Hafen im Seetang nahe den Dockanlagen am Embarcadero
+    und im Tidelands Park. Sonnenuntergang um 16:55, also ab 16 Uhr dort sein. Gute Kombination: Spaziergang um
+    15:30, danach Essen am Embarcadero.'
+  url: https://en.wikipedia.org/wiki/Morro_Rock
+  booking: none
+  rv_fit: ok
+  duration: 1–2 h
+  booking_needed: false
+  best_time: 16–17 Uhr
+  suggested_dates:
+  - '2026-12-30'
+  tags:
+  - aussicht
+  - sonnenuntergang
+  - tiere
+  - kostenlos
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://en.wikipedia.org/wiki/Morro_Rock
+  inventory_ids:
+  - cc-morro-rock
+- id: cc-morro-kajak
+  name: Kajak zu den Seeottern in der Morro Bay
+  kind: tour
+  town: Morro Bay, CA
+  lat: 35.37
+  lon: -120.857
+  coord_source: estimate
+  summary: Kajak mieten oder mit Guide in der geschützten Bucht, Seeotter und Seehunde auf Armlänge.
+  details: 'Anbieter laut Verzeichnissen: Rock Kayak, Kayak Horizons, Sub Sea Tours and Kayaks, Wild Heart Coastal
+    Adventures. Preise (Drittbuchungsportal): Einzelkajak ab ca. 31 USD, Tandem ca. 37 USD, geführte Seeotter-Tour
+    ca. 84–85 USD pro Kajak (S) nicht beim Anbieter geprüft. Gezeiten: bei ablaufendem Wasser ist der Rückweg gegen
+    den Strom, deshalb mit auflaufender Flut starten; Wind wird nachmittags stärker, also morgens fahren. Wasser
+    im Dezember kalt, Jacke und Wechselsachen mitnehmen.'
+  url: https://www.morrobay.org/directory/sub-sea-tours-kayaks/
+  booking: website
+  rv_fit: ok
+  duration: 1,5–2 h
+  cost: ca. 31 USD (Einzel) bis ca. 85 USD (geführt) p. P. (S)
+  booking_needed: true
+  best_time: Vormittag bei auflaufender Flut
+  suggested_dates:
+  - '2026-12-30'
+  tags:
+  - tiere
+  - tour
+  uncertain: true
+  uncertain_note: Preise und Dezember-Öffnungszeiten der Anbieter nicht bestätigt, Gezeitenzeiten am Tag selbst
+    bei NOAA prüfen.
+  sources:
+  - https://www.greetwell.com/us/direct/morro-bay-single-kayak-rental
+  - https://www.morrobay.org/directory/sub-sea-tours-kayaks/
+  inventory_ids:
+  - cc-morro-kajak
+- id: cc-montana-de-oro-trails
+  name: 'Montaña de Oro: Bluff Trail und Valencia Peak'
+  kind: activity
+  town: Los Osos, CA
+  lat: 35.2748
+  lon: -120.889
+  coord_source: estimate
+  summary: Steilküste mit Klippenpfad, dazu ein Gipfel mit Blick über Morro Bay bis zum Meer. Der Park ist die schönste
+    Küstenwanderung der Gegend.
+  details: 'Bluff Trail: flacher Klippenweg ab Spooner''s Cove, lang genug, um einen Teil zu laufen (Länge je nach
+    Abschnitt, (S) nicht geprüft). Valencia Peak: der Gipfel ist 1.347 ft (ca. 410 m) hoch, Rundweg ca. 6–7 km und
+    rund 400 Hm, 3 h. Am 7.12. ist Spooner''s Cove wegen Brandung geschlossen, Coralina Cove dauerhaft zu. Am 1.1.
+    gibt es ein Event am Valencia Peak (Neujahrsaufstieg). Parken am Spooner''s Cove mit 25 ft möglich, voll am
+    Wochenende. Tagesgebühr (S) nicht geprüft.'
+  url: https://www.parks.ca.gov/?page_id=592
+  booking: none
+  rv_fit: knapp
+  duration: 3–4 h
+  distance_km: 7
+  elevation_m: 410
+  booking_needed: false
+  best_time: Vormittag
+  suggested_dates:
+  - '2026-12-31'
+  tags:
+  - wanderung
+  - aussicht
+  uncertain: true
+  uncertain_note: Spooner's Cove am 7.12. wegen Brandung gesperrt, Weglänge Bluff Trail nicht geprüft.
+  sources:
+  - https://www.parks.ca.gov/?page_id=592
+  inventory_ids:
+  - cc-montana-de-oro
+- id: cc-spooners-cove
+  name: Spooner's Cove
+  kind: viewpoint
+  town: Los Osos, CA
+  lat: 35.2748
+  lon: -120.889
+  coord_source: estimate
+  summary: Kleine Bucht mit Strand, Startpunkt der Wege in Montaña de Oro.
+  details: Am 7.12. wegen Brandung gesperrt (Park prüft täglich neu). Hunde an der Leine erlaubt. Als Fotostopp
+    nur, wenn offen.
+  url: https://www.parks.ca.gov/?page_id=592
+  booking: none
+  rv_fit: knapp
+  duration: 30–60 min
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-31'
+  tags:
+  - strand
+  - aussicht
+  uncertain: true
+  uncertain_note: Sperrung wegen Brandung.
+  sources:
+  - https://www.parks.ca.gov/?page_id=592
+  inventory_ids: []
+- id: cc-san-simeon-creek
+  name: San Simeon Creek Campground (Hearst San Simeon SP)
+  kind: camp
+  camp_type: state
+  town: Cambria, CA
+  lat: 35.59438
+  lon: -121.11705
+  coord_source: nominatim
+  summary: Staatlicher Platz direkt an der Küste mit Dump-Station, Wasser und Duschen, ohne Strom. 134 Plätze.
+  details: 'Max. 35 ft. Sanitär- und Wasserstation am Platz (Automat, Gebühr (S) für Nichtgäste ca. 5 USD laut Nutzern).
+    Stand 7.12.: Teilsperrung einzelner Bereiche, bestehende und neue Buchungen werden auf andere Plätze umgelegt.
+    Pier und unterer Hearst-Beach-Parkplatz sind wegen Brandung geschlossen. Preis (S) nicht geprüft. Gute Basis
+    für Hearst Castle (10 Min) und Piedras Blancas.'
+  url: https://www.parks.ca.gov/?page_id=590
+  booking_url: https://www.reservecalifornia.com/park/713
+  booking: reservecalifornia
+  rc_place_id: 713
+  rv_max_ft: 35
+  rv_fit: ok
+  hookups: keine
+  water: true
+  dump: true
+  showers: true
+  price: (S) nicht geprüft
+  phone: +1 805-927-2035
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-31'
+  - '2026-12-30'
+  tags:
+  - strand
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.12. bis 1.1. in Creek Upper (1–35)
+    und Lower (36–115), ohne Anschlüsse, heiße Duschen. Am 7.12. war der Platz teilgesperrt, ReserveCalifornia zeigt
+    aktuell freie Plätze.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=590
+  - https://campflare.com/campground/rc-713-787
+  inventory_ids:
+  - cc-morro-camping
+- id: cc-washburn
+  name: Washburn Campground (Hearst San Simeon SP)
+  kind: camp
+  camp_type: state
+  town: Cambria, CA
+  lat: 35.59486
+  lon: -121.11112
+  coord_source: official
+  summary: Einfacher Platz auf der Hügelseite, 68 Plätze, nur Chemie-Toiletten, ca. 1,6 km vom Strand.
+  details: Max. 35 ft laut Park (keine Durchfahrplätze). Kein Strom, keine Duschen, Wasserstellen am Platz. Dump
+    und Duschen am San Simeon Creek (Zufahrt nur über dessen Eingang). Preis ca. 20 USD. Im Winter reservierbar,
+    März bis September nur mit Reservierung.
+  url: https://www.parks.ca.gov/?page_id=590
+  booking_url: https://www.reservecalifornia.com/park/713
+  booking: reservecalifornia
+  rc_place_id: 713
+  rv_max_ft: 35
+  rv_fit: ok
+  hookups: keine
+  water: true
+  dump: false
+  showers: false
+  price: ca. 20 USD/Nacht
+  phone: +1 805-927-2035
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates:
+  - '2026-12-31'
+  - '2026-12-30'
+  tags:
+  - rv-tipp
+  - sterne
+  uncertain: true
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia, Filter 26 ft): frei 28.–30.12., am 31.12. und 1.1. nicht
+    mehr. Ohne Strom und Duschen, Wasser am Platz.'
+  sources:
+  - https://www.parks.ca.gov/?page_id=590
+  - https://campflare.com/campground/rc-713-787
+  inventory_ids:
+  - cc-morro-camping
+- id: cc-moonstone-beach
+  name: Moonstone Beach Cambria
+  kind: viewpoint
+  town: Cambria, CA
+  lat: 35.57491
+  lon: -121.1137
+  coord_source: osm
+  summary: Strandpromenade mit Holzsteg an der Moonstone Beach Drive, Treibholz, Steine, Brandung.
+  details: Stand 7.12. sind einzelne Strandzugänge wegen hoher Brandung vorübergehend geschlossen. Parkplätze an
+    der Straße, mit 25 ft machbar, voll am Wochenende. Kurzer Stopp, 30–60 Minuten. Abends Cambria Main Street für
+    Essen.
+  url: https://www.parks.ca.gov/?page_id=590
+  booking: none
+  rv_fit: knapp
+  duration: 30–60 min
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-31'
+  tags:
+  - strand
+  - aussicht
+  - kostenlos
+  uncertain: true
+  uncertain_note: Zugänge teils gesperrt.
+  sources:
+  - https://www.parks.ca.gov/?page_id=590
+  inventory_ids: []
+- id: cc-piedras-blancas
+  name: Piedras Blancas See-Elefanten
+  kind: viewpoint
+  town: San Simeon, CA
+  lat: 35.661
+  lon: -121.284
+  coord_source: estimate
+  summary: Kolonie am Highway 1, 7 km nördlich von Hearst Castle. Kostenloser Steg, im Dezember und Januar werden
+    die Jungen geboren.
+  details: Der Aussichtspunkt ist täglich und kostenlos offen, 4,5 Meilen nördlich von Hearst Castle am Highway
+    1, mit barrierefreien Stegen. Geburten von Mitte Dezember bis Anfang Februar, Januar ist der Höhepunkt, 2026
+    wurden rund 4.000 Jungen erwartet. Docents sind meist vor Ort (Zeiten (S) nicht gefunden). Geführte Touren gab
+    es 2026 nur im Februar (13 USD p. P.), im Dezember keine. Wohnmobilparkplatz (S) nicht geprüft, das Gelände
+    hat einen großen Parkplatz am Highway.
+  url: https://www.parks.ca.gov/?page_id=31187
+  booking: none
+  rv_fit: unklar
+  duration: 45–60 min
+  booking_needed: false
+  best_time: Vormittag, Weibchen und Junge am Strand
+  suggested_dates:
+  - '2026-12-31'
+  tags:
+  - tiere
+  - kostenlos
+  uncertain: true
+  uncertain_note: Koordinate geschätzt, Parkplatzgröße nicht geprüft.
+  sources:
+  - https://www.parks.ca.gov/?page_id=31187
+  - https://www.kcbx.org/central-coast-news/2026-01-05/elephant-seal-birthing-mating-season-underway-at-san-simeon-beaches
+  inventory_ids:
+  - cc-piedras-blancas
+- id: cc-hearst-castle
+  name: Hearst Castle
+  kind: tour
+  town: San Simeon, CA
+  lat: 35.68528
+  lon: -121.16778
+  coord_source: wikipedia
+  summary: Landsitz mit Führungen über einen Shuttle, die einzige echte Regenoption der Küste. 1.1. geschlossen.
+  details: 'Standardtour 70 Minuten, 25 Minuten vorher da sein, Shuttle 15 Minuten. Preise inkl. 5,50 USD Gebühr:
+    Grand Rooms, Upstairs Suites, Cottages 35 USD Erwachsene, Kinder 18 USD. Holiday Twilight Tour (Abend, bis Ende
+    Dezember) 40 USD. Buchung bis 60 Tage im Voraus auf hearstcastle.org oder +1 800-444-4445, Änderung bis 1 h
+    vorher. Zu an Thanksgiving, 25.12. und 1.1. Großer Parkplatz für Wohnmobile am Besucherzentrum. Starts ab 9
+    Uhr.'
+  url: https://hearstcastle.org/reserve/ticket-information/
+  booking_url: https://hearstcastle.org/reserve/ticket-information/
+  booking: tour
+  rv_fit: ok
+  duration: 2–3 h inkl. Shuttle
+  cost: 35 USD p. P. (Erwachsene), 18 USD Kinder 5–12
+  booking_needed: true
+  closed_dates:
+  - '2026-12-25'
+  - '2027-01-01'
+  suggested_dates:
+  - '2026-12-30'
+  - '2026-12-31'
+  tags:
+  - kultur
+  - regen
+  - tour
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://hearstcastle.org/reserve/ticket-information/
+  - https://hearstcastle.org/plan/faqs/
+  inventory_ids:
+  - cc-hearst-castle
+- id: cc-cambria-tanken
+  name: 'Tanken und Einkaufen: Morro Bay und Cambria'
+  kind: supply
+  town: Morro Bay / Cambria, CA
+  lat: 35.38005
+  lon: -120.85447
+  coord_source: osm
+  summary: Letzte Möglichkeit zum Volltanken und Einkaufen vor Big Sur, wo Sprit und Lebensmittel knapp und teuer
+    sind.
+  details: 'In Morro Bay gibt es eine Chevron-Tankstelle an der Main Street (Koordinate hier) und Supermärkte im
+    Ort. Cambria hat ebenfalls Tankstellen, Lebensmittelgeschäfte und nach Verzeichnissen Propan, Details nicht
+    geprüft (S). Dump: Morro Bay State Park und San Simeon Creek. Propan: Cambria (S), Los Osos/Morro Bay nicht
+    gefunden, notfalls in San Luis Obispo suchen. Tank voll, Wasser voll, Einkauf für 2 Tage vor Big Sur.'
+  url: https://campendium.com/morro-bay-state-park
+  booking: none
+  rv_fit: ok
+  duration: 1 h
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-31'
+  tags:
+  - versorgung
+  - rv-tipp
+  uncertain: true
+  uncertain_note: Läden und Propan nicht einzeln geprüft.
+  sources:
+  - https://deeparrival.com/destinations/morro-bay-rv-parks-campgrounds-guide/
+  - https://www.sanidumps.com/california-cambria-rv-dumpsite
+  inventory_ids:
+  - cc-cambria-tanken
+- id: cc-dump-pismo
+  name: Dump-Station Pismo North Beach (10 USD)
+  kind: dump
+  town: Pismo Beach, CA
+  lat: 35.13081
+  lon: -120.63496
+  coord_source: official
+  summary: Dump-Station im Eingangsbereich des North Beach Campgrounds.
+  details: '10 USD, nur Kreditkarte, kein Bargeld. Alternative: Le Sage Drive nahe Grand Avenue am Oceano Dunes
+    Eingang (ebenfalls 10 USD).'
+  url: https://www.parks.ca.gov/?page_id=595
+  booking: none
+  booking_needed: false
+  tags:
+  - versorgung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.parks.ca.gov/?page_id=595
+  inventory_ids: []
+- id: cc-sequoia-grant-grove
+  name: 'Sequoia / Kings Canyon: Grant Grove (Joker)'
+  kind: activity
+  town: Grant Grove, CA
+  lat: 36.7488
+  lon: -118.9709
+  coord_source: wikipedia
+  summary: Mammutbäume im Schnee, aber 5,5–6 h Fahrt von LA und mit dem Wohnmobil im Winter wenig Spielraum. Eher
+    nicht.
+  details: 'Straßenlage am 7.12.: Highway 180 vom Big Stump Eingang bis Hume Lake Road offen (kann bei Schnee zu
+    sein), Highway 180 nach Cedar Grove im Winter zu. Generals Highway ab Hospital Rock offen, aber Wohnmobile über
+    22 ft werden abgeraten und alle Fahrzeuge müssen Schneeketten dabeihaben (Schneeausrüstung auf Teilen des Highways
+    verpflichtend). Für 25 ft nur über Highway 180 und Big Stump nach Grant Grove, General Grant Tree und Grant
+    Tree Road sind offen. Crescent Meadow und Moro Rock für Autos zu. Eintritt 35 USD pro Fahrzeug plus 100 USD
+    pro Person Zuschlag für Nicht-US-Bürger ab 16 (Jahrespass 250 USD deckt den Zuschlag ab). Kein Bargeld. Kosten:
+    ca. 1,5 Tage Küste, Santa Barbara, Pismo und Montaña de Oro fallen weg. Ehrliche Bewertung: nur bei gutem Wetter,
+    Mietvertrag mit Ketten, sonst lassen. Straßenstand täglich: +1 559-565-3341.'
+  url: https://www.nps.gov/seki/planyourvisit/road-conditions.htm
+  booking: none
+  rv_fit: knapp
+  duration: ganzer Tag
+  cost: 35 USD pro Fahrzeug plus 100 USD p. P. Zuschlag (Nicht-US-Bürger)
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-29'
+  tags:
+  - joker
+  - redwoods
+  - wanderung
+  uncertain: true
+  uncertain_note: Straßenlage ändert sich mit Schnee täglich; Mietvertrag zu Ketten klären.
+  sources:
+  - https://www.nps.gov/seki/planyourvisit/road-conditions.htm
+  - https://www.nps.gov/seki/planyourvisit/fees.htm
+  - https://www.nps.gov/seki/planyourvisit/vehicle-restrictions.htm
+  inventory_ids:
+  - cc-sequoia-optional
+  status: gestrichen
+  status_note: 'Ab 28.12. nicht mehr machbar: kein Start in LA, ab Santa Barbara über 5 h Fahrt, Winter mit Ketten.
+    Nur als Reserve im Datenbestand.'
+- id: cc-essen-kueste
+  name: 'Günstig essen mit Cola-Refill: Santa Barbara bis Morro Bay'
+  kind: food
+  town: San Luis Obispo, CA
+  lat: 35.25204
+  lon: -120.69063
+  coord_source: official
+  summary: Costco-Foodcourt und In-N-Out sind die günstigsten Stopps an der Küste, beide mit Getränke-Refill.
+  details: 'Costco San Luis Obispo (1540 Froom Ranch Way), Costco Santa Maria und Costco Goleta haben einen Foodcourt,
+    Hot Dog mit Getränk ca. 1,50 USD (S), Refill am Spender. Ob ohne Mitgliedskarte gegessen werden darf, siehe
+    Costco-Hinweis in der App. Öffnungszeiten laut Costco: 31.12. nur 10–18 Uhr, 1.1. zu. In-N-Out gibt es in San
+    Luis Obispo und Santa Maria (Filiale vor Ort in der Karten-App suchen), Getränke im Restaurant mit Gratis-Refill.
+    In-N-Out ist an Weihnachten zu und an Neujahr meist mit leicht verkürzten Zeiten offen (S, Zeiten pro Filiale
+    prüfen). Beide Ketten sind Wohnmobil-tauglich zu parken: Costco am Rand des Parkplatzes, In-N-Out nur mit Platz
+    am Randstreifen (S).'
+  booking_url: null
+  booking: none
+  rv_fit: knapp
+  price: ca. 6–12 USD p. P.
+  season: Costco 31.12. 10–18 Uhr, 1.1. zu
+  closed_dates:
+  - '2027-01-01'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Preise und Feiertagszeiten pro Filiale nicht einzeln geprüft.
+  url: https://www.costco.com/w/-/ca/san-luis-obispo/741
+  sources:
+  - https://www.costco.com/w/-/ca/san-luis-obispo/741
+  - https://www.aol.com/articles/n-open-years-eve-years-121000104.html
+  inventory_ids: []
 nights:
 - date: '2026-12-28'
-  note: 'Ihr kommt aus Richtung Ventura. Stand 22.12.: Carpinteria SB hat frei (28.12. Santa Rosa mit Wasser, 30 A, Abwasser und San Miguel mit teils Strom, heiße Duschen, 45 min ab Ventura). Sunrise RV (30/50 A, Wasser, Abwasser, ca. 60–80 USD) ist online nicht prüfbar, anrufen. Pismo North Beach ist frei, aber ohne Strom und 2,5–3 h entfernt. El Capitán und Refugio sind im Winter nur ohne Reservierung, mit 25 ft knapp (Grenze 30 ft). Gaviota ist zu. Carpinteria besser heute online buchen.'
+  note: 'Ihr kommt aus Carpinteria (Nacht 27.12.). Stand 22.12.: Carpinteria SB hat frei (28.12. Santa Rosa mit
+    Wasser, 30 A, Abwasser und San Miguel mit teils Strom, heiße Duschen, 45 min ab Ventura). Sunrise RV (30/50
+    A, Wasser, Abwasser, ca. 60–80 USD) ist online nicht prüfbar, anrufen. Pismo North Beach ist frei, aber ohne
+    Strom und 2,5–3 h entfernt. El Capitán und Refugio sind im Winter nur ohne Reservierung, mit 25 ft knapp (Grenze
+    30 ft). Der Campingplatz Gaviota State Park ist zu (der Fotostopp an der Gaviota-Küste an der US-101 geht).
+    Carpinteria besser heute online buchen.'
   options:
   - cc-carpinteria-sb
   - cc-sb-sunrise-rv
@@ -891,7 +1194,11 @@ nights:
   - cc-el-capitan-sb
   - cc-refugio-sb
 - date: '2026-12-29'
-  note: 'Stand 22.12.: Morro Bay SP ist frei (Lower, Upper, Lottery-Sites, Strom und Wasser nur an einem Teil, Duschen, Dump), ebenso Morro Strand SB (Strom nur auf Elektroplätzen) und Pismo North Beach (ohne Strom). Pismo Coast Village (Vollanschluss, ca. 100–125 USD) und Morro Dunes RV (Vollanschluss, ca. 70–75 USD) sind privat und nur per Telefon prüfbar. Wer Strom und Dusche will, bucht Morro Bay SP oder ruft Morro Dunes an. Pismo North Beach ist die Wahl, wenn ihr in Pismo bleibt.'
+  note: 'Stand 22.12.: Morro Bay SP ist frei (Lower, Upper, Lottery-Sites, Strom und Wasser nur an einem Teil, Duschen,
+    Dump), ebenso Morro Strand SB (Strom nur auf Elektroplätzen) und Pismo North Beach (ohne Strom). Pismo Coast
+    Village (Vollanschluss, ca. 100–125 USD) und Morro Dunes RV (Vollanschluss, ca. 70–75 USD) sind privat und nur
+    per Telefon prüfbar. Wer Strom und Dusche will, bucht Morro Bay SP oder ruft Morro Dunes an. Pismo North Beach
+    ist die Wahl, wenn ihr in Pismo bleibt.'
   options:
   - cc-morro-bay-sp
   - cc-pismo-coast-village
@@ -900,7 +1207,10 @@ nights:
   - cc-pismo-north-beach
   - cc-oceano-cg
 - date: '2026-12-30'
-  note: 'Variante Silvester Big Sur: Nacht Morro Bay oder Cambria. Stand 22.12.: Morro Bay SP, Morro Strand SB, San Simeon Creek (ohne Anschlüsse, heiße Duschen, 35 ft) und Washburn (ohne Strom und Duschen) sind frei. Islay Creek ist frei, mit max. 27 ft aber knapp. Strom plus Dusche gibt es sicher bei Morro Bay SP (Teilplätze) und beim privaten Morro Dunes RV (anrufen). Die Big-Sur-Nacht der Variante Monterey steht in der Region Big Sur.'
+  note: 'Variante Silvester Big Sur: Nacht Morro Bay oder Cambria. Stand 22.12.: Morro Bay SP, Morro Strand SB,
+    San Simeon Creek (ohne Anschlüsse, heiße Duschen, 35 ft) und Washburn (ohne Strom und Duschen) sind frei. Islay
+    Creek ist frei, mit max. 27 ft aber knapp. Strom plus Dusche gibt es sicher bei Morro Bay SP (Teilplätze) und
+    beim privaten Morro Dunes RV (anrufen). Die Big-Sur-Nacht der Variante Monterey steht in der Region Big Sur.'
   options:
   - cc-morro-bay-sp
   - cc-morro-dunes-rv
@@ -909,7 +1219,10 @@ nights:
   - cc-washburn
   - cc-islay-creek
 - date: '2026-12-31'
-  note: 'Rückfall, falls Highway 1 durch Big Sur gesperrt ist oder in Big Sur nichts klappt (Hauptoption Pfeiffer, siehe Region Big Sur). Stand 22.12.: San Simeon Creek (Upper und Lower) und Morro Bay SP (Lower, Upper) sind frei. Washburn und Morro Strand sind am 31.12. ausgebucht. Morro Dunes RV nur telefonisch. Highway 1 nach Norden vor der Abfahrt bei Caltrans QuickMap prüfen.'
+  note: 'Rückfall, falls Highway 1 durch Big Sur gesperrt ist oder in Big Sur nichts klappt (Hauptoption Pfeiffer,
+    siehe Region Big Sur). Stand 22.12.: San Simeon Creek (Upper und Lower) und Morro Bay SP (Lower, Upper) sind
+    frei. Washburn und Morro Strand sind am 31.12. ausgebucht. Morro Dunes RV nur telefonisch. Highway 1 nach Norden
+    vor der Abfahrt bei Caltrans QuickMap prüfen.'
   options:
   - cc-san-simeon-creek
   - cc-morro-bay-sp
@@ -918,25 +1231,29 @@ day_ideas:
 - date: '2026-12-28'
   title: Ventura nach Santa Barbara
   options:
-  - label: 'A: Santa Barbara-Stadt, Nacht Carpinteria'
+  - label: 'A: Santa Barbara, dann Pismo oder zweite Nacht Carpinteria'
     place_ids:
     - cc-santa-barbara-stadt
     - cc-carpinteria-sb
     - cc-sb-sunrise-rv
     - cc-essen-kueste
-    text: Ventura nach Santa Barbara sind ca. 45 min auf der US-101. Stearns Wharf und Funk Zone zu Fuß, Wohnmobil im Garden Street Lot (S, Höhe prüfen). Alte Mission Santa Barbara vormittags (Zeiten vor Ort prüfen). Nacht in Carpinteria (frei, Strom, Duschen), 15 min weiter.
+    text: Carpinteria nach Santa Barbara sind ca. 20 min auf der US-101. Stearns Wharf und Funk Zone zu Fuß, Wohnmobil
+      im Garden Street Lot (S, Höhe prüfen). Alte Mission Santa Barbara vormittags (Zeiten vor Ort prüfen). Danach
+      weiter nach Pismo (ca. 1,5–2 h) oder eine zweite Nacht in Carpinteria (am 22.12. frei, Strom, Duschen).
   - label: 'B: Früh weiter bis Pismo'
     place_ids:
     - cc-solvang-lompoc
     - cc-pismo-north-beach
     - cc-pismo-coast-village
     - cc-essen-kueste
-    text: Ventura nach Pismo sind ca. 2,5–3 h. Auf dem Weg Solvang (Frühstück) und optional La Purísima Mission. Nacht North Beach (frei, ohne Strom) oder Pismo Coast Village (anrufen). Sonnenuntergang ca. 16:55.
+    text: Carpinteria nach Pismo sind ca. 2 h. Auf dem Weg Solvang (Frühstück) und optional La Purísima Mission.
+      Nacht North Beach (frei, ohne Strom) oder Pismo Coast Village (anrufen). Sonnenuntergang ca. 16:55.
   - label: 'C: Regen oder Müdigkeit'
     place_ids:
     - cc-solvang-lompoc
     - cc-carpinteria-sb
-    text: 'Solvang mit Bäckereien und Windmühlen als Innenprogramm, dann kurze Etappe nach Carpinteria. Zurück nach LA lohnt am Montag nicht: Getty Center und Griffith Observatory sind montags zu.'
+    text: 'Solvang mit Bäckereien und Windmühlen als Innenprogramm, dann kurze Etappe nach Carpinteria. Zurück nach
+      LA lohnt am Montag nicht: Getty Center und Griffith Observatory sind montags zu.'
 - date: '2026-12-29'
   title: Santa Barbara oder Pismo nach Morro Bay
   options:
@@ -947,19 +1264,23 @@ day_ideas:
     - cc-pismo-pier
     - cc-morro-bay-sp
     - cc-morro-dunes-rv
-    text: Gaviota-Küste als Fotostopp, US-101 nach Pismo (ca. 2 h von Santa Barbara). Vor 14 Uhr in den Monarch Grove (ca. 45 min, 2025/26 nur 471 Falter, Zahl für 2026/27 nicht gefunden), danach Pier. Weiter nach Morro Bay (30 min), Check-in nach 14 Uhr.
+    text: Gaviota-Küste als Fotostopp, US-101 nach Pismo (ca. 2 h von Santa Barbara). Vor 14 Uhr in den Monarch
+      Grove (ca. 45 min, 2025/26 nur 471 Falter, Zahl für 2026/27 nicht gefunden), danach Pier. Weiter nach Morro
+      Bay (30 min), Check-in nach 14 Uhr.
   - label: 'B: Direkt nach Morro Bay'
     place_ids:
     - cc-morro-rock
     - cc-morro-bay-sp
     - cc-essen-kueste
-    text: Pismo auslassen, Ankunft Morro Bay mittags. Morro Rock zum Sonnenuntergang um ca. 16:55, Costco San Luis Obispo liegt auf dem Weg (Tanken, Einkauf, Foodcourt).
+    text: Pismo auslassen, Ankunft Morro Bay mittags. Morro Rock zum Sonnenuntergang um ca. 16:55, Costco San Luis
+      Obispo liegt auf dem Weg (Tanken, Einkauf, Foodcourt).
   - label: 'C: Nur Pismo, ruhiger Tag'
     place_ids:
     - cc-pismo-pier
     - cc-pismo-north-beach
     - cc-pismo-coast-village
-    text: Strand und Pier, Clam Chowder am Pier (S). Nacht North Beach oder Pismo Coast Village, am nächsten Tag die kurze Etappe nach Morro Bay.
+    text: Strand und Pier, Clam Chowder am Pier (S). Nacht North Beach oder Pismo Coast Village, am nächsten Tag
+      die kurze Etappe nach Morro Bay.
 - date: '2026-12-30'
   title: Morro Bay und Montaña de Oro
   options:
@@ -968,20 +1289,24 @@ day_ideas:
     - cc-morro-kajak
     - cc-morro-rock
     - cc-morro-bay-sp
-    text: Vormittags Kajak zu den Seeottern (Anbieter vorher anrufen), Nachmittag Hafen und Morro Rock im letzten Licht (16:55). Nacht in Morro Bay SP. In der Variante Silvester Monterey stattdessen früh Richtung Big Sur (Piedras Blancas, Hwy 1).
+    text: Vormittags Kajak zu den Seeottern (Anbieter vorher anrufen), Nachmittag Hafen und Morro Rock im letzten
+      Licht (16:55). Nacht in Morro Bay SP. In der Variante Silvester Monterey stattdessen früh Richtung Big Sur
+      (Piedras Blancas, Hwy 1).
   - label: 'B: Montaña de Oro'
     place_ids:
     - cc-montana-de-oro-trails
     - cc-spooners-cove
     - cc-islay-creek
     - cc-morro-bay-sp
-    text: Valencia Peak (ca. 3 h) und Klippenpfad, Spooner's Cove war am 7.12. wegen Brandung zu. Nacht Morro Bay SP, Islay Creek mit max. 27 ft nur knapp.
+    text: Valencia Peak (ca. 3 h) und Klippenpfad. Spooner's Cove bei hoher Brandung meiden. Nacht Morro Bay SP,
+      Islay Creek mit max. 27 ft nur knapp.
   - label: 'C: Hearst Castle bei Regen'
     place_ids:
     - cc-hearst-castle
     - cc-san-simeon-creek
     - cc-piedras-blancas
-    text: Hearst Castle (Tour vorab buchen) und Piedras Blancas, Nacht San Simeon Creek (frei) und am 31.12. früh nach Big Sur.
+    text: Hearst Castle (Tour vorab buchen) und Piedras Blancas, Nacht San Simeon Creek (frei) und am 31.12. früh
+      nach Big Sur.
 - date: '2026-12-31'
   title: Morro Bay nach San Simeon und Big Sur
   options:
@@ -990,83 +1315,107 @@ day_ideas:
     - cc-piedras-blancas
     - cc-cambria-tanken
     - cc-morro-kajak
-    text: Vormittags Montaña de Oro oder Kajak, mittags Piedras Blancas (frei), spätestens 13:30 Uhr weiter nach Big Sur (Pfeiffer, siehe Region Big Sur). Tanken und Einkaufen in Morro Bay oder Cambria, Costco San Luis Obispo hat am 31.12. nur 10–18 Uhr offen. Highway 1 vorher bei Caltrans QuickMap prüfen.
+    text: Vormittags Montaña de Oro oder Kajak, mittags Piedras Blancas (frei), spätestens 13:30 Uhr weiter nach
+      Big Sur (Pfeiffer, siehe Region Big Sur). Tanken und Einkaufen in Morro Bay oder Cambria, Costco San Luis
+      Obispo hat am 31.12. nur 10–18 Uhr offen. Highway 1 vorher bei Caltrans QuickMap prüfen.
   - label: 'B: Hearst Castle und Nacht bei San Simeon'
     place_ids:
     - cc-hearst-castle
     - cc-moonstone-beach
     - cc-san-simeon-creek
     - cc-morro-bay-sp
-    text: Tour am Vormittag, Moonstone Beach am Nachmittag, Nacht San Simeon Creek (frei). Hearst Castle ist am 1.1. zu, Neujahr früh nach Big Sur.
+    text: Tour am Vormittag, Moonstone Beach am Nachmittag, Nacht San Simeon Creek (frei). Hearst Castle ist am
+      1.1. zu, Neujahr früh nach Big Sur.
   - label: 'C: Silvester an der Küste bleiben'
     place_ids:
     - cc-morro-bay-sp
     - cc-morro-rock
     - cc-essen-kueste
-    text: 'Wenn Hwy 1 zu ist: Morro Bay SP (frei), Abendessen am Hafen (S, Silvesteröffnung vor Ort prüfen), Sonnenuntergang am Morro Rock.'
+    text: 'Wenn Hwy 1 zu ist: Morro Bay SP (frei), Abendessen am Hafen (S, Silvesteröffnung vor Ort prüfen), Sonnenuntergang
+      am Morro Rock.'
 jokers:
-  - id: joker-sequoia
-    title: "Joker Sequoia / Grant Grove"
-    swap: "Santa Barbara, Pismo, Montaña de Oro und Pausentag gegen General Grant Tree im Schnee"
-    text: "Ehrliche Bewertung: nicht empfohlen. Seit dem Start in Ventura am 28.12. nicht mehr sinnvoll: Von Santa Barbara sind es über 5 h, zurück zur Küste ebenso. Im Winter sind Ketten und Schneeausrüstung Pflicht, viele Vermieter verbieten sie. Der Generals Highway wird ab 22 ft abgeraten. Mit 25 ft nur über Highway 180 und Big Stump, dort Grant Grove, General Grant Tree und Grant Tree Road offen (Stand 7.12.). Zuschlag 100 USD p. P. für Nicht-US-Bürger, Jahrespass 250 USD. Küstenmammutbäume gibt es auch in Big Sur und weiter nördlich."
-    steps:
-      - {date: "2026-12-29", text: "Ab Santa Barbara oder Pismo nach Grant Grove, Straße und Ketten am Morgen prüfen (nicht empfohlen)"}
-      - {date: "2026-12-30", text: "General Grant Tree, danach Richtung Küste (Cambria ca. 5 h) oder zurück"}
-    place_ids: [cc-sequoia-grant-grove]
-    inventory_ids: [cc-sequoia-optional]
+- id: joker-sequoia
+  title: Joker Sequoia / Grant Grove
+  swap: Santa Barbara, Pismo, Montaña de Oro und Pausentag gegen General Grant Tree im Schnee
+  text: 'Ehrliche Bewertung: nicht empfohlen. Seit dem Start in Ventura am 28.12. nicht mehr sinnvoll: Von Santa
+    Barbara sind es über 5 h, zurück zur Küste ebenso. Im Winter sind Ketten und Schneeausrüstung Pflicht, viele
+    Vermieter verbieten sie. Der Generals Highway wird ab 22 ft abgeraten. Mit 25 ft nur über Highway 180 und Big
+    Stump, dort Grant Grove, General Grant Tree und Grant Tree Road offen (Stand 7.12.). Zuschlag 100 USD p. P.
+    für Nicht-US-Bürger, Jahrespass 250 USD. Küstenmammutbäume gibt es auch in Big Sur und weiter nördlich.'
+  steps:
+  - date: '2026-12-29'
+    text: Ab Santa Barbara oder Pismo nach Grant Grove, Straße und Ketten am Morgen prüfen (nicht empfohlen)
+  - date: '2026-12-30'
+    text: General Grant Tree, danach Richtung Küste (Cambria ca. 5 h) oder zurück
+  place_ids:
+  - cc-sequoia-grant-grove
+  inventory_ids:
+  - cc-sequoia-optional
 drives:
-  - from: "Ventura"
-    to: "Santa Barbara"
-    route: "US-101"
-    hours_rv: "0,75 h"
-    km: 45
-    note: "Montag früh Berufsverkehr bei Carpinteria möglich (S)."
-  - from: "Santa Barbara"
-    to: "Pismo Beach"
-    route: "US-101 über Gaviota und Buellton"
-    hours_rv: "2–2,5 h"
-    km: 160
-    note: "Fahrbahnarbeiten in Buellton ab 7.12. (Caltrans)."
-  - from: "Pismo Beach"
-    to: "Morro Bay"
-    route: "US-101 nach SLO, dann SR-1"
-    hours_rv: "40–50 min"
-    km: 45
-    note: ""
-  - from: "Morro Bay"
-    to: "San Simeon"
-    route: "SR-1 über Cayucos und Cambria"
-    hours_rv: "50–70 min"
-    km: 55
-    note: "Zahlen geschätzt."
-  - from: "San Simeon"
-    to: "Pfeiffer Big Sur"
-    route: "SR-1 Südküste Big Sur"
-    hours_rv: "2,5–3 h"
-    km: 135
-    note: "Zahlen geschätzt. Sperrungen nach Sturm möglich, Caltrans QuickMap prüfen."
+- from: Ventura
+  to: Santa Barbara
+  route: US-101
+  hours_rv: 0,75 h
+  km: 45
+  note: Montag früh Berufsverkehr bei Carpinteria möglich (S).
+- from: Santa Barbara
+  to: Pismo Beach
+  route: US-101 über Gaviota und Buellton
+  hours_rv: 2–2,5 h
+  km: 160
+  note: Fahrbahnarbeiten in Buellton ab 7.12. (Caltrans).
+- from: Pismo Beach
+  to: Morro Bay
+  route: US-101 nach SLO, dann SR-1
+  hours_rv: 40–50 min
+  km: 45
+  note: ''
+- from: Morro Bay
+  to: San Simeon
+  route: SR-1 über Cayucos und Cambria
+  hours_rv: 50–70 min
+  km: 55
+  note: Zahlen geschätzt.
+- from: San Simeon
+  to: Pfeiffer Big Sur
+  route: SR-1 Südküste Big Sur
+  hours_rv: 2,5–3 h
+  km: 135
+  note: Zahlen geschätzt. Sperrungen nach Sturm möglich, Caltrans QuickMap prüfen.
 warnings:
-- text: 'Verfügbarkeit Stand 22.12. (ReserveCalifornia, 26 ft): Carpinteria frei 28.12. bis 1.1., Pismo SB frei bis 30.12. (31.12. nur Oceano Camp), Morro Bay SP frei bis 1.1., Morro Strand am 31.12. voll, San Simeon Creek frei bis 1.1., Washburn nur bis 30.12. Pismo Coast Village, Morro Dunes RV und Sunrise RV nur per Telefon prüfbar.'
+- text: 'Verfügbarkeit Stand 22.12. (ReserveCalifornia, 26 ft): Carpinteria frei 28.12. bis 1.1., Pismo SB frei
+    bis 30.12. (31.12. nur Oceano Camp), Morro Bay SP frei bis 1.1., Morro Strand am 31.12. voll, San Simeon Creek
+    frei bis 1.1., Washburn nur bis 30.12. Pismo Coast Village, Morro Dunes RV und Sunrise RV nur per Telefon prüfbar.'
   source: https://reservecalifornia.com
   date_checked: '2026-12-22'
-- text: Gaviota State Park Campground ist bis 1.4.2027 geschlossen. El Capitán und Refugio sind im Winter nur ohne Reservierung (FCFS), am 22.12. zeigte ReserveCalifornia keine buchbaren Plätze. Länge max. 30 ft laut Staat.
+- text: Gaviota State Park Campground ist bis 1.4.2027 geschlossen. El Capitán und Refugio sind im Winter nur ohne
+    Reservierung (FCFS), am 22.12. zeigte ReserveCalifornia keine buchbaren Plätze. Länge max. 30 ft laut Staat.
   source: https://www.parks.ca.gov/?page_id=606
   date_checked: '2026-12-22'
-- text: 'Caltrans-Baustellen laut Lane-Closure-Daten vom 22.12.: Hwy 1 bei Morro Bay und Cayucos Brückenersatz mit Spurensperrung bis 31.12., Hangsicherung bei San Luis Obispo bis 8.1.2027. Mit Wartezeiten rechnen, Vollsperrung war am 22.12. nicht gemeldet.'
+- text: 'Caltrans-Baustellen laut Lane-Closure-Daten vom 22.12.: Hwy 1 bei Morro Bay und Cayucos Brückenersatz mit
+    Spurensperrung bis 31.12., Hangsicherung bei San Luis Obispo bis 8.1.2027. Mit Wartezeiten rechnen, Vollsperrung
+    war am 22.12. nicht gemeldet.'
   source: https://cwwp2.dot.ca.gov/data/d5/lcs/lcsStatusD05.json
   date_checked: '2026-12-22'
-- text: 'Highway 1 durch Big Sur: Caltrans meldet am 22.12. keine Vollsperrung, aber an mehreren Stellen Einbahnregelung mit Ampel (u. a. Hangrutsch bei Carmel Highlands bis 31.12., Brückenarbeiten bei Big Sur bis 8.1.2027, Notfallarbeiten 28. und 29.12. tagsüber). Bei Regen kann es wieder zugehen, vor der Abfahrt QuickMap prüfen. Details in der Region Big Sur.'
+- text: 'Highway 1 durch Big Sur: Caltrans meldet am 22.12. keine Vollsperrung, aber an mehreren Stellen Einbahnregelung
+    mit Ampel (u. a. Hangrutsch bei Carmel Highlands bis 31.12., Brückenarbeiten bei Big Sur bis 8.1.2027, Notfallarbeiten
+    28. und 29.12. tagsüber). Bei Regen kann es wieder zugehen, vor der Abfahrt QuickMap prüfen. Details in der
+    Region Big Sur.'
   source: https://quickmap.dot.ca.gov
   date_checked: '2026-12-22'
-- text: San Simeon Creek Campground teilgesperrt, Buchungen werden umgelegt. San Simeon Pier und unterer Hearst-Beach-Parkplatz wegen Brandung geschlossen, einzelne Moonstone-Zugänge zu.
+- text: San Simeon Creek Campground teilgesperrt, Buchungen werden umgelegt. San Simeon Pier und unterer Hearst-Beach-Parkplatz
+    wegen Brandung geschlossen, einzelne Moonstone-Zugänge zu.
   source: https://www.parks.ca.gov/?page_id=590
   date_checked: '2026-12-07'
-- text: 'Spooner''s Cove in Montaña de Oro am 7.12. wegen Brandung gesperrt, Coralina Cove dauerhaft zu. Morro Strand: Parkplätze 24th St und Studios zu.'
+- text: 'Spooner''s Cove in Montaña de Oro am 7.12. wegen Brandung gesperrt, Coralina Cove dauerhaft zu. Morro Strand:
+    Parkplätze 24th St und Studios zu.'
   source: https://www.parks.ca.gov/?page_id=592
   date_checked: '2026-12-07'
-- text: 'Monarch Grove Pismo: 2025/26 nur 471 Falter, zweitniedrigster Wert, Ergebnis der Zählung 2026/27 nicht gefunden.'
+- text: 'Monarch Grove Pismo: 2025/26 nur 471 Falter, zweitniedrigster Wert, Ergebnis der Zählung 2026/27 nicht
+    gefunden.'
   source: https://ksby.com/pismo-beach/pismo-beach-monarch-butterfly-numbers-near-record-low-this-season
   date_checked: '2026-12-07'
-- text: Hearst Castle ist am 25.12. und 1.1. geschlossen. Oceano Dunes Strandcamping nicht mit Mietwohnmobil nutzbar. Fahrbahnarbeiten US-101 in Buellton ab 7.12. (Details nicht geprüft).
+- text: Hearst Castle ist am 25.12. und 1.1. geschlossen. Oceano Dunes Strandcamping nicht mit Mietwohnmobil nutzbar.
+    Fahrbahnarbeiten US-101 in Buellton ab 7.12. (Details nicht geprüft).
   source: https://hearstcastle.org/reserve/ticket-information/
   date_checked: '2026-12-07'

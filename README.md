@@ -4,7 +4,7 @@ Eine App zum Anschauen auf dem Handy: alle Optionen, Stellplätze, Joker und Ide
 
 ## Was drin ist
 
-- **Heute**: Tag wählen, Routenvariante wählen (Klassik, Mehr Canyons, Mehr Küste). Ihr seht den Tagesvorschlag, Fahrzeit, Sonnenzeiten, Ideen und die Stellplätze für die Nacht.
+- **Heute**: oben die offenen Buchungen, dann der Tag ab heute. Die Routenvariante (Silvester Big Sur oder Silvester Monterey) erscheint nur an Tagen, an denen sie sich unterscheidet. Ihr seht den Tagesvorschlag, Fahrzeit, Sonnenzeiten, Ideen und die Stellplätze für die Nacht.
 - **Karte**: alle Orte als Pins, eingefärbt nach Abschnitt. Ein Tipp auf einen Pin zeigt eine Kurzinfo, darunter steht die ganze Beschreibung mit Website, Google Maps und Buchungslink.
 - **Tage**: alle Tage zum Aufklappen.
 - **Stellplätze**: Optionen je Nacht, mit Filter nach Art und danach, ob ein C25 passt. Bei Plätzen auf recreation.gov und ReserveCalifornia steht, wie viele Plätze beim letzten Abruf frei waren und wann das war.
@@ -55,9 +55,16 @@ Nach einer Änderung:
 
 Danach committen und pushen, Streamlit Cloud zieht die Änderung von selbst.
 
-## Was angenommen ist
+## Was angenommen ist (Stand 22.12.2026)
 
-- Vermieter und Stationen: vermutlich Cruise America über bestCAMPER, Übernahme Henderson, Rückgabe Newark (samstags 9 bis 16 Uhr). Bitte mit der Buchungsbestätigung abgleichen.
+- Vermieter: Cruise America über bestCAMPER. Übernahme war Fr 18.12. in Henderson, Rückgabe Sa 2.1.2027 bei Cruise America San Francisco, das ist die Station in Newark, CA (samstags 9 bis 16 Uhr).
 - Fahrzeiten kommen aus einem Routenrechner für Autos, für das Wohnmobil sind 20 % aufgeschlagen. Pausen, Tanken und Einkauf kommen dazu.
 - Ein Teil der Koordinaten ist geschätzt und mit OpenStreetMap abgeglichen. Für die Navigation nehmt den Google-Maps-Link, der sucht nach Name und Ort.
-- Verfügbarkeiten sind ein Schnappschuss. Gebucht ist nichts außer Wohnmobil und Hotel in Las Vegas.
+- Verfügbarkeiten sind ein Schnappschuss. Gebucht sind nur Wohnmobil, Hotel in Las Vegas, Watchman (Zion) und Grand Canyon Camper Village (21.–25.12.). Was gebucht ist, trägt in der App das Abzeichen „gebucht“.
+
+## Vergangene Tage und Status
+
+- Die App zeigt nur Tage ab heute. Was an den vergangenen Tagen war, steht im eingeklappten „Rückblick“ auf der Seite Tage (Feld `recap` in `data/frame.yaml`). Zum Testen eines anderen Tages `?heute=2026-12-27` an die Adresse hängen, für die Offline-Datei `ROADTRIP_HEUTE=2026-12-27`.
+- Orte können ein Feld `status` haben: `gebucht`, `vorbereitet` (gewählt, nicht gebucht), `gestrichen` oder `geschlossen`, dazu `status_note`. Gestrichene und geschlossene Orte tauchen in Tagesoptionen, Nächten und Karte nicht mehr auf.
+- In `data/variants.yaml` hat jeder Eintrag der Buchungsliste `status: offen | erledigt | gestrichen` und einen Kurztext `short` für die Karte „Offen“ auf der Seite Heute. Joker mit `status: verworfen` oder lauter vergangenen Tagen stehen eingeklappt unter „Verworfen oder vorbei“.
+- Keine Buchungsnummern, Platznummern oder Namen in die Daten schreiben: Die App kann öffentlich geschaltet sein.

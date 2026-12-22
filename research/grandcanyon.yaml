@@ -1,1136 +1,1575 @@
 region: grandcanyon
-checked_at: "2026-12-22"
+checked_at: '2026-12-22'
 places:
-  - id: gc-mather-cg
-    name: "Mather Campground (Pine Loop)"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht, Mather nur Trockencamping"
-    kind: camp
-    camp_type: nps
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05158
-    lon: -112.12065
-    coord_source: "osm"
-    summary: "Der große NPS-Platz am South Rim, ohne Anschlüsse, 0,3 Meilen vom Market Plaza. Stand 5.12.: nur Trockencamping, Hähne zu."
-    details: "Laut Parkseite (Stand 5.12.2026) ist der Platz ganzjährig offen, aber „dry camping only until further notice“. Camper Services (Duschen, Wäscherei) ist zu. 15 Plätze gehen täglich um 8 Uhr im Campgroundbüro ohne Reservierung weg, alles andere läuft über recreation.gov (bis 6 Monate vorher). Max. 30 ft, ein C25 mit 25–26 ft passt. Pine Loop (Plätze 265–319) ist im Hochsommer generatorfrei, im Winter gelten für alle Loops Generatorzeiten 7–9 und 18–20 Uhr, Ruhezeit 22–6 Uhr. Winterstraßen und Plätze werden nach Schnee lange nicht geräumt. Entsorgung und Wasser an der Station bei Camper Services: Frühere Parkmitteilungen sagen, die Station blieb offen, für Dezember ist das (S) unbestätigt. Heiligabend und Weihnachten ist der Platz voraussichtlich voll, früh da sein oder vorher anrufen."
-    url: "https://www.nps.gov/grca/planyourvisit/cg-sr.htm"
-    booking_url: "https://www.recreation.gov/camping/campgrounds/232490"
-    booking: recreation.gov
-    recgov_id: 232490
-    rc_place_id: null
-    rv_max_ft: 30
-    rv_fit: ok
-    hookups: "keine"
-    water: false
-    dump: null
-    showers: false
-    price: null
-    phone: "+1 928-638-7888"
-    season: "ganzjährig, Dezember 2026 nur Trockencamping"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Wasser an Hähnen aus, Wasser/Entsorgung an Station unbestätigt. Vor Anreise 928-638-7888 anrufen."
-    sources: ["https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm", "https://www.recreation.gov/camping/campgrounds/232490", "https://www.nps.gov/grca/planyourvisit/cg-sr.htm"]
-    inventory_ids: [gc-mather-cg]
-  - id: gc-trailer-village
-    name: "Trailer Village RV Park"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: private
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05298
-    lon: -112.11520
-    coord_source: "osm"
-    summary: "Der einzige Platz am South Rim mit Strom, Wasser und Abwasser, von Delaware North betrieben. Seit 20.11.2026 laut NPS wieder offen."
-    details: "Die NPS-Campingseite (Stand 16.11.) schreibt „Reopens November 20, 2026“, die Betriebsseite vom 5.12. nennt ihn ganzjährig offen mit Vollanschlüssen. Er war seit 31.8. wegen der Wasserkrise zu. Es gibt Plätze bis ca. 50 ft, 30 und 50 A. Gebucht wird nicht über recreation.gov, sondern bei Delaware North (Telefon laut Visit Grand Canyon 877-404-4614). Über Weihnachten wahrscheinlich ausgebucht, trotzdem anrufen und nach Stornoplätzen fragen. Zum Market Plaza 0,3 Meilen, Shuttle in der Nähe."
-    url: "https://www.nps.gov/grca/planyourvisit/camping.htm"
-    booking_url: "https://www.visitgrandcanyon.com/trailer-village-rv-park/"
-    booking: phone
-    rv_max_ft: 50
-    rv_fit: ok
-    hookups: "Strom 30/50 A, Wasser, Abwasser (Vollanschluss)"
-    water: true
-    dump: true
-    showers: false
-    price: "ca. 80–85 USD/Nacht (alte AAA-Angabe, (S) aktuell anfragen)"
-    phone: "+1 877-404-4614"
-    season: "ganzjährig, wieder offen seit 20.11.2026"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Preis und Verfügbarkeit unbekannt, Wasserstufe kann sich wieder ändern."
-    sources: ["https://www.nps.gov/grca/planyourvisit/camping.htm", "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm", "https://www.visitgrandcanyon.com/trailer-village-rv-park/"]
-    inventory_ids: []
-  - id: gc-desert-view-cg
-    name: "Desert View Campground"
-    status: geschlossen
-    status_note: "Winter, nächste Saison ab 10.4.2027"
-    kind: camp
-    camp_type: nps
-    town: "Desert View, AZ"
-    lat: 36.03899
-    lon: -111.82286
-    coord_source: "osm"
-    summary: "Kleiner NPS-Platz am Osteingang. Im Winter zu, nächste Saison ab 10.4.2027."
-    details: "Die Saison 2027 läuft 10.4. bis 15.10., Reservierung nur über recreation.gov. Für Weihnachten 2026 ist der Platz keine Option. Am Desert View gibt es im Winter nur eine rund um die Uhr nutzbare Tankstelle mit Kartenzahlung, Trading Post und Deli sind zu."
-    url: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    booking_url: "https://www.recreation.gov/camping/campgrounds/258825"
-    booking: recreation.gov
-    recgov_id: 258825
-    rv_max_ft: 30
-    rv_fit: unklar
-    hookups: "keine"
-    water: false
-    dump: false
-    showers: false
-    price: null
-    phone: "+1 928-638-7888"
-    season: "geschlossen im Winter (2027: 10.4.–15.10.)"
-    closed_weekdays: []
-    closed_dates: ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    booking_needed: true
-    suggested_dates: []
-    tags: []
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/desert-view.htm", "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"]
-    inventory_ids: []
-  - id: gc-camper-village
-    name: "Grand Canyon Camper Village"
-    kind: camp
-    status: gebucht
-    status_note: "gebucht und bezahlt für 21.–25.12."
-    camp_type: private
-    town: "Tusayan, AZ"
-    lat: 35.97456
-    lon: -112.12415
-    coord_source: "osm"
-    summary: "Euer Platz: privater RV-Park in Tusayan, ca. 15 min vor dem Park. Strom, Wasser an den Plätzen, Duschen gegen Token."
-    details: "Adresse 549 Camper Village Ln. Gebucht und bezahlt für die Nächte 21.–24.12., Abfahrt Fr 25.12. Wasser liegt an den Plätzen an, nachts den Schlauch abkoppeln (Nachtfrost −13 bis −8 °C) und die Heizung laufen lassen. Duschtoken 2 USD für 8 Minuten im Büro. Kein Propanverkauf, Propan siehe gc-propane-williams. Feuerholz gibt es im Büro bzw. Camp Store. Bürozeiten im Winter vermutlich 8–16 Uhr (S, laut Listings, nicht bestätigt), also Token und Holz vor 16 Uhr kaufen. Dump laut einem Gästebericht auf dem Platz (S). Der Park ist ab hier in ca. 15 min erreicht, Mather Point in ca. 20 min."
-    url: "https://www.grandcanyoncampervillage.com"
-    booking_url: "https://www.grandcanyoncampervillage.com"
-    booking: phone
-    rv_max_ft: 45
-    rv_fit: ok
-    hookups: "Strom 30/50 A, Wasser, Abwasser"
-    water: true
-    dump: true
-    showers: true
-    price: "bezahlt"
-    phone: "+1 928-638-2887"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: false
-    suggested_dates: ["2026-12-22", "2026-12-23", "2026-12-24"]
-    tags: [rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Bürozeiten im Winter und Dump-Station nicht bestätigt."
-    sources: ["https://campgrounds.rvlife.com/regions/arizona/tusayan/grand-canyon-camper-village-145", "https://campendium.com/grand-canyon-camper-village", "https://passport-america.com/campgrounds/us/arizona/4280/grand-canyon-camper-village"]
-    inventory_ids: [gc-tusayan-williams-rueckfall]
-  - id: gc-ten-x
-    name: "Ten-X Campground (heute Tusayan Montane)"
-    status: geschlossen
-    status_note: "Winter, nächste Saison ab 15.5.2027"
-    kind: camp
-    camp_type: usfs
-    town: "Tusayan, AZ"
-    lat: 35.93432
-    lon: -112.13078
-    coord_source: "official"
-    summary: "Waldcampingplatz des Kaibab National Forest, 9 Meilen südlich des Villages. Im Winter zu."
-    details: "Die Forest-Service-Seite führt ihn als „Tusayan Montane (formerly Ten-X)“. Letzter Reservierungstag 2026 war der 30.11., die NPS-Seite nennt die nächste Saison 15.5.–3.10.2027. Pull-through bis 35 ft, keine Anschlüsse. Im Dezember ist das keine Option, auch kein wildes Parken davor. Auskunft Tusayan Ranger District."
-    url: "https://www.fs.usda.gov/r03/kaibab/recreation/tusayan-montane-formerly-ten-x-campground"
-    booking_url: "https://www.recreation.gov/"
-    booking: phone
-    rv_max_ft: 35
-    rv_fit: ok
-    hookups: "keine"
-    water: false
-    dump: false
-    showers: false
-    price: null
-    phone: "+1 928-638-2443"
-    season: "geschlossen im Winter"
-    closed_weekdays: []
-    closed_dates: ["2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    booking_needed: false
-    suggested_dates: []
-    tags: []
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.fs.usda.gov/r03/kaibab/recreation/tusayan-montane-formerly-ten-x-campground", "https://www.nps.gov/grca/planyourvisit/camping.htm"]
-    inventory_ids: [extra-ten-x]
-  - id: gc-kaibab-dispersed
-    name: "Kaibab National Forest, Dispersed Camping FR 302 / FR 688"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: dispersed
-    town: "Tusayan, AZ"
-    lat: 35.9570
-    lon: -112.1300
-    coord_source: "estimate"
-    summary: "Kostenloses Waldcampen südlich von Tusayan auf Forstwegen. Mit dem Mietwohnmobil im Winter nur eingeschränkt zu empfehlen."
-    details: "Die Wege sind unbefestigt, der Forest Service sagt, Forstwege werden im Winter nicht geräumt und können durch Schnee und Eis unpassierbar sein. Dort ist Dispersed Camping üblicherweise bis 14 Tage erlaubt. Aktuell meldet die Kaibab-Seite „Heavy storm damages“. Euer Mietvertrag verbietet in der Regel Schotter, dazu kommen Matsch und Schnee: Ehrlich bewertet ist das nur ein Notfall, wenn alles voll ist, und nur direkt an der Einfahrt, nicht tiefer in den Wald. Ob FR 302 oder 688 aktuell befahrbar sind, ist nicht belegt (S). Koordinate ist nur ungefähr, vorher in der Motor Vehicle Use Map prüfen und das Ranger-Büro (928-638-2443) fragen."
-    url: "https://www.fs.usda.gov/r03/kaibab/conditions"
-    booking: none
-    rv_max_ft: null
-    rv_fit: nein
-    hookups: "keine"
-    water: false
-    dump: false
-    showers: false
-    price: "kostenlos"
-    phone: "+1 928-638-2443"
-    season: "ganzjährig, im Winter nur bei trockenen Wegen"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: false
-    suggested_dates: []
-    tags: [kostenlos, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Wegzustand und Eignung für Class C im Dezember unbestätigt, Koordinate geschätzt."
-    sources: ["https://www.fs.usda.gov/r03/kaibab/conditions"]
-    inventory_ids: []
-  - id: gc-williams-railway-rv
-    name: "Grand Canyon Railway RV Park"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: private
-    town: "Williams, AZ"
-    lat: 35.2500
-    lon: -112.1950
-    coord_source: "estimate"
-    summary: "Großer RV-Park am Bahnhof Williams mit 124 Vollanschlüssen, ganzjährig offen."
-    details: "Büro 601 W. Franklin Ave. Einchecken ab 13 Uhr, Auschecken bis 11 Uhr (MST). Pull-through bis 65 ft. Der Winter-Tarif (1.11.–31.3.) steht auf thetrain.com, Preise aus Listings 26–63 USD, also widersprüchlich: anrufen. Zum Canyon sind es ca. 1 h 15 min Fahrt. Telefon laut Good Sam 928-635-4224, Campendium nennt 800-843-8724."
-    url: "https://thetrain.com/lodging/rv-park/"
-    booking_url: "https://thetrain.com/lodging/rv-park/"
-    booking: website
-    rv_max_ft: 65
-    rv_fit: ok
-    hookups: "Strom 30/50 A, Wasser, Abwasser (124 Plätze)"
-    water: true
-    dump: true
-    showers: true
-    price: "ca. 45–65 USD/Nacht, (S) Winterpreis anfragen"
-    phone: "+1 928-635-4224"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Preis und Koordinate (geschätzt)."
-    sources: ["https://thetrain.com/lodging/rv-park/", "https://www.goodsam.com/campgrounds-rv-parks/arizona/williams/grand-canyon-railway-rv-park/cgid-250000533"]
-    inventory_ids: [gc-tusayan-williams-rueckfall]
-  - id: gc-williams-canyon-motel-rv
-    name: "The Canyon Motel & RV Park"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: private
-    town: "Williams, AZ"
-    lat: 35.25855
-    lon: -112.17184
-    coord_source: "osm"
-    summary: "Kleiner Motel- und RV-Park an der Rodeo Road in Williams, 1900 E Rodeo Rd."
-    details: "Zuletzt gemeldeter Preis 55 USD (Juni 2026), Pool nur im Sommer. Telefon laut mehreren Listings 928-635-9371. Winterbetrieb und Anschlüsse nicht bestätigt, anrufen. Die Altstadt mit Route 66 und Restaurants ist nah."
-    url: "https://maps.campendium.com/us/williams-az/accommodation/the-canyon-motel-rv-park-williams-az--0"
-    booking: phone
-    rv_max_ft: null
-    rv_fit: unklar
-    hookups: "Strom, Wasser, Abwasser (laut Listing), (S) anrufen"
-    water: true
-    dump: null
-    showers: true
-    price: "ca. 55 USD/Nacht"
-    phone: "+1 928-635-9371"
-    season: "ganzjährig laut Listing, (S)"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Winteröffnung unbestätigt."
-    sources: ["https://maps.campendium.com/us/williams-az/accommodation/the-canyon-motel-rv-park-williams-az--0", "https://thedyrt.com/camping/arizona/the-canyon-motel-rv-park"]
-    inventory_ids: [gc-tusayan-williams-rueckfall]
-  - id: gc-williams-koa
-    name: "Williams / Circle Pines KOA"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht, als Dump-Stopp weiter möglich"
-    kind: camp
-    camp_type: private
-    town: "Williams, AZ"
-    lat: 35.2590
-    lon: -112.1117
-    coord_source: "osm"
-    summary: "KOA an der I-40, Exit 167, ganzjährig offen, mit Dump-Station."
-    details: "1000 Circle Pines Rd, Telefon 928-635-2626. Büro 8–19/20 Uhr. Die Koordinate liegt an der Circle Pines Road (Straße im OSM), ca. 1 km genau. Dump laut Listing 5 USD plus 0,25 USD je Gallone (S), auch ohne Übernachtung möglich. Am 25.12. morgens auf dem Weg nach Westen gut als Dump-Stopp."
-    url: "https://koa.com/campgrounds/williams/"
-    booking_url: "https://koa.com/campgrounds/williams/"
-    booking: website
-    rv_max_ft: null
-    rv_fit: ok
-    hookups: "Strom, Wasser, Abwasser"
-    water: true
-    dump: true
-    showers: true
-    price: null
-    phone: "+1 928-635-2626"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp, versorgung]
-    uncertain: true
-    uncertain_note: "(S) Preis offen."
-    sources: ["https://koa.com/campgrounds/williams/", "https://maps.campendium.com/us/williams-az/places/williams-koa-rv-dump-station"]
-    inventory_ids: [gc-tusayan-williams-rueckfall]
-  - id: gc-flagstaff-koa
-    name: "Flagstaff KOA Holiday"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: private
-    town: "Flagstaff, AZ"
-    lat: 35.23411
-    lon: -111.57746
-    coord_source: nominatim
-    summary: "KOA nördlich von Flagstaff an der US-89, ganzjährig offen. Weiter weg vom Canyon, aber auf dem Weg von Page."
-    details: "5803 N US Highway 89, Telefon 928-526-9926. Von Page kommend über Cameron liegt er rechts der Strecke, bis Mather ca. 1 h 30 min. Die Koordinate ist geschätzt. Preis nicht gefunden."
-    url: "https://koa.com/campgrounds/flagstaff/"
-    booking_url: "https://koa.com/campgrounds/flagstaff/"
-    booking: website
-    rv_max_ft: null
-    rv_fit: ok
-    hookups: "Strom, Wasser, Abwasser"
-    water: true
-    dump: true
-    showers: true
-    price: null
-    phone: "+1 928-526-9926"
-    season: "ganzjährig"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Koordinate geschätzt, Preis offen."
-    sources: ["https://koa.com/campgrounds/flagstaff/"]
-    inventory_ids: []
-  - id: gc-flagstaff-woody-mountain
-    name: "Woody Mountain Campground"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: private
-    town: "Flagstaff, AZ"
-    lat: 35.18760
-    lon: -111.68899
-    coord_source: "osm"
-    summary: "Privater Platz südwestlich von Flagstaff, 2727 W Route 66."
-    details: "Laut einer Bewertung vom November 2025 ganzjährig offen, eine andere sagt im Winter geschlossen (S). Ans Telefon geht dort laut Bericht niemand, also per Mail oder Website. Eher Reserve als Plan."
-    url: "https://maps.campendium.com/us/flagstaff-az/camping-rv/woody-mountain-campground-flagstaff-az--0"
-    booking: website
-    rv_max_ft: null
-    rv_fit: unklar
-    hookups: "Strom, Wasser (laut Listing)"
-    water: true
-    dump: null
-    showers: null
-    price: null
-    phone: null
-    season: "(S) Winter unklar"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: true
-    suggested_dates: []
-    tags: [rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Winteröffnung unklar."
-    sources: ["https://maps.campendium.com/us/flagstaff-az/camping-rv/woody-mountain-campground-flagstaff-az--0"]
-    inventory_ids: []
-  - id: gc-cameron-trading-post-rv
-    name: "Cameron Trading Post RV Park"
-    status: gestrichen
-    status_note: "Camper Village ist bis 25.12. gebucht"
-    kind: camp
-    camp_type: private
-    town: "Cameron, AZ"
-    lat: 35.87544
-    lon: -111.41379
-    coord_source: "osm"
-    summary: "Einfacher RV-Park gegenüber dem Trading Post an der US-89, ca. 1 h 15 min vor dem Desert View."
-    details: "Check-in im Trading Post auf der anderen Straßenseite. Vollanschlüsse für ca. 35–45 USD, Telefon 800-338-7385. Keine Duschen und kein WLAN laut Berichten, eine Bewertung sagt, man kann dort keine Tanks leeren (S). Ganzjährig laut Listing. Gut als Station am 22.12. auf dem Weg von Page. Navajo-Zeit gilt wie Utah (MST), also wie Arizona."
-    url: "https://www.camerontradingpost.com/"
-    booking: phone
-    rv_max_ft: null
-    rv_fit: ok
-    hookups: "Strom, Wasser, Abwasser laut Listing"
-    water: true
-    dump: null
-    showers: false
-    price: "ca. 35–45 USD/Nacht"
-    phone: "+1 800-338-7385"
-    season: "ganzjährig laut Listing, (S)"
-    closed_weekdays: []
-    closed_dates: []
-    booking_needed: false
-    suggested_dates: []
-    tags: [rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Winterbetrieb und Dump anrufen."
-    sources: ["https://campendium.com/cameron-trading-post-rv-park", "https://thedyrt.com/camping/arizona/cameron-trading-post-rv-park"]
-    inventory_ids: []
-  - id: gc-desert-view-drive
-    name: "Desert View Drive (AZ-64) mit Shoshone, Moran, Navajo, Watchtower"
-    kind: viewpoint
-    town: "Grand Canyon, AZ"
-    lat: 36.0330
-    lon: -111.8530
-    coord_source: "osm"
-    summary: "Die 23 Meilen lange Strecke zwischen Village und Osteingang mit den Aussichtspunkten im Osten. Für das Wohnmobil machbar, Parkplätze an den Pullouts je Stopp prüfen."
-    details: "Von Westen nach Osten: Shoshone Point (Pullout, 1 Meile Fußweg), Grandview Point (auf der Hinfahrt am 21.12. schon gesehen), Moran Point, Lipan Point (bis 23.12. gesperrt), Navajo Point, Desert View Watchtower. Die Straße ist ganzjährig offen, bei Schnee kann sie kurz gesperrt sein. Tankstelle am Desert View nur mit Karte rund um die Uhr, Trading Post und Deli sind zu. Am Desert View gibt es einen eigenen RV-Parkplatz neben dem Hauptparkplatz. Zeit pro Stopp 15–20 min, mit Shoshone Point ca. 4–5 h. Bei Dunkelheit auf der Rückfahrt langsam fahren, Wild auf der Straße."
-    url: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    water: false
-    dump: false
-    duration: "4–5 h mit Shoshone Point"
-    distance_km: 42
-    best_time: "Aufbruch 11:45, Sonnenuntergang 17:13 am Navajo Point oder Desert View"
-    suggested_dates: ["2026-12-22"]
-    tags: [aussicht, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Parkplatzgröße an Moran und Navajo Point nicht bestätigt, Straßenzustand vor Fahrt über AZ511 prüfen."
-    sources: ["https://www.nps.gov/grca/planyourvisit/desert-view.htm"]
-    inventory_ids: [gc-desert-view-drive]
-  - id: gc-desert-view-watchtower
-    name: "Desert View Watchtower"
-    kind: viewpoint
-    town: "Desert View, AZ"
-    lat: 36.04389
-    lon: -111.82583
-    coord_source: "wikipedia"
-    summary: "Der 21 m hohe Steinturm von Mary Colter am östlichen Ende, mit Gemälden der Hopi-Künstlerin Fred Kabotie."
-    details: "View Room und Park Store im Erdgeschoss täglich 9–17 Uhr. Obere Etagen nur bei genug Personal, letzter Zutritt zum Turm 16 Uhr, Treppen zu ab 16:30 Uhr. Es dürfen 25 Personen gleichzeitig hinein, das kostenlose Zeitticket gilt 20 min und gibt es nur vor Ort, alle aus der Gruppe müssen dabei sein. Letzte Tickets ca. 15:40. Eintritt frei. Eigener RV-Parkplatz neben dem Hauptparkplatz. Trading Post und Deli sind zu."
-    url: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    duration: "30–45 min"
-    suggested_dates: ["2026-12-22"]
-    tags: [aussicht, kultur, kostenlos]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/desert-view.htm"]
-    inventory_ids: []
-  - id: gc-lipan-point
-    name: "Lipan Point"
-    kind: viewpoint
-    status: geschlossen
-    status_note: "bis einschließlich 23.12. gesperrt, Wiedereröffnung 24.12. unbestätigt"
-    town: "Grand Canyon, AZ"
-    lat: 36.03309
-    lon: -111.85301
-    coord_source: "osm"
-    summary: "Weiter Blick auf den Colorado. Punkt und Zufahrt sind wegen Bauarbeiten bis 23.12.2026 gesperrt."
-    details: "Laut NPS sind Lipan Point und die Lipan Point Road seit 22.6.2026 für alle gesperrt (Asphalt, Wege), voraussichtlich bis 23.12. Eine Bestätigung der Wiedereröffnung am 24.12. gibt es nicht, vor Ort nachsehen. Auf der Fahrt nicht an der Abzweigung parken, das ist verboten. Als Ersatz dienen Navajo Point (36.0386, −111.8375) und Moran Point."
-    url: "https://www.nps.gov/grca/learn/news/lipan-point-closure-2026.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    closed_dates: ["2026-12-22", "2026-12-23"]
-    duration: "20 min"
-    suggested_dates: []
-    tags: [aussicht]
-    uncertain: true
-    uncertain_note: "(S) Wiedereröffnung am 24.12. unbestätigt."
-    sources: ["https://www.nps.gov/grca/learn/news/lipan-point-closure-2026.htm", "https://www.visitgrandcanyon.com/discover/operational-updates/"]
-    inventory_ids: []
-  - id: gc-mather-yavapai-sunset
-    name: "Sonnenuntergang und Mondaufgang Mather Point / Yavapai Point"
-    kind: viewpoint
-    town: "Grand Canyon Village, AZ"
-    lat: 36.06165
-    lon: -112.10790
-    coord_source: "osm"
-    summary: "Mather Point und Yavapai Point sind am Visitor Center. Sonnenuntergang 23.12. 17:18, 24.12. 17:19. Mather und Yavapai habt ihr am 21.12. schon gesehen, abends mit Mond ist es ein anderes Bild."
-    details: "Parken in Lot 1 am Visitor Center (RV erlaubt, tagsüber meist bis ca. 10 Uhr voll, am späten Nachmittag oft wieder Platz (S)). Zu Fuß 0,3 Meilen zum Mather Point. Der Kaibab-Rim-Bus fährt westwärts über Mather Point und Yavapai Geology Museum und läuft bis eine Stunde nach Sonnenuntergang, Fahrgäste sollen spätestens 30 min nach Sonnenuntergang an der Haltestelle sein. Am 23.12. geht der Mond ca. 16:57 auf, also kurz vor Sonnenuntergang. Handschuhe, Mütze, Thermos."
-    url: "https://www.nps.gov/grca/planyourvisit/rv.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    best_time: "23.12. ab 16:30"
-    suggested_dates: ["2026-12-23"]
-    tags: [sonnenuntergang, aussicht]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/rv.htm", "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"]
-    inventory_ids: [gc-mather-yavapai-sunset]
-  - id: gc-sunrise-mather
-    name: "Sonnenaufgang Mather Point 25.12."
-    kind: viewpoint
-    town: "Grand Canyon Village, AZ"
-    lat: 36.06165
-    lon: -112.10790
-    coord_source: "osm"
-    summary: "Sonnenaufgang am 1. Weihnachtstag ca. 07:36, am Rand ca. +6 °C im Tagesverlauf, morgens deutlich kälter, böig."
-    details: "Der Kaibab-Rim-Bus fährt erst ab 8 Uhr, ihr braucht das Wohnmobil. Parken in Lot 1 am Visitor Center, im Dunkeln früh meist frei. Von Camper Village ca. 20 min. Wer Sonnenaufgang und Abfahrt kombiniert: um 06:15 abbauen (Schlauch abkoppeln), 06:40 los, 07:00 am Mather Point, 07:50 direkt weiter nach Süden Richtung Williams und Joshua Tree. Thermos füllen, am Rand ist es unter −10 °C."
-    url: "https://www.nps.gov/grca/planyourvisit/rv.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    best_time: "07:10–07:50"
-    suggested_dates: ["2026-12-25"]
-    tags: [sonnenaufgang, aussicht]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/rv.htm", "https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm"]
-    inventory_ids: [gc-sonnenaufgang-mather]
-  - id: gc-vollmond
-    name: "Vollmond 23./24.12."
-    kind: info
-    town: "Grand Canyon Village, AZ"
-    lat: 36.06165
-    lon: -112.10790
-    coord_source: "osm"
-    summary: "Mondaufgang am 23.12. ca. 16:57, also kurz vor Sonnenuntergang (17:18). Am 24.12. geht der Mond nach Sonnenuntergang (17:19) auf."
-    details: "Der beste Abend ist der 23.12.: Mond und Sonnenuntergang gleichzeitig am Rand, z. B. Mather Point, Yavapai Point oder Pipe Creek Vista (Bus Orange). Es ist der kälteste Tag (max. ca. −3 °C, Wind Chill bis −19 °C), also nur kurz raus und warm anziehen. Am 24.12. kommt der Mond später und ist bei fast Windstille leichter auszuhalten. Sterne sind wegen des Mondes kaum zu sehen. Stirnlampe mitnehmen."
-    url: "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"
-    booking: none
-    best_time: "23.12. 16:45–17:45"
-    suggested_dates: ["2026-12-23", "2026-12-24"]
-    tags: [aussicht, sonnenuntergang]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"]
-    inventory_ids: [gc-vollmond]
-  - id: gc-rim-trail
-    name: "Rim Trail am Village (inkl. Trail of Time)"
-    kind: activity
-    town: "Grand Canyon Village, AZ"
-    lat: 36.0654
-    lon: -112.1175
-    coord_source: "osm"
-    summary: "Der Randweg am Village ist ganzjährig begehbar. Trail of Time und Yavapai Point habt ihr am 21.12. schon gesehen."
-    details: "Yavapai Geology Museum bis Village: ca. 2 Meilen ebener Weg. Im Winter stellenweise vereist, kein Geländer am Rand. Ohne Spikes auf den Abschnitten mit Eis langsam gehen, bei glatten Stellen umdrehen. Bei Kälte in Visitor Center, Verkamp's und Yavapai Museum ausweichen. Für den Westteil bis Hopi Point siehe gc-rim-trail-hopi-point."
-    url: "https://www.nps.gov/grca/planyourvisit/rv.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    duration: "1–2 h"
-    distance_km: 5
-    suggested_dates: ["2026-12-23"]
-    tags: [aussicht, wanderung, kostenlos]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/rv.htm"]
-    inventory_ids: [gc-rim-trail]
-  - id: gc-south-kaibab
-    name: "South Kaibab Trail (Ooh Aah Point, Cedar Ridge, Skeleton Point)"
-    kind: activity
-    status: gestrichen
-    status_note: "Schnee/Eis oben, ohne Spikes nicht sicher"
-    town: "Grand Canyon, AZ"
-    lat: 36.05295
-    lon: -112.08394
-    coord_source: "osm"
-    summary: "Abstieg ab Yaki/South Kaibab Trailhead. Ihr habt keine Spikes, der obere Teil ist im Winter vereist, deshalb gestrichen."
-    details: "Der Trailhead ist für das Wohnmobil nicht zugänglich, nur per Shuttle (Kaibab Rim, ab 8 Uhr) oder Taxi (Xanterra 928-638-2631). Für diese Gruppe keine Option, solange keine Spikes da sind."
-    url: "https://www.nps.gov/grca/planyourvisit/winter-visits.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    duration: "2–6 h"
-    distance_km: 9.7
-    elevation_m: 630
-    suggested_dates: []
-    tags: [wanderung, aussicht]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/winter-visits.htm", "https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm"]
-    inventory_ids: [gc-south-kaibab]
-  - id: gc-bright-angel
-    name: "Bright Angel Trail (1,5 und 3 Mile Resthouse)"
-    kind: activity
-    status: gestrichen
-    status_note: "Schnee/Eis oben, ohne Spikes nicht sicher"
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05743
-    lon: -112.14284
-    coord_source: "wikipedia"
-    summary: "Abstieg ab Village-Westende. Im Winter oben vereist, ohne Spikes gestrichen."
-    details: "NPS empfiehlt im Winter Traktionshilfen und Wanderstöcke. Ihr habt keine Spikes, deshalb keine Option. Wasser an den Resthouses ist wegen der Wasserkrise unklar."
-    url: "https://www.nps.gov/grca/planyourvisit/winter-visits.htm"
-    booking: none
-    rv_fit: ok
-    duration: "2–5 h"
-    elevation_m: 640
-    suggested_dates: []
-    tags: [wanderung]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/winter-visits.htm", "https://www.grandcanyonlodges.com/alerts/"]
-    inventory_ids: []
-  - id: gc-grandview
-    name: "Grandview Trail bis Horseshoe Mesa"
-    kind: activity
-    status: gestrichen
-    status_note: "Schnee/Eis oben, ohne Spikes nicht sicher"
-    town: "Grand Canyon, AZ"
-    lat: 35.99822
-    lon: -111.98777
-    coord_source: "osm"
-    summary: "Steiler, nicht gepflegter Abstieg am Desert View Drive. Im Winter oben vereist, ohne Spikes gestrichen."
-    details: "Der Grandview Point selbst (Aussicht vom Parkplatz) ist eine Option und wurde vermutlich am 21.12. auf der Hinfahrt schon gesehen. Der Trail ist für euch keine Option."
-    url: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    duration: "4–5 h"
-    distance_km: 9.7
-    elevation_m: 760
-    suggested_dates: []
-    tags: [wanderung]
-    uncertain: false
-    uncertain_note: ""
-    sources: ["https://www.nps.gov/grca/planyourvisit/desert-view.htm", "https://www.nps.gov/grca/planyourvisit/winter-visits.htm"]
-    inventory_ids: [gc-grandview]
-  - id: gc-hermit-rad
-    name: "Hermit Road: Räder zum Hopi Point"
-    kind: activity
-    town: "Grand Canyon Village, AZ"
-    lat: 36.07312
-    lon: -112.15602
-    coord_source: "osm"
-    summary: "Hermit Road ist im Winter nur für Privatfahrzeuge unter 22 ft offen. Euer C25 darf nicht fahren, mit dem Rad oder zu Fuß geht es."
-    details: "Laut NPS gibt es von Dezember bis Februar keinen Hermit-Shuttle, Privatfahrzeuge nur unter 22 ft. Radfahrer, Läufer und Wanderer dürfen die Straße ganzjährig nutzen. Leihräder und Radtouren gibt es bei Canyon Adventures am Visitor-Center-Platz, im Winter wetterabhängig (S, Preise und Zeiten nicht bestätigt). Bei Eis und −3 °C ist Rad fahren nicht ratsam. Die Fußvariante steht in gc-rim-trail-hopi-point."
-    url: "https://www.nps.gov/grca/planyourvisit/hermit-road.htm"
-    booking: phone
-    rv_max_ft: 22
-    rv_fit: nein
-    duration: "3–4 h"
-    distance_km: 12
-    cost: "(S) Leihradpreis nicht bestätigt"
-    booking_needed: false
-    suggested_dates: []
-    tags: [aussicht, tour]
-    uncertain: true
-    uncertain_note: "(S) Radverleih im Winter und Preis prüfen."
-    sources: ["https://www.nps.gov/grca/planyourvisit/hermit-road.htm", "https://www.nps.gov/grca/planyourvisit/visitorcenters.htm"]
-    inventory_ids: [gc-hermit-rad]
-  - id: gc-heli
-    name: "Helikopterflüge ab Tusayan"
-    kind: tour
-    town: "Tusayan, AZ"
-    lat: 35.96392
-    lon: -112.13277
-    coord_source: "osm"
-    summary: "Hubschrauberflüge 25–45 min ab ca. 290–450 USD p. P. Teuer, deshalb nicht empfohlen. Nur als Option."
-    details: "Preise nach Reseller-Listings 2026: 25–30 min North Canyon ab 289 USD, 45 min inkl. Hummer ab 554 USD, alles p. P., dazu Treibstoffzuschlag. Flüge laufen laut einem Reiseführer auch am 25.12., bei Wetter fallen sie aus. Passt nicht zu eurem Kriterium günstig."
-    url: "https://grandcanyon.com/planning/grand-canyon-helicopter-tours/"
-    booking: tour
-    rv_fit: ok
-    duration: "25–45 min"
-    cost: "ca. 290–450 USD p. P."
-    booking_needed: true
-    best_time: "vormittags"
-    suggested_dates: []
-    tags: [tour, aussicht]
-    uncertain: true
-    uncertain_note: "(S) Preise nur aus Resellern."
-    sources: ["https://grandcanyon.com/planning/grand-canyon-helicopter-tours/", "https://grandcanyon.com/news/grand-canyon-christmas-holiday-guide/"]
-    inventory_ids: [gc-heli]
-  - id: gc-heiligabend
-    name: "Heiligabend im Park und in Tusayan"
-    kind: food
-    town: "Grand Canyon Village, AZ"
-    lat: 36.0575
-    lon: -112.13722
-    coord_source: "wikipedia"
-    summary: "Günstig essen im Maswik Food Court oder Harvey House Café, danach Spaziergang. Gottesdienst-Termin für 2026 nicht gefunden."
-    details: "Normale Winterzeiten laut NPS (Stand 11.12.): Maswik Food Court 7–20 Uhr, Pizza Pub 16–21 Uhr, Harvey House Café (Bright Angel) 11–20 Uhr, El Tovar Abendessen 16:30–21 Uhr mit Reservierung, Yavapai Tavern 16–20 Uhr. Feiertagszeiten am 24./25.12. (S) nicht bestätigt, vorher anrufen. Arizona Steak House ist zu. Shrine of the Ages (36.0543, −112.1236): Gottesdienste 2026 (S) nicht gefunden, Aushänge am Shrine, am Mather Campground und am Kiosk bei der Post. Weihnachtsdeko und Lobby im El Tovar sind frei zugänglich (S). Wenn alles voll ist, im Wohnmobil kochen oder in Tusayan essen (Wendy's, We Cook Pizza)."
-    url: "https://www.grandcanyonlodges.com/alerts/"
-    booking: phone
-    rv_fit: ok
-    closed_dates: []
-    booking_needed: false
-    suggested_dates: ["2026-12-24"]
-    tags: [essen, kultur]
-    uncertain: true
-    uncertain_note: "(S) Feiertagszeiten und Gottesdienst unbekannt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm", "https://www.grandcanyonlodges.com/alerts/", "https://www.nps.gov/places/000/shrine-of-the-ages.htm", "https://grandcanyon.com/news/grand-canyon-christmas-holiday-guide/"]
-    inventory_ids: [gc-heiligabend]
-  - id: gc-market-plaza
-    name: "Market Plaza: Canyon Village Market (General Store)"
-    kind: supply
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05347
-    lon: -112.12020
-    coord_source: "osm"
-    summary: "Größter Laden im Park, laut NPS (Stand 11.12.) 7–20 Uhr. Deli zu. Feiertagszeiten am 24./25.12. unbestätigt."
-    details: "Telefon 928-638-2262. Im Laden gibt es Spikes zu kaufen (NPS), ihr habt euch dagegen entschieden. Propan nur als Tauschflasche (20-lb) bei Grand Canyon Outfitters im Market (S), das hilft dem fest eingebauten Tank im C25 nicht. Parken für Wohnmobile: Market Plaza Lot B (bis 30 ft), meist bis mittags voll."
-    url: "https://www.nps.gov/grca/planyourvisit/market-plaza-grca-south-rim.htm"
-    booking: none
-    rv_fit: ok
-    phone: "+1 928-638-2262"
-    closed_dates: []
-    tags: [versorgung]
-    uncertain: true
-    uncertain_note: "(S) Feiertagsöffnung unbekannt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm", "https://home.nps.gov/grca/planyourvisit/goodsandservices.htm", "https://www.nps.gov/grca/planyourvisit/winter-visits.htm"]
-    inventory_ids: []
-  - id: gc-wasser-tanks
-    name: "Trinkwasser aus Tanks an Trailheads"
-    kind: supply
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05743
-    lon: -112.14284
-    coord_source: "wikipedia"
-    summary: "Im Park gilt Wasserstufe 3. Trinkwasser für Ausflüge am besten am Camper Village abfüllen."
-    details: "Für die Tagestouren Wasser und Thermos am Platz füllen, an Trailheads und Resthouses ist Trinkwasser im Dezember nicht gesichert (S). Am Platz liegt Wasser an. Nachts den Schlauch abkoppeln."
-    url: "https://www.visitgrandcanyon.com/discover/operational-updates/"
-    booking: none
-    water: true
-    tags: [versorgung]
-    uncertain: true
-    uncertain_note: "(S) Wasserstellen im Park im Dezember unklar."
-    sources: ["https://www.visitgrandcanyon.com/discover/operational-updates/", "https://www.grandcanyonlodges.com/alerts/"]
-    inventory_ids: [gc-wasser-tanks]
-  - id: gc-dump-cameron-williams
-    name: "Dump-Stopps Camper Village, Williams, Tusayan"
-    kind: dump
-    town: "Williams, AZ"
-    lat: 35.2590
-    lon: -112.1117
-    coord_source: "osm"
-    summary: "Entsorgung vor der Abfahrt am 25.12.: Camper Village selbst (S), sonst Williams KOA (Exit 167) oder Love's in Williams auf der Route."
-    details: "Camper Village hat laut einem Gästebericht eine Station (S), vor Ort im Büro fragen (Zeiten vermutlich 8–16 Uhr). Williams KOA: ca. 5 USD plus 0,25 USD je Gallone laut Listing (S), 928-635-2626. Love's (1055 N Grand Canyon Blvd) und Maverik in Williams: Dump mit Rinsewasser, Maverik laut Listing kostenlos (S). Am Mather Campground im Park ist Camper Services (Dusche, Wäscherei) 7–16 Uhr offen, die Dump-Station dort (S) nicht bestätigt."
-    url: "https://sanidumps.com/arizona-williams-rv-dumpsite"
-    booking: none
-    water: true
-    dump: true
-    tags: [versorgung, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Preise und Winterbetrieb einzeln anrufen."
-    sources: ["https://maps.campendium.com/us/williams-az/places/williams-koa-rv-dump-station", "https://sanidumps.com/arizona-williams-rv-dumpsite", "https://maps.campendium.com/regions/tusayan-az/dump-stations", "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"]
-    inventory_ids: [extra-dump-cameron-williams]
-  - id: gc-yaki-point-sunrise
-    name: "Yaki Point und Pipe Creek Vista (Shuttle Kaibab Rim)"
-    kind: viewpoint
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05859
-    lon: -112.08378
-    coord_source: "nominatim"
-    summary: "Yaki Point ist für Privatfahrzeuge zu, nur per Shuttle erreichbar. Der erste Bus fährt um 8 Uhr, also nach Sonnenaufgang (07:36)."
-    details: "Kaibab Rim (Orange) fährt im Winter ab 8 Uhr bis eine Stunde nach Sonnenuntergang (Fahrgäste spätestens 30 min nach Sonnenuntergang an der Haltestelle). Ostwärts bedient die Linie South Kaibab Trailhead, Yaki Point und Pipe Creek Overlook. Eine Seite nennt als ersten Bus 9 Uhr, die NPS-Seite 8 Uhr (S). Zum Sonnenaufgang kommt ihr mit dem Bus nicht rechtzeitig. Eine Fahrt mit dem Taxi (Xanterra 928-638-2631) ist möglich, Preis unbekannt. Parken fürs Wohnmobil: Visitor Center Lot 1 (RV erlaubt, ab ca. 10 Uhr meist voll), also vor 9:30 Uhr da sein. Für den Sonnenaufgang besser Mather Point, siehe gc-sunrise-mather. Yaki Point im Morgenlicht nach 8:15 Uhr ist machbar."
-    url: "https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    duration: "1–2 h"
-    best_time: "ab 8:15 mit dem ersten Bus"
-    suggested_dates: ["2026-12-23"]
-    tags: [aussicht, sonnenaufgang, kostenlos]
-    uncertain: true
-    uncertain_note: "(S) Erster Bus 8 oder 9 Uhr, Quellen widersprechen sich."
-    sources: ["https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm", "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm", "https://www.visitgrandcanyon.com/discover/operational-updates/", "https://www.nps.gov/grca/planyourvisit/rv.htm"]
-    inventory_ids: []
-  - id: gc-shoshone-point
-    name: "Shoshone Point"
-    kind: viewpoint
-    town: "Grand Canyon, AZ"
-    lat: 36.04571
-    lon: -112.05902
-    coord_source: "nominatim"
-    summary: "Ruhiger Aussichtspunkt am Ende eines flachen Forstwegs, ca. 1 Meile (1,6 km) pro Richtung. Flach, aber das Tor kann zu sein."
-    details: "Der Pfad beginnt an einem Tor und einem unbeschilderten Schotter-Pullout kurz westlich von Meilenmarke 246 an der AZ-64 (Desert View Drive). Der Weg ist ein alter Forstweg durch Ponderosa-Wald, Hin- und Rückweg zusammen ca. 3,2 km, ca. 1 h mit Aufenthalt. Der Punkt wird für private Veranstaltungen vermietet: Ist das Tor offen oder sind Leute da, sollte man umplanen (NPS). Der Parkplatz ist ein unbefestigter Pullout, Größe nicht angegeben, für 25 ft (S) vor Ort prüfen. Im Winter kann der Weg matschig oder vereist sein. Ca. 30 min Fahrt vom Camper Village."
-    url: "https://www.nps.gov/places/000/shoshone-point-parking-area.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: unklar
-    duration: "1–1,5 h"
-    distance_km: 3.2
-    best_time: "mittags"
-    suggested_dates: ["2026-12-22"]
-    tags: [aussicht, wanderung, kostenlos]
-    uncertain: true
-    uncertain_note: "(S) Parkplatzgröße, Toröffnung und Eis auf dem Weg nicht bestätigt."
-    sources: ["https://www.nps.gov/places/000/shoshone-point-parking-area.htm", "https://hikingguy.com/hiking-trails/best-grand-canyon-hikes/hike-the-shoshone-point-trail/"]
-    inventory_ids: []
-  - id: gc-moran-point
-    name: "Moran Point"
-    kind: viewpoint
-    town: "Grand Canyon, AZ"
-    lat: 36.00521
-    lon: -111.92427
-    coord_source: "nominatim"
-    summary: "Aussichtspunkt am Desert View Drive mit weitem Blick, ca. 20 min Stopp."
-    details: "Liegt zwischen Grandview Point und Lipan Point. Parkplatzgröße für das C25 (S) nicht bestätigt, vor Ort prüfen. Am späten Nachmittag gutes Licht."
-    url: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    booking: none
-    rv_fit: unklar
-    duration: "20 min"
-    suggested_dates: ["2026-12-22"]
-    tags: [aussicht]
-    uncertain: true
-    uncertain_note: "(S) RV-Parkplatz nicht bestätigt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/desert-view.htm"]
-    inventory_ids: []
-  - id: gc-navajo-point
-    name: "Navajo Point"
-    kind: viewpoint
-    town: "Grand Canyon, AZ"
-    lat: 36.03860
-    lon: -111.83747
-    coord_source: "nominatim"
-    summary: "Östlichster Aussichtspunkt vor dem Desert View, gut für den Sonnenuntergang 22.12. um 17:13."
-    details: "Ca. 1,5 Meilen vor dem Watchtower. Parkplatzgröße für das C25 (S) nicht bestätigt. Als Alternative für den Sonnenuntergang der Desert View Parkplatz mit RV-Bereich."
-    url: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    booking: none
-    rv_fit: unklar
-    duration: "20 min"
-    best_time: "Sonnenuntergang 17:13"
-    suggested_dates: ["2026-12-22"]
-    tags: [aussicht, sonnenuntergang]
-    uncertain: true
-    uncertain_note: "(S) RV-Parkplatz nicht bestätigt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/desert-view.htm"]
-    inventory_ids: []
-  - id: gc-tusayan-museum
-    name: "Tusayan Museum und Pueblo-Ruine"
-    kind: activity
-    town: "Grand Canyon, AZ"
-    lat: 36.01312
-    lon: -111.86622
-    coord_source: "nominatim"
-    summary: "Museum und Ruine einer ca. 800 Jahre alten Pueblo-Siedlung an der AZ-64, ca. 3 Meilen westlich vom Desert View."
-    details: "Öffnungszeiten im Winter nicht angegeben, Feiertage ändern sie (S). Vermutlich nur bis nachmittags offen, auf dem Hinweg zum Desert View probieren. Der Rundweg um die Ruine ist kurz."
-    url: "https://www.nps.gov/grca/planyourvisit/visitorcenters.htm"
-    booking: none
-    rv_fit: unklar
-    duration: "30–45 min"
-    suggested_dates: ["2026-12-22"]
-    tags: [kultur]
-    uncertain: true
-    uncertain_note: "(S) Öffnungszeiten und RV-Parken nicht bestätigt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/visitorcenters.htm", "https://www.nps.gov/grca/planyourvisit/desert-view.htm"]
-    inventory_ids: []
-  - id: gc-rim-trail-hopi-point
-    name: "Rim Trail West: Bright Angel Trailhead bis Hopi Point (Sonnenuntergang)"
-    kind: activity
-    town: "Grand Canyon Village, AZ"
-    lat: 36.07312
-    lon: -112.15602
-    coord_source: "osm"
-    summary: "Ca. 2,3 Meilen (3,7 km) pro Richtung am Rand entlang, Sonnenuntergang am Hopi Point. Der mildeste Tag ist der 24.12."
-    details: "Streckenabschnitte laut NPS-Faltblatt: Trailhead bis Trailview, Maricopa, Powell, Hopi Point, zusammen ca. 2,3 Meilen (S, Summe aus Teilstücken). Bis Powell Point ist der Weg asphaltiert, danach ca. 1 m breiter Erdweg bis Hopi Point (0,3 Meilen hinter Powell). Mohave Point liegt noch 0,8 Meilen (1,3 km) weiter. Eisflecken sind im Winter möglich (S), ohne Spikes langsam gehen, besonders auf dem Erdweg. Sonnenuntergang 24.12. 17:19, Dunkelheit ab ca. 17:50. Zurück zu Fuß 1 h mit Stirnlampe, ein Hermit-Shuttle fährt im Winter nicht. Hermit Road ist für Fußgänger ganzjährig offen, aber Fahrzeuge unter 22 ft fahren dort. Taxi: Xanterra 928-638-2631 (S). Parken fürs Wohnmobil: Lot D am Backcountry Information Center (RV erlaubt, meist bis 14 Uhr voll) oder Lot B am Market Plaza (bis 12 Uhr)."
-    url: "https://www.nps.gov/grca/planyourvisit/hermit-road.htm"
-    booking: none
-    rv_max_ft: null
-    rv_fit: ok
-    duration: "4–5 h mit Pausen"
-    distance_km: 7.4
-    best_time: "14:30 los, Hopi Point 16:00, Sonnenuntergang 17:19"
-    suggested_dates: ["2026-12-24"]
-    tags: [wanderung, sonnenuntergang, aussicht, kostenlos]
-    uncertain: true
-    uncertain_note: "(S) Streckenlänge aus Teilstücken, Eis auf dem Erdweg nicht bestätigt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/upload/RimTrail.pdf", "https://www.nps.gov/grca/planyourvisit/hermit-road.htm", "https://www.nps.gov/grca/planyourvisit/rv.htm", "https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm"]
-    inventory_ids: []
-  - id: gc-yavapai-museum
-    name: "Yavapai Geology Museum"
-    kind: info
-    town: "Grand Canyon Village, AZ"
-    lat: 36.06606
-    lon: -112.11763
-    coord_source: "nominatim"
-    summary: "Geologie-Museum mit Panoramafenstern am Rim, bei Kälte ein warmer Stopp. Ihr wart am 21.12. schon am Yavapai Point."
-    details: "Öffnungszeiten im Winter und an Feiertagen ändern sich (S), NPS nennt keine festen Zeiten. Erreichbar mit Bus Kaibab Rim (Westrichtung) oder zu Fuß vom Visitor Center."
-    url: "https://www.nps.gov/grca/planyourvisit/visitorcenters.htm"
-    booking: none
-    rv_fit: ok
-    duration: "30–45 min"
-    suggested_dates: ["2026-12-23"]
-    tags: [kultur, regen, kostenlos]
-    uncertain: true
-    uncertain_note: "(S) Öffnungszeiten im Winter nicht bestätigt."
-    sources: ["https://www.nps.gov/grca/planyourvisit/visitorcenters.htm"]
-    inventory_ids: []
-  - id: gc-village-gebaeude
-    name: "Village-Gebäude: Verkamp's, Hopi House, Kolb Studio, Lookout Studio, Visitor Center"
-    kind: info
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05763
-    lon: -112.13570
-    coord_source: "nominatim"
-    summary: "Warme Innenräume und Geschichte am Rim: Visitor Center 9–16 Uhr, Verkamp's 8–18 Uhr, Park Store 8–18 Uhr."
-    details: "Laut NPS (Herbst 2026): Visitor Center täglich 9–16 Uhr, Grand Canyon Conservancy Park Store 8–18 Uhr, Verkamp's Visitor Center 8–18 Uhr. Hopi House, Kolb Studio und Lookout Studio sind im Winter und an Feiertagen mit geänderten Zeiten (S). Ein Film im Visitor Center ist nicht belegt (S). Parken fürs Wohnmobil: Lot 1 (Visitor Center), Lot B oder Lot D, früh kommen."
-    url: "https://www.nps.gov/grca/planyourvisit/visitorcenters.htm"
-    booking: none
-    rv_fit: ok
-    duration: "1–2 h"
-    suggested_dates: ["2026-12-23"]
-    tags: [kultur, regen, kostenlos]
-    uncertain: true
-    uncertain_note: "(S) Zeiten von Hopi House, Kolb, Lookout, Feiertag 24./25.12."
-    sources: ["https://www.nps.gov/grca/planyourvisit/visitorcenters.htm", "https://www.nps.gov/grca/planyourvisit/rv.htm"]
-    inventory_ids: []
-  - id: gc-imax-tusayan
-    name: "Grand Canyon IMAX Theater (Tusayan)"
-    kind: activity
-    town: "Tusayan, AZ"
-    lat: 35.97427
-    lon: -112.12683
-    coord_source: "nominatim"
-    summary: "Film „Rivers of Time“ ca. 37 min, im Winter 10:30–18:30 Uhr stündlich zur halben Stunde. Erwachsene ca. 14 USD."
-    details: "Preise laut Betreiberseite: Erwachsene 14 USD, Senioren 13 USD, ohne Steuern. Online ca. 20 % billiger laut Seite, Reseller ab ca. 12 USD. Die Zeiten gelten für 1.11. bis 28.2., Feiertagszeiten (S) nicht bestätigt. Gutes Kälte- und Pausentag-Programm, 5 Minuten vom Camper Village."
-    url: "https://explorethecanyon.com/imax-theater"
-    booking: website
-    rv_fit: ok
-    duration: "1 h"
-    cost: "ca. 14 USD p. P. (Erwachsene, ohne Steuern)"
-    booking_needed: false
-    best_time: "nachmittags bei Kälte"
-    suggested_dates: ["2026-12-23"]
-    tags: [kultur, regen, pausentag]
-    uncertain: true
-    uncertain_note: "(S) Preis und Zeiten nach Betreiberseite und Reseller, Feiertag unklar."
-    sources: ["https://explorethecanyon.com/imax-theater", "https://www.tripster.com/travelguide/grand-canyon-imax-theater/"]
-    inventory_ids: []
-  - id: gc-propane-williams
-    name: "Propan: Love's Williams (24 h), Superior Propane, U-Haul Williams"
-    kind: propane
-    town: "Williams, AZ"
-    lat: 35.26316
-    lon: -112.19416
-    coord_source: "nominatim"
-    summary: "Camper Village verkauft kein Propan. Sicherster Ort ist Love's in Williams, 24 h offen, ca. 1 h Fahrt, auf der Route am 25.12."
-    details: "Love's Travel Stop #553, 1055 N Grand Canyon Blvd, Williams: laut Standortseite 24 h geöffnet, Propan ca. 4,00 USD/Gallone (Listing). Superior Propane, 600 E Frank Way: Mo–Fr 8–17 Uhr, am Wochenende zu, also nur am 24.12. (Do) möglich, Feiertagszeiten (S). U-Haul Williams: 24.12. 7–15 Uhr, 25.12. zu. Im Park gibt es nur Tauschflaschen im Canyon Village Market (S). Am Tusayan General Store Tauschflaschen (S, alte Forenangabe). Tipp: Tankstand prüfen. Mit Strom vom Platz läuft die elektrische Heizung, Propan braucht ihr für die Gasheizung."
-    url: "https://www.loves.com/locations/553"
-    booking: none
-    rv_fit: ok
-    hookups: "keine"
-    price: "ca. 4 USD/Gallone (Listing)"
-    season: "Love's 24 h"
-    closed_dates: []
-    best_time: "25.12. auf der Fahrt nach Westen"
-    suggested_dates: ["2026-12-24", "2026-12-25"]
-    tags: [versorgung, rv-tipp]
-    uncertain: true
-    uncertain_note: "(S) Füllung für fest eingebauten RV-Tank bei Love's nicht eigens bestätigt, Preise und Feiertage telefonisch klären."
-    sources: ["https://www.loves.com/locations/553", "https://www.uhaul.com/Locations/Propane-near-Williams-AZ/Results/", "https://community.goodsam.com/t5/campground-101/propane-near-grand-canyon-tusayan/td-p/2781336", "https://home.nps.gov/grca/planyourvisit/goodsandservices.htm"]
-    inventory_ids: []
-  - id: gc-tusayan-general-store
-    name: "Tusayan General Store"
-    kind: supply
-    town: "Tusayan, AZ"
-    lat: 35.9735
-    lon: -112.1262
-    coord_source: "estimate"
-    summary: "Lebensmittel, Deli und Souvenirs in Tusayan, laut Listing täglich 7–21 Uhr. Weihnachtszeiten unbestätigt."
-    details: "Telefon laut Verzeichnis 928-638-2854 (S). Der Laden soll laut Listing an allen Tagen des Jahres offen sein. Propan und Feuerholz sind an vollen Tagen schnell weg. Für Heiligabend und den 25.12. Einkauf am 23./24. tagsüber erledigen. Koordinate nur geschätzt (Ortsmitte)."
-    url: "https://grandcanyon.com/poi/tusayan-general-store/"
-    booking: none
-    rv_fit: ok
-    phone: "+1 928-638-2854"
-    closed_dates: []
-    tags: [versorgung]
-    uncertain: true
-    uncertain_note: "(S) Feiertagszeiten und Koordinate nicht bestätigt."
-    sources: ["https://grandcanyon.com/poi/tusayan-general-store/"]
-    inventory_ids: []
-  - id: gc-we-cook-pizza
-    name: "We Cook Pizza & Pasta (Tusayan)"
-    kind: food
-    town: "Tusayan, AZ"
-    lat: 35.97601
-    lon: -112.12448
-    coord_source: "nominatim"
-    summary: "Pizza und Pasta in Tusayan, 605 Coyote Lane, nahe Camper Village. Preis, Zeiten und Refill (S) nicht bestätigt."
-    details: "Keine Öffnungszeiten für Winter und Feiertage gefunden, vorher anrufen oder Google Maps prüfen. Cola-Refill nicht belegt."
-    url: "https://grandcanyon.com/poi/tusayan-general-store/"
-    booking: none
-    rv_fit: ok
-    closed_dates: []
-    suggested_dates: ["2026-12-24"]
-    tags: [essen]
-    uncertain: true
-    uncertain_note: "(S) Zeiten, Preise, Cola-Refill."
-    sources: ["https://nominatim.openstreetmap.org/search?q=We+Cook+Pizza+Tusayan&format=json&limit=1"]
-    inventory_ids: []
-  - id: gc-wendys-tusayan
-    name: "Wendy's (Tusayan)"
-    kind: food
-    town: "Tusayan, AZ"
-    lat: 35.97327
-    lon: -112.12709
-    coord_source: "nominatim"
-    summary: "Günstiges Fast Food, laut Standortseite täglich 6:30–21 Uhr. Feiertagszeiten unbestätigt, Cola-Refill (S)."
-    details: "372 Rt 64. Die Zeiten sind die Regelzeiten, nicht für den 24./25.12. bestätigt."
-    url: "https://locations.wendys.com/united-states/az/tusayan/372-rt-64"
-    booking: none
-    rv_fit: ok
-    closed_dates: []
-    suggested_dates: ["2026-12-24"]
-    tags: [essen]
-    uncertain: true
-    uncertain_note: "(S) Feiertagszeiten, Cola-Refill."
-    sources: ["https://locations.wendys.com/united-states/az/tusayan/372-rt-64"]
-    inventory_ids: []
-  - id: gc-big-e-steakhouse
-    name: "Big E Steakhouse & Saloon (Tusayan)"
-    kind: food
-    town: "Tusayan, AZ"
-    lat: 35.97303
-    lon: -112.12598
-    coord_source: "nominatim"
-    summary: "Steakhouse in Tusayan, laut Listing täglich 12–22 Uhr. Eher teurer als die anderen, Feiertag unbestätigt."
-    details: "Die Zeiten stammen aus einem Tourismusverzeichnis und können abweichen. Preise und Cola-Refill nicht belegt."
-    url: "https://explore.tusayan-az.gov/big-e-steakhouse"
-    booking: phone
-    rv_fit: ok
-    closed_dates: []
-    suggested_dates: ["2026-12-24"]
-    tags: [essen]
-    uncertain: true
-    uncertain_note: "(S) Feiertagszeiten, Preise."
-    sources: ["https://explore.tusayan-az.gov/big-e-steakhouse"]
-    inventory_ids: []
-  - id: gc-maswik-food-court
-    name: "Maswik Food Court und Pizza Pub (Village)"
-    kind: food
-    town: "Grand Canyon Village, AZ"
-    lat: 36.05324
-    lon: -112.14427
-    coord_source: "nominatim"
-    summary: "Günstig essen im Park: Food Court 7–20 Uhr, Pizza Pub 16–21 Uhr (Stand 11.12.). Cola-Refill (S) vor Ort fragen."
-    details: "Normale Winterzeiten laut NPS, Feiertagszeiten am 24./25.12. (S) unbekannt. Parken fürs Wohnmobil: Lot D oder Lot B. Gut vor oder nach dem Rim Trail West am 24.12."
-    url: "https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"
-    booking: none
-    rv_fit: ok
-    closed_dates: []
-    suggested_dates: ["2026-12-24"]
-    tags: [essen]
-    uncertain: true
-    uncertain_note: "(S) Feiertagszeiten, Cola-Refill."
-    sources: ["https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm"]
-    inventory_ids: []
+- id: gc-mather-cg
+  name: Mather Campground (Pine Loop)
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht, Mather nur Trockencamping
+  kind: camp
+  camp_type: nps
+  town: Grand Canyon Village, AZ
+  lat: 36.05158
+  lon: -112.12065
+  coord_source: osm
+  summary: 'Der große NPS-Platz am South Rim, ohne Anschlüsse, 0,3 Meilen vom Market Plaza. Stand 5.12.: nur Trockencamping,
+    Hähne zu.'
+  details: 'Laut Parkseite (Stand 5.12.2026) ist der Platz ganzjährig offen, aber „dry camping only until further
+    notice“. Camper Services (Duschen, Wäscherei) ist zu. 15 Plätze gehen täglich um 8 Uhr im Campgroundbüro ohne
+    Reservierung weg, alles andere läuft über recreation.gov (bis 6 Monate vorher). Max. 30 ft, ein C25 mit 25–26
+    ft passt. Pine Loop (Plätze 265–319) ist im Hochsommer generatorfrei, im Winter gelten für alle Loops Generatorzeiten
+    7–9 und 18–20 Uhr, Ruhezeit 22–6 Uhr. Winterstraßen und Plätze werden nach Schnee lange nicht geräumt. Entsorgung
+    und Wasser an der Station bei Camper Services: Frühere Parkmitteilungen sagen, die Station blieb offen, für
+    Dezember ist das (S) unbestätigt. Heiligabend und Weihnachten ist der Platz voraussichtlich voll, früh da sein
+    oder vorher anrufen.'
+  url: https://www.nps.gov/grca/planyourvisit/cg-sr.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/232490
+  booking: recreation.gov
+  recgov_id: 232490
+  rc_place_id: null
+  rv_max_ft: 30
+  rv_fit: ok
+  hookups: keine
+  water: false
+  dump: null
+  showers: false
+  price: null
+  phone: +1 928-638-7888
+  season: ganzjährig, Dezember 2026 nur Trockencamping
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Wasser an Hähnen aus, Wasser/Entsorgung an Station unbestätigt. Vor Anreise 928-638-7888 anrufen.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  - https://www.recreation.gov/camping/campgrounds/232490
+  - https://www.nps.gov/grca/planyourvisit/cg-sr.htm
+  inventory_ids:
+  - gc-mather-cg
+- id: gc-trailer-village
+  name: Trailer Village RV Park
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: private
+  town: Grand Canyon Village, AZ
+  lat: 36.05298
+  lon: -112.1152
+  coord_source: osm
+  summary: Der einzige Platz am South Rim mit Strom, Wasser und Abwasser, von Delaware North betrieben. Seit 20.11.2026
+    laut NPS wieder offen.
+  details: Die NPS-Campingseite (Stand 16.11.) schreibt „Reopens November 20, 2026“, die Betriebsseite vom 5.12.
+    nennt ihn ganzjährig offen mit Vollanschlüssen. Er war seit 31.8. wegen der Wasserkrise zu. Es gibt Plätze bis
+    ca. 50 ft, 30 und 50 A. Gebucht wird nicht über recreation.gov, sondern bei Delaware North (Telefon laut Visit
+    Grand Canyon 877-404-4614). Über Weihnachten wahrscheinlich ausgebucht, trotzdem anrufen und nach Stornoplätzen
+    fragen. Zum Market Plaza 0,3 Meilen, Shuttle in der Nähe.
+  url: https://www.nps.gov/grca/planyourvisit/camping.htm
+  booking_url: https://www.visitgrandcanyon.com/trailer-village-rv-park/
+  booking: phone
+  rv_max_ft: 50
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser (Vollanschluss)
+  water: true
+  dump: true
+  showers: false
+  price: ca. 80–85 USD/Nacht (alte AAA-Angabe, (S) aktuell anfragen)
+  phone: +1 877-404-4614
+  season: ganzjährig, wieder offen seit 20.11.2026
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Preis und Verfügbarkeit unbekannt, Wasserstufe kann sich wieder ändern.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/camping.htm
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  - https://www.visitgrandcanyon.com/trailer-village-rv-park/
+  inventory_ids: []
+- id: gc-desert-view-cg
+  name: Desert View Campground
+  status: geschlossen
+  status_note: Winter, nächste Saison ab 10.4.2027
+  kind: camp
+  camp_type: nps
+  town: Desert View, AZ
+  lat: 36.03899
+  lon: -111.82286
+  coord_source: osm
+  summary: Kleiner NPS-Platz am Osteingang. Im Winter zu, nächste Saison ab 10.4.2027.
+  details: Die Saison 2027 läuft 10.4. bis 15.10., Reservierung nur über recreation.gov. Für Weihnachten 2026 ist
+    der Platz keine Option. Am Desert View gibt es im Winter nur eine rund um die Uhr nutzbare Tankstelle mit Kartenzahlung,
+    Trading Post und Deli sind zu.
+  url: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  booking_url: https://www.recreation.gov/camping/campgrounds/258825
+  booking: recreation.gov
+  recgov_id: 258825
+  rv_max_ft: 30
+  rv_fit: unklar
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: null
+  phone: +1 928-638-7888
+  season: 'geschlossen im Winter (2027: 10.4.–15.10.)'
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-22'
+  - '2026-12-23'
+  - '2026-12-24'
+  - '2026-12-25'
+  booking_needed: true
+  suggested_dates: []
+  tags: []
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  inventory_ids: []
+- id: gc-camper-village
+  name: Grand Canyon Camper Village
+  kind: camp
+  status: gebucht
+  status_note: gebucht und bezahlt für 21.–25.12.
+  camp_type: private
+  town: Tusayan, AZ
+  lat: 35.97456
+  lon: -112.12415
+  coord_source: osm
+  summary: 'Euer Platz: privater RV-Park in Tusayan, ca. 15 min vor dem Park. Strom, Wasser an den Plätzen, Duschen
+    gegen Token.'
+  details: Adresse 549 Camper Village Ln. Gebucht und bezahlt für die Nächte 21.–24.12., Abfahrt Fr 25.12. Wasser
+    liegt an den Plätzen an, nachts den Schlauch abkoppeln (Nachtfrost −13 bis −8 °C) und die Heizung laufen lassen.
+    Duschtoken 2 USD für 8 Minuten im Büro. Kein Propanverkauf, Propan siehe gc-propane-williams. Feuerholz gibt
+    es im Büro bzw. Camp Store. Bürozeiten im Winter vermutlich 8–16 Uhr (S, laut Listings, nicht bestätigt), also
+    Token und Holz vor 16 Uhr kaufen. Dump laut einem Gästebericht auf dem Platz (S). Der Park ist ab hier in ca.
+    15 min erreicht, Mather Point in ca. 20 min.
+  url: https://www.grandcanyoncampervillage.com
+  booking_url: https://www.grandcanyoncampervillage.com
+  booking: phone
+  rv_max_ft: 45
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: bezahlt
+  phone: +1 928-638-2887
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-22'
+  - '2026-12-23'
+  - '2026-12-24'
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Bürozeiten im Winter und Dump-Station nicht bestätigt.
+  sources:
+  - https://campgrounds.rvlife.com/regions/arizona/tusayan/grand-canyon-camper-village-145
+  - https://campendium.com/grand-canyon-camper-village
+  - https://passport-america.com/campgrounds/us/arizona/4280/grand-canyon-camper-village
+  inventory_ids:
+  - gc-tusayan-williams-rueckfall
+- id: gc-ten-x
+  name: Ten-X Campground (heute Tusayan Montane)
+  status: geschlossen
+  status_note: Winter, nächste Saison ab 15.5.2027
+  kind: camp
+  camp_type: usfs
+  town: Tusayan, AZ
+  lat: 35.93432
+  lon: -112.13078
+  coord_source: official
+  summary: Waldcampingplatz des Kaibab National Forest, 9 Meilen südlich des Villages. Im Winter zu.
+  details: Die Forest-Service-Seite führt ihn als „Tusayan Montane (formerly Ten-X)“. Letzter Reservierungstag 2026
+    war der 30.11., die NPS-Seite nennt die nächste Saison 15.5.–3.10.2027. Pull-through bis 35 ft, keine Anschlüsse.
+    Im Dezember ist das keine Option, auch kein wildes Parken davor. Auskunft Tusayan Ranger District.
+  url: https://www.fs.usda.gov/r03/kaibab/recreation/tusayan-montane-formerly-ten-x-campground
+  booking_url: https://www.recreation.gov/
+  booking: phone
+  rv_max_ft: 35
+  rv_fit: ok
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: null
+  phone: +1 928-638-2443
+  season: geschlossen im Winter
+  closed_weekdays: []
+  closed_dates:
+  - '2026-12-22'
+  - '2026-12-23'
+  - '2026-12-24'
+  - '2026-12-25'
+  booking_needed: false
+  suggested_dates: []
+  tags: []
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.fs.usda.gov/r03/kaibab/recreation/tusayan-montane-formerly-ten-x-campground
+  - https://www.nps.gov/grca/planyourvisit/camping.htm
+  inventory_ids:
+  - extra-ten-x
+- id: gc-kaibab-dispersed
+  name: Kaibab National Forest, Dispersed Camping FR 302 / FR 688
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: dispersed
+  town: Tusayan, AZ
+  lat: 35.957
+  lon: -112.13
+  coord_source: estimate
+  summary: Kostenloses Waldcampen südlich von Tusayan auf Forstwegen. Mit dem Mietwohnmobil im Winter nur eingeschränkt
+    zu empfehlen.
+  details: 'Die Wege sind unbefestigt, der Forest Service sagt, Forstwege werden im Winter nicht geräumt und können
+    durch Schnee und Eis unpassierbar sein. Dort ist Dispersed Camping üblicherweise bis 14 Tage erlaubt. Aktuell
+    meldet die Kaibab-Seite „Heavy storm damages“. Euer Mietvertrag verbietet in der Regel Schotter, dazu kommen
+    Matsch und Schnee: Ehrlich bewertet ist das nur ein Notfall, wenn alles voll ist, und nur direkt an der Einfahrt,
+    nicht tiefer in den Wald. Ob FR 302 oder 688 aktuell befahrbar sind, ist nicht belegt (S). Koordinate ist nur
+    ungefähr, vorher in der Motor Vehicle Use Map prüfen und das Ranger-Büro (928-638-2443) fragen.'
+  url: https://www.fs.usda.gov/r03/kaibab/conditions
+  booking: none
+  rv_max_ft: null
+  rv_fit: nein
+  hookups: keine
+  water: false
+  dump: false
+  showers: false
+  price: kostenlos
+  phone: +1 928-638-2443
+  season: ganzjährig, im Winter nur bei trockenen Wegen
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: false
+  suggested_dates: []
+  tags:
+  - kostenlos
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Wegzustand und Eignung für Class C im Dezember unbestätigt, Koordinate geschätzt.
+  sources:
+  - https://www.fs.usda.gov/r03/kaibab/conditions
+  inventory_ids: []
+- id: gc-williams-railway-rv
+  name: Grand Canyon Railway RV Park
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: private
+  town: Williams, AZ
+  lat: 35.25
+  lon: -112.195
+  coord_source: estimate
+  summary: Großer RV-Park am Bahnhof Williams mit 124 Vollanschlüssen, ganzjährig offen.
+  details: 'Büro 601 W. Franklin Ave. Einchecken ab 13 Uhr, Auschecken bis 11 Uhr (MST). Pull-through bis 65 ft.
+    Der Winter-Tarif (1.11.–31.3.) steht auf thetrain.com, Preise aus Listings 26–63 USD, also widersprüchlich:
+    anrufen. Zum Canyon sind es ca. 1 h 15 min Fahrt. Telefon laut Good Sam 928-635-4224, Campendium nennt 800-843-8724.'
+  url: https://thetrain.com/lodging/rv-park/
+  booking_url: https://thetrain.com/lodging/rv-park/
+  booking: website
+  rv_max_ft: 65
+  rv_fit: ok
+  hookups: Strom 30/50 A, Wasser, Abwasser (124 Plätze)
+  water: true
+  dump: true
+  showers: true
+  price: ca. 45–65 USD/Nacht, (S) Winterpreis anfragen
+  phone: +1 928-635-4224
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Preis und Koordinate (geschätzt).
+  sources:
+  - https://thetrain.com/lodging/rv-park/
+  - https://www.goodsam.com/campgrounds-rv-parks/arizona/williams/grand-canyon-railway-rv-park/cgid-250000533
+  inventory_ids:
+  - gc-tusayan-williams-rueckfall
+- id: gc-williams-canyon-motel-rv
+  name: The Canyon Motel & RV Park
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: private
+  town: Williams, AZ
+  lat: 35.25855
+  lon: -112.17184
+  coord_source: osm
+  summary: Kleiner Motel- und RV-Park an der Rodeo Road in Williams, 1900 E Rodeo Rd.
+  details: Zuletzt gemeldeter Preis 55 USD (Juni 2026), Pool nur im Sommer. Telefon laut mehreren Listings 928-635-9371.
+    Winterbetrieb und Anschlüsse nicht bestätigt, anrufen. Die Altstadt mit Route 66 und Restaurants ist nah.
+  url: https://maps.campendium.com/us/williams-az/accommodation/the-canyon-motel-rv-park-williams-az--0
+  booking: phone
+  rv_max_ft: null
+  rv_fit: unklar
+  hookups: Strom, Wasser, Abwasser (laut Listing), (S) anrufen
+  water: true
+  dump: null
+  showers: true
+  price: ca. 55 USD/Nacht
+  phone: +1 928-635-9371
+  season: ganzjährig laut Listing, (S)
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Winteröffnung unbestätigt.
+  sources:
+  - https://maps.campendium.com/us/williams-az/accommodation/the-canyon-motel-rv-park-williams-az--0
+  - https://thedyrt.com/camping/arizona/the-canyon-motel-rv-park
+  inventory_ids:
+  - gc-tusayan-williams-rueckfall
+- id: gc-williams-koa
+  name: Williams / Circle Pines KOA
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht, als Dump-Stopp weiter möglich
+  kind: camp
+  camp_type: private
+  town: Williams, AZ
+  lat: 35.259
+  lon: -112.1117
+  coord_source: osm
+  summary: KOA an der I-40, Exit 167, ganzjährig offen, mit Dump-Station.
+  details: 1000 Circle Pines Rd, Telefon 928-635-2626. Büro 8–19/20 Uhr. Die Koordinate liegt an der Circle Pines
+    Road (Straße im OSM), ca. 1 km genau. Dump laut Listing 5 USD plus 0,25 USD je Gallone (S), auch ohne Übernachtung
+    möglich. Am 25.12. morgens auf dem Weg nach Westen gut als Dump-Stopp.
+  url: https://koa.com/campgrounds/williams/
+  booking_url: https://koa.com/campgrounds/williams/
+  booking: website
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: null
+  phone: +1 928-635-2626
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Preis offen.
+  sources:
+  - https://koa.com/campgrounds/williams/
+  - https://maps.campendium.com/us/williams-az/places/williams-koa-rv-dump-station
+  inventory_ids:
+  - gc-tusayan-williams-rueckfall
+- id: gc-flagstaff-koa
+  name: Flagstaff KOA Holiday
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: private
+  town: Flagstaff, AZ
+  lat: 35.23411
+  lon: -111.57746
+  coord_source: nominatim
+  summary: KOA nördlich von Flagstaff an der US-89, ganzjährig offen. Weiter weg vom Canyon, aber auf dem Weg von
+    Page.
+  details: 5803 N US Highway 89, Telefon 928-526-9926. Von Page kommend über Cameron liegt er rechts der Strecke,
+    bis Mather ca. 1 h 30 min. Die Koordinate ist geschätzt. Preis nicht gefunden.
+  url: https://koa.com/campgrounds/flagstaff/
+  booking_url: https://koa.com/campgrounds/flagstaff/
+  booking: website
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom, Wasser, Abwasser
+  water: true
+  dump: true
+  showers: true
+  price: null
+  phone: +1 928-526-9926
+  season: ganzjährig
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Koordinate geschätzt, Preis offen.
+  sources:
+  - https://koa.com/campgrounds/flagstaff/
+  inventory_ids: []
+- id: gc-flagstaff-woody-mountain
+  name: Woody Mountain Campground
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: private
+  town: Flagstaff, AZ
+  lat: 35.1876
+  lon: -111.68899
+  coord_source: osm
+  summary: Privater Platz südwestlich von Flagstaff, 2727 W Route 66.
+  details: Laut einer Bewertung vom November 2025 ganzjährig offen, eine andere sagt im Winter geschlossen (S).
+    Ans Telefon geht dort laut Bericht niemand, also per Mail oder Website. Eher Reserve als Plan.
+  url: https://maps.campendium.com/us/flagstaff-az/camping-rv/woody-mountain-campground-flagstaff-az--0
+  booking: website
+  rv_max_ft: null
+  rv_fit: unklar
+  hookups: Strom, Wasser (laut Listing)
+  water: true
+  dump: null
+  showers: null
+  price: null
+  phone: null
+  season: (S) Winter unklar
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: true
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Winteröffnung unklar.
+  sources:
+  - https://maps.campendium.com/us/flagstaff-az/camping-rv/woody-mountain-campground-flagstaff-az--0
+  inventory_ids: []
+- id: gc-cameron-trading-post-rv
+  name: Cameron Trading Post RV Park
+  status: gestrichen
+  status_note: Camper Village ist bis 25.12. gebucht
+  kind: camp
+  camp_type: private
+  town: Cameron, AZ
+  lat: 35.87544
+  lon: -111.41379
+  coord_source: osm
+  summary: Einfacher RV-Park gegenüber dem Trading Post an der US-89, ca. 1 h 15 min vor dem Desert View.
+  details: Check-in im Trading Post auf der anderen Straßenseite. Vollanschlüsse für ca. 35–45 USD, Telefon 800-338-7385.
+    Keine Duschen und kein WLAN laut Berichten, eine Bewertung sagt, man kann dort keine Tanks leeren (S). Ganzjährig
+    laut Listing. Gut als Station am 22.12. auf dem Weg von Page. Navajo-Zeit gilt wie Utah (MST), also wie Arizona.
+  url: https://www.camerontradingpost.com/
+  booking: phone
+  rv_max_ft: null
+  rv_fit: ok
+  hookups: Strom, Wasser, Abwasser laut Listing
+  water: true
+  dump: null
+  showers: false
+  price: ca. 35–45 USD/Nacht
+  phone: +1 800-338-7385
+  season: ganzjährig laut Listing, (S)
+  closed_weekdays: []
+  closed_dates: []
+  booking_needed: false
+  suggested_dates: []
+  tags:
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Winterbetrieb und Dump anrufen.
+  sources:
+  - https://campendium.com/cameron-trading-post-rv-park
+  - https://thedyrt.com/camping/arizona/cameron-trading-post-rv-park
+  inventory_ids: []
+- id: gc-desert-view-drive
+  name: Desert View Drive (AZ-64) mit Shoshone, Moran, Navajo, Watchtower
+  kind: viewpoint
+  town: Grand Canyon, AZ
+  lat: 36.033
+  lon: -111.853
+  coord_source: osm
+  summary: Die 23 Meilen lange Strecke zwischen Village und Osteingang mit den Aussichtspunkten im Osten. Für das
+    Wohnmobil machbar, Parkplätze an den Pullouts je Stopp prüfen.
+  details: 'Von Westen nach Osten: Shoshone Point (Pullout, 1 Meile Fußweg), Grandview Point (auf der Hinfahrt am
+    21.12. schon gesehen), Moran Point, Lipan Point (bis 23.12. gesperrt), Navajo Point, Desert View Watchtower.
+    Die Straße ist ganzjährig offen, bei Schnee kann sie kurz gesperrt sein. Tankstelle am Desert View nur mit Karte
+    rund um die Uhr, Trading Post und Deli sind zu. Am Desert View gibt es einen eigenen RV-Parkplatz neben dem
+    Hauptparkplatz. Zeit pro Stopp 15–20 min, mit Shoshone Point ca. 4–5 h. Bei Dunkelheit auf der Rückfahrt langsam
+    fahren, Wild auf der Straße.'
+  url: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  water: false
+  dump: false
+  duration: 4–5 h mit Shoshone Point
+  distance_km: 42
+  best_time: Aufbruch 11:45, Sonnenuntergang 17:13 am Navajo Point oder Desert View
+  suggested_dates:
+  - '2026-12-22'
+  tags:
+  - aussicht
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Parkplatzgröße an Moran und Navajo Point nicht bestätigt, Straßenzustand vor Fahrt über AZ511
+    prüfen.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  inventory_ids:
+  - gc-desert-view-drive
+- id: gc-desert-view-watchtower
+  name: Desert View Watchtower
+  kind: viewpoint
+  town: Desert View, AZ
+  lat: 36.04389
+  lon: -111.82583
+  coord_source: wikipedia
+  summary: Der 21 m hohe Steinturm von Mary Colter am östlichen Ende, mit Gemälden der Hopi-Künstlerin Fred Kabotie.
+  details: View Room und Park Store im Erdgeschoss täglich 9–17 Uhr. Obere Etagen nur bei genug Personal, letzter
+    Zutritt zum Turm 16 Uhr, Treppen zu ab 16:30 Uhr. Es dürfen 25 Personen gleichzeitig hinein, das kostenlose
+    Zeitticket gilt 20 min und gibt es nur vor Ort, alle aus der Gruppe müssen dabei sein. Letzte Tickets ca. 15:40.
+    Eintritt frei. Eigener RV-Parkplatz neben dem Hauptparkplatz. Trading Post und Deli sind zu.
+  url: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  duration: 30–45 min
+  suggested_dates:
+  - '2026-12-22'
+  tags:
+  - aussicht
+  - kultur
+  - kostenlos
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  inventory_ids: []
+- id: gc-lipan-point
+  name: Lipan Point
+  kind: viewpoint
+  status: geschlossen
+  status_note: bis einschließlich 23.12. gesperrt, Wiedereröffnung 24.12. unbestätigt
+  town: Grand Canyon, AZ
+  lat: 36.03309
+  lon: -111.85301
+  coord_source: osm
+  summary: Weiter Blick auf den Colorado. Punkt und Zufahrt sind wegen Bauarbeiten bis 23.12.2026 gesperrt.
+  details: Laut NPS sind Lipan Point und die Lipan Point Road seit 22.6.2026 für alle gesperrt (Asphalt, Wege),
+    voraussichtlich bis 23.12. Eine Bestätigung der Wiedereröffnung am 24.12. gibt es nicht, vor Ort nachsehen.
+    Auf der Fahrt nicht an der Abzweigung parken, das ist verboten. Als Ersatz dienen Navajo Point (36.0386, −111.8375)
+    und Moran Point.
+  url: https://www.nps.gov/grca/learn/news/lipan-point-closure-2026.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  closed_dates:
+  - '2026-12-22'
+  - '2026-12-23'
+  duration: 20 min
+  suggested_dates: []
+  tags:
+  - aussicht
+  uncertain: true
+  uncertain_note: (S) Wiedereröffnung am 24.12. unbestätigt.
+  sources:
+  - https://www.nps.gov/grca/learn/news/lipan-point-closure-2026.htm
+  - https://www.visitgrandcanyon.com/discover/operational-updates/
+  inventory_ids: []
+- id: gc-mather-yavapai-sunset
+  name: Sonnenuntergang und Mondaufgang Mather Point / Yavapai Point
+  kind: viewpoint
+  town: Grand Canyon Village, AZ
+  lat: 36.06165
+  lon: -112.1079
+  coord_source: osm
+  summary: Mather Point und Yavapai Point sind am Visitor Center. Sonnenuntergang 23.12. 17:18, 24.12. 17:19. Mather
+    und Yavapai habt ihr am 21.12. schon gesehen, abends mit Mond ist es ein anderes Bild.
+  details: Parken in Lot 1 am Visitor Center (RV erlaubt, tagsüber meist bis ca. 10 Uhr voll, am späten Nachmittag
+    oft wieder Platz (S)). Zu Fuß 0,3 Meilen zum Mather Point. Der Kaibab-Rim-Bus fährt westwärts über Mather Point
+    und Yavapai Geology Museum und läuft bis eine Stunde nach Sonnenuntergang, Fahrgäste sollen spätestens 30 min
+    nach Sonnenuntergang an der Haltestelle sein. Am 23.12. geht der Mond ca. 16:57 auf, also kurz vor Sonnenuntergang.
+    Handschuhe, Mütze, Thermos.
+  url: https://www.nps.gov/grca/planyourvisit/rv.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  best_time: 23.12. ab 16:30
+  suggested_dates:
+  - '2026-12-23'
+  tags:
+  - sonnenuntergang
+  - aussicht
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/rv.htm
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  inventory_ids:
+  - gc-mather-yavapai-sunset
+- id: gc-sunrise-mather
+  name: Sonnenaufgang Mather Point 25.12.
+  kind: viewpoint
+  town: Grand Canyon Village, AZ
+  lat: 36.06165
+  lon: -112.1079
+  coord_source: osm
+  summary: Sonnenaufgang am 1. Weihnachtstag ca. 07:36, am Rand ca. +6 °C im Tagesverlauf, morgens deutlich kälter,
+    böig.
+  details: 'Der Kaibab-Rim-Bus fährt erst ab 8 Uhr, ihr braucht das Wohnmobil. Parken in Lot 1 am Visitor Center,
+    im Dunkeln früh meist frei. Von Camper Village ca. 20 min. Am 25.12. nicht mit der Abfahrt kombinieren: Die Fahrt
+    nach Joshua Tree dauert mit dem Wohnmobil 9–9,5 h, darum um 7 Uhr los. Thermos füllen, am Rand ist es unter −10 °C.'
+  url: https://www.nps.gov/grca/planyourvisit/rv.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  best_time: 07:10–07:50
+  suggested_dates:
+  - '2026-12-25'
+  tags:
+  - sonnenaufgang
+  - aussicht
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/rv.htm
+  - https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm
+  inventory_ids:
+  - gc-sonnenaufgang-mather
+- id: gc-vollmond
+  name: Vollmond 23./24.12.
+  kind: info
+  town: Grand Canyon Village, AZ
+  lat: 36.06165
+  lon: -112.1079
+  coord_source: osm
+  summary: Mondaufgang am 23.12. ca. 16:57, also kurz vor Sonnenuntergang (17:18). Am 24.12. geht der Mond nach
+    Sonnenuntergang (17:19) auf.
+  details: 'Der beste Abend ist der 23.12.: Mond und Sonnenuntergang gleichzeitig am Rand, z. B. Mather Point, Yavapai
+    Point oder Pipe Creek Vista (Bus Orange). Es ist der kälteste Tag (max. ca. −3 °C, Wind Chill bis −19 °C), also
+    nur kurz raus und warm anziehen. Am 24.12. kommt der Mond später und ist bei fast Windstille leichter auszuhalten.
+    Sterne sind wegen des Mondes kaum zu sehen. Stirnlampe mitnehmen.'
+  url: https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  booking: none
+  best_time: 23.12. 16:45–17:45
+  suggested_dates:
+  - '2026-12-23'
+  - '2026-12-24'
+  tags:
+  - aussicht
+  - sonnenuntergang
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  inventory_ids:
+  - gc-vollmond
+- id: gc-rim-trail
+  name: Rim Trail am Village (inkl. Trail of Time)
+  kind: activity
+  town: Grand Canyon Village, AZ
+  lat: 36.0654
+  lon: -112.1175
+  coord_source: osm
+  summary: Der Randweg am Village ist ganzjährig begehbar. Trail of Time und Yavapai Point habt ihr am 21.12. schon
+    gesehen.
+  details: 'Yavapai Geology Museum bis Village: ca. 2 Meilen ebener Weg. Im Winter stellenweise vereist, kein Geländer
+    am Rand. Ohne Spikes auf den Abschnitten mit Eis langsam gehen, bei glatten Stellen umdrehen. Bei Kälte in Visitor
+    Center, Verkamp''s und Yavapai Museum ausweichen. Für den Westteil bis Hopi Point siehe gc-rim-trail-hopi-point.'
+  url: https://www.nps.gov/grca/planyourvisit/rv.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  duration: 1–2 h
+  distance_km: 5
+  suggested_dates:
+  - '2026-12-23'
+  tags:
+  - aussicht
+  - wanderung
+  - kostenlos
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/rv.htm
+  inventory_ids:
+  - gc-rim-trail
+- id: gc-south-kaibab
+  name: South Kaibab Trail (Ooh Aah Point, Cedar Ridge, Skeleton Point)
+  kind: activity
+  status: gestrichen
+  status_note: Schnee/Eis oben, ohne Spikes nicht sicher
+  town: Grand Canyon, AZ
+  lat: 36.05295
+  lon: -112.08394
+  coord_source: osm
+  summary: Abstieg ab Yaki/South Kaibab Trailhead. Ihr habt keine Spikes, der obere Teil ist im Winter vereist,
+    deshalb gestrichen.
+  details: Der Trailhead ist für das Wohnmobil nicht zugänglich, nur per Shuttle (Kaibab Rim, ab 8 Uhr) oder Taxi
+    (Xanterra 928-638-2631). Für diese Gruppe keine Option, solange keine Spikes da sind.
+  url: https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  duration: 2–6 h
+  distance_km: 9.7
+  elevation_m: 630
+  suggested_dates: []
+  tags:
+  - wanderung
+  - aussicht
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  - https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm
+  inventory_ids:
+  - gc-south-kaibab
+- id: gc-bright-angel
+  name: Bright Angel Trail (1,5 und 3 Mile Resthouse)
+  kind: activity
+  status: gestrichen
+  status_note: Schnee/Eis oben, ohne Spikes nicht sicher
+  town: Grand Canyon Village, AZ
+  lat: 36.05743
+  lon: -112.14284
+  coord_source: wikipedia
+  summary: Abstieg ab Village-Westende. Im Winter oben vereist, ohne Spikes gestrichen.
+  details: NPS empfiehlt im Winter Traktionshilfen und Wanderstöcke. Ihr habt keine Spikes, deshalb keine Option.
+    Wasser an den Resthouses ist wegen der Wasserkrise unklar.
+  url: https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  booking: none
+  rv_fit: ok
+  duration: 2–5 h
+  elevation_m: 640
+  suggested_dates: []
+  tags:
+  - wanderung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  - https://www.grandcanyonlodges.com/alerts/
+  inventory_ids: []
+- id: gc-grandview
+  name: Grandview Trail bis Horseshoe Mesa
+  kind: activity
+  status: gestrichen
+  status_note: Schnee/Eis oben, ohne Spikes nicht sicher
+  town: Grand Canyon, AZ
+  lat: 35.99822
+  lon: -111.98777
+  coord_source: osm
+  summary: Steiler, nicht gepflegter Abstieg am Desert View Drive. Im Winter oben vereist, ohne Spikes gestrichen.
+  details: Der Grandview Point selbst (Aussicht vom Parkplatz) ist eine Option und wurde vermutlich am 21.12. auf
+    der Hinfahrt schon gesehen. Der Trail ist für euch keine Option.
+  url: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  duration: 4–5 h
+  distance_km: 9.7
+  elevation_m: 760
+  suggested_dates: []
+  tags:
+  - wanderung
+  uncertain: false
+  uncertain_note: ''
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  - https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  inventory_ids:
+  - gc-grandview
+- id: gc-hermit-rad
+  name: 'Hermit Road: Räder zum Hopi Point'
+  kind: activity
+  town: Grand Canyon Village, AZ
+  lat: 36.07312
+  lon: -112.15602
+  coord_source: osm
+  summary: Hermit Road ist im Winter nur für Privatfahrzeuge unter 22 ft offen. Euer C25 darf nicht fahren, mit
+    dem Rad oder zu Fuß geht es.
+  details: Laut NPS gibt es von Dezember bis Februar keinen Hermit-Shuttle, Privatfahrzeuge nur unter 22 ft. Radfahrer,
+    Läufer und Wanderer dürfen die Straße ganzjährig nutzen. Leihräder und Radtouren gibt es bei Canyon Adventures
+    am Visitor-Center-Platz, im Winter wetterabhängig (S, Preise und Zeiten nicht bestätigt). Bei Eis und −3 °C
+    ist Rad fahren nicht ratsam. Die Fußvariante steht in gc-rim-trail-hopi-point.
+  url: https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+  booking: phone
+  rv_max_ft: 22
+  rv_fit: nein
+  duration: 3–4 h
+  distance_km: 12
+  cost: (S) Leihradpreis nicht bestätigt
+  booking_needed: false
+  suggested_dates: []
+  tags:
+  - aussicht
+  - tour
+  uncertain: true
+  uncertain_note: (S) Radverleih im Winter und Preis prüfen.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+  - https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  inventory_ids:
+  - gc-hermit-rad
+- id: gc-heli
+  name: Helikopterflüge ab Tusayan
+  kind: tour
+  town: Tusayan, AZ
+  lat: 35.96392
+  lon: -112.13277
+  coord_source: osm
+  summary: Hubschrauberflüge 25–45 min ab ca. 290–450 USD p. P. Teuer, deshalb nicht empfohlen. Nur als Option.
+  details: 'Preise nach Reseller-Listings 2026: 25–30 min North Canyon ab 289 USD, 45 min inkl. Hummer ab 554 USD,
+    alles p. P., dazu Treibstoffzuschlag. Flüge laufen laut einem Reiseführer auch am 25.12., bei Wetter fallen
+    sie aus. Passt nicht zu eurem Kriterium günstig.'
+  url: https://grandcanyon.com/planning/grand-canyon-helicopter-tours/
+  booking: tour
+  rv_fit: ok
+  duration: 25–45 min
+  cost: ca. 290–450 USD p. P.
+  booking_needed: true
+  best_time: vormittags
+  suggested_dates: []
+  tags:
+  - tour
+  - aussicht
+  uncertain: true
+  uncertain_note: (S) Preise nur aus Resellern.
+  sources:
+  - https://grandcanyon.com/planning/grand-canyon-helicopter-tours/
+  - https://grandcanyon.com/news/grand-canyon-christmas-holiday-guide/
+  inventory_ids:
+  - gc-heli
+- id: gc-heiligabend
+  name: Heiligabend im Park und in Tusayan
+  kind: food
+  town: Grand Canyon Village, AZ
+  lat: 36.0575
+  lon: -112.13722
+  coord_source: wikipedia
+  summary: Günstig essen im Maswik Food Court oder Harvey House Café, danach Spaziergang. Gottesdienst-Termin für
+    2026 nicht gefunden.
+  details: 'Normale Winterzeiten laut NPS (Stand 11.12.): Maswik Food Court 7–20 Uhr, Pizza Pub 16–21 Uhr, Harvey
+    House Café (Bright Angel) 11–20 Uhr, El Tovar Abendessen 16:30–21 Uhr mit Reservierung, Yavapai Tavern 16–20
+    Uhr. Feiertagszeiten am 24./25.12. (S) nicht bestätigt, vorher anrufen. Arizona Steak House ist zu. Shrine of
+    the Ages (36.0543, −112.1236): Gottesdienste 2026 (S) nicht gefunden, Aushänge am Shrine, am Mather Campground
+    und am Kiosk bei der Post. Weihnachtsdeko und Lobby im El Tovar sind frei zugänglich (S). Wenn alles voll ist,
+    im Wohnmobil kochen oder in Tusayan essen (Wendy''s, We Cook Pizza).'
+  url: https://www.grandcanyonlodges.com/alerts/
+  booking: phone
+  rv_fit: ok
+  closed_dates: []
+  booking_needed: false
+  suggested_dates:
+  - '2026-12-24'
+  tags:
+  - essen
+  - kultur
+  uncertain: true
+  uncertain_note: (S) Feiertagszeiten und Gottesdienst unbekannt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  - https://www.grandcanyonlodges.com/alerts/
+  - https://www.nps.gov/places/000/shrine-of-the-ages.htm
+  - https://grandcanyon.com/news/grand-canyon-christmas-holiday-guide/
+  inventory_ids:
+  - gc-heiligabend
+- id: gc-market-plaza
+  name: 'Market Plaza: Canyon Village Market (General Store)'
+  kind: supply
+  town: Grand Canyon Village, AZ
+  lat: 36.05347
+  lon: -112.1202
+  coord_source: osm
+  summary: Größter Laden im Park, laut NPS (Stand 11.12.) 7–20 Uhr. Deli zu. Feiertagszeiten am 24./25.12. unbestätigt.
+  details: 'Telefon 928-638-2262. Im Laden gibt es Spikes zu kaufen (NPS), ihr habt euch dagegen entschieden. Propan
+    nur als Tauschflasche (20-lb) bei Grand Canyon Outfitters im Market (S), das hilft dem fest eingebauten Tank
+    im C25 nicht. Parken für Wohnmobile: Market Plaza Lot B (bis 30 ft), meist bis mittags voll.'
+  url: https://www.nps.gov/grca/planyourvisit/market-plaza-grca-south-rim.htm
+  booking: none
+  rv_fit: ok
+  phone: +1 928-638-2262
+  closed_dates: []
+  tags:
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Feiertagsöffnung unbekannt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  - https://home.nps.gov/grca/planyourvisit/goodsandservices.htm
+  - https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  inventory_ids: []
+- id: gc-wasser-tanks
+  name: Trinkwasser aus Tanks an Trailheads
+  kind: supply
+  town: Grand Canyon Village, AZ
+  lat: 36.05743
+  lon: -112.14284
+  coord_source: wikipedia
+  summary: Im Park gilt Wasserstufe 3. Trinkwasser für Ausflüge am besten am Camper Village abfüllen.
+  details: Für die Tagestouren Wasser und Thermos am Platz füllen, an Trailheads und Resthouses ist Trinkwasser
+    im Dezember nicht gesichert (S). Am Platz liegt Wasser an. Nachts den Schlauch abkoppeln.
+  url: https://www.visitgrandcanyon.com/discover/operational-updates/
+  booking: none
+  water: true
+  tags:
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Wasserstellen im Park im Dezember unklar.
+  sources:
+  - https://www.visitgrandcanyon.com/discover/operational-updates/
+  - https://www.grandcanyonlodges.com/alerts/
+  inventory_ids:
+  - gc-wasser-tanks
+- id: gc-dump-cameron-williams
+  name: Dump-Stopps Camper Village, Williams, Tusayan
+  kind: dump
+  town: Williams, AZ
+  lat: 35.259
+  lon: -112.1117
+  coord_source: osm
+  summary: 'Entsorgung vor der Abfahrt am 25.12.: Camper Village selbst (S), sonst Williams KOA (Exit 167) oder
+    Love''s in Williams auf der Route.'
+  details: 'Camper Village hat laut einem Gästebericht eine Station (S), vor Ort im Büro fragen (Zeiten vermutlich
+    8–16 Uhr). Williams KOA: ca. 5 USD plus 0,25 USD je Gallone laut Listing (S), 928-635-2626. Love''s (1055 N
+    Grand Canyon Blvd) und Maverik in Williams: Dump mit Rinsewasser, Maverik laut Listing kostenlos (S). Am Mather
+    Campground im Park ist Camper Services (Dusche, Wäscherei) 7–16 Uhr offen, die Dump-Station dort (S) nicht bestätigt.'
+  url: https://sanidumps.com/arizona-williams-rv-dumpsite
+  booking: none
+  water: true
+  dump: true
+  tags:
+  - versorgung
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Preise und Winterbetrieb einzeln anrufen.
+  sources:
+  - https://maps.campendium.com/us/williams-az/places/williams-koa-rv-dump-station
+  - https://sanidumps.com/arizona-williams-rv-dumpsite
+  - https://maps.campendium.com/regions/tusayan-az/dump-stations
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  inventory_ids:
+  - extra-dump-cameron-williams
+- id: gc-yaki-point-sunrise
+  name: Yaki Point und Pipe Creek Vista (Shuttle Kaibab Rim)
+  kind: viewpoint
+  town: Grand Canyon Village, AZ
+  lat: 36.05859
+  lon: -112.08378
+  coord_source: nominatim
+  summary: Yaki Point ist für Privatfahrzeuge zu, nur per Shuttle erreichbar. Der erste Bus fährt um 8 Uhr, also
+    nach Sonnenaufgang (07:36).
+  details: 'Kaibab Rim (Orange) fährt im Winter ab 8 Uhr bis eine Stunde nach Sonnenuntergang (Fahrgäste spätestens
+    30 min nach Sonnenuntergang an der Haltestelle). Ostwärts bedient die Linie South Kaibab Trailhead, Yaki Point
+    und Pipe Creek Overlook. Eine Seite nennt als ersten Bus 9 Uhr, die NPS-Seite 8 Uhr (S). Zum Sonnenaufgang kommt
+    ihr mit dem Bus nicht rechtzeitig. Eine Fahrt mit dem Taxi (Xanterra 928-638-2631) ist möglich, Preis unbekannt.
+    Parken fürs Wohnmobil: Visitor Center Lot 1 (RV erlaubt, ab ca. 10 Uhr meist voll), also vor 9:30 Uhr da sein.
+    Für den Sonnenaufgang besser Mather Point, siehe gc-sunrise-mather. Yaki Point im Morgenlicht nach 8:15 Uhr
+    ist machbar.'
+  url: https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  duration: 1–2 h
+  best_time: ab 8:15 mit dem ersten Bus
+  suggested_dates:
+  - '2026-12-23'
+  tags:
+  - aussicht
+  - sonnenaufgang
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Erster Bus 8 oder 9 Uhr, Quellen widersprechen sich.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  - https://www.visitgrandcanyon.com/discover/operational-updates/
+  - https://www.nps.gov/grca/planyourvisit/rv.htm
+  inventory_ids: []
+- id: gc-shoshone-point
+  name: Shoshone Point
+  kind: viewpoint
+  town: Grand Canyon, AZ
+  lat: 36.04571
+  lon: -112.05902
+  coord_source: nominatim
+  summary: Ruhiger Aussichtspunkt am Ende eines flachen Forstwegs, ca. 1 Meile (1,6 km) pro Richtung. Flach, aber
+    das Tor kann zu sein.
+  details: 'Der Pfad beginnt an einem Tor und einem unbeschilderten Schotter-Pullout kurz westlich von Meilenmarke
+    246 an der AZ-64 (Desert View Drive). Der Weg ist ein alter Forstweg durch Ponderosa-Wald, Hin- und Rückweg
+    zusammen ca. 3,2 km, ca. 1 h mit Aufenthalt. Der Punkt wird für private Veranstaltungen vermietet: Ist das Tor
+    offen oder sind Leute da, sollte man umplanen (NPS). Der Parkplatz ist ein unbefestigter Pullout, Größe nicht
+    angegeben, für 25 ft (S) vor Ort prüfen. Im Winter kann der Weg matschig oder vereist sein. Ca. 30 min Fahrt
+    vom Camper Village.'
+  url: https://www.nps.gov/places/000/shoshone-point-parking-area.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: unklar
+  duration: 1–1,5 h
+  distance_km: 3.2
+  best_time: mittags
+  suggested_dates:
+  - '2026-12-22'
+  tags:
+  - aussicht
+  - wanderung
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Parkplatzgröße, Toröffnung und Eis auf dem Weg nicht bestätigt.
+  sources:
+  - https://www.nps.gov/places/000/shoshone-point-parking-area.htm
+  - https://hikingguy.com/hiking-trails/best-grand-canyon-hikes/hike-the-shoshone-point-trail/
+  inventory_ids: []
+- id: gc-moran-point
+  name: Moran Point
+  kind: viewpoint
+  town: Grand Canyon, AZ
+  lat: 36.00521
+  lon: -111.92427
+  coord_source: nominatim
+  summary: Aussichtspunkt am Desert View Drive mit weitem Blick, ca. 20 min Stopp.
+  details: Liegt zwischen Grandview Point und Lipan Point. Parkplatzgröße für das C25 (S) nicht bestätigt, vor Ort
+    prüfen. Am späten Nachmittag gutes Licht.
+  url: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  booking: none
+  rv_fit: unklar
+  duration: 20 min
+  suggested_dates:
+  - '2026-12-22'
+  tags:
+  - aussicht
+  uncertain: true
+  uncertain_note: (S) RV-Parkplatz nicht bestätigt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  inventory_ids: []
+- id: gc-navajo-point
+  name: Navajo Point
+  kind: viewpoint
+  town: Grand Canyon, AZ
+  lat: 36.0386
+  lon: -111.83747
+  coord_source: nominatim
+  summary: Östlichster Aussichtspunkt vor dem Desert View, gut für den Sonnenuntergang 22.12. um 17:13.
+  details: Ca. 1,5 Meilen vor dem Watchtower. Parkplatzgröße für das C25 (S) nicht bestätigt. Als Alternative für
+    den Sonnenuntergang der Desert View Parkplatz mit RV-Bereich.
+  url: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  booking: none
+  rv_fit: unklar
+  duration: 20 min
+  best_time: Sonnenuntergang 17:13
+  suggested_dates:
+  - '2026-12-22'
+  tags:
+  - aussicht
+  - sonnenuntergang
+  uncertain: true
+  uncertain_note: (S) RV-Parkplatz nicht bestätigt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  inventory_ids: []
+- id: gc-tusayan-museum
+  name: Tusayan Museum und Pueblo-Ruine
+  kind: activity
+  town: Grand Canyon, AZ
+  lat: 36.01312
+  lon: -111.86622
+  coord_source: nominatim
+  summary: Museum und Ruine einer ca. 800 Jahre alten Pueblo-Siedlung an der AZ-64, ca. 3 Meilen westlich vom Desert
+    View.
+  details: Öffnungszeiten im Winter nicht angegeben, Feiertage ändern sie (S). Vermutlich nur bis nachmittags offen,
+    auf dem Hinweg zum Desert View probieren. Der Rundweg um die Ruine ist kurz.
+  url: https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  booking: none
+  rv_fit: unklar
+  duration: 30–45 min
+  suggested_dates:
+  - '2026-12-22'
+  tags:
+  - kultur
+  uncertain: true
+  uncertain_note: (S) Öffnungszeiten und RV-Parken nicht bestätigt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  - https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  inventory_ids: []
+- id: gc-rim-trail-hopi-point
+  name: 'Rim Trail West: Bright Angel Trailhead bis Hopi Point (Sonnenuntergang)'
+  kind: activity
+  town: Grand Canyon Village, AZ
+  lat: 36.07312
+  lon: -112.15602
+  coord_source: osm
+  summary: Ca. 2,3 Meilen (3,7 km) pro Richtung am Rand entlang, Sonnenuntergang am Hopi Point. Der mildeste Tag
+    ist der 24.12.
+  details: 'Streckenabschnitte laut NPS-Faltblatt: Trailhead bis Trailview, Maricopa, Powell, Hopi Point, zusammen
+    ca. 2,3 Meilen (S, Summe aus Teilstücken). Bis Powell Point ist der Weg asphaltiert, danach ca. 1 m breiter
+    Erdweg bis Hopi Point (0,3 Meilen hinter Powell). Mohave Point liegt noch 0,8 Meilen (1,3 km) weiter. Eisflecken
+    sind im Winter möglich (S), ohne Spikes langsam gehen, besonders auf dem Erdweg. Sonnenuntergang 24.12. 17:19,
+    Dunkelheit ab ca. 17:50. Zurück zu Fuß 1 h mit Stirnlampe, ein Hermit-Shuttle fährt im Winter nicht. Hermit
+    Road ist für Fußgänger ganzjährig offen, aber Fahrzeuge unter 22 ft fahren dort. Taxi: Xanterra 928-638-2631
+    (S). Parken fürs Wohnmobil: Lot D am Backcountry Information Center (RV erlaubt, meist bis 14 Uhr voll) oder
+    Lot B am Market Plaza (bis 12 Uhr).'
+  url: https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+  booking: none
+  rv_max_ft: null
+  rv_fit: ok
+  duration: 4–5 h mit Pausen
+  distance_km: 7.4
+  best_time: 14:30 los, Hopi Point 16:00, Sonnenuntergang 17:19
+  suggested_dates:
+  - '2026-12-24'
+  tags:
+  - wanderung
+  - sonnenuntergang
+  - aussicht
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Streckenlänge aus Teilstücken, Eis auf dem Erdweg nicht bestätigt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/upload/RimTrail.pdf
+  - https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+  - https://www.nps.gov/grca/planyourvisit/rv.htm
+  - https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm
+  inventory_ids: []
+- id: gc-yavapai-museum
+  name: Yavapai Geology Museum
+  kind: info
+  town: Grand Canyon Village, AZ
+  lat: 36.06606
+  lon: -112.11763
+  coord_source: nominatim
+  summary: Geologie-Museum mit Panoramafenstern am Rim, bei Kälte ein warmer Stopp. Ihr wart am 21.12. schon am
+    Yavapai Point.
+  details: Öffnungszeiten im Winter und an Feiertagen ändern sich (S), NPS nennt keine festen Zeiten. Erreichbar
+    mit Bus Kaibab Rim (Westrichtung) oder zu Fuß vom Visitor Center.
+  url: https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  booking: none
+  rv_fit: ok
+  duration: 30–45 min
+  suggested_dates:
+  - '2026-12-23'
+  tags:
+  - kultur
+  - regen
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Öffnungszeiten im Winter nicht bestätigt.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  inventory_ids: []
+- id: gc-village-gebaeude
+  name: 'Village-Gebäude: Verkamp''s, Hopi House, Kolb Studio, Lookout Studio, Visitor Center'
+  kind: info
+  town: Grand Canyon Village, AZ
+  lat: 36.05763
+  lon: -112.1357
+  coord_source: nominatim
+  summary: 'Warme Innenräume und Geschichte am Rim: Visitor Center 9–16 Uhr, Verkamp''s 8–18 Uhr, Park Store 8–18
+    Uhr.'
+  details: 'Laut NPS (Herbst 2026): Visitor Center täglich 9–16 Uhr, Grand Canyon Conservancy Park Store 8–18 Uhr,
+    Verkamp''s Visitor Center 8–18 Uhr. Hopi House, Kolb Studio und Lookout Studio sind im Winter und an Feiertagen
+    mit geänderten Zeiten (S). Ein Film im Visitor Center ist nicht belegt (S). Parken fürs Wohnmobil: Lot 1 (Visitor
+    Center), Lot B oder Lot D, früh kommen.'
+  url: https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  booking: none
+  rv_fit: ok
+  duration: 1–2 h
+  suggested_dates:
+  - '2026-12-23'
+  tags:
+  - kultur
+  - regen
+  - kostenlos
+  uncertain: true
+  uncertain_note: (S) Zeiten von Hopi House, Kolb, Lookout, Feiertag 24./25.12.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/visitorcenters.htm
+  - https://www.nps.gov/grca/planyourvisit/rv.htm
+  inventory_ids: []
+- id: gc-imax-tusayan
+  name: Grand Canyon IMAX Theater (Tusayan)
+  kind: activity
+  town: Tusayan, AZ
+  lat: 35.97427
+  lon: -112.12683
+  coord_source: nominatim
+  summary: Film „Rivers of Time“ ca. 37 min, im Winter 10:30–18:30 Uhr stündlich zur halben Stunde. Erwachsene ca.
+    14 USD.
+  details: 'Preise laut Betreiberseite: Erwachsene 14 USD, Senioren 13 USD, ohne Steuern. Online ca. 20 % billiger
+    laut Seite, Reseller ab ca. 12 USD. Die Zeiten gelten für 1.11. bis 28.2., Feiertagszeiten (S) nicht bestätigt.
+    Gutes Kälte- und Pausentag-Programm, 5 Minuten vom Camper Village.'
+  url: https://explorethecanyon.com/imax-theater
+  booking: website
+  rv_fit: ok
+  duration: 1 h
+  cost: ca. 14 USD p. P. (Erwachsene, ohne Steuern)
+  booking_needed: false
+  best_time: nachmittags bei Kälte
+  suggested_dates:
+  - '2026-12-23'
+  tags:
+  - kultur
+  - regen
+  - pausentag
+  uncertain: true
+  uncertain_note: (S) Preis und Zeiten nach Betreiberseite und Reseller, Feiertag unklar.
+  sources:
+  - https://explorethecanyon.com/imax-theater
+  - https://www.tripster.com/travelguide/grand-canyon-imax-theater/
+  inventory_ids: []
+- id: gc-propane-williams
+  name: 'Propan: Love''s Williams (24 h), Superior Propane, U-Haul Williams'
+  kind: propane
+  town: Williams, AZ
+  lat: 35.26316
+  lon: -112.19416
+  coord_source: nominatim
+  summary: Camper Village verkauft kein Propan. Sicherster Ort ist Love's in Williams, 24 h offen, ca. 1 h Fahrt,
+    auf der Route am 25.12.
+  details: 'Love''s Travel Stop #553, 1055 N Grand Canyon Blvd, Williams: laut Standortseite 24 h geöffnet, Propan
+    ca. 4,00 USD/Gallone (Listing). Superior Propane, 600 E Frank Way: Mo–Fr 8–17 Uhr, am Wochenende zu, also nur
+    am 24.12. (Do) möglich, Feiertagszeiten (S). U-Haul Williams: 24.12. 7–15 Uhr, 25.12. zu. Im Park gibt es nur
+    Tauschflaschen im Canyon Village Market (S). Am Tusayan General Store Tauschflaschen (S, alte Forenangabe).
+    Tipp: Tankstand prüfen. Mit Strom vom Platz läuft die elektrische Heizung, Propan braucht ihr für die Gasheizung.'
+  url: https://www.loves.com/locations/553
+  booking: none
+  rv_fit: ok
+  hookups: keine
+  price: ca. 4 USD/Gallone (Listing)
+  season: Love's 24 h
+  closed_dates: []
+  best_time: 25.12. auf der Fahrt nach Westen
+  suggested_dates:
+  - '2026-12-24'
+  - '2026-12-25'
+  tags:
+  - versorgung
+  - rv-tipp
+  uncertain: true
+  uncertain_note: (S) Füllung für fest eingebauten RV-Tank bei Love's nicht eigens bestätigt, Preise und Feiertage
+    telefonisch klären.
+  sources:
+  - https://www.loves.com/locations/553
+  - https://www.uhaul.com/Locations/Propane-near-Williams-AZ/Results/
+  - https://community.goodsam.com/t5/campground-101/propane-near-grand-canyon-tusayan/td-p/2781336
+  - https://home.nps.gov/grca/planyourvisit/goodsandservices.htm
+  inventory_ids: []
+- id: gc-tusayan-general-store
+  name: Tusayan General Store
+  kind: supply
+  town: Tusayan, AZ
+  lat: 35.9735
+  lon: -112.1262
+  coord_source: estimate
+  summary: Lebensmittel, Deli und Souvenirs in Tusayan, laut Listing täglich 7–21 Uhr. Weihnachtszeiten unbestätigt.
+  details: Telefon laut Verzeichnis 928-638-2854 (S). Der Laden soll laut Listing an allen Tagen des Jahres offen
+    sein. Propan und Feuerholz sind an vollen Tagen schnell weg. Für Heiligabend und den 25.12. Einkauf am 23./24.
+    tagsüber erledigen. Koordinate nur geschätzt (Ortsmitte).
+  url: https://grandcanyon.com/poi/tusayan-general-store/
+  booking: none
+  rv_fit: ok
+  phone: +1 928-638-2854
+  closed_dates: []
+  tags:
+  - versorgung
+  uncertain: true
+  uncertain_note: (S) Feiertagszeiten und Koordinate nicht bestätigt.
+  sources:
+  - https://grandcanyon.com/poi/tusayan-general-store/
+  inventory_ids: []
+- id: gc-we-cook-pizza
+  name: We Cook Pizza & Pasta (Tusayan)
+  kind: food
+  town: Tusayan, AZ
+  lat: 35.97601
+  lon: -112.12448
+  coord_source: nominatim
+  summary: Pizza und Pasta in Tusayan, 605 Coyote Lane, nahe Camper Village. Preis, Zeiten und Refill (S) nicht
+    bestätigt.
+  details: Keine Öffnungszeiten für Winter und Feiertage gefunden, vorher anrufen oder Google Maps prüfen. Cola-Refill
+    nicht belegt.
+  url: https://grandcanyon.com/poi/tusayan-general-store/
+  booking: none
+  rv_fit: ok
+  closed_dates: []
+  suggested_dates:
+  - '2026-12-24'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Zeiten, Preise, Cola-Refill.
+  sources:
+  - https://nominatim.openstreetmap.org/search?q=We+Cook+Pizza+Tusayan&format=json&limit=1
+  inventory_ids: []
+- id: gc-wendys-tusayan
+  name: Wendy's (Tusayan)
+  kind: food
+  town: Tusayan, AZ
+  lat: 35.97327
+  lon: -112.12709
+  coord_source: nominatim
+  summary: Günstiges Fast Food, laut Standortseite täglich 6:30–21 Uhr. Feiertagszeiten unbestätigt, Cola-Refill
+    (S).
+  details: 372 Rt 64. Die Zeiten sind die Regelzeiten, nicht für den 24./25.12. bestätigt.
+  url: https://locations.wendys.com/united-states/az/tusayan/372-rt-64
+  booking: none
+  rv_fit: ok
+  closed_dates: []
+  suggested_dates:
+  - '2026-12-24'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Feiertagszeiten, Cola-Refill.
+  sources:
+  - https://locations.wendys.com/united-states/az/tusayan/372-rt-64
+  inventory_ids: []
+- id: gc-big-e-steakhouse
+  name: Big E Steakhouse & Saloon (Tusayan)
+  kind: food
+  town: Tusayan, AZ
+  lat: 35.97303
+  lon: -112.12598
+  coord_source: nominatim
+  summary: Steakhouse in Tusayan, laut Listing täglich 12–22 Uhr. Eher teurer als die anderen, Feiertag unbestätigt.
+  details: Die Zeiten stammen aus einem Tourismusverzeichnis und können abweichen. Preise und Cola-Refill nicht
+    belegt.
+  url: https://explore.tusayan-az.gov/big-e-steakhouse
+  booking: phone
+  rv_fit: ok
+  closed_dates: []
+  suggested_dates:
+  - '2026-12-24'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Feiertagszeiten, Preise.
+  sources:
+  - https://explore.tusayan-az.gov/big-e-steakhouse
+  inventory_ids: []
+- id: gc-maswik-food-court
+  name: Maswik Food Court und Pizza Pub (Village)
+  kind: food
+  town: Grand Canyon Village, AZ
+  lat: 36.05324
+  lon: -112.14427
+  coord_source: nominatim
+  summary: 'Günstig essen im Park: Food Court 7–20 Uhr, Pizza Pub 16–21 Uhr (Stand 11.12.). Cola-Refill (S) vor
+    Ort fragen.'
+  details: 'Normale Winterzeiten laut NPS, Feiertagszeiten am 24./25.12. (S) unbekannt. Parken fürs Wohnmobil: Lot
+    D oder Lot B. Gut vor oder nach dem Rim Trail West am 24.12.'
+  url: https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  booking: none
+  rv_fit: ok
+  closed_dates: []
+  suggested_dates:
+  - '2026-12-24'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Feiertagszeiten, Cola-Refill.
+  sources:
+  - https://www.nps.gov/grca/planyourvisit/grand-canyon-national-park-public-health-update.htm
+  inventory_ids: []
 nights:
-  - date: "2026-12-22"
-    options: [gc-camper-village]
-    note: "Gebucht und bezahlt. Wasserschlauch nachts abkoppeln, Heizung laufen lassen."
-  - date: "2026-12-23"
-    options: [gc-camper-village]
-    note: "Gebucht und bezahlt. Wasserschlauch nachts abkoppeln, Heizung laufen lassen."
-  - date: "2026-12-24"
-    options: [gc-camper-village]
-    note: "Gebucht und bezahlt. Wasserschlauch nachts abkoppeln, Heizung laufen lassen."
+- date: '2026-12-22'
+  options:
+  - gc-camper-village
+  note: Gebucht und bezahlt. Wasserschlauch nachts abkoppeln, Heizung laufen lassen.
+- date: '2026-12-23'
+  options:
+  - gc-camper-village
+  note: Gebucht und bezahlt. Wasserschlauch nachts abkoppeln, Heizung laufen lassen.
+- date: '2026-12-24'
+  options:
+  - gc-camper-village
+  note: Gebucht und bezahlt. Wasserschlauch nachts abkoppeln, Heizung laufen lassen.
 day_ideas:
-  - date: "2026-12-22"
-    title: "Desert View Drive Ost bis Sonnenuntergang"
-    options:
-      - label: "A: Shoshone Point, Moran, Navajo, Watchtower"
-        text: "Gegen 11:45 ab Camper Village. 12:30 Shoshone Point (Pullout, 1 Meile hin, 1 Meile zurück, ca. 1 h, Tor und Parkplatz prüfen). 14:15 Moran Point, 14:45 Tusayan Museum (S Zeiten). 15:15 Watchtower für die Zeit-Tickets (letzte Tickets ca. 15:40, alle müssen dabei sein), danach Navajo Point oder Desert View zum Sonnenuntergang um 17:13. Lipan Point ist zu. Grandview habt ihr schon gesehen. Rückfahrt im Dunkeln langsam, Wild auf der Straße, ca. 1 h 15 min bis Tusayan."
-        place_ids: [gc-desert-view-drive, gc-shoshone-point, gc-moran-point, gc-tusayan-museum, gc-desert-view-watchtower, gc-navajo-point]
-      - label: "B: Kürzer ab 14 Uhr"
-        text: "Wenn es später wird: direkt zum Watchtower (Tickets vor 15:40), dann Navajo Point zum Sonnenuntergang 17:13 und zurück. Ca. 2 h Fahrt hin und zurück plus Stopps."
-        place_ids: [gc-desert-view-watchtower, gc-navajo-point]
-      - label: "C: Pausentag am Platz"
-        text: "Ruhetag am Camper Village: Wasser füllen, Duschtoken (2 USD) und Feuerholz im Büro bis 16 Uhr (S), Einkauf im Tusayan General Store (S, vermutlich bis 21 Uhr). Bei Bedarf IMAX in Tusayan ca. 14 USD p. P."
-        place_ids: [gc-camper-village, gc-tusayan-general-store, gc-imax-tusayan]
-  - date: "2026-12-23"
-    title: "Kältester Tag, kurze Wege, Vollmond-Abend"
-    options:
-      - label: "A: Vormittag im Village drinnen"
-        text: "Ab 9 Uhr Visitor Center (9–16 Uhr), Verkamp's und Park Store (8–18 Uhr), Hopi House und Kolb Studio (Zeiten (S)). Bus Kaibab Rim (Orange) ab 8 Uhr zum Yavapai Geology Museum. Wind Chill bis −19 °C, mit Thermos. Parken Lot 1 vor 9:30 Uhr, sonst Lot D oder B."
-        place_ids: [gc-village-gebaeude, gc-yavapai-museum, gc-rim-trail]
-      - label: "B: Yaki Point mit dem ersten Bus (optional)"
-        text: "Der erste Bus fährt um 8 Uhr (eine Quelle sagt 9 Uhr), also nach Sonnenaufgang 07:36. Yaki Point und Pipe Creek im Morgenlicht, Rückfahrt mit dem Bus zum Visitor Center. Für den Sonnenaufgang selbst Mather Point (Lot 1, ca. 07:00)."
-        place_ids: [gc-yaki-point-sunrise, gc-sunrise-mather]
-      - label: "C: Nachmittag Versorgung und IMAX in Tusayan"
-        text: "Gegen 13 Uhr zurück nach Tusayan. Einkauf für Weihnachten im Tusayan General Store (S, vermutlich bis 21 Uhr). Propan: Camper Village hat keins. Wenn der Gastank knapp ist, Williams (ca. 1 h, Love's 24 h, Superior Propane Mo–Fr 8–17 Uhr). Wer drinnen bleiben will: IMAX 10:30–18:30 Uhr, ca. 14 USD p. P."
-        place_ids: [gc-tusayan-general-store, gc-propane-williams, gc-imax-tusayan]
-      - label: "D: Abends Mondaufgang und Sonnenuntergang"
-        text: "Gegen 16:15 an den Rand (Mather Point, Yavapai Point oder Pipe Creek Vista). Mondaufgang ca. 16:57, Sonnenuntergang 17:18. Nur 30–45 min draußen wegen der Kälte, Stirnlampe, Abfahrt spätestens 18:00."
-        place_ids: [gc-mather-yavapai-sunset, gc-vollmond]
-  - date: "2026-12-24"
-    title: "Mildester Tag: Rim Trail West bis Hopi Point, Heiligabend"
-    options:
-      - label: "A: Rim Trail West zu Fuß bis Hopi Point"
-        text: "Vormittags ruhig am Platz, 13:00 ab Camper Village, 13:30 Lot D parken (früh, meist bis 14 Uhr voll), Mittag Maswik Food Court (7–20 Uhr). 14:30 los zu Fuß, ca. 3,7 km bis Hopi Point, 16:00 dort, Sonnenuntergang 17:19, danach 1 h mit Stirnlampe zurück. Eis auf dem Erdweg ab Powell Point möglich, ohne Spikes langsam gehen. Hermit-Shuttle fährt im Winter nicht."
-        place_ids: [gc-rim-trail-hopi-point, gc-maswik-food-court, gc-hermit-rad]
-      - label: "B: Kurz mit Mond am Mather Point"
-        text: "Wenn es zu viel wird: 16:30 Mather Point, Sonnenuntergang 17:19, Mond geht danach auf. Dann Abendessen."
-        place_ids: [gc-mather-yavapai-sunset, gc-vollmond]
-      - label: "C: Heiligabend günstig essen"
-        text: "Maswik Food Court (bis 20 Uhr), Harvey House Café (11–20 Uhr) oder Pizza Pub (16–21 Uhr). In Tusayan Wendy's (6:30–21 Uhr, Regelzeit) oder We Cook Pizza (S). Feiertagszeiten anrufen. Gottesdienst im Shrine of the Ages: kein Termin gefunden, Aushang prüfen. Vorher Wasser füllen, Propan und Dump klären (siehe Versorgung), Gepäck für den 25.12. vorbereiten."
-        place_ids: [gc-heiligabend, gc-maswik-food-court, gc-wendys-tusayan, gc-we-cook-pizza, gc-big-e-steakhouse, gc-propane-williams]
-      - label: "D: Ruhetag"
-        text: "Nur am Platz bleiben, im Tusayan General Store einkaufen, IMAX, früh ins Bett wegen der Abfahrt am 25.12."
-        place_ids: [gc-camper-village, gc-imax-tusayan, gc-tusayan-general-store]
-  - date: "2026-12-25"
-    title: "Sonnenaufgang am Rand, Abfahrt Richtung Joshua Tree"
-    options:
-      - label: "A: Sonnenaufgang Mather Point, dann direkt los"
-        text: "06:15 Schlauch abkoppeln und abbauen, 06:40 ab Camper Village, 07:00 Mather Point (Sonnenaufgang 07:36, Lot 1), 07:50 weiter nach Süden und Williams (Love's 24 h für Propan und Dump, falls nötig). Böig, ca. +6 °C am Tag, morgens deutlich kälter."
-        place_ids: [gc-sunrise-mather, gc-propane-williams, gc-dump-cameron-williams]
-      - label: "B: Geplante Abfahrt 07:45"
-        text: "07:45 los vom Camper Village, Sonnenaufgang 07:36 am Platz oder von der Straße aus. Ohne Umweg."
-        place_ids: [gc-camper-village]
+- date: '2026-12-22'
+  title: Desert View Drive Ost bis Sonnenuntergang
+  options:
+  - label: 'A: Shoshone Point, Moran, Navajo, Watchtower'
+    text: Gegen 11:45 ab Camper Village. 12:30 Shoshone Point (Pullout, 1 Meile hin, 1 Meile zurück, ca. 1 h, Tor
+      und Parkplatz prüfen). 14:15 Moran Point, 14:45 Tusayan Museum (S Zeiten). 15:15 Watchtower für die Zeit-Tickets
+      (letzte Tickets ca. 15:40, alle müssen dabei sein), danach Navajo Point oder Desert View zum Sonnenuntergang
+      um 17:13. Lipan Point ist zu. Grandview habt ihr schon gesehen. Rückfahrt im Dunkeln langsam, Wild auf der
+      Straße, ca. 1 h 15 min bis Tusayan.
+    place_ids:
+    - gc-desert-view-drive
+    - gc-shoshone-point
+    - gc-moran-point
+    - gc-tusayan-museum
+    - gc-desert-view-watchtower
+    - gc-navajo-point
+  - label: 'B: Kürzer ab 14 Uhr'
+    text: 'Wenn es später wird: direkt zum Watchtower (Tickets vor 15:40), dann Navajo Point zum Sonnenuntergang
+      17:13 und zurück. Ca. 2 h Fahrt hin und zurück plus Stopps.'
+    place_ids:
+    - gc-desert-view-watchtower
+    - gc-navajo-point
+  - label: 'C: Pausentag am Platz'
+    text: 'Ruhetag am Camper Village: Wasser füllen, Duschtoken (2 USD) und Feuerholz im Büro bis 16 Uhr (S), Einkauf
+      im Tusayan General Store (S, vermutlich bis 21 Uhr). Bei Bedarf IMAX in Tusayan ca. 14 USD p. P.'
+    place_ids:
+    - gc-camper-village
+    - gc-tusayan-general-store
+    - gc-imax-tusayan
+- date: '2026-12-23'
+  title: Kältester Tag, kurze Wege, Vollmond-Abend
+  options:
+  - label: 'A: Vormittag im Village drinnen'
+    text: Ab 9 Uhr Visitor Center (9–16 Uhr), Verkamp's und Park Store (8–18 Uhr), Hopi House und Kolb Studio (Zeiten
+      (S)). Bus Kaibab Rim (Orange) ab 8 Uhr zum Yavapai Geology Museum. Wind Chill bis −19 °C, mit Thermos. Parken
+      Lot 1 vor 9:30 Uhr, sonst Lot D oder B.
+    place_ids:
+    - gc-village-gebaeude
+    - gc-yavapai-museum
+    - gc-rim-trail
+  - label: 'B: Yaki Point mit dem ersten Bus (optional)'
+    text: Der erste Bus fährt um 8 Uhr (eine Quelle sagt 9 Uhr), also nach Sonnenaufgang 07:36. Yaki Point und Pipe
+      Creek im Morgenlicht, Rückfahrt mit dem Bus zum Visitor Center. Für den Sonnenaufgang selbst Mather Point
+      (Lot 1, ca. 07:00). Mather und Yavapai kennt ihr schon, mit dem Vollmond lohnen sie sich trotzdem noch einmal.
+    place_ids:
+    - gc-yaki-point-sunrise
+    - gc-sunrise-mather
+  - label: 'C: Nachmittag Versorgung und IMAX in Tusayan'
+    text: 'Gegen 13 Uhr zurück nach Tusayan. Einkauf für Weihnachten im Tusayan General Store (S, vermutlich bis
+      21 Uhr). Propan: Camper Village hat keins. Wenn der Gastank knapp ist, Williams (ca. 1 h, Love''s 24 h, Superior
+      Propane Mo–Fr 8–17 Uhr). Wer drinnen bleiben will: IMAX 10:30–18:30 Uhr, ca. 14 USD p. P.'
+    place_ids:
+    - gc-tusayan-general-store
+    - gc-propane-williams
+    - gc-imax-tusayan
+  - label: 'D: Abends Mondaufgang und Sonnenuntergang'
+    text: Gegen 16:15 an den Rand (Mather Point, Yavapai Point oder Pipe Creek Vista). Mondaufgang ca. 16:57, Sonnenuntergang
+      17:18. Nur 30–45 min draußen wegen der Kälte, Stirnlampe, Abfahrt spätestens 18:00. Mather und Yavapai kennt
+      ihr schon, mit dem Vollmond lohnen sie sich trotzdem noch einmal.
+    place_ids:
+    - gc-mather-yavapai-sunset
+    - gc-vollmond
+- date: '2026-12-24'
+  title: 'Mildester Tag: Rim Trail West bis Hopi Point, Heiligabend'
+  options:
+  - label: 'A: Rim Trail West zu Fuß bis Hopi Point'
+    text: Vormittags ruhig am Platz, 13:00 ab Camper Village, 13:30 Lot D parken (früh, meist bis 14 Uhr voll),
+      Mittag Maswik Food Court (7–20 Uhr). 14:30 los zu Fuß, ca. 3,7 km bis Hopi Point, 16:00 dort, Sonnenuntergang
+      17:19, danach 1 h mit Stirnlampe zurück. Eis auf dem Erdweg ab Powell Point möglich, ohne Spikes langsam gehen.
+      Hermit-Shuttle fährt im Winter nicht.
+    place_ids:
+    - gc-rim-trail-hopi-point
+    - gc-maswik-food-court
+    - gc-hermit-rad
+  - label: 'B: Kurz mit Mond am Mather Point'
+    text: 'Wenn es zu viel wird: 16:30 Mather Point, Sonnenuntergang 17:19, Mond geht danach auf. Dann Abendessen.'
+    place_ids:
+    - gc-mather-yavapai-sunset
+    - gc-vollmond
+  - label: 'C: Heiligabend günstig essen'
+    text: 'Maswik Food Court (bis 20 Uhr), Harvey House Café (11–20 Uhr) oder Pizza Pub (16–21 Uhr). In Tusayan
+      Wendy''s (6:30–21 Uhr, Regelzeit) oder We Cook Pizza (S). Feiertagszeiten anrufen. Gottesdienst im Shrine
+      of the Ages: kein Termin gefunden, Aushang prüfen. Vorher Wasser füllen, Propan und Dump klären (siehe Versorgung),
+      Gepäck für den 25.12. vorbereiten.'
+    place_ids:
+    - gc-heiligabend
+    - gc-maswik-food-court
+    - gc-wendys-tusayan
+    - gc-we-cook-pizza
+    - gc-big-e-steakhouse
+    - gc-propane-williams
+  - label: 'D: Ruhetag'
+    text: Nur am Platz bleiben, im Tusayan General Store einkaufen, IMAX, früh ins Bett wegen der Abfahrt am 25.12.
+    place_ids:
+    - gc-camper-village
+    - gc-imax-tusayan
+    - gc-tusayan-general-store
+- date: '2026-12-25'
+  title: Früh los Richtung Joshua Tree
+  options:
+  - label: 'A: 7:00 Uhr los, Sonnenaufgang unterwegs'
+    text: 6:30 Schlauch abkoppeln und abbauen, 7:00 los (hell ab 7:06, Sonnenaufgang 7:37 auf der AZ-64). Auf der
+      AZ-64 im Morgengrauen langsam fahren, es steht oft Wild auf der Straße. Erster Halt Love's in Williams (24
+      h) für Propan und Benzin. Mather Point habt ihr schon gesehen, ein Sonnenaufgang dort kostet eine Stunde,
+      die abends fehlt.
+    place_ids:
+    - gc-camper-village
+    - gc-propane-williams
+    - gc-dump-cameron-williams
 jokers:
-  - id: joker-mv-desert-view
-    title: "Joker Monument Valley: Verbindung zum Desert View"
-    status: verworfen
-    status_note: "Monument Valley wäre nur auf dem Hinweg sinnvoll gewesen, am 25.12. geschlossen"
-    swap: "Mojave gegen Monument Valley (siehe Joker Monument Valley)"
-    text: "Aus Monument Valley kommend geht es über Page und Cameron zum Desert View, ca. 2,5–3 h. Die Gruppe steht schon am Canyon, der Joker entfällt."
-    steps:
-      - {date: "2026-12-24", text: "Entfällt."}
-    place_ids: [gc-desert-view-drive, gc-mather-cg]
-    inventory_ids: []
+- id: joker-mv-desert-view
+  title: 'Joker Monument Valley: Verbindung zum Desert View'
+  status: verworfen
+  status_note: Monument Valley wäre nur auf dem Hinweg sinnvoll gewesen, am 25.12. geschlossen
+  swap: Mojave gegen Monument Valley (siehe Joker Monument Valley)
+  text: Aus Monument Valley kommend geht es über Page und Cameron zum Desert View, ca. 2,5–3 h. Die Gruppe steht
+    schon am Canyon, der Joker entfällt.
+  steps:
+  - date: '2026-12-24'
+    text: Entfällt.
+  place_ids:
+  - gc-desert-view-drive
+  - gc-mather-cg
+  inventory_ids: []
 drives:
-  - {from: "Camper Village (Tusayan)", to: "Mather Point", route: "AZ-64", hours_rv: "ca. 20 min", km: 11, note: "Wild auf der Straße im Dunkeln."}
-  - {from: "Camper Village (Tusayan)", to: "Williams", route: "AZ-64, I-40", hours_rv: "ca. 1 h", km: 100, note: "Propan, Dump, Einkauf. Route am 25.12. Richtung Joshua Tree."}
-  - {from: "Grand Canyon Village", to: "Desert View", route: "AZ-64", hours_rv: "ca. 45 min", km: 37, note: "Von Tusayan aus ca. 1 h 15 min. Bei Schnee AZ511 prüfen."}
+- from: Camper Village (Tusayan)
+  to: Mather Point
+  route: AZ-64
+  hours_rv: ca. 20 min
+  km: 11
+  note: Wild auf der Straße im Dunkeln.
+- from: Camper Village (Tusayan)
+  to: Williams
+  route: AZ-64, I-40
+  hours_rv: ca. 1 h
+  km: 100
+  note: Propan, Dump, Einkauf. Route am 25.12. Richtung Joshua Tree.
+- from: Grand Canyon Village
+  to: Desert View
+  route: AZ-64
+  hours_rv: ca. 45 min
+  km: 37
+  note: Von Tusayan aus ca. 1 h 15 min. Bei Schnee AZ511 prüfen.
 warnings:
-  - text: "Lipan Point und Lipan Point Road sind wegen Bauarbeiten bis einschließlich 23.12.2026 gesperrt. Wiedereröffnung am 24.12. ist unbestätigt."
-    source: "https://www.nps.gov/grca/learn/news/lipan-point-closure-2026.htm"
-    date_checked: "2026-12-22"
-  - text: "Hermit Road im Winter nur für Fahrzeuge unter 22 ft, kein Hermit-Shuttle (Hermits Rest Route ab 1.3.2027). Euer C25 darf nicht fahren. Zu Fuß über den Rim Trail geht es."
-    source: "https://www.nps.gov/grca/planyourvisit/hermit-road.htm"
-    date_checked: "2026-12-22"
-  - text: "Eis und Schnee auf den Trails: Abstiege (South Kaibab, Bright Angel, Grandview) ohne Spikes nicht sicher. Am Rim Trail Eisflecken möglich, besonders auf Erdwegen."
-    source: "https://www.nps.gov/grca/planyourvisit/winter-visits.htm"
-    date_checked: "2026-12-22"
-  - text: "Nachtfrost −13 bis −8 °C. Wasserschlauch nachts abkoppeln, Heizung laufen lassen. Mi 23.12. max. ca. −3 °C, Wind Chill bis −19 °C. Do 24.12. ca. +3 °C fast windstill, Fr 25.12. +6 °C böig."
-    source: "https://www.weather.gov/fgz/"
-    date_checked: "2026-12-22"
-  - text: "Kaibab-Rim-Bus erster Bus 8 Uhr (NPS), eine andere Seite nennt 9 Uhr. Nach Sonnenaufgang 07:36, also kein Bus zum Sonnenaufgang. Yaki Point ist für Privatfahrzeuge zu. Letzter Bus eine Stunde nach Sonnenuntergang."
-    source: "https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm"
-    date_checked: "2026-12-22"
-  - text: "Parken fürs Wohnmobil im Park nur Lot 1 (Visitor Center, meist bis 10 Uhr voll), Lot B (Market Plaza, bis 12 Uhr) und Lot D (bis 14 Uhr). Nicht Lots 2–4, A, C."
-    source: "https://www.nps.gov/grca/planyourvisit/rv.htm"
-    date_checked: "2026-12-22"
-  - text: "Watchtower: kostenlose Zeittickets nur vor Ort, alle Personen müssen anwesend sein, letzte Tickets ca. 15:40, View Room offen bis 17 Uhr. Trading Post und Deli am Desert View sind zu."
-    source: "https://www.nps.gov/grca/planyourvisit/desert-view.htm"
-    date_checked: "2026-12-22"
-  - text: "Wasserstufe 3 im Park (Wasserkrise), Phantom Ranch zu bis mindestens 31.1.2027. Bright Angel Campground zu bis 4.1.2027. Feiertagszeiten am 24./25.12. für Restaurants und Läden nicht bestätigt."
-    source: "https://www.visitgrandcanyon.com/discover/operational-updates/"
-    date_checked: "2026-12-22"
+- text: Lipan Point und Lipan Point Road sind wegen Bauarbeiten bis einschließlich 23.12.2026 gesperrt. Wiedereröffnung
+    am 24.12. ist unbestätigt.
+  source: https://www.nps.gov/grca/learn/news/lipan-point-closure-2026.htm
+  date_checked: '2026-12-22'
+- text: Hermit Road im Winter nur für Fahrzeuge unter 22 ft, kein Hermit-Shuttle (Hermits Rest Route ab 1.3.2027).
+    Euer C25 darf nicht fahren. Zu Fuß über den Rim Trail geht es.
+  source: https://www.nps.gov/grca/planyourvisit/hermit-road.htm
+  date_checked: '2026-12-22'
+- text: 'Eis und Schnee auf den Trails: Abstiege (South Kaibab, Bright Angel, Grandview) ohne Spikes nicht sicher.
+    Am Rim Trail Eisflecken möglich, besonders auf Erdwegen.'
+  source: https://www.nps.gov/grca/planyourvisit/winter-visits.htm
+  date_checked: '2026-12-22'
+- text: Nachtfrost −13 bis −8 °C. Wasserschlauch nachts abkoppeln, Heizung laufen lassen. Mi 23.12. max. ca. −3
+    °C, Wind Chill bis −19 °C. Do 24.12. ca. +3 °C fast windstill, Fr 25.12. +6 °C böig.
+  source: https://www.weather.gov/fgz/
+  date_checked: '2026-12-22'
+- text: Kaibab-Rim-Bus erster Bus 8 Uhr (NPS), eine andere Seite nennt 9 Uhr. Nach Sonnenaufgang 07:36, also kein
+    Bus zum Sonnenaufgang. Yaki Point ist für Privatfahrzeuge zu. Letzter Bus eine Stunde nach Sonnenuntergang.
+  source: https://www.nps.gov/grca/planyourvisit/shuttle-buses.htm
+  date_checked: '2026-12-22'
+- text: Parken fürs Wohnmobil im Park nur Lot 1 (Visitor Center, meist bis 10 Uhr voll), Lot B (Market Plaza, bis
+    12 Uhr) und Lot D (bis 14 Uhr). Nicht Lots 2–4, A, C.
+  source: https://www.nps.gov/grca/planyourvisit/rv.htm
+  date_checked: '2026-12-22'
+- text: 'Watchtower: kostenlose Zeittickets nur vor Ort, alle Personen müssen anwesend sein, letzte Tickets ca.
+    15:40, View Room offen bis 17 Uhr. Trading Post und Deli am Desert View sind zu.'
+  source: https://www.nps.gov/grca/planyourvisit/desert-view.htm
+  date_checked: '2026-12-22'
+- text: Wasserstufe 3 im Park (Wasserkrise), Phantom Ranch zu bis mindestens 31.1.2027. Bright Angel Campground
+    zu bis 4.1.2027. Feiertagszeiten am 24./25.12. für Restaurants und Läden nicht bestätigt.
+  source: https://www.visitgrandcanyon.com/discover/operational-updates/
+  date_checked: '2026-12-22'

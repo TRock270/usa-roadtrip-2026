@@ -4701,9 +4701,9 @@ places:
   summary: Sonnenaufgang am 1. Weihnachtstag ca. 07:36, am Rand ca. +6 °C im Tagesverlauf, morgens deutlich kälter,
     böig.
   details: 'Der Kaibab-Rim-Bus fährt erst ab 8 Uhr, ihr braucht das Wohnmobil. Parken in Lot 1 am Visitor Center,
-    im Dunkeln früh meist frei. Von Camper Village ca. 20 min. Wer Sonnenaufgang und Abfahrt kombiniert: um 06:15
-    abbauen (Schlauch abkoppeln), 06:40 los, 07:00 am Mather Point, 07:50 direkt weiter nach Süden Richtung Williams
-    und Joshua Tree. Thermos füllen, am Rand ist es unter −10 °C.'
+    im Dunkeln früh meist frei. Von Camper Village ca. 20 min. Am 25.12. nicht mit der Abfahrt kombinieren: Die
+    Fahrt nach Joshua Tree dauert mit dem Wohnmobil 9–9,5 h, darum um 7 Uhr los. Thermos füllen, am Rand ist es
+    unter −10 °C.'
   url: https://www.nps.gov/grca/planyourvisit/rv.htm
   booking: none
   rv_max_ft: null
@@ -9946,7 +9946,7 @@ places:
   booking_url: https://islandpackers.com/all-tours/
   booking: website
   rv_fit: ok
-  price: 79 USD p. P. (Tagestour Santa Cruz), für 4 ca. 316 USD
+  price: 79 USD p. P. (Tagestour Santa Cruz), für 3 ca. 237 USD
   phone: +1 805-642-1393
   duration: ca. 8 h
   booking_needed: true

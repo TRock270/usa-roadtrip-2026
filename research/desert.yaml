@@ -2887,17 +2887,17 @@ day_ideas:
   title: 'Weihnachtstag: Tusayan direkt nach Joshua Tree'
   options:
   - label: 'A: Direkt nach Joshua Tree Lake'
-    text: 'Tusayan 7:15–7:45 Uhr Arizona-Zeit los (Kalifornien ist eine Stunde zurück: 7:45 Arizona = 6:45 PST).
-      Route: AZ-64 und US-180 nach Williams (86 km), I-40 West über Ash Fork und Kingman (183 km), weiter I-40 nach
-      Needles (100 km), US-95 Süd bis Vidal Junction (87 km), SR-62 West nach Twentynine Palms (142 km) und zum
-      Platz an der Sunfair Road (26 km). Gesamt ca. 624 km, nur asphaltiert, Routenrechner Pkw 7 h 25 min, mit Wohnmobil
-      (+15–20 %) 8,5–9 h reine Fahrt, mit 1 h Pausen 9,5–10 h. Pausen: Kingman (Tanken, Mittag aus dem Wohnmobil),
-      Needles (Tankstopp 15 Minuten). Tanken: voll in Kingman, Nachtanken in Needles oder Vidal Junction (Öffnung
-      am 25.12. nicht bestätigt), zwischen Vidal Junction und Twentynine Palms ca. 140 km ohne belegte Tankstelle.
-      Zeit: Bei 7:45 Uhr Start ist die Ankunft etwa 16:00–17:00 PST. Sonnenuntergang 16:40, Dunkelheit ca. 17:05.
-      Das ist knapp. Besser 7:15 Uhr los. Entscheidungsregel: Needles bis 12:00 PST (13:00 Arizona-Zeit) verlassen,
-      sonst Rückfall B. Die SR-62 ist asphaltiert und nach Dunkelheit fahrbar, aber mit Wild und wenig Licht. (S)
-      Die Vorrecherche nannte 7–7,5 h, der Routenrechner liegt mit Wohnmobil höher.'
+    text: 'Tusayan um 7:00 Uhr Arizona-Zeit los (Kalifornien ist eine Stunde zurück: 7:00 Arizona = 6:00 PST). Route:
+      AZ-64 und US-180 nach Williams (86 km), I-40 West über Ash Fork und Kingman (183 km), weiter I-40 nach Needles
+      (100 km), US-95 Süd bis Vidal Junction (87 km), SR-62 West nach Twentynine Palms (142 km) und zum Platz an
+      der Sunfair Road (26 km). Gesamt ca. 624 km, nur asphaltiert, Routenrechner Pkw ca. 7,5–8 h, mit Wohnmobil
+      9–9,5 h reine Fahrt, mit Pausen gut 10 h. Pausen: Kingman (Tanken, Mittag aus dem Wohnmobil), Needles (Tankstopp
+      15 Minuten). Tanken: voll in Kingman, Nachtanken in Needles oder Vidal Junction (Öffnung am 25.12. nicht bestätigt),
+      zwischen Vidal Junction und Twentynine Palms ca. 140 km ohne belegte Tankstelle. Zeit: Bei 7:00 Uhr Start
+      ist die Ankunft etwa 16:00–16:45 PST. Sonnenuntergang 16:40, Dunkelheit ca. 17:05. Das ist knapp, darum nicht
+      später los. Entscheidungsregel: Needles bis 12:00 PST (13:00 Arizona-Zeit) verlassen, sonst Rückfall B. Die
+      SR-62 ist asphaltiert und nach Dunkelheit fahrbar, aber mit Wild und wenig Licht. (S) Die Vorrecherche nannte
+      7–7,5 h, der Routenrechner liegt mit Wohnmobil höher.'
     place_ids:
     - jt-jtlake-rv
     - moj-tanken-25-12
@@ -3000,9 +3000,9 @@ drives:
 - from: Tusayan (Grand Canyon)
   to: Joshua Tree Lake RV & Campground
   route: AZ-64, US-180, I-40 West, US-95 Süd, SR-62 West, Sunfair Road
-  hours_rv: 8,5–9 h reine Fahrt, mit Pausen 9,5–10 h
+  hours_rv: 9–9,5 h reine Fahrt, mit Pausen gut 10 h
   km: 624
-  note: Williams, Kingman, Needles, Vidal Junction, Twentynine Palms. Pkw 7 h 25 min. Kalifornien ist eine Stunde
+  note: Williams, Kingman, Needles, Vidal Junction, Twentynine Palms. Pkw ca. 7,5–8 h. Kalifornien ist eine Stunde
     zurück. Alternative über Amboy Road ca. 607 km, aber einsamer und ohne sichere Tankstelle.
 - from: Joshua Tree (Sunfair Road)
   to: Prado Regional Park, Chino
@@ -3118,8 +3118,8 @@ warnings:
     Hole-in-the-Wall hat keinen Sprit.'
   source: https://locations.maverik.com/az/kingman/3480-east-andy-divine-ave
   date_checked: '2026-12-22'
-- text: 'Fahrtzeit 25.12.: Routenrechner Pkw 7 h 25 min für 624 km, mit Wohnmobil 8,5–9 h plus Pausen. Ankunft bei
-    7:45 Arizona-Zeit Start etwa 16:00–17:00 PST, Sonnenuntergang 16:40. Besser 7:15 los.'
+- text: 'Fahrtzeit 25.12.: Routenrechner Pkw ca. 7,5–8 h für 624 km, mit Wohnmobil 9–9,5 h plus Pausen. Ankunft
+    bei 7:45 Arizona-Zeit Start etwa 16:00–17:00 PST, Sonnenuntergang 16:40. Besser 7:15 los.'
   source: https://www.nps.gov/jotr/planyourvisit/conditions.htm
   date_checked: '2026-12-22'
 - text: 'Joshua Tree Feiertagswoche: West Entrance am vollsten, Spitzenzeiten 10–14 Uhr, Wartezeiten bis zu 1 h

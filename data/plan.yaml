@@ -136,11 +136,12 @@ nights:
     - cc-pismo-coast-village
     - cc-el-capitan-sb
     - cc-refugio-sb
-    note: 'Ihr kommt aus Richtung Ventura. Stand 22.12.: Carpinteria SB hat frei (28.12. Santa Rosa mit Wasser,
-      30 A, Abwasser und San Miguel mit teils Strom, heiße Duschen, 45 min ab Ventura). Sunrise RV (30/50 A, Wasser,
-      Abwasser, ca. 60–80 USD) ist online nicht prüfbar, anrufen. Pismo North Beach ist frei, aber ohne Strom und
-      2,5–3 h entfernt. El Capitán und Refugio sind im Winter nur ohne Reservierung, mit 25 ft knapp (Grenze 30
-      ft). Gaviota ist zu. Carpinteria besser heute online buchen.'
+    note: 'Ihr kommt aus Carpinteria (Nacht 27.12.). Stand 22.12.: Carpinteria SB hat frei (28.12. Santa Rosa mit
+      Wasser, 30 A, Abwasser und San Miguel mit teils Strom, heiße Duschen, 45 min ab Ventura). Sunrise RV (30/50
+      A, Wasser, Abwasser, ca. 60–80 USD) ist online nicht prüfbar, anrufen. Pismo North Beach ist frei, aber ohne
+      Strom und 2,5–3 h entfernt. El Capitán und Refugio sind im Winter nur ohne Reservierung, mit 25 ft knapp (Grenze
+      30 ft). Der Campingplatz Gaviota State Park ist zu (der Fotostopp an der Gaviota-Küste an der US-101 geht).
+      Carpinteria besser heute online buchen.'
     region: centralcoast
   '2026-12-29':
   - options:
@@ -505,7 +506,8 @@ day_ideas:
     - label: 'B: Yaki Point mit dem ersten Bus (optional)'
       text: Der erste Bus fährt um 8 Uhr (eine Quelle sagt 9 Uhr), also nach Sonnenaufgang 07:36. Yaki Point und
         Pipe Creek im Morgenlicht, Rückfahrt mit dem Bus zum Visitor Center. Für den Sonnenaufgang selbst Mather
-        Point (Lot 1, ca. 07:00).
+        Point (Lot 1, ca. 07:00). Mather und Yavapai kennt ihr schon, mit dem Vollmond lohnen sie sich trotzdem
+        noch einmal.
       place_ids:
       - gc-yaki-point-sunrise
       - gc-sunrise-mather
@@ -519,7 +521,8 @@ day_ideas:
       - gc-imax-tusayan
     - label: 'D: Abends Mondaufgang und Sonnenuntergang'
       text: Gegen 16:15 an den Rand (Mather Point, Yavapai Point oder Pipe Creek Vista). Mondaufgang ca. 16:57,
-        Sonnenuntergang 17:18. Nur 30–45 min draußen wegen der Kälte, Stirnlampe, Abfahrt spätestens 18:00.
+        Sonnenuntergang 17:18. Nur 30–45 min draußen wegen der Kälte, Stirnlampe, Abfahrt spätestens 18:00. Mather
+        und Yavapai kennt ihr schon, mit dem Vollmond lohnen sie sich trotzdem noch einmal.
       place_ids:
       - gc-mather-yavapai-sunset
       - gc-vollmond
@@ -566,17 +569,17 @@ day_ideas:
     title: 'Weihnachtstag: Tusayan direkt nach Joshua Tree'
     options:
     - label: 'A: Direkt nach Joshua Tree Lake'
-      text: 'Tusayan 7:15–7:45 Uhr Arizona-Zeit los (Kalifornien ist eine Stunde zurück: 7:45 Arizona = 6:45 PST).
+      text: 'Tusayan um 7:00 Uhr Arizona-Zeit los (Kalifornien ist eine Stunde zurück: 7:00 Arizona = 6:00 PST).
         Route: AZ-64 und US-180 nach Williams (86 km), I-40 West über Ash Fork und Kingman (183 km), weiter I-40
         nach Needles (100 km), US-95 Süd bis Vidal Junction (87 km), SR-62 West nach Twentynine Palms (142 km) und
-        zum Platz an der Sunfair Road (26 km). Gesamt ca. 624 km, nur asphaltiert, Routenrechner Pkw 7 h 25 min,
-        mit Wohnmobil (+15–20 %) 8,5–9 h reine Fahrt, mit 1 h Pausen 9,5–10 h. Pausen: Kingman (Tanken, Mittag aus
-        dem Wohnmobil), Needles (Tankstopp 15 Minuten). Tanken: voll in Kingman, Nachtanken in Needles oder Vidal
-        Junction (Öffnung am 25.12. nicht bestätigt), zwischen Vidal Junction und Twentynine Palms ca. 140 km ohne
-        belegte Tankstelle. Zeit: Bei 7:45 Uhr Start ist die Ankunft etwa 16:00–17:00 PST. Sonnenuntergang 16:40,
-        Dunkelheit ca. 17:05. Das ist knapp. Besser 7:15 Uhr los. Entscheidungsregel: Needles bis 12:00 PST (13:00
-        Arizona-Zeit) verlassen, sonst Rückfall B. Die SR-62 ist asphaltiert und nach Dunkelheit fahrbar, aber mit
-        Wild und wenig Licht. (S) Die Vorrecherche nannte 7–7,5 h, der Routenrechner liegt mit Wohnmobil höher.'
+        zum Platz an der Sunfair Road (26 km). Gesamt ca. 624 km, nur asphaltiert, Routenrechner Pkw ca. 7,5–8 h,
+        mit Wohnmobil 9–9,5 h reine Fahrt, mit Pausen gut 10 h. Pausen: Kingman (Tanken, Mittag aus dem Wohnmobil),
+        Needles (Tankstopp 15 Minuten). Tanken: voll in Kingman, Nachtanken in Needles oder Vidal Junction (Öffnung
+        am 25.12. nicht bestätigt), zwischen Vidal Junction und Twentynine Palms ca. 140 km ohne belegte Tankstelle.
+        Zeit: Bei 7:00 Uhr Start ist die Ankunft etwa 16:00–16:45 PST. Sonnenuntergang 16:40, Dunkelheit ca. 17:05.
+        Das ist knapp, darum nicht später los. Entscheidungsregel: Needles bis 12:00 PST (13:00 Arizona-Zeit) verlassen,
+        sonst Rückfall B. Die SR-62 ist asphaltiert und nach Dunkelheit fahrbar, aber mit Wild und wenig Licht.
+        (S) Die Vorrecherche nannte 7–7,5 h, der Routenrechner liegt mit Wohnmobil höher.'
       place_ids:
       - jt-jtlake-rv
       - moj-tanken-25-12
@@ -603,20 +606,17 @@ day_ideas:
       - jt-palmsprings-koa
     region: mojave
   - date: '2026-12-25'
-    title: Sonnenaufgang am Rand, Abfahrt Richtung Joshua Tree
+    title: Früh los Richtung Joshua Tree
     options:
-    - label: 'A: Sonnenaufgang Mather Point, dann direkt los'
-      text: 06:15 Schlauch abkoppeln und abbauen, 06:40 ab Camper Village, 07:00 Mather Point (Sonnenaufgang 07:36,
-        Lot 1), 07:50 weiter nach Süden und Williams (Love's 24 h für Propan und Dump, falls nötig). Böig, ca. +6
-        °C am Tag, morgens deutlich kälter.
-      place_ids:
-      - gc-sunrise-mather
-      - gc-propane-williams
-      - gc-dump-cameron-williams
-    - label: 'B: Geplante Abfahrt 07:45'
-      text: 07:45 los vom Camper Village, Sonnenaufgang 07:36 am Platz oder von der Straße aus. Ohne Umweg.
+    - label: 'A: 7:00 Uhr los, Sonnenaufgang unterwegs'
+      text: 6:30 Schlauch abkoppeln und abbauen, 7:00 los (hell ab 7:06, Sonnenaufgang 7:37 auf der AZ-64). Auf
+        der AZ-64 im Morgengrauen langsam fahren, es steht oft Wild auf der Straße. Erster Halt Love's in Williams
+        (24 h) für Propan und Benzin. Mather Point habt ihr schon gesehen, ein Sonnenaufgang dort kostet eine Stunde,
+        die abends fehlt.
       place_ids:
       - gc-camper-village
+      - gc-propane-williams
+      - gc-dump-cameron-williams
     region: grandcanyon
   '2026-12-26':
   - date: '2026-12-26'
@@ -656,9 +656,10 @@ day_ideas:
     title: 'Sa 26.12.: Joshua Tree nach Chino'
     options:
     - label: Ankunft Prado und Einkauf
-      text: Aus Joshua Tree ca. 2 h über I-10/CA-60. Einkaufen und Tanken für Sonntag auf dem Weg (Tank voll, Wasser,
-        Frühstück), Prado öffnet 7:30–17 Uhr und Check-in ab 15 Uhr, das Tor ist ab 17 Uhr zu, also vor 17 Uhr da
-        sein. Abends früh schlafen, Abfahrt 4:50 Uhr vorbereiten (Wasser, Müll, Strom ab). Vor dem Zahlen anrufen.
+      text: Aus Joshua Tree mit dem Wohnmobil ca. 3 h über I-10 und CA-60. Einkaufen und Tanken für Sonntag auf
+        dem Weg (Tank voll, Wasser, Frühstück), Prado öffnet 7:30–17 Uhr und Check-in ab 15 Uhr, das Tor ist ab
+        17 Uhr zu, also vor 17 Uhr da sein. Abends früh schlafen, Abfahrt 4:50 Uhr vorbereiten (Wasser, Müll, Strom
+        ab). Vor dem Zahlen anrufen.
       place_ids:
       - la-prado-regional-park
       - la-bonelli-bluffs-rv
@@ -704,22 +705,22 @@ day_ideas:
   - date: '2026-12-28'
     title: Ventura nach Santa Barbara
     options:
-    - label: 'A: Santa Barbara-Stadt, Nacht Carpinteria'
+    - label: 'A: Santa Barbara, dann Pismo oder zweite Nacht Carpinteria'
       place_ids:
       - cc-santa-barbara-stadt
       - cc-carpinteria-sb
       - cc-sb-sunrise-rv
       - cc-essen-kueste
-      text: Ventura nach Santa Barbara sind ca. 45 min auf der US-101. Stearns Wharf und Funk Zone zu Fuß, Wohnmobil
-        im Garden Street Lot (S, Höhe prüfen). Alte Mission Santa Barbara vormittags (Zeiten vor Ort prüfen). Nacht
-        in Carpinteria (frei, Strom, Duschen), 15 min weiter.
+      text: Carpinteria nach Santa Barbara sind ca. 20 min auf der US-101. Stearns Wharf und Funk Zone zu Fuß, Wohnmobil
+        im Garden Street Lot (S, Höhe prüfen). Alte Mission Santa Barbara vormittags (Zeiten vor Ort prüfen). Danach
+        weiter nach Pismo (ca. 1,5–2 h) oder eine zweite Nacht in Carpinteria (am 22.12. frei, Strom, Duschen).
     - label: 'B: Früh weiter bis Pismo'
       place_ids:
       - cc-solvang-lompoc
       - cc-pismo-north-beach
       - cc-pismo-coast-village
       - cc-essen-kueste
-      text: Ventura nach Pismo sind ca. 2,5–3 h. Auf dem Weg Solvang (Frühstück) und optional La Purísima Mission.
+      text: Carpinteria nach Pismo sind ca. 2 h. Auf dem Weg Solvang (Frühstück) und optional La Purísima Mission.
         Nacht North Beach (frei, ohne Strom) oder Pismo Coast Village (anrufen). Sonnenuntergang ca. 16:55.
     - label: 'C: Regen oder Müdigkeit'
       place_ids:
@@ -728,22 +729,6 @@ day_ideas:
       text: 'Solvang mit Bäckereien und Windmühlen als Innenprogramm, dann kurze Etappe nach Carpinteria. Zurück
         nach LA lohnt am Montag nicht: Getty Center und Griffith Observatory sind montags zu.'
     region: centralcoast
-  - date: '2026-12-28'
-    title: 'Mo 28.12.: Küste statt Stadt'
-    options:
-    - label: Naturtag Ventura/Malibu
-      text: Der 28.12. gehört zur Küste. Santa Barbara und Carpinteria liegen in der Zentralküsten-Region. Sycamore
-        Canyon Wanderung (2–3 h, Tagesparken 12 USD) oder Kanalinseln-Joker (Ausfall im Winter häufig). Griffith
-        ist Montag zu, Getty Center ebenfalls.
-      place_ids:
-      - la-sycamore-canyon
-      - la-ch-island-packers
-      - la-ch-kajak
-    - label: Regen oder Red Flag
-      text: Getty Villa per Uber (Mo offen, Zeitticket, Parken 25 USD). Nach Regen sind Wege oft 1–2 Tage zu.
-      place_ids:
-      - la-getty-villa
-    region: losangeles
   '2026-12-29':
   - date: '2026-12-29'
     title: Santa Barbara oder Pismo nach Morro Bay
@@ -817,8 +802,8 @@ day_ideas:
       - cc-spooners-cove
       - cc-islay-creek
       - cc-morro-bay-sp
-      text: Valencia Peak (ca. 3 h) und Klippenpfad, Spooner's Cove war am 7.12. wegen Brandung zu. Nacht Morro
-        Bay SP, Islay Creek mit max. 27 ft nur knapp.
+      text: Valencia Peak (ca. 3 h) und Klippenpfad. Spooner's Cove bei hoher Brandung meiden. Nacht Morro Bay SP,
+        Islay Creek mit max. 27 ft nur knapp.
     - label: 'C: Hearst Castle bei Regen'
       place_ids:
       - cc-hearst-castle
@@ -1180,8 +1165,8 @@ jokers:
   title: Joker Kanalinseln, Santa Cruz Island ab Ventura
   swap: Dritter LA-Tag (oder 28.12.) gegen einen Tag auf Santa Cruz Island
   text: Island Packers fährt ganzjährig von Ventura Harbor nach Scorpion Anchorage (ca. 1 h). Tagestour 79 USD p.
-    P., für 4 ca. 316 USD. Kajak in die Meereshöhlen mit Channel Islands Adventure Company 219 USD p. P. plus Fähre
-    72 USD, für 4 ca. 1164 USD. Auf der Insel Küstenwanderungen. Auf der Überfahrt Delfine, Grauwale ab Ende Dezember.
+    P., für 3 ca. 237 USD. Kajak in die Meereshöhlen mit Channel Islands Adventure Company 219 USD p. P. plus Fähre
+    72 USD, für 3 ca. 873 USD. Auf der Insel Küstenwanderungen. Auf der Überfahrt Delfine, Grauwale ab Ende Dezember.
     Ausfallrisiko im Winter hoch, Island Packers entscheidet um 5:30 Uhr am Tag, dann Rückerstattung oder Umbuchung.
     Kajak läuft nur bei Seegang unter der Grenze. (S) Fahrplan für 27.–29.12. nicht gesehen, Island Packers 805-642-1393
     anrufen.
@@ -1325,9 +1310,9 @@ drives:
 - from: Tusayan (Grand Canyon)
   to: Joshua Tree Lake RV & Campground
   route: AZ-64, US-180, I-40 West, US-95 Süd, SR-62 West, Sunfair Road
-  hours_rv: 8,5–9 h reine Fahrt, mit Pausen 9,5–10 h
+  hours_rv: 9–9,5 h reine Fahrt, mit Pausen gut 10 h
   km: 624
-  note: Williams, Kingman, Needles, Vidal Junction, Twentynine Palms. Pkw 7 h 25 min. Kalifornien ist eine Stunde
+  note: Williams, Kingman, Needles, Vidal Junction, Twentynine Palms. Pkw ca. 7,5–8 h. Kalifornien ist eine Stunde
     zurück. Alternative über Amboy Road ca. 607 km, aber einsamer und ohne sichere Tankstelle.
   region: mojave
 - from: Joshua Tree (Sunfair Road)
@@ -1806,8 +1791,8 @@ warnings:
   source: https://locations.maverik.com/az/kingman/3480-east-andy-divine-ave
   date_checked: '2026-12-22'
   region: mojave
-- text: 'Fahrtzeit 25.12.: Routenrechner Pkw 7 h 25 min für 624 km, mit Wohnmobil 8,5–9 h plus Pausen. Ankunft bei
-    7:45 Arizona-Zeit Start etwa 16:00–17:00 PST, Sonnenuntergang 16:40. Besser 7:15 los.'
+- text: 'Fahrtzeit 25.12.: Routenrechner Pkw ca. 7,5–8 h für 624 km, mit Wohnmobil 9–9,5 h plus Pausen. Ankunft
+    bei 7:45 Arizona-Zeit Start etwa 16:00–17:00 PST, Sonnenuntergang 16:40. Besser 7:15 los.'
   source: https://www.nps.gov/jotr/planyourvisit/conditions.htm
   date_checked: '2026-12-22'
   region: mojave
