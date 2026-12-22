@@ -144,15 +144,6 @@ nights:
     region: centralcoast
   '2026-12-29':
   - options:
-    - bs-kirk-creek-cg
-    - bs-plaskett-creek-cg
-    - bs-pfeiffer-big-sur-cg
-    - bs-big-sur-campground
-    - bs-riverside-campground
-    note: Kirk Creek und Plaskett (USFS) sind wegen des Plaskett Fire unklar, Pfeiffer ist verfügbar solange Plätze
-      offen sind. Kein legales kostenloses Wildcamping an der Küste, Forest Order verbietet es.
-    region: bigsur
-  - options:
     - cc-morro-bay-sp
     - cc-pismo-coast-village
     - cc-morro-dunes-rv
@@ -168,12 +159,16 @@ nights:
   '2026-12-30':
   - options:
     - bs-pfeiffer-big-sur-cg
+    - bs-fernwood
     - bs-big-sur-campground
     - bs-riverside-campground
-    - bs-fernwood
-    - mty-marina-dunes-rv
-    - mty-laguna-seca
-    note: Pfeiffer zuerst. Als Rückfall Monterey-Seite. Kein DoD-Platz nutzen.
+    - bs-plaskett-creek-cg
+    - bs-kirk-creek-cg
+    note: 'Variante Silvester Monterey: Nacht in Big Sur. Stand 22.12.: Pfeiffer Big Sur SP hat Main Camp frei (ohne
+      Strom, heiße Duschen, bis 32 ft, online buchbar). Fernwood (30 A, Wasser, Duschen, bis 30 ft, 70–145 USD),
+      Riverside (bis 25 ft, grenzwertig) und Big Sur Campground (bis 40 ft, Anschlüsse offen) sind privat und nur
+      per Telefon sicher zu klären. Plaskett Creek hatte 4 Plätze frei, Kirk Creek 1 Platz (ohne Strom, Wasser,
+      Duschen). Highway 1 hat Einbahnregelung mit Ampel, Wartezeiten bis ca. 10 min.'
     region: bigsur
   - options:
     - cc-morro-bay-sp
@@ -190,14 +185,30 @@ nights:
     region: centralcoast
   '2026-12-31':
   - options:
+    - bs-pfeiffer-big-sur-cg
+    - bs-fernwood
+    - bs-big-sur-campground
+    - bs-riverside-campground
+    - bs-kirk-creek-cg
+    - bs-plaskett-creek-cg
+    note: 'Variante Silvester Big Sur: Pfeiffer Big Sur SP hat Stand 22.12. wieder Plätze im Main Camp (Sites 131–188),
+      ohne Strom, mit heißen Duschen, online buchbar. Die frühere Meldung „ausgebucht“ gilt nicht mehr. Nur telefonisch
+      klären lassen sich Fernwood (+1 831-667-2422, 30 A und Wasser), Big Sur Campground (+1 831-667-2322) und Riverside
+      (+1 831-667-2414, nur bis 25 ft). Kirk Creek hat 1 Platz (004, ohne alles), Plaskett Creek nichts reservierbar,
+      2 Plätze FCFS. Wer Strom und warme Dusche will: Fernwood anrufen, Pfeiffer als Online-Absicherung buchen und
+      Fernwood bei Zusage stornieren (Stornofristen beachten).'
+    region: bigsur
+  - options:
+    - mty-carmel-river-rv
     - mty-moss-landing-koa
     - mty-marina-dunes-rv
-    - mty-carmel-river-rv
-    - bs-kirk-creek-cg
-    - bs-riverside-campground
     - mty-laguna-seca
-    note: Pfeiffer am 31.12. ausgebucht. Monterey-Seite für First Night oder KOA-Silvester. Veterans Park und Monterey
-      Pines fallen aus.
+    - mty-veterans-park-cg
+    note: 'Variante Silvester Monterey: alle Plätze sind privat und nur per Formular oder Telefon prüfbar, Stand
+      22.12. keine Verfügbarkeit abrufbar. Carmel River RV (Vollanschluss, Duschen, +1 831-624-9329), Moss Landing
+      KOA (46 Vollanschluss-Plätze, Sektempfang am 31.12. bei Sonnenuntergang, +1 831-633-6800, ca. 95–100 USD),
+      Marina Dunes (ab ca. 135 USD, +1 831-384-6914) und Laguna Seca (+1 831-242-8200) anrufen. Veterans Park Monterey
+      ist nur FCFS und für das C25 zu kurz ausgelegt (21 ft), nur Reserve.'
     region: bigsur
   - options:
     - cc-san-simeon-creek
@@ -210,22 +221,49 @@ nights:
     region: centralcoast
   '2027-01-01':
   - options:
-    - sf-pacifica-rv
     - sc-half-moon-bay-sb
-    - sc-new-brighton-sb
-    - sf-chabot-cg
-    - sc-coyote-valley-rv
+    - sf-pacifica-rv
     - sc-costanoa-rv
-    note: Nahe an Newark (Rückgabe 2.1. bis 16:00). Hwy-1-Kette über Pacifica lässt morgens Zeit. Chabot nur Teilbetrieb.
+    - sf-candlestick-rv
+    note: 'Stand 22.12. (ReserveCalifornia, 26 ft): Half Moon Bay SB (Francis Beach) ist frei, mit Strom an über
+      der Hälfte der Plätze, heißen Münzduschen, Dump 10 USD, ca. 50 USD. Zu Newark ca. 1–1,25 h am 2.1. Sunset
+      SB und New Brighton sind am 1.1. voll, Manresa ebenso. SF RV Resort Pacifica (Vollanschluss, bis 45 ft, ab
+      ca. 97 USD) und Costanoa (Strom, Wasser, Abwasser, bis 45 ft) sind privat und nur per Telefon oder Formular
+      zu klären. Chabot ist bis März zu. Silvesterpreise können bis Neujahr gelten.'
     region: bigsur
   - options:
     - sf-pacifica-rv
+    - sc-half-moon-bay-sb
     - sf-candlestick-rv
     - sf-marin-park-rv
     - sf-coyote-point-cg
-    note: 'Hauptannahme Rückgabe in Newark: Pacifica oder Candlestick, je ca. 1 h zur Station. Marin Park passt
-      nur, wenn ihr Muir Woods am 1.1. macht. Chabot ist von Nov bis März zu, Coyote Point im Januar wahrscheinlich
-      zu. Für Silvester und Neujahr Plätze telefonisch buchen.'
+    note: 'Letzte Wohnmobilnacht, Rückgabe Sa 2.1. in Newark (9–16 Uhr, ca. 1–1,25 h ab Pacifica oder Half Moon
+      Bay). Stand 22.12.: Half Moon Bay SB (Francis Beach) ist in ReserveCalifornia frei, mit Strom an über der
+      Hälfte der Plätze und heißen Münzduschen, ca. 50 USD. SF RV Resort Pacifica (30/50 A, Wasser, Duschen, bis
+      45 ft, ab ca. 97 USD) und Candlestick (+1 415-822-2299) sind privat, Verfügbarkeit am 22.12. nicht prüfbar,
+      anrufen. Marin Park nur, wenn ihr Muir Woods am 1.1. macht. Chabot ist bis März zu, Coyote Point im Januar
+      wahrscheinlich zu (S).'
+    region: sanfrancisco
+  '2027-01-02':
+  - options:
+    - sf-area-union-square
+    - sf-area-fishermans-wharf
+    - sf-area-embarcadero
+    - sf-area-marina
+    note: Hotel noch nicht gebucht, nur Info. Nach der Rückgabe in Newark (Uber XL ca. 100–160 USD oder Uber plus
+      BART) in die Stadt. Union Square ist zentral (BART Powell), Fisherman's Wharf liegt nah an Pier 33 für Alcatraz
+      am 3.1. Preise Anfang Januar ca. 90–270 USD pro Nacht (S). Für 3 Erwachsene ein Dreibettzimmer oder zwei Zimmer.
+      Check-in oft ab 15 Uhr, Gepäck vorher im Hotel lassen.
+    region: sanfrancisco
+  '2027-01-03':
+  - options:
+    - sf-area-union-square
+    - sf-area-fishermans-wharf
+    - sf-area-embarcadero
+    - sf-area-millbrae-sfo
+    note: 'Nach Alcatraz oder Stadttag. Wenn der Flug am 4.1. früh geht: Millbrae oder SFO-Nähe (BART zum Flughafen),
+      sonst Stadt und am 4.1. mit BART vom Hotel (Powell nach SFO ca. 30 min, ca. 10–11 USD p. P., S). Uhrzeit des
+      Rückflugs ist noch offen.'
     region: sanfrancisco
 day_ideas:
   '2026-12-16':
@@ -737,23 +775,30 @@ day_ideas:
     region: centralcoast
   '2026-12-30':
   - date: '2026-12-30'
-    title: San Simeon, Big Sur
+    title: San Simeon und Big Sur
     options:
-    - label: 'A: Piedras Blancas und Hwy 1 nach Norden'
-      text: Frühstück in Cambria oder Morro Bay, tanken und einkaufen. 10:30 Piedras Blancas (See-Elefanten, 30
-        bis 60 min). Danach Hwy 1 mit Ampelstellen bei Fernwood, bis Pfeiffer etwa 2,5 h mit Wohnmobil. Spätestens
-        15:30 ankommen, Sonnenuntergang rund 16:55.
+    - label: 'A: Piedras Blancas und Highway 1 nach Norden (Variante Monterey)'
       place_ids:
       - cc-piedras-blancas
       - bs-pfeiffer-big-sur-cg
+      - bs-fernwood
       - bs-kirk-creek-cg
-    - label: 'B: Hwy 1 gesperrt'
-      text: Cambria, Hwy 46 nach Paso Robles, US-101 nach Salinas, Hwy 68 oder Hwy 1 nach Monterey (3,5 bis 4 h).
-        Nacht bei Marina Dunes oder Laguna Seca.
+      text: Frühstück in Cambria oder Morro Bay, tanken und einkaufen. 10:30 Piedras Blancas (See-Elefanten, 30–60
+        min). Danach Hwy 1 mit Ampelstellen, bis Pfeiffer etwa 2,5 h mit Wohnmobil. Spätestens 15:30 ankommen, Sonnenuntergang
+        ca. 16:55. Am 30. und 31.12. können Notfallarbeiten tagsüber Wartezeiten bringen.
+    - label: 'B: Ruhiger Tag an der Küste (Variante Silvester Big Sur)'
+      place_ids:
+      - bs-essen-monterey
+      - bs-hwy1-ausweich-101
+      text: Bei Variante Silvester Big Sur schlaft ihr am 30.12. in Morro Bay oder Cambria (Region Central Coast).
+        Den Tag für Wäsche, Einkauf und Tanken nutzen, am 31.12. früh nach Big Sur.
+    - label: 'C: Hwy 1 gesperrt'
       place_ids:
       - bs-hwy1-ausweich-101
       - mty-marina-dunes-rv
       - mty-laguna-seca
+      text: Cambria, Hwy 46 nach Paso Robles, US-101 nach Salinas, Hwy 68 oder Hwy 1 nach Monterey (3,5–4 h). Nacht
+        bei Marina Dunes oder Laguna Seca.
     region: bigsur
   - date: '2026-12-30'
     title: Morro Bay und Montaña de Oro
@@ -786,29 +831,34 @@ day_ideas:
   - date: '2026-12-31'
     title: 'Silvester: Big Sur oder Monterey'
     options:
-    - label: 'A: Big Sur ruhig'
-      text: Nur wenn ein Platz frei wird (Pfeiffer ausgebucht). Vormittag River Path und Buzzard's Roost, Abendessen
-        Nepenthe oder Deetjen's (S). Feuerwerk verboten, Sterne bei klarem Himmel.
+    - label: 'A: Big Sur ruhig (Pfeiffer, Fernwood)'
       place_ids:
       - bs-river-path-boardwalk
       - bs-buzzards-roost
       - bs-silvester-sterne
       - bs-nepenthe
       - bs-deetjens
-    - label: 'B: Monterey mit First Night'
-      text: Morgens Bixby Bridge und Garrapata, Point Lobos (Parken am Hwy 1), nachmittags Monterey. First Night
-        ab etwa 15 Uhr, Nacht auf KOA Moss Landing oder Marina Dunes.
+      - bs-pfeiffer-big-sur-cg
+      text: Anreise ab Morro Bay oder Cambria bis 15:30. Vormittags oder nachmittags River Path und Buzzard's Roost,
+        Abendessen Nepenthe oder Deetjen's (Zeiten am 31.12. anrufen, S), Sterne bei klarem Himmel. Feuerwerk ist
+        verboten. Ein Pfeiffer-Platz ist am 22.12. wieder buchbar.
+    - label: 'B: Monterey mit First Night (Variante Monterey)'
       place_ids:
       - bs-bixby-bridge
       - bs-point-lobos
       - bs-garrapata-soberanes
       - mty-first-night-monterey
       - mty-moss-landing-koa
+      - mty-carmel-river-rv
+      - bs-essen-monterey
+      text: Morgens Bixby Bridge und Garrapata, Point Lobos (Parken am Hwy 1, ca. 2 h, S). Nachmittags Monterey.
+        First Night ab etwa 15 Uhr, Nacht in Carmel River, KOA Moss Landing oder Marina Dunes (anrufen). Costco
+        Sand City hat nur 10–18 Uhr offen.
     - label: 'C: Regen'
-      text: Monterey Bay Aquarium (65 USD p. P.), Elkhorn Slough Safari im überdachten Boot.
       place_ids:
       - mty-aquarium
       - mty-elkhorn-safari
+      text: Monterey Bay Aquarium (65 USD p. P., S) oder Elkhorn Slough Safari im überdachten Boot.
     region: bigsur
   - date: '2026-12-31'
     title: Morro Bay nach San Simeon und Big Sur
@@ -841,141 +891,155 @@ day_ideas:
   - date: '2027-01-01'
     title: 'Neujahr: Küste nach Norden'
     options:
-    - label: 'A: Elkhorn Slough, Santa Cruz, Pacifica'
-      text: Morgens Kajak oder Safari in Moss Landing, mittags Santa Cruz, Henry Cowell, dann Hwy 1 über Davenport
-        nach Pacifica (Nacht am SF RV Resort).
+    - label: 'A: Elkhorn Slough, Santa Cruz, Half Moon Bay'
       place_ids:
       - mty-elkhorn-kajak
       - mty-elkhorn-safari
       - sc-henry-cowell
       - sc-hwy1-davenport-pescadero
-      - sf-pacifica-rv
+      - sc-half-moon-bay-sb
+      - sc-essen-newark
+      text: Morgens Kajak oder Safari in Moss Landing, mittags Santa Cruz (Costco zu, In-N-Out meist offen), dann
+        Hwy 1 über Davenport nach Half Moon Bay SB (frei, mit Strom). Zur Station Newark am 2.1. ca. 1–1,25 h.
     - label: 'B: Whale-Watching und Monterey'
-      text: Whale-Watching 3 bis 4 h ab Wharf, danach nach Santa Cruz oder Half Moon Bay. Nacht in Half Moon Bay
-        SB oder New Brighton.
       place_ids:
       - mty-whale-watching
       - sc-half-moon-bay-sb
-      - sc-new-brighton-sb
+      - sf-pacifica-rv
+      text: Whale-Watching 3–4 h ab Wharf (vorher Termin am 1.1. prüfen, S), danach nach Pacifica oder Half Moon
+        Bay, rund 2,5 h.
     - label: 'C: Año Nuevo'
-      text: Geführte See-Elefanten-Tour, nur mit vorheriger Reservierung (S), Nacht Costanoa oder Pacifica.
       place_ids:
       - sc-ano-nuevo
       - sc-costanoa-rv
+      - sc-half-moon-bay-sb
+      text: Geführte See-Elefanten-Tour, nur mit vorheriger Reservierung (S), Nacht Costanoa oder Half Moon Bay
+        SB.
     region: bigsur
   - date: '2027-01-01'
     title: 'Neujahr: letzter Wohnmobiltag in der Bay Area'
     options:
     - label: 'A: Muir Woods mit dem Wohnmobil'
-      text: Parkslot für 22–35 ft (45 USD) am 29.12. um 9 Uhr Pazifik buchen (3-Tage-Fenster), sonst über das 90-Tage-Fenster.
-        Anfahrt ab Pacifica ca. 1 h, 1 h 45 min Parkzeit. Nacht in Marin Park.
       place_ids:
       - sf-muir-woods
       - sf-marin-park-rv
+      text: C25 zählt als Large (22–35 ft, 45 USD, 1 h 45 min, front-in, kein Generator). Die zweite Hälfte der
+        Slots für den 1.1. kommt am 29.12. um 9:00 Uhr Pazifik, die erste war seit 3.10. buchbar. Anfahrt ab Pacifica
+        ca. 1 h, 25 ft fahren über Highway 1 oder die Upper Muir Woods Rd. Nacht Marin Park (S). Eintritt 15 USD
+        p. P. Am 1.1. ist Alcatraz zu.
     - label: 'B: Pacifica, Küste, Lands End per Uber'
-      text: Wohnmobil in Pacifica abstellen, nachmittags mit Uber zu Lands End und zum Sonnenuntergang um ca. 17:05.
       place_ids:
       - sf-pacifica-rv
       - sf-lands-end
-    - label: 'C: Highway 1 durch die Devil''s-Slide-Tunnel'
-      text: Küstenfahrt Richtung Half Moon Bay, Strand und Pause, abends Candlestick oder Pacifica.
+      text: 'Wohnmobil in Pacifica abstellen, nachmittags mit Uber zu Lands End und zum Sonnenuntergang um ca. 17:05.
+        Frühstück oder Essen mit Cola-Refill: Costco ist am 1.1. zu, In-N-Out meist offen (S).'
+    - label: 'C: Highway 1 über die Devil''s-Slide-Tunnel'
       place_ids:
       - sf-highway1-pacifica
-      - sf-candlestick-rv
+      - sc-half-moon-bay-sb
+      - sc-essen-newark
+      text: Küstenfahrt Richtung Half Moon Bay, Strand und Pause. Nacht Half Moon Bay SB (frei, Strom, Duschen)
+        oder Pacifica.
     region: sanfrancisco
   '2027-01-02':
   - date: '2027-01-02'
     title: Rückgabe Newark
     options:
     - label: 'A: Direkt'
-      text: Von Pacifica etwa 1 h nach Newark, Rückgabe bis 16:00. Tanken und Tanks leeren vorher.
       place_ids:
       - gen-rental-newark
       - sf-pacifica-rv
+      - sc-essen-newark
+      text: Von Pacifica oder Half Moon Bay etwa 1–1,25 h nach Newark, Rückgabe Samstag 9–16 Uhr. Vorher tanken
+        und Tanks leeren. Costco Newark liegt in der Nähe (Foodcourt, Samstag offen).
     region: bigsur
   - date: '2027-01-02'
     title: Rückgabe in Newark und Ankunft in der Stadt
     options:
-    - label: 'A: Newark (Hauptannahme)'
-      text: Rückgabe zwischen 9 und 16 Uhr. Abnahme ca. 45–60 min. Dann Uber XL ins Hotel (ca. 100–160 USD) oder
-        Uber plus BART. Gepäck ggf. am Ferry Building einlagern, Farmers Market bis 14 Uhr, abends Nachttour Alcatraz
-        (Sa möglich) nur bei freiem Slot.
+    - label: 'A: Newark, dann Uber XL ins Hotel'
       place_ids:
       - gen-rental-newark
       - sf-newark-nach-sf
-      - sf-ferry-building
       - sf-gepaeck-bounce
-    - label: 'B: San Leandro oder Millbrae'
-      text: Rückgabe vor 10 Uhr in San Leandro, dann BART in 30 min nach Powell Street. Ab Millbrae genauso.
+      - sc-essen-newark
+      text: Rückgabe zwischen 9 und 16 Uhr (Sa-Zeiten laut Stationsseite). Abnahme ca. 45–60 min. Dann Uber XL ins
+        Hotel (ca. 100–160 USD) oder Uber zur BART-Station Fremont. Costco Newark (Foodcourt, Cola-Refill) liegt
+        in der Nähe. Gepäck ggf. am Ferry Building einlagern.
+    - label: 'B: BART statt Auto'
       place_ids:
-      - sf-rueckgabe-road-bear-san-leandro
-      - sf-rueckgabe-roadsurfer-millbrae
-      - sf-san-leandro-nach-sf
-    - label: 'C: Nachmittag in der Stadt'
-      text: Cable Car, Chinatown, North Beach, Abendessen. Sonnenuntergang um ca. 17:05 an Twin Peaks.
-      place_ids:
+      - sf-newark-nach-sf
+      - sf-ferry-building
       - sf-cable-car
+      text: Uber zur BART-Station Fremont, dann ca. 55–65 min nach Powell Street (ca. 8–9 USD p. P.). Nachmittags
+        Ferry Building (Farmers Market bis 14 Uhr) und Cable Car, günstig essen an der Mission.
+    - label: 'C: Abend in der Stadt'
+      place_ids:
       - sf-chinatown-north-beach
       - sf-twin-peaks
+      - sf-alcatraz
+      text: Chinatown, North Beach, Abendessen. Sonnenuntergang um ca. 17:05 an Twin Peaks. Nachttour Alcatraz (Sa
+        möglich, 59,65 USD) nur bei freiem Slot und wenn der Hotel-Check-in erledigt ist (S).
     region: sanfrancisco
   '2027-01-03':
   - date: '2027-01-03'
     title: Voller Stadttag (Sonntag)
     options:
-    - label: 'A: Rad über die Brücke, Fähre zurück'
-      text: Rad ab Wharf, über Golden Gate nach Sausalito, Fähre (8,50 USD mit Clipper) zum Ferry Building. Dann
-        Lands End zum Sonnenuntergang.
-      place_ids:
-      - sf-golden-gate-rad-faehre
-      - sf-ferry-building
-      - sf-lands-end
-    - label: 'B: Alcatraz plus Pier 39'
-      text: Alcatraz-Tagestour (47,95 USD), Seelöwen am Pier 39, Cable Car.
+    - label: 'A: Alcatraz plus Pier 39'
       place_ids:
       - sf-alcatraz
       - sf-pier39
       - sf-cable-car
-    - label: 'C: Regen: Museen'
-      text: Academy of Sciences und de Young im Golden Gate Park oder Exploratorium.
+      text: Alcatraz-Tagestour ab Pier 33 (47,95 USD p. P., ca. 144 USD für 3, nicht bestätigt), Seelöwen am Pier
+        39, Cable Car. Tickets jetzt buchen, volle Erstattung bis 72 h vorher (etwa 31.12.), mit Ticket Assurance
+        bis 24 h. Ausweis und Zahlkarte mitnehmen.
+    - label: 'B: Rad über die Brücke, Fähre zurück'
+      place_ids:
+      - sf-golden-gate-rad-faehre
+      - sf-ferry-building
+      - sf-lands-end
+      text: Rad ab Wharf, über Golden Gate nach Sausalito, Fähre (8,50 USD mit Clipper) zum Ferry Building. Dann
+        Lands End zum Sonnenuntergang.
+    - label: 'C: Muir Woods ohne Wohnmobil'
+      place_ids:
+      - sf-muir-woods
+      - extra-armstrong-redwoods
+      text: Der Shuttle ruht bis Frühjahr 2027. Möglich sind ein Tagesmietwagen mit Standard-Parkreservierung (10
+        USD, 3.1. seit 5.10. buchbar) oder eine geführte Tour ab SF (S). Eintritt 15 USD p. P. Uber zum Eingang
+        ist ohne Parkreservierung kein verlässlicher Weg.
+    - label: 'D: Regen: Museen'
       place_ids:
       - sf-golden-gate-park
       - sf-exploratorium
-    - label: 'D: Tagesmietwagen'
-      text: Armstrong Redwoods oder Point Reyes, ca. 3 h Fahrt insgesamt.
-      place_ids:
-      - extra-armstrong-redwoods
-      - sf-point-reyes
+      text: Academy of Sciences und de Young im Golden Gate Park oder Exploratorium.
     region: sanfrancisco
   '2027-01-04':
   - date: '2027-01-04'
     title: Rückflug ab SFO
     options:
     - label: 'A: Flug früh (vor 12 Uhr)'
-      text: Frühstück, dann BART von Powell nach SFO (ca. 30 min, 10–11 USD p. P.). Besser gleich in Millbrae/SFO
-        schlafen.
       place_ids:
       - sf-area-millbrae-sfo
+      text: Frühstück, dann BART von Powell nach SFO (ca. 30 min, 10–11 USD p. P.). Besser gleich in Millbrae oder
+        bei SFO schlafen.
     - label: 'B: Flug mittags bis nachmittags'
-      text: Vormittag Crissy Field und Fußweg auf die Brücke, Koffer in der Gepäckaufbewahrung, BART mit 3 h Puffer.
       place_ids:
       - sf-crissy-ferry-building
       - sf-gepaeck-bounce
+      text: Vormittag Crissy Field und Fußweg auf die Brücke, Koffer in der Gepäckaufbewahrung, BART mit 3 h Puffer.
     - label: 'C: Flug spät (ab 19 Uhr)'
-      text: 'Voller Tag: Rad nach Sausalito oder Alcatraz, am Nachmittag Gepäck holen und BART. Am 4.1. gilt eine
-        Muni-Fareänderung (S).'
       place_ids:
       - sf-golden-gate-rad-faehre
       - sf-alcatraz
       - sf-cable-car
+      text: 'Voller Tag: Rad nach Sausalito, am Nachmittag Gepäck holen und BART. Am 4.1. gilt eine Muni-Fareänderung
+        (S).'
     region: sanfrancisco
 jokers:
 - id: joker-big-sur-pausentag
   title: Pausentag Big Sur
   swap: Zwei Nächte in Big Sur statt einer Nacht plus Monterey.
-  text: 'Variante 1: zwei Nächte Pfeiffer oder Kirk Creek (30.12. und 31.12.), zweite Nacht frei nur wenn Platz.
-    Variante 2: eine Nacht Big Sur, dann Monterey mit First Night. Pfeiffer ist am 31.12. ausgebucht, daher ist
-    die Pausentag-Variante nur mit Kirk Creek, Riverside oder Big Sur Campground realistisch. Bei Hwy-1-Sperrung
-    Variante 2 mit Marina Dunes.'
+  text: 'Variante 1: zwei Nächte Big Sur (30.12. und 31.12.), Pfeiffer ist Stand 22.12. wieder buchbar. Variante
+    2: eine Nacht Big Sur, dann Monterey mit First Night. Bei Hwy-1-Sperrung Variante 2 mit Marina Dunes.'
   steps:
   - date: '2026-12-30'
     text: Ankunft Big Sur, River Path.
@@ -1139,8 +1203,8 @@ jokers:
 - id: joker-sf-mietwagen
   title: 'Joker Tagesmietwagen: Armstrong Redwoods oder Point Reyes'
   swap: Ein freier Tag in der Stadt gegen einen Ausflug nach Norden
-  text: Mietwagen zu viert ca. 60–100 USD plus Sprit. Nur sinnvoll, wenn der Flug am 4.1. spät geht oder der 3.1.
-    regenfrei ist.
+  text: Mietwagen für 3 Personen ca. 60–100 USD plus Sprit. Nur sinnvoll, wenn der Flug am 4.1. spät geht oder der
+    3.1. regenfrei ist.
   steps:
   - date: '2027-01-03'
     text: Mietwagen abholen, nach Guerneville oder Point Reyes fahren, abends zurück und Wagen abgeben.
@@ -1547,6 +1611,20 @@ drives:
   km: 55
   note: Uber XL ca. 100–160 USD (Schätzung).
   region: sanfrancisco
+- from: Newark (Station)
+  to: BART Fremont
+  route: John Muir Dr, Mowry Ave
+  hours_rv: 0,25 h (Uber)
+  km: 10
+  note: Uber ca. 20–30 USD (S). Cruise America empfiehlt BART Fremont plus Rideshare.
+  region: sanfrancisco
+- from: Half Moon Bay
+  to: Newark
+  route: CA-92, Dumbarton-Brücke
+  hours_rv: 1–1,25 h
+  km: 60
+  note: Dumbarton-Brücke mit Maut (S).
+  region: sanfrancisco
 - from: Springdale
   to: Kanab
   route: SR-9, Hurricane, SR-59, AZ-389, US-89A (Tunnelumfahrung)
@@ -1583,14 +1661,35 @@ drives:
   note: Schätzung, genauer unter Page.
   region: zion
 warnings:
-- text: Highway 1 war 18.–20.11. wegen Murgängen gesperrt, seit 20.11. wieder offen, einspurig mit Ampel bei Fernwood
-    (PM 47.5). Weitere Sperrungen bei Regen möglich.
-  source: https://qncnews.com/2026/12/01/highway-1-reopens-through-big-sur-as-crews-clear-storm-debris-and-keep-one-way-traffic-control-at-fernwood/
-  date_checked: '2026-12-07'
+- text: 'Pfeiffer Big Sur SP: Die Parkseite (22.12.) führt den Campingplatz als offen. ReserveCalifornia zeigt für
+    28.12. bis 1.1. freie Plätze im Main Camp (26 ft). Die frühere Meldung, 31.12. sei ausgebucht, ist überholt.
+    Gesperrte Trails: Pfeiffer Falls und weitere.'
+  source: https://www.parks.ca.gov/?page_id=570
+  date_checked: '2026-12-22'
   region: bigsur
-- text: Full-Closure Torre Canyon 9. und 10.12. (8–12, 13–17 Uhr), vor eurer Reise. Rocky Creek einspurig bis 26.2.2027.
-  source: https://esterobaynews.com/news/hwy-1-closed-and-reopened-after-latest-storm/
-  date_checked: '2026-12-07'
+- text: 'Highway 1 Big Sur: Die Novembersperrung (Murgänge, Fernwood bis Regent''s Vista) steht in den Caltrans-Daten
+    vom 22.12. nicht mehr als Vollsperrung. Einbahnregelung mit Ampel bei Big Sur (Hangrutsch/Brücke) bis 8.1.2027,
+    Brückenarbeiten Carmel (PM 60) bis 26.2.2027, Notfallarbeiten mit Einbahn am 28. und 29.12. tagsüber, Hangrutsch
+    Carmel Highlands bis 31.12. Regen kann wieder zur Sperrung führen. Letzte Sperrungsmeldung im Netz: 19.11. (Murgänge),
+    17.12. Vollsperrung nachts bei Point Sur.'
+  source: https://quickmap.dot.ca.gov
+  date_checked: '2026-12-22'
+  region: bigsur
+- text: 'Verfügbarkeit Stand 22.12. (26 ft): Pfeiffer Main Camp frei 28.12. bis 1.1. Kirk Creek 1 Platz am 31.12.
+    (004, ohne Anschlüsse). Plaskett Creek 31.12. und 1.1. nichts reservierbar. Limekiln, Molera: nichts frei. Privatplätze
+    Big Sur und Monterey: online nicht abrufbar (Verifizierung oder Formular), telefonisch klären.'
+  source: https://www.recreation.gov/camping/campgrounds/233116
+  date_checked: '2026-12-22'
+  region: bigsur
+- text: 'Marina Dunes RV: Die Domain marinadunesrv.com ist gekapert (Glücksspielseite). Nur rvonthego.com/california/marina-dunes
+    oder Telefon +1 831-384-6914 benutzen.'
+  source: https://rvonthego.com/california/marina-dunes
+  date_checked: '2026-12-22'
+  region: bigsur
+- text: Half Moon Bay SB frei 28.12. bis 1.1., Sunset SB ab 31.12. voll, New Brighton ab 30.12. voll, Manresa voll
+    (ReserveCalifornia, 26 ft). Anthony Chabot ist bis März zu.
+  source: https://www.parks.ca.gov/?page_id=531
+  date_checked: '2026-12-22'
   region: bigsur
 - text: Forest Order 05-07-51-26-12 sperrt das Timber- und Plaskett-Brandgebiet, Monterey Ranger District bis 31.1.2027.
   source: https://www.fs.usda.gov/r05/lospadres/alerts
@@ -1599,11 +1698,6 @@ warnings:
 - text: 'Julia Pfeiffer Burns: Park ab 14.12. wegen Brückenarbeiten zu, McWay Falls und Partington Cove vermutlich
     unzugänglich.'
   source: https://www.parks.ca.gov/?page_id=578
-  date_checked: '2026-12-07'
-  region: bigsur
-- text: 'Pfeiffer Big Sur ist für 31.12. ausgebucht. Gesperrte Trails: Pfeiffer Falls, Valley View, Oak Grove, Mt.
-    Manuel, River Gorge, Pine Ridge.'
-  source: https://www.parks.ca.gov/?page_id=570
   date_checked: '2026-12-07'
   region: bigsur
 - text: Limekiln nur bis 24 ft, Molera Trail Camp zu bis 1.5.2027, Seacliff Camping zu, Manresa nur Zelt, Big Basin
@@ -1915,24 +2009,30 @@ warnings:
   source: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&station=9410840
   date_checked: '2026-12-07'
   region: losangeles
-- text: 'Muir Woods: Der Shuttle fährt nur an Wochenenden und Feiertagen von April bis Oktober. Im Januar nur mit
-    reserviertem Parkplatz (Wohnmobil 22–35 ft: 45 USD) oder Tour. Slots 90 bzw. 3 Tage vorher um 9 Uhr Pazifik.'
+- text: 'Muir Woods: Parken oder Shuttle muss reserviert sein. Large (22–35 ft, C25) 45 USD, 1 h 45 min, Slots 9:00
+    Uhr Pazifik, Hälfte 90 Tage, Hälfte 3 Tage vorher (für 1.1.: 29.12.). Shuttle ruht bis Frühjahr 2027. Über 35
+    ft und Gespanne verboten. Storno Large 10 USD, unter 72 h keine Erstattung.'
   source: https://gomuirwoods.com/muir/faq
-  date_checked: '2026-12-07'
+  date_checked: '2026-12-22'
   region: sanfrancisco
-- text: Anthony Chabot (EBRPD) ist von November bis März geschlossen.
-  source: https://ebparks.org/parks/anthony-chabot/camping
-  date_checked: '2026-12-07'
+- text: 'Alcatraz: Geschlossen am 25.12. und 1.1., am 3.1. offen. Erstattung bis 72 h vor Abfahrt, mit Ticket Assurance
+    bis 24 h. Freie Zeiten und Preis ohne Datumseingabe nicht abrufbar. Tickets sind oft eine Woche oder mehr ausverkauft.'
+  source: https://alcatrazcitycruises.com/faq/
+  date_checked: '2026-12-22'
   region: sanfrancisco
-- text: 'Road Bear San Leandro: Rückgabe vor 10 Uhr, am 1.1. zu, 2.1. ausnahmsweise Samstag offen. Cruise America
-    Newark: Zeiten nur aus eurer Buchungsinfo, nicht verifiziert.'
+- text: 'Cruise America Newark: Stationsseite nennt Sa 9–16 Uhr (11.10. bis 4.4.), Sonntag zu, keine Feiertagsausnahme
+    erwähnt. Station +1 510-661-6719.'
+  source: https://www.cruiseamerica.com/rv-rental-locations/california/san-francisco-newark
+  date_checked: '2026-12-22'
+  region: sanfrancisco
+- text: 'RV-Plätze 1.1.: Half Moon Bay SB frei (ReserveCalifornia, 26 ft). SF RV Resort Pacifica und Candlestick
+    online nicht prüfbar, telefonisch fragen. Anthony Chabot ist bis März zu.'
+  source: https://www.sanfranciscorvresort.com
+  date_checked: '2026-12-22'
+  region: sanfrancisco
+- text: Road Bear San Leandro und Roadsurfer Millbrae sind für eure Rückgabe nicht relevant (Cruise America Newark).
   source: https://roadbearrv.com/rv-rental-locations/san-francisco-california
-  date_checked: '2026-12-07'
-  region: sanfrancisco
-- text: Alcatraz Nachttour nur Dienstag bis Samstag. Am 1.1. laut einer Quelle geschlossen (S). Tickets 90 Tage
-    im Voraus.
-  source: https://www.nps.gov/alca/planyourvisit/fees.htm
-  date_checked: '2026-12-07'
+  date_checked: '2026-12-22'
   region: sanfrancisco
 - text: 'Golden Gate Ferry Sausalito: 14 USD Papier, 8,50 USD Clipper oder kontaktlose Bankkarte (2026). Winterfahrplan
     vorher prüfen.'

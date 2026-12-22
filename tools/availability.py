@@ -119,10 +119,13 @@ def main() -> int:
     variants = load("variants.yaml")
     now = dt.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d %H:%M PT")
     result = {"checked_at": now, "min_length_ft": min_len, "places": {}}
+    today = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
     for p in places:
-        if p.get("kind") != "camp":
+        if p.get("kind") != "camp" or p.get("status") in ("gestrichen", "geschlossen"):
             continue
-        dates = nights_for(p["id"], plan, variants)
+        dates = [d for d in nights_for(p["id"], plan, variants) if d >= today]  # nur kommende Nächte
+        if not dates:
+            continue
         entry = {"checked_at": now, "system": None}
         try:
             if p.get("recgov_id"):

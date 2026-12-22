@@ -9,8 +9,8 @@ places:
   lat: 36.2506
   lon: -121.7829
   coord_source: estimate
-  summary: Staatlicher Campingplatz unter Redwoods am Big Sur River, nach dem Timber Fire seit 16.10. wieder offen. Für den 31.12. laut ReserveCalifornia ausgebucht.
-  details: 'Wohnmobile bis 32 ft sind erlaubt, ein C25 passt. Es gibt Wasser, Duschen und Dump-Station, keine Anschlüsse an den Stellplätzen (S). Offen sind Campingplatz, Lodge, River Path, Buzzard''s Roost, Warden''s Path und Redwood Boardwalk. Geschlossen bleiben Pfeiffer Falls, Valley View, Oak Grove, Mt. Manuel, Big Sur River Gorge und Pine Ridge bis auf Weiteres. Am 7.12. zeigte ReserveCalifornia freie Zwei-Nächte-Fenster nur bis 22.12. (frei: 10., 13.–17., 20.–22.12.). Für 29.12., 30.12. und 1.1. täglich neu prüfen und einen Stornoalarm setzen. Kein Netz im Park.'
+  summary: Staatlicher Campingplatz unter Redwoods am Big Sur River, seit 16.10. nach dem Timber Fire wieder offen. Stand 22.12. online buchbar, auch für Silvester.
+  details: 'Wohnmobile bis 32 ft sind erlaubt, ein C25 passt. Wasser, heiße Duschen (Münzen) und Dump-Station sind vorhanden, keine Anschlüsse an den Stellplätzen: Heizung und Licht laufen über Propan und Bordbatterie, Generator nur zu den Ruhezeiten des Parks (S). Die Parkseite (am 22.12. geprüft) führt den Campingplatz als offen und zeigt Zwei-Nächte-Fenster vom 25.12. bis 6.1., ausgenommen ein Start am 1.1. ReserveCalifornia zeigte am 22.12. für 28.12. bis 1.1. jeweils freie Plätze im Main Camp (Sites 131–188), South und Weyland sind belegt. Damit ist der Stand vom 7.12. (31.12. ausgebucht) überholt, vermutlich durch Stornos. Sofort buchen und täglich nach weiteren Stornos schauen. Offen sind River Path, Buzzard''s Roost und Redwood Boardwalk, einige Trails bleiben nach dem Brand zu (u. a. Pfeiffer Falls). Kein Netz im Park. Preis steht erst im Buchungsvorgang, Feiertagszuschlag möglich.'
   camp_type: state
   url: https://www.parks.ca.gov/?page_id=570
   booking_url: https://reservecalifornia.com/park/690
@@ -24,7 +24,7 @@ places:
   showers: true
   price: null
   phone: +1 831-667-1112
-  season: ganzjährig, Stand 7.12. offen
+  season: ganzjährig, Stand 22.12. offen
   closed_dates: []
   tags:
   - rv-tipp
@@ -32,7 +32,7 @@ places:
   suggested_dates:
   - '2026-12-30'
   uncertain: true
-  uncertain_note: (S) 31.12. laut Coordinator ausgebucht, Stornoalarm setzen. Hwy 1 kann bei Regen wieder zugehen.
+  uncertain_note: '(S) Verfügbarkeit Stand 22.12. (ReserveCalifornia, Filter 26 ft): Main Camp frei 28.12. bis 1.1. Preis nicht abgefragt. Hwy 1 kann bei Regen wieder zugehen.'
   sources:
   - https://www.parks.ca.gov/?page_id=570
   - https://www.parks.ca.gov/NewsRelease/1594
@@ -47,7 +47,7 @@ places:
   lon: -121.49557
   coord_source: nominatim
   summary: Campingplatz auf der Klippe über dem Meer, 33 Plätze ohne Anschlüsse. Stand nach dem Plaskett Fire unklar.
-  details: 'Auf recreation.gov zeigte die Seite am 7.12. alle 33 Standardplätze als buchbar, Buchungen öffnen nur 3 Tage vorher. Dagegen gilt seit 17.11. die Forest Order 05-07-51-26-12, die das Timber- und Plaskett-Brandgebiet sperrt, und Kirk Creek Trail ist zu. Die Forest-Service-Seite trug im November noch den Vermerk „Site Closed“, der Betreiber führte den Platz als offen. Keine Anschlüsse, kein Wasser, keine Duschen, kein Netz. Maximale Länge auf der Seite nicht genannt, 25 ft sind in der Praxis üblich (S). Vor der Fahrt anrufen: Monterey Ranger District +1 831-385-5434.'
+  details: 'Betreiber ist Camp Los Padres (Hinweise auf recreation.gov, E-Mail info@camplospadres.com). Auf recreation.gov waren am 22.12. nur einzelne Plätze frei: 28.12. 2 Plätze, 29.12. 3, 30.12. 1, 31.12. 1 (Platz 004), 1.1. 1, alle ohne Strom. Laut Platzhinweis sind Buchungen nur 3 Tage im Voraus möglich, die Anzeige für spätere Tage ist daher mit Vorsicht zu lesen (S). Kein Wasser, keine Duschen, kein Netz. Die Forest Order für das Timber- und Plaskett-Brandgebiet läuft bis 31.1.2027, Kirk Creek ist wegen der Lage westlich des Hwy 1 vermutlich nicht betroffen, Stand beim Monterey Ranger District (+1 831-385-5434) erfragen. Länge im Hinweis nicht genannt, 31 Plätze passen laut Plattform zu 26 ft.'
   camp_type: usfs
   url: https://www.fs.usda.gov/r05/lospadres/alerts
   booking_url: https://www.recreation.gov/camping/campgrounds/233116
@@ -69,11 +69,10 @@ places:
   suggested_dates:
   - '2026-12-29'
   uncertain: true
-  uncertain_note: (S) Zugang laut Forest Order 05-07-51-26-12 eingeschränkt, Widerspruch zwischen recreation.gov und Forest Service.
+  uncertain_note: '(S) Stand 22.12. (recreation.gov, 26 ft): 1 freier Platz am 31.12., ohne Strom, Wasser, Duschen. Nur als Notnagel für die Silvesternacht geeignet.'
   sources:
   - https://www.recreation.gov/camping/campgrounds/233116
   - https://www.fs.usda.gov/r05/lospadres/alerts
-  - https://dogtrekker.com/big-sur-dog-winter-2026-fires/
   inventory_ids:
   - bs-kirk-creek
 - id: bs-plaskett-creek-cg
@@ -85,11 +84,11 @@ places:
   lon: -121.46665
   coord_source: nominatim
   summary: Waldcampingplatz gegenüber Sand Dollar Beach, 8 km südlich von Kirk Creek. Stand nach dem Plaskett Fire unklar.
-  details: Unter der älteren Forest Order -11 stand Plaskett Creek ausdrücklich auf der Sperrliste, der Nachfolger -12 gilt seit 17.11. Ein Reiseblog meldet den Platz als geschlossen, der Betreiber führt ihn als offen. Wenn offen, ist er eine Alternative zu Kirk Creek für die Nacht 29.12. Keine Anschlüsse. recreation.gov-ID nicht bestätigt, daher null.
+  details: 'Auf recreation.gov (ID 231959) waren am 22.12. frei: 28.12. 2 Plätze, 29.12. 3, 30.12. 4, 31.12. und 1.1. keiner. Zusätzlich 2 Plätze ohne Reservierung (FCFS) je Nacht. Keine Anschlüsse, keine Duschen, kein Netz, Sand Dollar Beach über die Straße. Betreiber Camp Los Padres. Liegt im Monterey Ranger District, Forest Order bis 31.1.2027, Stand erfragen: +1 831-385-5434.'
   camp_type: usfs
   url: https://www.fs.usda.gov/r05/lospadres/alerts
   booking: recreation.gov
-  recgov_id: null
+  recgov_id: 231959
   rv_max_ft: null
   rv_fit: unklar
   hookups: keine
@@ -104,11 +103,12 @@ places:
   suggested_dates:
   - '2026-12-29'
   uncertain: true
-  uncertain_note: (S) vermutlich gesperrt. Beim Ranger anrufen.
+  uncertain_note: '(S) Stand 22.12.: 31.12. und 1.1. nicht reservierbar. Zugang laut Forest Order nicht abschließend geklärt.'
   sources:
-  - https://dogtrekker.com/big-sur-dog-winter-2026-fires/
+  - https://www.recreation.gov/camping/campgrounds/231959
   - https://www.fs.usda.gov/r05/lospadres/alerts
   inventory_ids: []
+  booking_url: https://www.recreation.gov/camping/campgrounds/231959
 - id: bs-limekiln-sp
   name: Limekiln State Park Campground
   kind: camp
@@ -131,10 +131,11 @@ places:
   season: offen
   tags:
   - strand
-  uncertain: false
+  uncertain: true
   sources:
   - https://parks.ca.gov/?page_id=577
   inventory_ids: []
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia): keine freien Plätze 28.12. bis 1.1., nur bis 24 ft.'
 - id: bs-andrew-molera-sp
   name: Andrew Molera State Park (Trail Camp)
   kind: camp
@@ -157,29 +158,35 @@ places:
   sources:
   - https://www.parks.ca.gov/?page_id=582
   inventory_ids: []
+  status: geschlossen
+  status_note: Trail Camp nur zu Fuß, keine Plätze buchbar, für Wohnmobil nicht nutzbar.
 - id: bs-big-sur-campground
   name: Big Sur Campground & Cabins
   kind: camp
   region: bigsur
   town: Big Sur, CA
   lat: 36.26651
-  lon: -121.80620
+  lon: -121.8062
   coord_source: nominatim
-  summary: Privater Platz am Big Sur River neben Pfeiffer, Wohnmobilplätze mit Strom (S). Stand nach dem Timber Fire nicht bestätigt.
-  details: Keine Angaben zu Länge, Preis und Öffnung nach dem Feuer gefunden. Für diese Nacht anrufen und nach Länge, Strom und Winteröffnung fragen. Nur Karte oder Anruf, kein bestätigtes Onlinesystem (S).
+  summary: Privater Platz am Big Sur River neben Pfeiffer, Wohnmobile bis 40 ft. Webseite meldet „Campground is OPEN“ (22.12.), Preise und Anschlüsse stehen nicht online.
+  details: Die Webseite führt Wohnmobile und Trailer bis 40 ft, nennt aber weder Anschlüsse, Preis noch Duschen für die Stellplätze (Cabins haben eigene Bäder). Das Buchungssystem (webrez) lässt sich ohne Menschen-Verifizierung nicht abrufen. Telefonisch oder per E-Mail (info@bigsurcamp.com) nach Strom (Amp), Wasser, Duschen, Silvesterpreis und Mindestaufenthalt fragen. Ruhezeit 22–8 Uhr.
   camp_type: private
-  booking: phone
+  booking: website
   rv_fit: unklar
   hookups: Strom (S)
   season: (S)
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Stand 7.12. nicht bestätigt, vor der Fahrt anrufen.
+  uncertain_note: (S) Verfügbarkeit am 22.12. nicht prüfbar, nur telefonisch oder über das Buchungsportal (Verifizierung). Silvester kann ein Mindestaufenthalt gelten.
   sources:
-  - https://dogtrekker.com/big-sur-dog-winter-2026-fires/
+  - https://www.bigsurcamp.com/
   inventory_ids:
   - bs-private-cg
+  phone: +1 831-667-2322
+  booking_url: https://secure.webrez.com/hotel/3590
+  url: https://www.bigsurcamp.com/
+  rv_max_ft: 40
 - id: bs-riverside-campground
   name: Riverside Campground & Cabins
   kind: camp
@@ -188,20 +195,27 @@ places:
   lat: 36.26582
   lon: -121.80419
   coord_source: nominatim
-  summary: Privater Platz am Big Sur River nahe Pfeiffer, Plätze mit Strom (S). Stand nach dem Timber Fire nicht bestätigt.
-  details: Keine Angaben zu Länge, Preis und Öffnung nach dem Feuer gefunden. Für diese Nacht anrufen und nach Länge, Strom und Winteröffnung fragen. Nur Karte oder Anruf, kein bestätigtes Onlinesystem (S).
+  summary: Privater Platz am Big Sur River, Wohnmobile nur bis 25 ft an ausgewählten Plätzen. Das ist für einen C25 die Grenze.
+  details: 'Die Webseite (22.12.: „Campground is OPEN“) nennt Trailer und Wohnmobile bis 25 ft nur an ausgewählten Plätzen, die RV-Plätze haben Strom. Campspot zeigt „RV Site ab 81,60 USD“ (6 Plätze) und „River RV ab 91,80 USD“ (6 Plätze), ohne Datum, Aufschläge für Feiertage sind offen. Verfügbarkeit für 28.12. bis 1.1. war im Abruf nicht sichtbar. Vor Buchung anrufen und die genaue Länge des C25 (mit Leiter und Heckträger) nennen, sonst droht die Abweisung am Platz.'
   camp_type: private
-  booking: phone
-  rv_fit: unklar
-  hookups: Strom (S)
+  booking: website
+  rv_fit: knapp
+  hookups: Strom und Wasser an RV-Plätzen (Amp nicht genannt)
   season: (S)
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Stand 7.12. nicht bestätigt, vor der Fahrt anrufen.
+  uncertain_note: (S) Max. 25 ft an ausgewählten Plätzen, C25 knapp. Verfügbarkeit und Silvesterpreis am 22.12. nicht prüfbar.
   sources:
-  - https://dogtrekker.com/big-sur-dog-winter-2026-fires/
+  - https://www.riversidecampground.com/
+  - https://www.campspot.com/park/riverside-campground-and-cabins-bigsur-ca
   inventory_ids: []
+  phone: +1 831-667-2414
+  booking_url: https://www.campspot.com/park/riverside-campground-and-cabins-bigsur-ca
+  url: https://www.riversidecampground.com/
+  rv_max_ft: 25
+  showers: null
+  price: ab ca. 82 USD (RV Site) bzw. 92 USD (River RV), Silvesterpreis offen
 - id: bs-fernwood
   name: Fernwood Resort & Campground
   kind: camp
@@ -210,20 +224,29 @@ places:
   lat: 36.2252
   lon: -121.7611
   coord_source: estimate
-  summary: Privater Platz mit Laden und Bar am Big Sur River. Fernwood liegt in der Zone mit einspuriger Ampelregelung (PM 47.5), am 19.11. gab es hier Murgänge.
-  details: Keine Angaben zu Länge, Preis und Öffnung nach dem Feuer gefunden. Für diese Nacht anrufen und nach Länge, Strom und Winteröffnung fragen. Nur Karte oder Anruf, kein bestätigtes Onlinesystem (S).
+  summary: Privater Resort-Platz an der Highway 1 mit 30 A Strom und Wasser an jedem RV-Platz, Wohnmobile bis 30 ft, heiße Duschen. Der beste Strom-Treffer in Big Sur.
+  details: Laut Fernwood-Seite hat jeder RV-Platz Wasser und 30 A, Bad mit heißen Duschen, Waschmaschinen, Dump 20 USD. Motorhomes bis 30 ft, ein C25 passt. Preis 70–145 USD je nach Platz, plus 5 USD je weiterer Person ab dem Dritten (3 Erwachsene also ca. 5 USD extra, S). Check-in 12–22 Uhr, Check-out 11 Uhr, Ruhezeit 22–8 Uhr. Buchung über die Camplife-Seite, die ohne Eingabe keine Termine zeigt. Verfügbarkeit für Silvester am 22.12. nicht prüfbar, deshalb telefonisch fragen (+1 831-667-2422). Der Platz liegt bei PM 47.5, an der Stelle mit Ampelregelung nach den Murgängen vom November (S).
   camp_type: private
-  booking: phone
-  rv_fit: unklar
-  hookups: Strom (S)
+  booking: website
+  rv_fit: ok
+  hookups: Strom 30 A und Wasser am Platz, Dump gegen 20 USD
   season: (S)
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Stand 7.12. nicht bestätigt, vor der Fahrt anrufen.
+  uncertain_note: (S) Verfügbarkeit Silvester nicht prüfbar, Mindestaufenthalt möglich. Telefonisch klären.
   sources:
-  - https://dogtrekker.com/big-sur-dog-winter-2026-fires/
+  - https://fernwoodbigsur.com/?p=65
+  - https://www.fernwoodbigsur.com/
   inventory_ids: []
+  phone: +1 831-667-2422
+  booking_url: https://camplife.com/837/reservation/step1
+  url: https://www.fernwoodbigsur.com/
+  rv_max_ft: 30
+  showers: true
+  dump: true
+  water: true
+  price: 70–145 USD/Nacht für 2 Personen, jede weitere Person 5 USD
 - id: bs-ventana-campground
   name: Ventana Campground
   kind: camp
@@ -460,7 +483,7 @@ places:
   lon: -121.7829
   coord_source: estimate
   summary: Ruhiger Jahreswechsel unter Sternen, Feuerwerk ist verboten.
-  details: 'Feuerwerk ist im National Forest und in State Parks verboten. Der Mond geht erst gegen 2 Uhr morgens auf, bei klarem Himmel ist es dunkel. Pfeiffer ist für 31.12. ausgebucht, Alternativen sind Kirk Creek, Riverside, Big Sur Campground oder Monterey. Essen: Sierra Mar (Post Ranch Inn) hatte einen Silvesterabend für 385 USD p. P. (OpenTable, Cache). Nepenthe, Deetjen''s, Big Sur Taphouse: Zeiten am 31.12. nicht gefunden, anrufen (S).'
+  details: 'Feuerwerk ist im National Forest und in State Parks verboten. Der Mond geht erst gegen 2 Uhr morgens auf, bei klarem Himmel ist es dunkel. Pfeiffer ist am 22.12. für 31.12. wieder buchbar (Main Camp), davor galt die Nacht als ausgebucht. Alternativen sind Fernwood und Big Sur Campground (telefonisch), Kirk Creek (1 Platz) oder Monterey. Essen: Sierra Mar (Post Ranch Inn) hatte einen Silvesterabend für 385 USD p. P. (OpenTable, Cache). Nepenthe, Deetjen''s, Big Sur Taphouse: Zeiten am 31.12. nicht gefunden, anrufen (S). Frühstück und Einkauf in Cambria oder Monterey, Big Sur ist teuer.'
   booking: phone
   tags:
   - sterne
@@ -496,8 +519,8 @@ places:
   kind: food
   region: bigsur
   town: Big Sur, CA
-  lat: 36.21730
-  lon: -121.74970
+  lat: 36.2173
+  lon: -121.7497
   coord_source: nominatim
   summary: Historisches Restaurant mit Frühstück und Abendkarte, Reservierung sinnvoll.
   details: Öffnung am 31.12. und am 1.1. nicht gefunden (S). Anrufen oder auf der Website prüfen. Für Silvester mit Platzmangel rechnen.
@@ -604,7 +627,7 @@ places:
   lon: -121.8795
   coord_source: estimate
   summary: Städtischer Platz im Wald über Monterey, ohne Reservierung. Länge wohl 21 ft, damit zu kurz für euch.
-  details: Laut Stadt Monterey 21 ft Maximum, keine Reservierung, Stay maximal 3 Nächte. Ein Verzeichnis nennt 25 ft, Gäste berichten gemischte Erfahrungen. Keine Anschlüsse, Dump an der Einfahrt (S). Preis rund 30 bis 57 USD laut Verzeichnissen. Anrufen +1 831-646-3865.
+  details: 'Städtischer Platz in Monterey, laut City of Monterey nicht reservierbar (first come, first served). Keine Anschlüsse, Duschen gegen Gebühr (ca. 4 USD für 5 min laut Hipcamp, Stand 7/2026). Gebühr laut Gebührenordnung 47 USD plus 6 USD RV-Zuschlag pro Nacht, ohne Datum (S). Höchstens 3 Nächte. Länge: 21 ft laut bisherigen Angaben, mit C25 nicht passend. Telefon +1 831-646-3865.'
   camp_type: city
   url: https://monterey.gov/city_hall/parks___recreation/beaches,_parks___playgrounds/camping_and_hiking/
   booking: fcfs
@@ -618,11 +641,13 @@ places:
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Längenlimit widersprüchlich 21 bis 25 ft.
+  uncertain_note: (S) Nur FCFS, Länge passt nicht sicher. Als letzte Reserve ansehen.
   sources:
   - https://monterey.gov/city_hall/parks___recreation/beaches,_parks___playgrounds/camping_and_hiking/
   inventory_ids:
   - mty-camping
+  status: vorbereitet
+  status_note: Nur ohne Reservierung (FCFS), deshalb kein sicherer Silvesterplatz.
 - id: mty-laguna-seca
   name: Laguna Seca Recreation Area
   kind: camp
@@ -632,7 +657,7 @@ places:
   lon: -121.758
   coord_source: estimate
   summary: Countyplatz an der Rennstrecke, 20 Minuten von Monterey, große Plätze.
-  details: Reservierte und allgemeine Plätze in sechs Bereichen, Teilanschlüsse mit Strom und Abwasser, Dump-Station. Wasser nicht trinkbar. Steile Einfahrt (bis 16 Prozent), für 25 ft machbar mit Vorsicht. Preis laut Verzeichnis zuletzt 60 USD (3/2026), im Winter oft weniger. Telefon +1 831-242-8200.
+  details: Landkreis-Platz an der Rennstrecke, 20 min von Monterey. Teilanschlüsse mit Strom und Abwasser, Duschen im Bad. Preis ca. 35–60 USD (S). Die Webseite des Landkreises war am 22.12. nicht abrufbar (403), Telefon +1 831-242-8200 für Silvester und Rennen-Ruhetage anrufen.
   camp_type: county
   url: https://countyofmonterey.gov/?navid=9725
   booking: phone
@@ -646,7 +671,7 @@ places:
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Preise und Winterbetrieb prüfen.
+  uncertain_note: (S) Verfügbarkeit und Preis am 22.12. nicht prüfbar.
   sources:
   - https://countyofmonterey.gov/?navid=9725
   inventory_ids: []
@@ -659,7 +684,7 @@ places:
   lon: -121.807
   coord_source: estimate
   summary: Privater Platz hinter den Dünen von Marina, Vollanschlüsse, bis 51 ft.
-  details: Teuer, ein Gast zahlte 135 USD im Aug. 2023. Vollanschlüsse, 30/50 A. Telefon +1 831-384-6914. Buchung über rvonthego.com (S). 15 min bis Monterey, 15 min bis Moss Landing.
+  details: Privater Park in Marina, Vollanschlüsse, Duschen, Buchung über RVontheGo (Formular „Check Rates or Reserve“) oder Telefon +1 831-384-6914 (Zentrale +1 877-570-2267). Stornofrist bei 1–27 Nächten volle Rückerstattung bis 2 Tage vor Anreise. Preis ab ca. 135 USD (S, Feiertag). Die frühere Domain marinadunesrv.com ist gekapert (Spam-Seite), nur rvonthego.com benutzen. Check-in 13 Uhr, Check-out 11 Uhr. Verfügbarkeit am 22.12. nicht abrufbar.
   camp_type: private
   url: https://rvonthego.com/california/marina-dunes
   booking: website
@@ -674,11 +699,13 @@ places:
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Preis aus 2023.
+  uncertain_note: (S) Verfügbarkeit nicht prüfbar. Nicht marinadunesrv.com öffnen, die Seite zeigt Glücksspielwerbung.
   sources:
   - https://campendium.com/marina-dunes-rv-park
   - https://rvonthego.com/california/marina-dunes
   inventory_ids: []
+  booking_url: https://rvonthego.com/california/marina-dunes
+  showers: true
 - id: mty-monterey-pines-rv
   name: Monterey Pines RV Campground (Militär)
   kind: camp
@@ -708,13 +735,13 @@ places:
   lon: -121.872
   coord_source: estimate
   summary: Privater Platz im Carmel Valley, Vollanschlüsse, 15 min von Carmel.
-  details: Alle Plätze mit Strom 30/50 A, Wasser, Abwasser, WLAN und Kabel. Maximale Länge auf der Seite nicht genannt, Rigs über 30 ft auf Preferred-Plätzen. Nur Wohnmobile, keine Zelte. Buchung über camperclick. Telefon +1 831-624-9329. Preis nicht gefunden.
+  details: Privater Platz bei Carmel, alle Plätze mit Vollanschluss (30 oder 50 A), heiße Duschen, WLAN, kein öffentlicher Dump. Check-in nach 13 Uhr, Check-out vor 12 Uhr, Plätze werden am Anreisetag endgültig zugewiesen. Kein Holzfeuer (Landkreisverbot). Das Camperclick-Portal verlangt Länge und Datum, Preise sind vorab nicht sichtbar. Telefon +1 831-624-9329 für Silvesterpreis und Mindestaufenthalt.
   camp_type: private
   url: https://www.carmelrv.com
   booking_url: https://app.camperclick.com/p/carmelrv/availabilities
   booking: website
   rv_fit: ok
-  hookups: Vollanschlüsse 30/50 A
+  hookups: Vollanschluss 30/50 A, Wasser, Abwasser, Kabel-TV
   water: true
   dump: true
   price: null
@@ -723,10 +750,11 @@ places:
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Winteröffnung und Preis nicht bestätigt.
+  uncertain_note: (S) Verfügbarkeit und Preis am 22.12. nicht prüfbar (Formular). Anrufen.
   sources:
   - https://www.carmelrv.com
   inventory_ids: []
+  showers: true
 - id: mty-saddle-mountain-rv
   name: Saddle Mountain RV Park
   kind: camp
@@ -755,19 +783,19 @@ places:
   region: monterey
   town: Moss Landing, CA
   lat: 36.79987
-  lon: -121.78580
+  lon: -121.7858
   coord_source: nominatim
   summary: Kleiner KOA-Platz am Hafen, nah an Elkhorn Slough. Ganzjährig offen.
-  details: Zuletzt gemeldete Preise etwa 95 bis 97 USD (Dez. 2024). Am Platz gibt es eine Silvester-Veranstaltung („New Year's Eve Toast“) laut KOA-Seite. Telefon +1 831-633-6800. Zum Kajak in Moss Landing 5 min.
+  details: KOA mit 46 Vollanschluss-Plätzen, 30/50 A, ganzjährig offen, Duschen. Reservierungslinie +1 831-633-6800. Auf der KOA-Seite steht für den 31.12. eine Champagner-Runde bei Sonnenuntergang am Gathering Area. Ein Winterangebot („Lost Weekend“, 4.12.2026 bis 31.3.2027) erlässt nur die Lock-in-Gebühr. Die KOA-Seite war am 22.12. nicht abrufbar (403), Rate und Verfügbarkeit daher per Telefon. Gästebewertungen nennen Zusatzgebühren, Gesamtpreis vor Buchung klären. Die KOA-Lokalseite verweist auf eine Cal-Fire-Meldung zu einem Brand im Moss Landing Power Plant (Status nicht geprüft).
   camp_type: private
   url: https://koa.com/campgrounds/moss-landing/
   booking: website
   booking_url: https://koa.com/campgrounds/moss-landing/
   rv_fit: ok
-  hookups: Strom, Wasser (S)
+  hookups: 46 Plätze mit Vollanschluss, 30/50 A
   water: true
   dump: true
-  price: ca. 95 USD/Nacht (S)
+  price: ca. 95–100 USD/Nacht (S, Feiertagspreise offen)
   phone: +1 831-633-6800
   season: ganzjährig
   tags:
@@ -775,11 +803,11 @@ places:
   suggested_dates:
   - '2026-12-31'
   uncertain: true
-  uncertain_note: (S) Preis aus 2024.
+  uncertain_note: (S) Verfügbarkeit nicht prüfbar. Brandmeldung Moss Landing Power Plant nicht geprüft.
   sources:
   - https://koa.com/campgrounds/moss-landing/
-  - https://campendium.com/moss-landing-koa-express
   inventory_ids: []
+  showers: true
 - id: mty-aquarium
   name: Monterey Bay Aquarium
   kind: activity
@@ -898,7 +926,7 @@ places:
   region: monterey
   town: Pebble Beach, CA
   lat: 36.57028
-  lon: -121.94050
+  lon: -121.9405
   coord_source: nominatim
   summary: Mautstraße mit Küstenstopps und Lone Cypress. Regeln für Wohnmobile ungeklärt.
   details: 'Eintritt pro Fahrzeug (Preis nicht bestätigt). Die Seite war nicht abrufbar (403). Regeln für Wohnmobile nicht bestätigt (S). Besser ein Pkw-Taxi oder die Route weglassen. Alternative: Küstenstopps an Carmel Beach.'
@@ -939,16 +967,17 @@ places:
   - rv-tipp
   suggested_dates:
   - '2027-01-01'
-  uncertain: false
+  uncertain: true
   sources:
   - https://www.parks.ca.gov/?page_id=544
   inventory_ids: []
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia): frei 28.–30.12. in South Camp, am 31.12. und 1.1. ausgebucht. Ohne Anschlüsse.'
 - id: sc-manresa-sb
   name: Manresa State Beach
   kind: camp
   region: santacruz
   town: Watsonville, CA
-  lat: 36.92760
+  lat: 36.9276
   lon: -121.85946
   coord_source: nominatim
   summary: Nur Zelt, im Dezember kein RV-Zugang.
@@ -960,10 +989,11 @@ places:
   hookups: keine
   season: Zeltcamping Mai–Okt
   tags: []
-  uncertain: false
+  uncertain: true
   sources:
   - https://www.parks.ca.gov/?page_id=545
   inventory_ids: []
+  uncertain_note: '(S) Stand 22.12.: 28.12. bis 1.1. ausgebucht, nur Zelt.'
 - id: sc-seacliff-sb
   name: Seacliff State Beach
   kind: camp
@@ -1012,10 +1042,11 @@ places:
   - rv-tipp
   suggested_dates:
   - '2027-01-01'
-  uncertain: false
+  uncertain: true
   sources:
   - https://www.parks.ca.gov/?page_id=542
   inventory_ids: []
+  uncertain_note: '(S) Stand 22.12. (ReserveCalifornia): frei 28.+29.12., am 30.12. bis 1.1. ausgebucht.'
 - id: sc-koa-watsonville
   name: Santa Cruz / Monterey Bay KOA
   kind: camp
@@ -1076,8 +1107,8 @@ places:
   kind: activity
   region: santacruz
   town: Boulder Creek, CA
-  lat: 37.15570
-  lon: -122.24040
+  lat: 37.1557
+  lon: -122.2404
   coord_source: nominatim
   summary: Alle Campingplätze zu, Parken nur mit Reservierung, Wohnmobile ausgeschlossen.
   details: 'Auf der Seite stehen: Campingplätze geschlossen, übergroße Fahrzeuge und Anhänger sind für Tagesparken nicht zugelassen. Parkplatz reservieren unter thatsmypark.org/big-basin-parking (6 USD + 2 USD Gebühr, 10 USD ohne). Mit dem Wohnmobil nicht machbar.'
@@ -1168,16 +1199,16 @@ places:
   region: santacruz
   town: Half Moon Bay, CA
   lat: 37.47849
-  lon: -122.44940
+  lon: -122.4494
   coord_source: nominatim
   summary: Campingplatz am Strand von Half Moon Bay, Wohnmobile bis 40 ft.
-  details: Dump-Station (S), Strom nicht an den Plätzen (S). Preis nicht ermittelt. Zwischen Santa Cruz und Pacifica, gute Nacht vom 1.1.
+  details: 'Francis Beach Campground, ReserveCalifornia. Stand 22.12. (Filter 26 ft): frei in jeder Nacht vom 28.12. bis 1.1. Strom an mehr als der Hälfte der 52 Plätze, Wasserstelle und Dump-Station am Platz (Dump 10 USD, nur Karte), heiße Münzduschen. Preis zuletzt ca. 50 USD (S). Telefon Park +1 650-726-8820. Von hier zur Station Newark ca. 1–1,25 h (S, über CA-92 und Dumbarton-Brücke).'
   camp_type: state
   url: https://www.parks.ca.gov/?page_id=2538
   booking: reservecalifornia
   rv_max_ft: 40
   rv_fit: ok
-  hookups: keine (S)
+  hookups: Strom an mehr als der Hälfte der Plätze, kein Wasser und Abwasser am Platz, Dump 10 USD
   water: true
   dump: true
   showers: true
@@ -1187,10 +1218,13 @@ places:
   suggested_dates:
   - '2027-01-01'
   uncertain: true
-  uncertain_note: (S) Status nicht geprüft.
+  uncertain_note: '(S) Stand 22.12.: frei 28.12. bis 1.1. Elektroplätze beim Buchen filtern, Preis im Buchungsvorgang prüfen.'
   sources:
-  - https://www.parks.ca.gov/RVLength
+  - https://www.parks.ca.gov/?page_id=531
+  - https://parks.ca.gov/?page_id=30736
   inventory_ids: []
+  price: ca. 50 USD/Nacht (S)
+  phone: +1 650-726-8820
 - id: sc-pillar-point-rv
   name: Pillar Point RV Park
   kind: camp
@@ -1276,7 +1310,7 @@ places:
   tags:
   - rv-tipp
   uncertain: true
-  uncertain_note: (S) Winterbetrieb nicht bestätigt.
+  uncertain_note: (S) Verfügbarkeit 1.1. nicht geprüft, Buchung über reservations.costanoa.com oder +1 650-879-1100.
   sources:
   - https://www.costanoa.com/camp/rv/
   inventory_ids: []
@@ -1289,14 +1323,14 @@ places:
   lon: -122.49301
   coord_source: nominatim
   summary: Ganzjährig offener Platz mit Vollanschlüssen, bis 45 ft, nahe Pacifica State Beach.
-  details: Stellplätze mit Strom 30/50 A, Wasser, Kabel, ab Standard auch Abwasser. Buchung über rvonthego.com. Telefon +1 877-570-2267. Preis nicht gefunden. Pacifica State Beach hat kein Camping. Von hier etwa 1 h bis Newark.
+  details: Ganzjährig offen, Plätze bis 45 ft, Duschen, Waschraum. Buchung über RVontheGo oder Telefon +1 877-570-2267 (nachts +1 650-206-7323). Stornofrist bei 1–27 Nächten bis 2 Tage vor Anreise. Check-in 12 Uhr, Check-out 11 Uhr. Preise und Verfügbarkeit stehen nicht auf der Seite, ab ca. 97 USD (S, Feiertag teurer möglich). Zur Station Newark am 2.1. ca. 1–1,25 h.
   camp_type: private
   url: https://www.sanfranciscorvresort.com
   booking_url: https://rvonthego.com/california/san-francisco-rv-resort/
   booking: website
   rv_max_ft: 45
   rv_fit: ok
-  hookups: Vollanschlüsse 30/50 A
+  hookups: 30/50 A, Wasser und Kabel-TV an allen Plätzen, Abwasser an Standard, Premium und Elite
   water: true
   dump: true
   phone: +1 877-570-2267
@@ -1305,10 +1339,12 @@ places:
   - rv-tipp
   suggested_dates:
   - '2027-01-01'
-  uncertain: false
+  uncertain: true
   sources:
   - https://www.sanfranciscorvresort.com
   inventory_ids: []
+  showers: true
+  uncertain_note: (S) Verfügbarkeit für 1.1. am 22.12. nicht prüfbar, Neujahrspreis offen.
 - id: sc-candlestick-rv
   name: Candlestick RV Park
   kind: camp
@@ -1318,16 +1354,19 @@ places:
   lon: -122.38328
   coord_source: nominatim
   summary: RV-Park am Candlestick Point in San Francisco, Betrieb unklar.
-  details: Webseite nicht abrufbar. Ob der Platz noch betrieben wird, ist nicht bestätigt. Vorher anrufen.
+  details: 650 Gilman Ave, San Francisco, ganzjährig offen laut Verzeichnissen. Telefon laut Verzeichnis +1 415-822-2299, Reservierung per E-Mail oder Telefon. Preise in Quellen zwischen 84 und 125 USD, Stand 2026 unklar, Bewertungen gemischt (eng, laut). Zur Station Newark ca. 1 h. Nichts im Auto lassen.
   camp_type: private
   booking: phone
   rv_fit: unklar
   season: (S)
   tags: []
   uncertain: true
-  uncertain_note: (S) Betrieb unklar.
+  uncertain_note: (S) Nur Verzeichnisangaben, am 22.12. nicht prüfbar. Anrufen.
   sources: []
   inventory_ids: []
+  phone: +1 415-822-2299
+  rv_max_ft: 50
+  hookups: Vollanschluss (S, ca. 165 Plätze)
 - id: sc-anthony-chabot
   name: Anthony Chabot Regional Park Campground
   kind: camp
@@ -1351,18 +1390,20 @@ places:
   - rv-tipp
   suggested_dates:
   - '2027-01-01'
-  uncertain: true
+  uncertain: false
   uncertain_note: (S) Welche Nummern RV-Plätze sind, ist nicht genannt.
   sources:
   - https://www.ebparks.org/parks/anthony-chabot
   inventory_ids: []
+  status: geschlossen
+  status_note: Laut East Bay Regional Park District von November bis März zu.
 - id: sc-coyote-valley-rv
   name: Coyote Valley RV Resort
   kind: camp
   region: santacruz
   town: Morgan Hill, CA
-  lat: 37.19260
-  lon: -121.71290
+  lat: 37.1926
+  lon: -121.7129
   coord_source: nominatim
   summary: Privater Platz bei Morgan Hill, Rückfall für den 1.1.
   details: Website führt auf coyotevalleyresort.com weiter, Preise und Länge nicht ermittelt. Etwa 50 min bis Newark über US-101 und I-880.
@@ -1396,117 +1437,171 @@ places:
   uncertain_note: (S) Station und Uhrzeit laut Coordinator.
   sources: []
   inventory_ids: []
+- id: bs-essen-monterey
+  name: 'Günstig essen mit Cola-Refill: Monterey, Marina und Salinas'
+  kind: food
+  town: Sand City, CA
+  lat: 36.6175
+  lon: -121.8448
+  coord_source: official
+  summary: In Big Sur ist Essen teuer. Costco Sand City und In-N-Out in Seaside oder Salinas sind die günstigen Stopps vor oder nach Silvester.
+  details: 'Costco Sand City (Foodcourt, Hot Dog mit Getränk ca. 1,50 USD (S), Refill am Spender, 31.12. nur 10–18 Uhr, 1.1. zu) und Costco Salinas liegen an der Strecke zwischen Big Sur und Monterey. In-N-Out in Seaside, Marina oder Salinas (Filiale in der Karten-App suchen): Getränke im Restaurant mit Gratis-Refill, Neujahr meist mit verkürzten Zeiten offen (S). Restaurants wie Nepenthe oder Deetjen''s in Big Sur sind teuer, günstiger ist Selbstkochen mit Einkauf aus Cambria oder Monterey. Vor der Big-Sur-Nacht in Cambria oder Monterey einkaufen. Ob ohne Mitgliedskarte gegessen werden darf, steht im Costco-Hinweis der App.'
+  booking: none
+  rv_fit: knapp
+  price: ca. 6–12 USD p. P.
+  season: Costco 31.12. 10–18 Uhr, 1.1. zu
+  closed_dates:
+  - '2027-01-01'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Preise und Feiertagszeiten pro Filiale nicht einzeln geprüft.
+  sources:
+  - https://www.aol.com/articles/n-open-years-eve-years-121000104.html
+  inventory_ids: []
+- id: sc-essen-newark
+  name: 'Günstig essen mit Cola-Refill: Küste nach Norden und Newark'
+  kind: food
+  town: Newark, CA
+  lat: 37.52612
+  lon: -121.9989
+  coord_source: official
+  summary: Costco Newark und Costco Santa Cruz haben einen Foodcourt mit Refill, dazu In-N-Out im Raum Santa Cruz und Fremont.
+  details: 'Costco Newark liegt wenige Minuten von der Rückgabestation (5623 John Muir Dr), am Samstag 2.1. normal geöffnet, am 1.1. zu. Foodcourt: Hot Dog mit Getränk ca. 1,50 USD (S), Refill am Spender. Costco Santa Cruz und Costco Fremont ebenso. In-N-Out in Santa Cruz und Fremont mit Gratis-Refill, an Neujahr meist verkürzt offen (S). Am 1.1. also nicht auf Costco planen, sondern In-N-Out oder Imbiss in Santa Cruz oder Half Moon Bay.'
+  booking: none
+  rv_fit: knapp
+  price: ca. 6–12 USD p. P.
+  season: Costco 1.1. zu, 2.1. normal
+  closed_dates:
+  - '2027-01-01'
+  tags:
+  - essen
+  uncertain: true
+  uncertain_note: (S) Preise und Zeiten nicht einzeln geprüft.
+  sources:
+  - https://www.aol.com/articles/n-open-years-eve-years-121000104.html
+  inventory_ids: []
 nights:
-- date: '2026-12-29'
+- date: '2026-12-30'
+  note: 'Variante Silvester Monterey: Nacht in Big Sur. Stand 22.12.: Pfeiffer Big Sur SP hat Main Camp frei (ohne Strom, heiße Duschen, bis 32 ft, online buchbar). Fernwood (30 A, Wasser, Duschen, bis 30 ft, 70–145 USD), Riverside (bis 25 ft, grenzwertig) und Big Sur Campground (bis 40 ft, Anschlüsse offen) sind privat und nur per Telefon sicher zu klären. Plaskett Creek hatte 4 Plätze frei, Kirk Creek 1 Platz (ohne Strom, Wasser, Duschen). Highway 1 hat Einbahnregelung mit Ampel, Wartezeiten bis ca. 10 min.'
   options:
+  - bs-pfeiffer-big-sur-cg
+  - bs-fernwood
+  - bs-big-sur-campground
+  - bs-riverside-campground
+  - bs-plaskett-creek-cg
+  - bs-kirk-creek-cg
+- date: '2026-12-31'
+  note: 'Variante Silvester Big Sur: Pfeiffer Big Sur SP hat Stand 22.12. wieder Plätze im Main Camp (Sites 131–188), ohne Strom, mit heißen Duschen, online buchbar. Die frühere Meldung „ausgebucht“ gilt nicht mehr. Nur telefonisch klären lassen sich Fernwood (+1 831-667-2422, 30 A und Wasser), Big Sur Campground (+1 831-667-2322) und Riverside (+1 831-667-2414, nur bis 25 ft). Kirk Creek hat 1 Platz (004, ohne alles), Plaskett Creek nichts reservierbar, 2 Plätze FCFS. Wer Strom und warme Dusche will: Fernwood anrufen, Pfeiffer als Online-Absicherung buchen und Fernwood bei Zusage stornieren (Stornofristen beachten).'
+  options:
+  - bs-pfeiffer-big-sur-cg
+  - bs-fernwood
+  - bs-big-sur-campground
+  - bs-riverside-campground
   - bs-kirk-creek-cg
   - bs-plaskett-creek-cg
-  - bs-pfeiffer-big-sur-cg
-  - bs-big-sur-campground
-  - bs-riverside-campground
-  note: Kirk Creek und Plaskett (USFS) sind wegen des Plaskett Fire unklar, Pfeiffer ist verfügbar solange Plätze offen sind. Kein legales kostenloses Wildcamping an der Küste, Forest Order verbietet es.
-- date: '2026-12-30'
-  options:
-  - bs-pfeiffer-big-sur-cg
-  - bs-big-sur-campground
-  - bs-riverside-campground
-  - bs-fernwood
-  - mty-marina-dunes-rv
-  - mty-laguna-seca
-  note: Pfeiffer zuerst. Als Rückfall Monterey-Seite. Kein DoD-Platz nutzen.
 - date: '2026-12-31'
+  note: 'Variante Silvester Monterey: alle Plätze sind privat und nur per Formular oder Telefon prüfbar, Stand 22.12. keine Verfügbarkeit abrufbar. Carmel River RV (Vollanschluss, Duschen, +1 831-624-9329), Moss Landing KOA (46 Vollanschluss-Plätze, Sektempfang am 31.12. bei Sonnenuntergang, +1 831-633-6800, ca. 95–100 USD), Marina Dunes (ab ca. 135 USD, +1 831-384-6914) und Laguna Seca (+1 831-242-8200) anrufen. Veterans Park Monterey ist nur FCFS und für das C25 zu kurz ausgelegt (21 ft), nur Reserve.'
   options:
+  - mty-carmel-river-rv
   - mty-moss-landing-koa
   - mty-marina-dunes-rv
-  - mty-carmel-river-rv
-  - bs-kirk-creek-cg
-  - bs-riverside-campground
   - mty-laguna-seca
-  note: Pfeiffer am 31.12. ausgebucht. Monterey-Seite für First Night oder KOA-Silvester. Veterans Park und Monterey Pines fallen aus.
+  - mty-veterans-park-cg
 - date: '2027-01-01'
+  note: 'Stand 22.12. (ReserveCalifornia, 26 ft): Half Moon Bay SB (Francis Beach) ist frei, mit Strom an über der Hälfte der Plätze, heißen Münzduschen, Dump 10 USD, ca. 50 USD. Zu Newark ca. 1–1,25 h am 2.1. Sunset SB und New Brighton sind am 1.1. voll, Manresa ebenso. SF RV Resort Pacifica (Vollanschluss, bis 45 ft, ab ca. 97 USD) und Costanoa (Strom, Wasser, Abwasser, bis 45 ft) sind privat und nur per Telefon oder Formular zu klären. Chabot ist bis März zu. Silvesterpreise können bis Neujahr gelten.'
   options:
-  - sc-sf-rv-resort-pacifica
   - sc-half-moon-bay-sb
-  - sc-new-brighton-sb
-  - sc-anthony-chabot
-  - sc-coyote-valley-rv
+  - sc-sf-rv-resort-pacifica
   - sc-costanoa-rv
-  note: Nahe an Newark (Rückgabe 2.1. bis 16:00). Hwy-1-Kette über Pacifica lässt morgens Zeit. Chabot nur Teilbetrieb.
+  - sc-candlestick-rv
 day_ideas:
 - date: '2026-12-30'
-  title: San Simeon, Big Sur
+  title: San Simeon und Big Sur
   options:
-  - label: 'A: Piedras Blancas und Hwy 1 nach Norden'
-    text: Frühstück in Cambria oder Morro Bay, tanken und einkaufen. 10:30 Piedras Blancas (See-Elefanten, 30 bis 60 min). Danach Hwy 1 mit Ampelstellen bei Fernwood, bis Pfeiffer etwa 2,5 h mit Wohnmobil. Spätestens 15:30 ankommen, Sonnenuntergang rund 16:55.
+  - label: 'A: Piedras Blancas und Highway 1 nach Norden (Variante Monterey)'
     place_ids:
     - bs-piedras-blancas
     - bs-pfeiffer-big-sur-cg
+    - bs-fernwood
     - bs-kirk-creek-cg
-  - label: 'B: Hwy 1 gesperrt'
-    text: Cambria, Hwy 46 nach Paso Robles, US-101 nach Salinas, Hwy 68 oder Hwy 1 nach Monterey (3,5 bis 4 h). Nacht bei Marina Dunes oder Laguna Seca.
+    text: Frühstück in Cambria oder Morro Bay, tanken und einkaufen. 10:30 Piedras Blancas (See-Elefanten, 30–60 min). Danach Hwy 1 mit Ampelstellen, bis Pfeiffer etwa 2,5 h mit Wohnmobil. Spätestens 15:30 ankommen, Sonnenuntergang ca. 16:55. Am 30. und 31.12. können Notfallarbeiten tagsüber Wartezeiten bringen.
+  - label: 'B: Ruhiger Tag an der Küste (Variante Silvester Big Sur)'
+    place_ids:
+    - bs-essen-monterey
+    - bs-hwy1-ausweich-101
+    text: Bei Variante Silvester Big Sur schlaft ihr am 30.12. in Morro Bay oder Cambria (Region Central Coast). Den Tag für Wäsche, Einkauf und Tanken nutzen, am 31.12. früh nach Big Sur.
+  - label: 'C: Hwy 1 gesperrt'
     place_ids:
     - bs-hwy1-ausweich-101
     - mty-marina-dunes-rv
     - mty-laguna-seca
+    text: Cambria, Hwy 46 nach Paso Robles, US-101 nach Salinas, Hwy 68 oder Hwy 1 nach Monterey (3,5–4 h). Nacht bei Marina Dunes oder Laguna Seca.
 - date: '2026-12-31'
   title: 'Silvester: Big Sur oder Monterey'
   options:
-  - label: 'A: Big Sur ruhig'
-    text: Nur wenn ein Platz frei wird (Pfeiffer ausgebucht). Vormittag River Path und Buzzard's Roost, Abendessen Nepenthe oder Deetjen's (S). Feuerwerk verboten, Sterne bei klarem Himmel.
+  - label: 'A: Big Sur ruhig (Pfeiffer, Fernwood)'
     place_ids:
     - bs-river-path-boardwalk
     - bs-buzzards-roost
     - bs-silvester-sterne
     - bs-nepenthe
     - bs-deetjens
-  - label: 'B: Monterey mit First Night'
-    text: Morgens Bixby Bridge und Garrapata, Point Lobos (Parken am Hwy 1), nachmittags Monterey. First Night ab etwa 15 Uhr, Nacht auf KOA Moss Landing oder Marina Dunes.
+    - bs-pfeiffer-big-sur-cg
+    text: Anreise ab Morro Bay oder Cambria bis 15:30. Vormittags oder nachmittags River Path und Buzzard's Roost, Abendessen Nepenthe oder Deetjen's (Zeiten am 31.12. anrufen, S), Sterne bei klarem Himmel. Feuerwerk ist verboten. Ein Pfeiffer-Platz ist am 22.12. wieder buchbar.
+  - label: 'B: Monterey mit First Night (Variante Monterey)'
     place_ids:
     - bs-bixby-bridge
     - bs-point-lobos
     - bs-garrapata-soberanes
     - mty-first-night-monterey
     - mty-moss-landing-koa
+    - mty-carmel-river-rv
+    - bs-essen-monterey
+    text: Morgens Bixby Bridge und Garrapata, Point Lobos (Parken am Hwy 1, ca. 2 h, S). Nachmittags Monterey. First Night ab etwa 15 Uhr, Nacht in Carmel River, KOA Moss Landing oder Marina Dunes (anrufen). Costco Sand City hat nur 10–18 Uhr offen.
   - label: 'C: Regen'
-    text: Monterey Bay Aquarium (65 USD p. P.), Elkhorn Slough Safari im überdachten Boot.
     place_ids:
     - mty-aquarium
     - mty-elkhorn-safari
+    text: Monterey Bay Aquarium (65 USD p. P., S) oder Elkhorn Slough Safari im überdachten Boot.
 - date: '2027-01-01'
   title: 'Neujahr: Küste nach Norden'
   options:
-  - label: 'A: Elkhorn Slough, Santa Cruz, Pacifica'
-    text: Morgens Kajak oder Safari in Moss Landing, mittags Santa Cruz, Henry Cowell, dann Hwy 1 über Davenport nach Pacifica (Nacht am SF RV Resort).
+  - label: 'A: Elkhorn Slough, Santa Cruz, Half Moon Bay'
     place_ids:
     - mty-elkhorn-kajak
     - mty-elkhorn-safari
     - sc-henry-cowell
     - sc-hwy1-davenport-pescadero
-    - sc-sf-rv-resort-pacifica
+    - sc-half-moon-bay-sb
+    - sc-essen-newark
+    text: Morgens Kajak oder Safari in Moss Landing, mittags Santa Cruz (Costco zu, In-N-Out meist offen), dann Hwy 1 über Davenport nach Half Moon Bay SB (frei, mit Strom). Zur Station Newark am 2.1. ca. 1–1,25 h.
   - label: 'B: Whale-Watching und Monterey'
-    text: Whale-Watching 3 bis 4 h ab Wharf, danach nach Santa Cruz oder Half Moon Bay. Nacht in Half Moon Bay SB oder New Brighton.
     place_ids:
     - mty-whale-watching
     - sc-half-moon-bay-sb
-    - sc-new-brighton-sb
+    - sc-sf-rv-resort-pacifica
+    text: Whale-Watching 3–4 h ab Wharf (vorher Termin am 1.1. prüfen, S), danach nach Pacifica oder Half Moon Bay, rund 2,5 h.
   - label: 'C: Año Nuevo'
-    text: Geführte See-Elefanten-Tour, nur mit vorheriger Reservierung (S), Nacht Costanoa oder Pacifica.
     place_ids:
     - sc-ano-nuevo
     - sc-costanoa-rv
+    - sc-half-moon-bay-sb
+    text: Geführte See-Elefanten-Tour, nur mit vorheriger Reservierung (S), Nacht Costanoa oder Half Moon Bay SB.
 - date: '2027-01-02'
   title: Rückgabe Newark
   options:
   - label: 'A: Direkt'
-    text: Von Pacifica etwa 1 h nach Newark, Rückgabe bis 16:00. Tanken und Tanks leeren vorher.
     place_ids:
     - sc-return-newark
     - sc-sf-rv-resort-pacifica
+    - sc-essen-newark
+    text: Von Pacifica oder Half Moon Bay etwa 1–1,25 h nach Newark, Rückgabe Samstag 9–16 Uhr. Vorher tanken und Tanks leeren. Costco Newark liegt in der Nähe (Foodcourt, Samstag offen).
 jokers:
 - id: joker-big-sur-pausentag
   title: Pausentag Big Sur
   swap: Zwei Nächte in Big Sur statt einer Nacht plus Monterey.
-  text: 'Variante 1: zwei Nächte Pfeiffer oder Kirk Creek (30.12. und 31.12.), zweite Nacht frei nur wenn Platz. Variante 2: eine Nacht Big Sur, dann Monterey mit First Night. Pfeiffer ist am 31.12. ausgebucht, daher ist die Pausentag-Variante nur mit Kirk Creek, Riverside oder Big Sur Campground realistisch. Bei Hwy-1-Sperrung Variante 2 mit Marina Dunes.'
+  text: 'Variante 1: zwei Nächte Big Sur (30.12. und 31.12.), Pfeiffer ist Stand 22.12. wieder buchbar. Variante 2: eine Nacht Big Sur, dann Monterey mit First Night. Bei Hwy-1-Sperrung Variante 2 mit Marina Dunes.'
   steps:
   - date: '2026-12-30'
     text: Ankunft Big Sur, River Path.
@@ -1563,20 +1658,26 @@ drives:
   km: 95
   note: Hwy 17 kurvig, Wohnmobil langsam.
 warnings:
-- text: Highway 1 war 18.–20.11. wegen Murgängen gesperrt, seit 20.11. wieder offen, einspurig mit Ampel bei Fernwood (PM 47.5). Weitere Sperrungen bei Regen möglich.
-  source: https://qncnews.com/2026/12/01/highway-1-reopens-through-big-sur-as-crews-clear-storm-debris-and-keep-one-way-traffic-control-at-fernwood/
-  date_checked: '2026-12-07'
-- text: Full-Closure Torre Canyon 9. und 10.12. (8–12, 13–17 Uhr), vor eurer Reise. Rocky Creek einspurig bis 26.2.2027.
-  source: https://esterobaynews.com/news/hwy-1-closed-and-reopened-after-latest-storm/
-  date_checked: '2026-12-07'
+- text: 'Pfeiffer Big Sur SP: Die Parkseite (22.12.) führt den Campingplatz als offen. ReserveCalifornia zeigt für 28.12. bis 1.1. freie Plätze im Main Camp (26 ft). Die frühere Meldung, 31.12. sei ausgebucht, ist überholt. Gesperrte Trails: Pfeiffer Falls und weitere.'
+  source: https://www.parks.ca.gov/?page_id=570
+  date_checked: '2026-12-22'
+- text: 'Highway 1 Big Sur: Die Novembersperrung (Murgänge, Fernwood bis Regent''s Vista) steht in den Caltrans-Daten vom 22.12. nicht mehr als Vollsperrung. Einbahnregelung mit Ampel bei Big Sur (Hangrutsch/Brücke) bis 8.1.2027, Brückenarbeiten Carmel (PM 60) bis 26.2.2027, Notfallarbeiten mit Einbahn am 28. und 29.12. tagsüber, Hangrutsch Carmel Highlands bis 31.12. Regen kann wieder zur Sperrung führen. Letzte Sperrungsmeldung im Netz: 19.11. (Murgänge), 17.12. Vollsperrung nachts bei Point Sur.'
+  source: https://quickmap.dot.ca.gov
+  date_checked: '2026-12-22'
+- text: 'Verfügbarkeit Stand 22.12. (26 ft): Pfeiffer Main Camp frei 28.12. bis 1.1. Kirk Creek 1 Platz am 31.12. (004, ohne Anschlüsse). Plaskett Creek 31.12. und 1.1. nichts reservierbar. Limekiln, Molera: nichts frei. Privatplätze Big Sur und Monterey: online nicht abrufbar (Verifizierung oder Formular), telefonisch klären.'
+  source: https://www.recreation.gov/camping/campgrounds/233116
+  date_checked: '2026-12-22'
+- text: 'Marina Dunes RV: Die Domain marinadunesrv.com ist gekapert (Glücksspielseite). Nur rvonthego.com/california/marina-dunes oder Telefon +1 831-384-6914 benutzen.'
+  source: https://rvonthego.com/california/marina-dunes
+  date_checked: '2026-12-22'
+- text: Half Moon Bay SB frei 28.12. bis 1.1., Sunset SB ab 31.12. voll, New Brighton ab 30.12. voll, Manresa voll (ReserveCalifornia, 26 ft). Anthony Chabot ist bis März zu.
+  source: https://www.parks.ca.gov/?page_id=531
+  date_checked: '2026-12-22'
 - text: Forest Order 05-07-51-26-12 sperrt das Timber- und Plaskett-Brandgebiet, Monterey Ranger District bis 31.1.2027.
   source: https://www.fs.usda.gov/r05/lospadres/alerts
   date_checked: '2026-12-07'
 - text: 'Julia Pfeiffer Burns: Park ab 14.12. wegen Brückenarbeiten zu, McWay Falls und Partington Cove vermutlich unzugänglich.'
   source: https://www.parks.ca.gov/?page_id=578
-  date_checked: '2026-12-07'
-- text: 'Pfeiffer Big Sur ist für 31.12. ausgebucht. Gesperrte Trails: Pfeiffer Falls, Valley View, Oak Grove, Mt. Manuel, River Gorge, Pine Ridge.'
-  source: https://www.parks.ca.gov/?page_id=570
   date_checked: '2026-12-07'
 - text: Limekiln nur bis 24 ft, Molera Trail Camp zu bis 1.5.2027, Seacliff Camping zu, Manresa nur Zelt, Big Basin ohne Wohnmobil.
   source: https://parks.ca.gov/?page_id=577

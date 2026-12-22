@@ -37,7 +37,7 @@ _shared:
     date: "2026-12-25"
     title: "Weihnachten: Grand Canyon nach Joshua Tree"
     text: |
-      Ein langer Fahrtag. Ca. 624 km über Williams, die I-40 bis Needles, US-95 und SR-62 nach Twentynine Palms, nur Asphalt. Der Routenrechner sagt 7,5 h mit dem Auto, mit dem Wohnmobil sind es 8,5–9 h, mit Pausen eher 9,5 h. Darum schon um 7:15 Uhr Arizona-Zeit los (Sonnenaufgang 7:37), in Kalifornien ist es eine Stunde früher. Sonnenuntergang in Joshua Tree 16:40 Uhr.
+      Ein langer Fahrtag. Ca. 624 km über Williams, die I-40 bis Needles, US-95 und SR-62 nach Twentynine Palms, nur Asphalt. Der Routenrechner sagt ca. 8 h mit dem Auto, mit dem Wohnmobil sind es 9–9,5 h reine Fahrzeit, mit Pausen gut 10 h. Das ist mehr als die 7–7,5 h, mit denen ihr entschieden habt. Darum um 7:00 Uhr Arizona-Zeit los (hell ab 7:06), in Kalifornien ist es eine Stunde früher. Sonnenuntergang in Joshua Tree 16:40 Uhr: Das letzte Stück fahrt ihr vermutlich in der Dämmerung.
       Erster Halt nach ca. 1 h: Love's in Williams (24 h), dort Propan und Benzin. In Kingman volltanken, in Needles oder Vidal Junction nachtanken. Zwischen Vidal Junction und Twentynine Palms gibt es auf ca. 140 km keine sichere Tankstelle. Ob die Tankstellen an Weihnachten offen haben, ist nicht bestätigt: Proviant für den ganzen Tag mitnehmen.
       Faustregel: Seid ihr um 12 Uhr kalifornischer Zeit noch nicht aus Needles raus, schlaft in Needles (Strom und Duschen).
     places: [gc-propane-williams, moj-kingman-tanken, moj-tanken-25-12]
@@ -91,7 +91,7 @@ variants:
     name: "Silvester Big Sur"
     summary: |
       Bis 27.12. gleich: Grand Canyon bis Heiligabend, Joshua Tree, Chino, ein kurzer Morgen in LA. Danach in ruhigen Etappen die Küste hinauf: Santa Barbara, Pismo, Morro Bay, Cambria mit den See-Elefanten, Silvester unter Sternen in Big Sur, Neujahr über Point Lobos nach Pacifica.
-      Hängt an einem Platz in Big Sur für Silvester. Wenn keiner frei ist: Variante Silvester Monterey.
+      Pfeiffer Big Sur war am 22.12. für Silvester online frei (ohne Strom). Mit Strom und Dusche nur Fernwood, telefonisch.
     days:
       - *d22
       - *d23
@@ -106,7 +106,7 @@ variants:
           Montag. Santa Barbara mit Mission und Funk Zone (Wohnmobil auf den Garden Street Lot, Stearns Wharf nur bis 20 ft). Fotostopp an der Gaviota-Küste, nachmittags Pismo Pier und Monarch Butterfly Grove. Nacht in Pismo oder Oceano.
         places: [cc-santa-barbara-stadt, cc-gaviota-kueste, cc-pismo-pier, cc-pismo-monarch-grove, cc-solvang-lompoc]
         night: "Pismo oder Oceano"
-        night_options: [cc-oceano-cg, cc-pismo-north-beach, cc-pismo-coast-village]
+        night_options: [cc-pismo-coast-village, cc-pismo-north-beach, cc-oceano-cg, cc-carpinteria-sb]
         route: [cc-carpinteria-sb, cc-santa-barbara-stadt, cc-gaviota-kueste, cc-pismo-pier]
       - &b1229
         date: "2026-12-29"
@@ -115,7 +115,7 @@ variants:
           Ein Tag ohne lange Fahrt. Vormittags Kajak zu den Seeottern in der Morro Bay oder der Bluff Trail in Montaña de Oro mit Aufstieg zum Valencia Peak. Abends Morro Rock im letzten Licht.
         places: [cc-morro-kajak, cc-montana-de-oro-trails, cc-spooners-cove, cc-morro-rock]
         night: "Morro Bay"
-        night_options: [cc-morro-bay-sp, cc-morro-strand-sb, cc-islay-creek, cc-morro-dunes-rv]
+        night_options: [cc-morro-bay-sp, cc-morro-dunes-rv, cc-morro-strand-sb, cc-pismo-coast-village]
         route: [cc-pismo-pier, cc-montana-de-oro-trails, cc-morro-bay-sp]
       - date: "2026-12-30"
         title: "Cambria, See-Elefanten, Moonstone Beach"
@@ -123,24 +123,24 @@ variants:
           Kurze Etappe nach Norden. Piedras Blancas mit den See-Elefanten und ihren Jungen, Moonstone Beach, bei Regen Hearst Castle. In Cambria tanken und für Silvester einkaufen. Nacht bei Cambria, damit es morgen nach Big Sur nur noch ein Stück ist.
         places: [cc-piedras-blancas, cc-moonstone-beach, cc-hearst-castle, cc-cambria-tanken]
         night: "Cambria"
-        night_options: [cc-washburn, cc-san-simeon-creek]
-        route: [cc-morro-bay-sp, cc-piedras-blancas, cc-washburn]
+        night_options: [cc-san-simeon-creek, cc-washburn, cc-morro-bay-sp, cc-morro-dunes-rv]
+        route: [cc-morro-bay-sp, cc-piedras-blancas, cc-san-simeon-creek]
       - date: "2026-12-31"
         title: "Big Sur, Silvester unter Sternen"
         text: |
-          Highway 1 nach Norden bei Tag (vorher Caltrans QuickMap prüfen): McWay Falls, Partington Cove, Nepenthe. Silvester ruhig unter Sternen. Die Nacht in Big Sur ist noch nicht sicher: Die privaten Plätze gehen nur telefonisch. Ohne festen Platz bleibt ihr eine zweite Nacht in Cambria und fahrt Big Sur am 1.1. komplett bei Tag.
+          Highway 1 nach Norden bei Tag (vorher Caltrans QuickMap prüfen): McWay Falls, Partington Cove, Nepenthe. Silvester ruhig unter Sternen. Pfeiffer Big Sur war am 22.12. für Silvester online frei (ohne Strom, Münzduschen, bis 32 ft): sofort buchen als Absicherung. Strom und warme Duschen hat Fernwood (30 A, nur telefonisch, 831-667-2422). Highway 1 hatte am 22.12. keine Vollsperrung, aber Ampelbaustellen, bei Regen kann er zugehen.
         places: [bs-mcway-falls, bs-partington-cove, bs-nepenthe, bs-bixby-bridge, bs-silvester-sterne, bs-hwy1-ausweich-101]
-        night: "Big Sur (noch offen)"
-        night_options: [bs-riverside-campground, bs-big-sur-campground, bs-fernwood, bs-pfeiffer-big-sur-cg, bs-kirk-creek-cg, cc-washburn, cc-san-simeon-creek]
-        route: [cc-washburn, bs-mcway-falls, bs-riverside-campground]
+        night: "Big Sur (noch nicht gebucht)"
+        night_options: [bs-pfeiffer-big-sur-cg, bs-fernwood, bs-big-sur-campground, bs-riverside-campground, bs-kirk-creek-cg, cc-san-simeon-creek, cc-morro-dunes-rv]
+        route: [cc-san-simeon-creek, bs-mcway-falls, bs-pfeiffer-big-sur-cg]
       - date: "2027-01-01"
         title: "Neujahr: Big Sur langsam, dann nach Norden"
         text: |
           Pfeiffer River Path mit Redwood-Boardwalk oder Buzzard's Roost, dann Bixby Bridge und Point Lobos (Wohnmobil am Highway 1 parken, über 21 ft nicht in den Park). Bis Pacifica noch ca. 2,5–3 h, also spätestens um 13:30 Uhr in Carmel los. Abends packen, putzen, Tanks leeren.
         places: [bs-river-path-boardwalk, bs-buzzards-roost, bs-bixby-bridge, bs-point-lobos, bs-garrapata-soberanes, sc-hwy1-davenport-pescadero]
         night: "Pacifica oder Half Moon Bay"
-        night_options: [sf-pacifica-rv, sc-half-moon-bay-sb, sf-candlestick-rv, sc-costanoa-rv]
-        route: [bs-riverside-campground, bs-bixby-bridge, bs-point-lobos, sf-pacifica-rv]
+        night_options: [sc-half-moon-bay-sb, sf-pacifica-rv, sc-costanoa-rv, sf-candlestick-rv]
+        route: [bs-pfeiffer-big-sur-cg, bs-bixby-bridge, bs-point-lobos, sf-pacifica-rv]
       - *d02
       - *d03
       - *d04
@@ -149,7 +149,7 @@ variants:
     name: "Silvester Monterey"
     summary: |
       Bis 29.12. wie Silvester Big Sur. Am 30.12. schon nach Big Sur, an Silvester über Point Lobos nach Monterey und Carmel (First Night Monterey in der Innenstadt), Neujahr an der Monterey Bay mit Kajak, Aquarium oder Whale-Watching, dann Pacifica.
-      Leichter zu buchen als Big Sur an Silvester.
+      Die Plätze in Monterey und Carmel sind nur telefonisch oder per Formular zu prüfen.
     days:
       - *d22
       - *d23
@@ -165,7 +165,7 @@ variants:
           See-Elefanten in Piedras Blancas, Moonstone Beach, dann Highway 1 nach Big Sur bei Tag. McWay Falls und Partington Cove auf dem Weg. Nacht in Big Sur.
         places: [cc-piedras-blancas, cc-moonstone-beach, bs-mcway-falls, bs-partington-cove, bs-river-path-boardwalk]
         night: "Big Sur"
-        night_options: [bs-pfeiffer-big-sur-cg, bs-riverside-campground, bs-big-sur-campground, bs-fernwood, bs-kirk-creek-cg]
+        night_options: [bs-pfeiffer-big-sur-cg, bs-fernwood, bs-big-sur-campground, bs-riverside-campground, bs-plaskett-creek-cg, bs-kirk-creek-cg]
         route: [cc-morro-bay-sp, cc-piedras-blancas, bs-pfeiffer-big-sur-cg]
       - date: "2026-12-31"
         title: "Big Sur am Morgen, Silvester in Monterey"
@@ -173,7 +173,7 @@ variants:
           Buzzard's Roost oder River Path, Bixby Bridge, Point Lobos, Carmel. Abends First Night Monterey in der Innenstadt. Nacht in Carmel oder an der Monterey Bay.
         places: [bs-buzzards-roost, bs-bixby-bridge, bs-point-lobos, bs-garrapata-soberanes, mty-first-night-monterey, mty-aquarium]
         night: "Monterey oder Carmel"
-        night_options: [mty-carmel-river-rv, mty-marina-dunes-rv, mty-moss-landing-koa, mty-laguna-seca, sc-koa-watsonville]
+        night_options: [mty-carmel-river-rv, mty-moss-landing-koa, mty-marina-dunes-rv, mty-laguna-seca, mty-veterans-park-cg]
         route: [bs-pfeiffer-big-sur-cg, bs-bixby-bridge, bs-point-lobos, mty-carmel-river-rv]
       - date: "2027-01-01"
         title: "Neujahr an der Monterey Bay, dann Pacifica"
@@ -181,7 +181,7 @@ variants:
           Kajak in der Elkhorn Slough oder Whale-Watching ab Monterey, das Aquarium hat an Neujahr meist offen (prüfen). Nachmittags Highway 1 über Santa Cruz und Davenport nach Pacifica. Abends packen, putzen, Tanks leeren.
         places: [mty-elkhorn-kajak, mty-whale-watching, mty-aquarium, sc-henry-cowell, sc-hwy1-davenport-pescadero]
         night: "Pacifica oder Half Moon Bay"
-        night_options: [sf-pacifica-rv, sc-half-moon-bay-sb, sf-candlestick-rv, sc-costanoa-rv]
+        night_options: [sc-half-moon-bay-sb, sf-pacifica-rv, sc-costanoa-rv, sf-candlestick-rv]
         route: [mty-carmel-river-rv, mty-elkhorn-kajak, sf-pacifica-rv]
       - *d02
       - *d03
@@ -224,9 +224,9 @@ booking_priority:
     place_id: la-prado-regional-park
     status: offen
   - title: "Big Sur an Silvester"
-    short: "Private Plätze bis 23.12. anrufen: Riverside, Big Sur Campground, Fernwood."
-    text: "Nur für die Variante Silvester Big Sur. Nach Plätzen für 25 ft fragen. Ohne festen Platz: Variante Silvester Monterey oder eine zweite Nacht in Cambria."
-    place_id: bs-riverside-campground
+    short: "Pfeiffer Big Sur war am 22.12. online frei: jetzt buchen. Für Strom Fernwood anrufen."
+    text: "Pfeiffer Big Sur State Park (ReserveCalifornia): Main Camp für 28.12.–1.1. frei, bis 32 ft, ohne Strom, Münzduschen. Als Absicherung sofort buchen. Strom und warme Duschen: Fernwood (831-667-2422, 30 A, bis 30 ft, 70–145 USD), sonst Big Sur Campground (831-667-2322) oder Riverside (831-667-2414, nur bis 25 ft). Diese drei nur telefonisch. Kirk Creek hatte am 31.12. nur einen Platz, ohne Wasser und Strom."
+    place_id: bs-pfeiffer-big-sur-cg
     status: offen
   - title: "Nacht So 27.12. nach LA"
     short: "Carpinteria: am 22.12. nur noch Santa Rosa frei (Strom, Duschen). Sonst Point Mugu ohne Strom."
@@ -234,14 +234,14 @@ booking_priority:
     place_id: cc-carpinteria-sb
     status: offen
   - title: "Küste 28.–31.12."
-    short: "Je Nacht einen Platz buchen, Optionen stehen bei den Tagen."
-    text: "Pismo/Oceano (28.12.), Morro Bay (29.12.), Cambria oder Big Sur (30.12.), Big Sur oder Monterey (31.12.). Die aktuelle Verfügbarkeit steht bei jedem Platz."
-    place_id: cc-oceano-cg
+    short: "Am 22.12. frei: Morro Bay SP (29.12.), San Simeon Creek (30.12.). Pismo mit Strom nur telefonisch."
+    text: "28.12. Pismo: North Beach frei (ohne Strom), Pismo Coast Village mit Anschlüssen nur telefonisch. 29.12. Morro Bay State Park frei bis 1.1. 30.12. Cambria: San Simeon Creek frei, Washburn nur noch am 30.12. In der Variante Silvester Monterey am 30.12. Pfeiffer Big Sur. Die Verfügbarkeit steht bei jedem Platz."
+    place_id: cc-morro-bay-sp
     status: offen
   - title: "Pacifica für Fr 1.1."
-    short: "San Francisco RV Resort oder Half Moon Bay."
-    text: "San Francisco RV Resort in Pacifica telefonisch oder über Thousand Trails. Sonst Half Moon Bay State Beach."
-    place_id: sf-pacifica-rv
+    short: "Half Moon Bay State Beach war am 22.12. frei (Strom, Münzduschen, ca. 50 USD)."
+    text: "Half Moon Bay State Beach über ReserveCalifornia, gut die Hälfte der Plätze mit Strom. San Francisco RV Resort in Pacifica nur telefonisch, ab ca. 97 USD."
+    place_id: sc-half-moon-bay-sb
     status: offen
   - title: "Hotel San Francisco 2.–4.1."
     short: "Zwei Nächte für 3 Personen."
@@ -249,13 +249,13 @@ booking_priority:
     place_id: sf-area-embarcadero
     status: offen
   - title: "Alcatraz So 3.1."
-    short: "Day Tour für 3 Personen, nicht gebucht."
-    text: "Day Tour laut Vorrecherche ab 47,95 USD pro Person, kostenlos stornierbar bis 72 h vorher. Freie Zeiten auf der offiziellen Seite prüfen (Alcatraz City Cruises)."
+    short: "Day Tour für 3 Personen, nicht gebucht. Bis ca. 31.12. kostenlos stornierbar, also jetzt buchen."
+    text: "Day Tour laut Vorrecherche 47,95 USD pro Person (ca. 144 USD für 3). Erstattung bis 72 h vor Abfahrt. Freie Zeiten nur auf der offiziellen Seite (Alcatraz City Cruises). Geschlossen ist nur am 25.12. und 1.1."
     place_id: sf-alcatraz
     status: offen
   - title: "Muir Woods"
-    short: "Reservierung für Parken oder Shuttle nötig."
-    text: "Ohne Reservierung kein Zugang mit dem Auto. Details beim Ort."
+    short: "Nur wenn ihr hinwollt: Parken nur mit Reservierung, kein Shuttle im Winter."
+    text: "Jedes Fahrzeug braucht eine Parkreservierung (gomuirwoods.com). Das C25 zählt als Large (22–35 ft): 45 USD, 1 h 45 min. Slots kommen um 9:00 Uhr Pazifik, die Hälfte 90 Tage vorher, die andere Hälfte 3 Tage vorher (für den 1.1. also am 29.12. um 9 Uhr). Ab SF ohne Auto am 3.1. gibt es keinen offiziellen Uber-Halt, realistisch ist eine Tour. Eintritt 15 USD p. P."
     place_id: sf-muir-woods
     status: offen
   - title: "Uhrzeit Rückflug Mo 4.1."
