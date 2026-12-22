@@ -1,33 +1,41 @@
-# Kalender-Rahmen: feste Punkte, Standard-Basisort (für Sonne/Mond/Zeitzone und die „Heute“-Ansicht).
-# Die Basis ist nur der wahrscheinlichste Ort laut Variante „Klassik“, kein fester Plan.
-stand: "2026-12-07"
-group: {persons_until_2712: 5, persons_from_2712: 4}
-rv: {model: "Class C, C25", vendor: "vermutlich Cruise America (über bestCAMPER), bitte in der Buchung prüfen", length_ft: 25, pickup: "2026-12-18", pickup_station: gen-rental-henderson, return: "2027-01-02", return_station: gen-rental-newark, return_note: "Samstag, Station 9–16 Uhr offen (Winterzeiten laut Website)"}
+# Kalender-Rahmen: feste Punkte, Basisort je Tag (für Sonne/Mond/Zeitzone und die „Heute“-Ansicht).
+# Vergangene Tage blendet die App aus und zeigt nur ihren recap im „Rückblick“.
+stand: "2026-12-22"
+group: {persons_until_2712: 5, persons_from_2712: 3}
+rv: {model: "Class C, C25", vendor: "Cruise America (über bestCAMPER)", length_ft: 25, pickup: "2026-12-18", pickup_station: gen-rental-henderson, return: "2027-01-02", return_station: gen-rental-newark, return_note: "Cruise America San Francisco = Station Newark, CA. Samstag 9–16 Uhr"}
 fixed:
   - {date: "2026-12-16", text: "Ankunft Las Vegas, Hotel"}
-  - {date: "2026-12-18", text: "Wohnmobil-Übernahme, vermutlich Cruise America Henderson (Station ab 8:30 Uhr)"}
-  - {date: "2026-12-27", text: "Abflug einer Person ab LAX am Nachmittag (bis ca. 13–14 Uhr am Flughafen)"}
-  - {date: "2027-01-02", text: "Wohnmobil-Rückgabe, vermutlich Cruise America Newark, Sa bis 16 Uhr. Danach Hotel San Francisco"}
-  - {date: "2027-01-04", text: "Rückflug ab SFO"}
+  - {date: "2026-12-18", text: "Wohnmobil-Übernahme Cruise America Henderson, 13:45 Uhr"}
+  - {date: "2026-12-27", text: "06:00 Uhr: eine Person an der Union Station Los Angeles absetzen"}
+  - {date: "2026-12-27", text: "07:00 Uhr: zweite Person am Flughafen LAX absetzen. Danach seid ihr zu dritt"}
+  - {date: "2027-01-02", text: "Wohnmobil-Rückgabe Cruise America San Francisco, Station Newark (5623 John Muir Dr), Samstag 9–16 Uhr. Danach Hotel in San Francisco (noch nicht gebucht)"}
+  - {date: "2027-01-04", text: "Rückflug ab SFO (Uhrzeit noch offen)"}
 days:
-  - {date: "2026-12-16", base: lasvegas, tz: America/Los_Angeles, lat: 36.114, lon: -115.173, part: 1, title: "Ankunft in Las Vegas", rv: false}
-  - {date: "2026-12-17", base: lasvegas, tz: America/Los_Angeles, lat: 36.114, lon: -115.173, part: 1, title: "Freier Tag in Las Vegas", rv: false}
-  - {date: "2026-12-18", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Übernahme, dann Richtung Zion", rv: true}
-  - {date: "2026-12-19", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Zion", rv: true}
-  - {date: "2026-12-20", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Zion oder Joker Bryce", rv: true}
-  - {date: "2026-12-21", base: page, tz: America/Phoenix, lat: 36.914, lon: -111.460, part: 1, title: "Kanab und weiter nach Page", rv: true}
-  - {date: "2026-12-22", base: page, tz: America/Phoenix, lat: 36.914, lon: -111.460, part: 1, title: "Page", rv: true}
-  - {date: "2026-12-23", base: grandcanyon, tz: America/Phoenix, lat: 36.057, lon: -112.124, part: 2, title: "Zum Grand Canyon", rv: true}
-  - {date: "2026-12-24", base: grandcanyon, tz: America/Phoenix, lat: 36.057, lon: -112.124, part: 2, title: "Grand Canyon, Heiligabend", rv: true}
-  - {date: "2026-12-25", base: mojave, tz: America/Los_Angeles, lat: 35.047, lon: -115.395, part: 2, title: "Weihnachten: in die Wüste", rv: true}
-  - {date: "2026-12-26", base: joshuatree, tz: America/Los_Angeles, lat: 33.985, lon: -116.017, part: 2, title: "Route 66 und Joshua Tree", rv: true}
-  - {date: "2026-12-27", base: losangeles, tz: America/Los_Angeles, lat: 33.943, lon: -118.408, part: 3, title: "LAX und Los Angeles", rv: true}
-  - {date: "2026-12-28", base: losangeles, tz: America/Los_Angeles, lat: 34.044, lon: -118.940, part: 3, title: "LA oder Malibu-Küste", rv: true}
-  - {date: "2026-12-29", base: centralcoast, tz: America/Los_Angeles, lat: 34.400, lon: -119.700, part: 4, title: "Küste nach Norden", rv: true}
-  - {date: "2026-12-30", base: centralcoast, tz: America/Los_Angeles, lat: 35.366, lon: -120.850, part: 4, title: "Morro Bay und Umgebung", rv: true}
-  - {date: "2026-12-31", base: bigsur, tz: America/Los_Angeles, lat: 36.250, lon: -121.780, part: 4, title: "Big Sur, Silvester", rv: true}
-  - {date: "2027-01-01", base: monterey, tz: America/Los_Angeles, lat: 36.600, lon: -121.890, part: 4, title: "Neujahr: Big Sur oder Monterey", rv: true}
-  - {date: "2027-01-02", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "Rückgabe, San Francisco", rv: false}
+  - {date: "2026-12-16", base: lasvegas, tz: America/Los_Angeles, lat: 36.114, lon: -115.173, part: 1, title: "Ankunft in Las Vegas", rv: false,
+     recap: "Virgin Hotels Las Vegas. Der Pool war laut Rezeption saisonal zu, obwohl ihr deswegen gebucht hattet. Ob es einen Getränkegutschein als Kulanz gibt, ist offen."}
+  - {date: "2026-12-17", base: lasvegas, tz: America/Los_Angeles, lat: 36.114, lon: -115.173, part: 1, title: "Freier Tag in Las Vegas", rv: false,
+     recap: "Strip und Fremont Street statt Valley of Fire und Hoover Dam."}
+  - {date: "2026-12-18", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Übernahme, dann nach Zion", rv: true,
+     recap: "Übernahme um 13:45 Uhr in Henderson. Ankunft am Watchman Campground spätabends, gegen 22:15 Uhr Utah-Zeit."}
+  - {date: "2026-12-19", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Zion", rv: true,
+     recap: "Emerald Pools, Scout Lookout und West Rim Trail. Angels Landing habt ihr gestrichen."}
+  - {date: "2026-12-20", base: zion, tz: America/Denver, lat: 37.199, lon: -112.987, part: 1, title: "Zion: Kolob Canyons", rv: true,
+     recap: "Kolob Canyons. Am Abend entschieden: keine Nacht in Page, keine Antelope-Tour, kein Peek-a-boo, direkt zum Grand Canyon."}
+  - {date: "2026-12-21", base: grandcanyon, tz: America/Phoenix, lat: 35.974, lon: -112.126, part: 2, title: "Toadstools, Horseshoe Bend, Grand Canyon", rv: true,
+     recap: "Südlich um Zion über La Verkin, SR-59 und Kanab, um 9 Uhr an den Toadstool Hoodoos, dann Horseshoe Bend, Cameron und Desert View. Im Grand Canyon Camper Village eingecheckt (gebucht und bezahlt bis 25.12.). Nachmittags Mather Point, Yavapai Point und Trail of Time."}
+  - {date: "2026-12-22", base: grandcanyon, tz: America/Phoenix, lat: 35.974, lon: -112.126, part: 2, title: "Grand Canyon: Desert View Drive", rv: true,
+     recap: "South Kaibab bis Skeleton Point gestrichen: oben Schnee und Eis, ohne Spikes nicht sicher."}
+  - {date: "2026-12-23", base: grandcanyon, tz: America/Phoenix, lat: 35.974, lon: -112.126, part: 2, title: "Grand Canyon: Village, Versorgung, Vollmond", rv: true}
+  - {date: "2026-12-24", base: grandcanyon, tz: America/Phoenix, lat: 35.974, lon: -112.126, part: 2, title: "Heiligabend am Canyon", rv: true}
+  - {date: "2026-12-25", base: joshuatree, tz: America/Los_Angeles, lat: 34.150, lon: -116.280, part: 2, title: "Weihnachten: nach Joshua Tree", rv: true}
+  - {date: "2026-12-26", base: losangeles, tz: America/Los_Angeles, lat: 33.940, lon: -117.650, part: 3, title: "Joshua Tree am Morgen, dann Chino", rv: true}
+  - {date: "2026-12-27", base: losangeles, tz: America/Los_Angeles, lat: 34.056, lon: -118.236, part: 3, title: "Union Station, LAX, Hollywood, dann Richtung Ventura", rv: true}
+  - {date: "2026-12-28", base: centralcoast, tz: America/Los_Angeles, lat: 34.420, lon: -119.700, part: 4, title: "Santa Barbara und Küste", rv: true}
+  - {date: "2026-12-29", base: centralcoast, tz: America/Los_Angeles, lat: 35.250, lon: -120.750, part: 4, title: "Pismo und Morro Bay", rv: true}
+  - {date: "2026-12-30", base: centralcoast, tz: America/Los_Angeles, lat: 35.366, lon: -120.850, part: 4, title: "Morro Bay oder schon Big Sur", rv: true}
+  - {date: "2026-12-31", base: bigsur, tz: America/Los_Angeles, lat: 36.250, lon: -121.780, part: 4, title: "Silvester: Big Sur oder Monterey", rv: true}
+  - {date: "2027-01-01", base: monterey, tz: America/Los_Angeles, lat: 36.600, lon: -121.890, part: 4, title: "Neujahr: nach Norden zur Bay Area", rv: true}
+  - {date: "2027-01-02", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "Rückgabe in Newark, dann San Francisco", rv: false}
   - {date: "2027-01-03", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "San Francisco", rv: false}
   - {date: "2027-01-04", base: sanfrancisco, tz: America/Los_Angeles, lat: 37.775, lon: -122.419, part: 4, title: "Letzter Tag, Rückflug", rv: false}
 parts:

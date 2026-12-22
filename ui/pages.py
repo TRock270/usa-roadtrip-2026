@@ -8,7 +8,7 @@ import streamlit as st
 from streamlit_folium import st_folium
 
 from .cards import esc, md_block, md_inline, place_card, sun_line, warning_html
-from .data import CAMP_TYPE_LABEL, GROUPS, KIND_LABEL, Trip, fmt_date, in_groups, is_costco
+from .data import CAMP_TYPE_LABEL, GROUPS, KIND_LABEL, Trip, fmt_date, in_groups, is_costco, is_dropped
 from .mapview import build_map, nearest
 
 
@@ -38,14 +38,39 @@ def variant_picker(trip: Trip, key: str) -> str | None:
     return val
 
 
+def current_variant(trip: Trip) -> str | None:
+    """Zuletzt gewählte Variante, sonst die erste."""
+    ids = [v["id"] for v in trip.variants.get("variants") or []]
+    cur = st.session_state.get("variant")
+    return cur if cur in ids else (ids[0] if ids else None)
+
+
 def trip_today(trip: Trip) -> str:
-    now = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    dates = [d["date"] for d in trip.days]
-    if now < dates[0]:
-        return dates[0]
-    if now > dates[-1]:
-        return dates[-1]
-    return now
+    """Heutiger Reisetag; zum Testen mit ?heute=YYYY-MM-DD in der Adresse."""
+    try:
+        ov = st.query_params.get("heute")
+    except Exception:  # noqa: BLE001
+        ov = None
+    return trip.today(ov)
+
+
+def open_points_html(trip: Trip, limit: int = 6) -> str:
+    """Kurze Liste der offenen Buchungen und Risiken (aus booking_priority, status offen)."""
+    items = trip.bookings(done=False)[:limit]
+    if not items:
+        return ""
+    lis = "".join(f'<li><b>{esc(u.get("title", ""))}</b> {md_inline(u.get("short") or "")}</li>' for u in items)
+    return (f'<div class="card todo"><p class="eyebrow">Offen</p><ul>{lis}</ul>'
+            f'<p class="meta"><a href="buchen" target="_self">Alles unter Buchen</a></p></div>')
+
+
+def recap_html(trip: Trip, today: str) -> str:
+    out = []
+    for d in trip.past_days(today):
+        r = d.get("recap") or ""
+        out.append(f'<div class="recap"><p class="eyebrow">{fmt_date(d["date"])} • {esc(d.get("title", ""))}</p>'
+                   f'{md_block(r)}</div>')
+    return "".join(out)
 
 
 def costco_hint(trip: Trip) -> str:
@@ -58,14 +83,11 @@ def costco_hint(trip: Trip) -> str:
 
 # --------------------------------------------------------------------------- Heute
 def page_today(trip: Trip):
-    dates = [d["date"] for d in trip.days]
-    today_real = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date()
-    start = dt.date.fromisoformat(dates[0])
+    today = trip_today(trip)
+    dates = [d["date"] for d in trip.upcoming_days(today)]
     html('<p class="eyebrow">USA-Roadtrip Winter 2026/27</p>')
     st.title("Heute")
-    if today_real < start:
-        n = (start - today_real).days
-        html(f'<p class="lede">Noch {n} Tage bis Las Vegas. Wählt einen Tag, um die Optionen zu sehen.</p>')
+    html(open_points_html(trip))
     if st.session_state.get("today_day") not in dates:
         st.session_state["today_day"] = trip_today(trip)
 
@@ -83,7 +105,7 @@ def page_today(trip: Trip):
                   disabled=date == dates[0], key="prev_day")
         st.button("Nächster Tag", icon=":material/chevron_right:", icon_position="right", on_click=_shift,
                   args=(1,), disabled=date == dates[-1], key="next_day")
-    vid = variant_picker(trip, "v_today")
+    vid = variant_picker(trip, "v_today") if trip.variants_differ(date) else current_variant(trip)
     render_day(trip, date, vid, with_map=True)
 
 
@@ -107,7 +129,8 @@ def render_day(trip: Trip, date: str, vid: str | None, with_map: bool = False):
 
     # Programm-Optionen
     ideas = trip.ideas_for(date)
-    vplaces = [trip.by_id[i] for i in (vday or {}).get("places", []) if i in trip.by_id]
+    vplaces = [trip.by_id[i] for i in (vday or {}).get("places", []) if i in trip.by_id
+               and not is_dropped(trip.by_id[i])]
     if ideas or vplaces:
         st.subheader("Optionen für den Tag")
     for di in ideas:
@@ -115,13 +138,14 @@ def render_day(trip: Trip, date: str, vid: str | None, with_map: bool = False):
         for o in di.get("options") or []:
             chips = "".join(
                 f'<span class="chip">{esc(trip.by_id[pid]["name"])}</span>'
-                for pid in (o.get("place_ids") or []) if pid in trip.by_id)
+                for pid in (o.get("place_ids") or []) if pid in trip.by_id and not is_dropped(trip.by_id[pid]))
             opts.append(f'<div class="opt"><b class="l">{esc(o.get("label", ""))}</b> '
                         f'{md_inline(o.get("text"))}<div class="chips">{chips}</div></div>')
         html(f'<div class="card"><p class="eyebrow">{esc(trip.region_name(di.get("region", "")))}</p>'
              f'<h4>{esc(di.get("title", ""))}</h4>{"".join(opts)}</div>')
     ids_in_ideas = {pid for di in ideas for o in di.get("options") or [] for pid in o.get("place_ids") or []}
-    detail_ids = list(dict.fromkeys([p["id"] for p in vplaces] + [i for i in ids_in_ideas if i in trip.by_id]))
+    detail_ids = list(dict.fromkeys([p["id"] for p in vplaces] + [i for i in ids_in_ideas if i in trip.by_id
+                                                                   and not is_dropped(trip.by_id[i])]))
     if detail_ids:
         with st.expander(f"Alle Orte des Tages im Detail ({len(detail_ids)})"):
             for pid in detail_ids:
@@ -129,7 +153,7 @@ def render_day(trip: Trip, date: str, vid: str | None, with_map: bool = False):
 
     # Nacht
     if day.get("rv") or date == "2027-01-01" or date in (trip.plan.get("nights") or {}):
-        nights = trip.nights_for(date)
+        nights = trip.nights_for(date, vid)
         st.subheader(f"Nacht {fmt_date(date)}")
         for n in trip.night_notes(date):
             html(f'<p class="lede">{md_inline(n)}</p>')
@@ -153,7 +177,7 @@ def render_day(trip: Trip, date: str, vid: str | None, with_map: bool = False):
 
     if with_map:
         ids = trip.places_for_date(date)
-        pl = [trip.by_id[i] for i in ids]
+        pl = [trip.by_id[i] for i in ids if not is_dropped(trip.by_id[i])]
         if pl:
             st.subheader("Karte des Tages")
             m = build_map(trip, pl, theme(), route_variant=None, height=360)
@@ -169,9 +193,10 @@ def page_map(trip: Trip):
         groups = st.pills("Was", list(GROUPS), selection_mode="multi",
                           default=["Stellplätze", "Aktivitäten", "Aussicht"], key="m_groups")
     with c2:
-        dates = ["alle"] + [d["date"] for d in trip.days]
-        date = st.selectbox("Tag", dates, format_func=lambda d: "alle Tage" if d == "alle" else fmt_date(d),
-                            key="m_date")
+        today = trip_today(trip)
+        dates = ["ab-heute", "alle"] + [d["date"] for d in trip.upcoming_days(today)]
+        labels = {"ab-heute": "ab heute", "alle": "alle Tage, auch vergangene"}
+        date = st.selectbox("Tag", dates, format_func=lambda d: labels.get(d) or fmt_date(d), key="m_date")
     with st.expander("Weitere Filter"):
         regions = sorted({p.get("region") for p in trip.places if p.get("region")},
                          key=lambda r: (trip.regions.get(r, {}).get("part", 9), r))
@@ -182,13 +207,22 @@ def page_map(trip: Trip):
         vid = variant_picker(trip, "v_map")
         show_route = st.toggle("Route der Variante zeigen", value=True, key="m_route")
     pl = []
-    day_ids = trip.places_for_date(date) if date != "alle" else None
-    if day_ids is not None:
-        day_ids |= {p["id"] for p in trip.costcos(date)}
+    if date == "alle":
+        day_ids = None
+    elif date == "ab-heute":
+        up = [d["date"] for d in trip.upcoming_days(today)]
+        regs = trip.upcoming_regions(today)
+        day_ids = set().union(*(trip.places_for_date(d) for d in up)) if up else set()
+        day_ids |= {p["id"] for d in up for p in trip.costcos(d)}
+        day_ids |= {p["id"] for p in trip.places if p.get("region") in regs and not is_costco(p)}
+    else:
+        day_ids = trip.places_for_date(date) | {p["id"] for p in trip.costcos(date)}
     for p in trip.places:
         if not in_groups(p, groups):
             continue
         if day_ids is not None and p["id"] not in day_ids:
+            continue
+        if date != "alle" and is_dropped(p):
             continue
         if only_gas and is_costco(p) and not (p.get("costco") or {}).get("gas"):
             continue
@@ -227,13 +261,18 @@ def page_map(trip: Trip):
 
 # --------------------------------------------------------------------------- Tage
 def page_days(trip: Trip):
-    html('<p class="eyebrow">16.12.2026 bis 4.1.2027</p>')
+    today = trip_today(trip)
+    upcoming = trip.upcoming_days(today)
+    html(f'<p class="eyebrow">ab {fmt_date(today)} bis 4.1.2027</p>')
     st.title("Tage")
-    vid = variant_picker(trip, "v_days")
-    v = next((x for x in trip.variants.get("variants") or [] if x["id"] == vid), None)
-    if v:
-        html(f'<div class="card">{md_block(v.get("summary"))}</div>')
-    for d in trip.days:
+    if any(trip.variants_differ(d["date"]) for d in upcoming):
+        vid = variant_picker(trip, "v_days")
+        v = next((x for x in trip.variants.get("variants") or [] if x["id"] == vid), None)
+        if v:
+            html(f'<div class="card">{md_block(v.get("summary"))}</div>')
+    else:
+        vid = current_variant(trip)
+    for d in upcoming:
         date = d["date"]
         vday = trip.variant_day(vid, date) if vid else None
         title = (vday or {}).get("title") or d.get("title")
@@ -241,6 +280,10 @@ def page_days(trip: Trip):
         label = f"{fmt_date(date)}\u00a0•\u00a0{title}" + (f"\u00a0•\u00a0Nacht: {night}" if night else "")
         with st.expander(label, expanded=False):
             render_day(trip, date, vid, with_map=False)
+    past = trip.past_days(today)
+    if past:
+        with st.expander(f"Rückblick ({len(past)} Tage)"):
+            html(recap_html(trip, today))
 
 
 # --------------------------------------------------------------------------- Stellplätze
@@ -248,8 +291,9 @@ def page_camps(trip: Trip):
     html('<p class="eyebrow">Mehrere Optionen je Nacht, mit Verfügbarkeit</p>')
     st.title("Stellplätze")
     st.caption("(S) heißt: unsicher oder ändert sich oft. Kurz vorher auf der offiziellen Seite oder beim Ranger nachsehen.")
+    today = trip_today(trip)
     nights = [d["date"] for d in trip.days if d.get("rv")] + ["2027-01-01"]
-    nights = sorted(set(nights) - {"2027-01-02"})
+    nights = [n for n in sorted(set(nights) - {"2027-01-02"}) if n >= today] or [today]
     date = st.selectbox("Nacht", nights, format_func=lambda d: f"Nacht {fmt_date(d)}",
                         index=nights.index(trip_today(trip)) if trip_today(trip) in nights else 0, key="c_date")
     types = sorted({p.get("camp_type") for p in trip.places if p.get("kind") == "camp" and p.get("camp_type")})
@@ -258,7 +302,7 @@ def page_camps(trip: Trip):
     only_fit = st.toggle("Nur wo ein C25 passt oder knapp passt", value=True, key="c_fit")
     for n in trip.night_notes(date):
         html(f'<p class="lede">{md_inline(n)}</p>')
-    opts = trip.nights_for(date)
+    opts = trip.nights_for(date, current_variant(trip))
     shown = 0
     for o in opts:
         p = o["place"]
@@ -272,26 +316,43 @@ def page_camps(trip: Trip):
         html(place_card(trip, p, date=date))
     if not shown:
         st.info("Für diese Auswahl gibt es keine Stellplätze. Filter lockern.")
-    with st.expander("Alle Stellplätze der Reise als Liste"):
-        camps = [p for p in trip.places if p.get("kind") == "camp"]
+    with st.expander("Alle Stellplätze der restlichen Strecke als Liste"):
+        regs = trip.upcoming_regions(today)
+        camps = [p for p in trip.places if p.get("kind") == "camp" and p.get("region") in regs and not is_dropped(p)]
         for p in sorted(camps, key=lambda x: (trip.part_of(x) or 9, x.get("region", ""), x.get("name", ""))):
             html(place_card(trip, p, compact=True))
 
 
 # --------------------------------------------------------------------------- Ideen & Joker
+def joker_html(trip: Trip, j: dict, short: bool = False) -> str:
+    if short:
+        why = j.get("status_note") or "Die Tage sind vorbei."
+        return f'<div class="card p0"><h4>{esc(j.get("title", ""))}</h4><p class="stnote st-gestrichen">{md_inline(why)}</p></div>'
+    steps = "".join(f'<div class="opt"><b class="l">{fmt_date(s["date"]) if s.get("date") else ""}</b> '
+                    f'{md_inline(s.get("text"))}</div>' for s in j.get("steps") or [])
+    chips = "".join(f'<span class="chip">{esc(trip.by_id[p]["name"])}</span>'
+                    for p in j.get("place_ids") or [] if p in trip.by_id)
+    swap = f'<div class="swap"><b>Tausch:</b> {esc(j["swap"])}</div>' if j.get("swap") else ""
+    return (f'<div class="card p0"><h4>{esc(j.get("title", ""))}</h4>{swap}{md_block(j.get("text"))}'
+            f'{steps}<div class="chips">{chips}</div></div>')
+
+
 def page_ideas(trip: Trip):
     html('<p class="eyebrow">Tauschgeschäfte und das ganze Menü</p>')
     st.title("Ideen und Joker")
     st.subheader("Joker")
     st.caption("Ein Joker bringt keine Zeit, er tauscht Inhalte über mehrere Tage.")
-    for j in trip.jokers():
-        steps = "".join(f'<div class="opt"><b class="l">{fmt_date(s["date"]) if s.get("date") else ""}</b> '
-                        f'{md_inline(s.get("text"))}</div>' for s in j.get("steps") or [])
-        chips = "".join(f'<span class="chip">{esc(trip.by_id[p]["name"])}</span>'
-                        for p in j.get("place_ids") or [] if p in trip.by_id)
-        swap = f'<div class="swap"><b>Tausch:</b> {esc(j["swap"])}</div>' if j.get("swap") else ""
-        html(f'<div class="card p0"><h4>{esc(j.get("title", ""))}</h4>{swap}{md_block(j.get("text"))}'
-             f'{steps}<div class="chips">{chips}</div></div>')
+    today = trip_today(trip)
+    active = [j for j in trip.jokers() if trip.joker_state(j, today) == "aktiv"]
+    gone = [j for j in trip.jokers() if trip.joker_state(j, today) != "aktiv"]
+    if not active:
+        st.caption("Für die restliche Strecke gibt es gerade keinen Joker.")
+    for j in active:
+        html(joker_html(trip, j))
+    if gone:
+        with st.expander(f"Verworfen oder vorbei ({len(gone)})"):
+            for j in gone:
+                html(joker_html(trip, j, short=True))
 
     st.subheader("Alle Aktivitäten nach Region")
     tags = sorted({t for p in trip.places for t in (p.get("tags") or []) if t != "costco"})
@@ -301,14 +362,23 @@ def page_ideas(trip: Trip):
         if p.get("region") not in regions:
             regions.append(p.get("region"))
     regions.sort(key=lambda r: (trip.regions.get(r, {}).get("part", 0) or 9, r))
-    for r in regions:
-        acts = [p for p in trip.places if p.get("region") == r and p.get("kind") in ("activity", "tour", "viewpoint")
-                and (not sel or set(sel) & set(p.get("tags") or []))]
+    regs_up = trip.upcoming_regions(today) | {"extra", "general"}
+
+    def acts_of(r):
+        return [p for p in trip.places if p.get("region") == r and p.get("kind") in ("activity", "tour", "viewpoint")
+                and not is_dropped(p) and (not sel or set(sel) & set(p.get("tags") or []))]
+
+    for r in [x for x in regions if x in regs_up]:
+        acts = acts_of(r)
         if not acts:
             continue
         with st.expander(f"{trip.region_name(r)} ({len(acts)})"):
             for p in acts:
                 html(place_card(trip, p))
+    done_regs = [x for x in regions if x not in regs_up and acts_of(x)]
+    if done_regs:
+        st.caption("Schon besucht: " + ", ".join(trip.region_name(r) for r in done_regs) +
+                   ". Die Orte stehen weiter auf der Karte unter „alle Tage“.")
 
 
 # --------------------------------------------------------------------------- Buchen
@@ -316,9 +386,9 @@ def page_book(trip: Trip):
     html('<p class="eyebrow">Was jetzt zählt</p>')
     st.title("Buchen und erledigen")
     st.caption("(S) heißt: unsicher oder ändert sich oft. Kurz vorher auf der offiziellen Seite oder beim Ranger nachsehen.")
-    urgent = trip.variants.get("booking_priority") or []
+    urgent = trip.bookings(done=False)
     if urgent:
-        st.subheader("Jetzt buchen, nach Dringlichkeit")
+        st.subheader("Offen, nach Dringlichkeit")
         for i, u in enumerate(urgent, 1):
             p = trip.by_id.get(u.get("place_id")) if u.get("place_id") else None
             extra = f'<p class="sum"><b class="l">{i}. {esc(u.get("title", ""))}</b> {md_inline(u.get("text"))}</p>'
@@ -326,12 +396,25 @@ def page_book(trip: Trip):
                 html(place_card(trip, p, compact=True, extra=extra))
             else:
                 html(f'<div class="card">{extra}</div>')
-    st.subheader("Checkliste")
     order = {"sofort": 0, "vor-abflug": 1, "unterwegs": 2}
-    for c in sorted(trip.general.get("checklist") or [], key=lambda x: order.get(x.get("urgency"), 3)):
+    checks = sorted(trip.general.get("checklist") or [], key=lambda x: order.get(x.get("urgency"), 3))
+    open_checks = [c for c in checks if not c.get("done")]
+    if open_checks:
+        st.subheader("Checkliste unterwegs")
+    for c in open_checks:
         url = f'<div class="links"><a href="{esc(c["url"])}" target="_blank">Öffnen</a></div>' if c.get("url") else ""
         html(f'<div class="card"><p class="eyebrow">{esc(c.get("urgency", ""))}</p><h4>{esc(c.get("title", ""))}</h4>'
              f'{md_block(c.get("text"))}{url}</div>')
+    done = trip.bookings(done=True)
+    done_checks = [c for c in checks if c.get("done")]
+    if done or done_checks:
+        with st.expander(f"Erledigt oder gestrichen ({len(done) + len(done_checks)})"):
+            for u in done:
+                lab = "erledigt" if (u.get("status") or "") == "erledigt" else "gestrichen"
+                html(f'<div class="card"><p class="eyebrow">{lab}</p><h4>{esc(u.get("title", ""))}</h4>'
+                     f'{md_inline(u.get("short") or u.get("text"))}</div>')
+            for c in done_checks:
+                html(f'<div class="card"><p class="eyebrow">erledigt</p><h4>{esc(c.get("title", ""))}</h4></div>')
     st.caption("Abhaken geht in dieser App nicht, sie ist nur zum Ansehen.")
 
 
@@ -342,11 +425,15 @@ def page_info(trip: Trip):
     st.caption("(S) heißt: unsicher oder ändert sich oft. Kurz vorher auf der offiziellen Seite oder beim Ranger nachsehen.")
     st.subheader("Aktuelle Lage")
     for s in trip.general.get("status") or []:
-        html(warning_html(s))
+        if not s.get("resolved"):
+            html(warning_html(s))
     r = trip.general.get("rental") or {}
     if r:
         st.subheader("Wohnmobil")
-        txt = [f"Vermutung: {esc(str(r.get('vendor_guess', '')))} (Sicherheit {esc(str(r.get('confidence', '')))})."]
+        if r.get("vendor"):
+            txt = [f"<p>{md_inline(str(r['vendor']))}</p>"]
+        else:
+            txt = [f"Vermutung: {esc(str(r.get('vendor_guess', '')))} (Sicherheit {esc(str(r.get('confidence', '')))})."]
         veh = r.get("vehicle") or {}
         if isinstance(veh, dict):
             txt.append("<dl class='facts'>" + "".join(f"<dt>{esc(str(k))}</dt><dd>{md_inline(str(v))}</dd>"
@@ -362,12 +449,15 @@ def page_info(trip: Trip):
     for s in trip.general.get("info_sections") or []:
         with st.expander(s.get("title", "")):
             html(md_block(s.get("text")))
-    with st.expander("Alle Warnungen nach Region"):
-        for w in trip.plan.get("warnings") or []:
+    regs = trip.upcoming_regions(trip_today(trip)) | {"general", "extra"}
+    with st.expander("Alle Warnungen für die restliche Strecke"):
+        for w in [w for w in trip.plan.get("warnings") or [] if w.get("region") in regs]:
             html(f'<p class="eyebrow">{esc(trip.region_name(w.get("region", "")))}</p>' + warning_html(w))
     with st.expander("Quellen"):
         srcs = sorted({s for p in trip.places for s in (p.get("sources") or [])})
         html("<ul>" + "".join(f'<li class="src"><a href="{esc(s)}" target="_blank">{esc(s)}</a></li>'
                               for s in srcs) + "</ul>")
+    g = trip.frame.get("group") or {}
     st.caption("Ein (S) heißt: Status unklar oder ändert sich oft, vorher auf der offiziellen Seite oder beim "
-               "Ranger nachfragen. Preise gelten bis 27.12. für 5 Personen, danach für 4.")
+               f"Ranger nachfragen. Preise gelten bis 27.12. für {g.get('persons_until_2712', 5)} Personen, "
+               f"danach für {g.get('persons_from_2712', 3)}.")

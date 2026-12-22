@@ -4,7 +4,7 @@ from __future__ import annotations
 import html
 import re
 
-from .data import CAMP_TYPE_LABEL, FIT_LABEL, KIND_LABEL, Trip, fmt_date, is_costco
+from .data import CAMP_TYPE_LABEL, FIT_LABEL, KIND_LABEL, STATUS_LABEL, Trip, fmt_date, is_costco
 
 esc = html.escape
 
@@ -42,15 +42,21 @@ def md_block(text: str | None) -> str:
 
 
 def badges(p: dict, date: str | None = None, trip: Trip | None = None) -> str:
-    b = [f'<span class="b kind">{esc(KIND_LABEL.get(p.get("kind"), p.get("kind") or ""))}</span>']
+    b = []
+    st = p.get("status")
+    if st in STATUS_LABEL:
+        b.append(f'<span class="b st-{esc(st)}">{esc(STATUS_LABEL[st])}</span>')
+    b.append(f'<span class="b kind">{esc(KIND_LABEL.get(p.get("kind"), p.get("kind") or ""))}</span>')
     if p.get("kind") == "camp":
         if p.get("camp_type"):
             b.append(f'<span class="b">{esc(CAMP_TYPE_LABEL.get(p["camp_type"], p["camp_type"]))}</span>')
         fit = p.get("rv_fit") or "unklar"
         mx = f" (max {p['rv_max_ft']} ft)" if p.get("rv_max_ft") else ""
         b.append(f'<span class="b {esc(fit)}">C25 {esc(FIT_LABEL.get(fit, fit))}{esc(mx)}</span>')
-        if p.get("hookups") and str(p["hookups"]).lower() not in ("keine", "nein", "none"):
+        if has_power(p):
             b.append('<span class="b">Strom</span>')
+        if p.get("showers"):
+            b.append('<span class="b">Duschen</span>')
         if p.get("booking") == "fcfs":
             b.append('<span class="b">ohne Reservierung</span>')
     if is_costco(p):
@@ -72,6 +78,30 @@ def badges(p: dict, date: str | None = None, trip: Trip | None = None) -> str:
         if why:
             b.append(f'<span class="b closed">{esc(why)}</span>')
     return '<div class="badges">' + "".join(b) + "</div>"
+
+
+def has_power(p: dict) -> bool:
+    h = str(p.get("hookups") or "").lower()
+    return bool(h) and h not in ("keine", "nein", "none") and not h.startswith("keine")
+
+
+def camp_line(p: dict) -> str:
+    """Eine Zeile mit dem, was bei einer Nacht zählt: Preis, Strom, Duschen."""
+    if p.get("kind") != "camp":
+        return ""
+    yn = {True: "ja", False: "nein"}
+    parts = []
+    if p.get("price"):
+        parts.append(f"Preis {md_inline(str(p['price']))}")
+    parts.append("Strom " + ("ja" if has_power(p) else "nein" if p.get("hookups") else "unklar"))
+    parts.append("Duschen " + yn.get(p.get("showers"), "unklar"))
+    return f'<p class="meta campline">{" • ".join(parts)}</p>'
+
+
+def status_note(p: dict) -> str:
+    if not p.get("status_note"):
+        return ""
+    return f'<p class="stnote st-{esc(p.get("status") or "")}">{md_inline(p["status_note"])}</p>'
 
 
 def links(p: dict) -> str:
@@ -170,8 +200,11 @@ def place_card(trip: Trip, p: dict, date: str | None = None, compact: bool = Fal
     part = trip.part_of(p)
     head = f'<p class="eyebrow">{esc(trip.region_name(p.get("region", "")))}</p>'
     aid = f' id="p-{esc(p["id"])}"' if anchor else ""
-    body = [f'<div class="card p{part}"{aid}>', head, f'<h4>{esc(p.get("name", p["id"]))}</h4>',
+    drop = " dropped" if p.get("status") in ("gestrichen", "geschlossen") else ""
+    body = [f'<div class="card p{part}{drop}"{aid}>', head, f'<h4>{esc(p.get("name", p["id"]))}</h4>',
             badges(p, date, trip)]
+    body.append(status_note(p))
+    body.append(camp_line(p))
     if p.get("summary"):
         body.append(f'<p class="sum">{md_inline(p["summary"])}</p>')
     if extra:

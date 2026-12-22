@@ -4,6 +4,7 @@ from __future__ import annotations
 import datetime as dt
 from dataclasses import dataclass, field
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -44,6 +45,16 @@ def in_groups(p: dict, groups: list[str] | None) -> bool:
     if is_costco(p):
         return "Costco" in groups
     return any(p.get("kind") in GROUPS[g] for g in groups if g in GROUPS)
+
+
+# Status eines Ortes (Feld status in research/*.yaml oder overrides.yaml)
+STATUS_LABEL = {"gebucht": "gebucht", "vorbereitet": "gewählt, nicht gebucht", "gestrichen": "gestrichen",
+                "geschlossen": "geschlossen"}
+DROPPED = {"gestrichen", "geschlossen"}
+
+
+def is_dropped(p: dict) -> bool:
+    return (p.get("status") or "") in DROPPED
 
 
 def _load(name):
@@ -89,10 +100,14 @@ class Trip:
     def region_name(self, r: str) -> str:
         return self.regions.get(r, {}).get("name", r)
 
-    def nights_for(self, date: str) -> list[dict]:
-        """Stellplatz-Optionen einer Nacht, in Reihenfolge, ohne Duplikate, mit Notizen."""
+    def nights_for(self, date: str, vid: str | None = None) -> list[dict]:
+        """Stellplatz-Optionen einer Nacht, in Reihenfolge, ohne Duplikate.
+        Mit vid zuerst die Optionen dieser Variante. Gestrichene Plätze fallen weg, gebuchte stehen vorn."""
         out, seen = [], set()
-        for v in self.variants.get("variants", []):
+        vs = self.variants.get("variants", [])
+        if vid:
+            vs = sorted(vs, key=lambda v: v["id"] != vid)
+        for v in vs:
             for d in v.get("days", []):
                 if d.get("date") == date:
                     for oid in d.get("night_options") or []:
@@ -104,7 +119,9 @@ class Trip:
                 if oid not in seen and oid in self.by_id:
                     seen.add(oid)
                     out.append({"place": self.by_id[oid], "variant": None})
-        return out
+        out = [o for o in out if not is_dropped(o["place"])]
+        rank = {"gebucht": 0, "vorbereitet": 1}
+        return sorted(out, key=lambda o: rank.get(o["place"].get("status") or "", 2))
 
     def night_notes(self, date: str) -> list[str]:
         return [b["note"] for b in (self.plan.get("nights") or {}).get(date, []) if b.get("note")]
@@ -146,9 +163,7 @@ class Trip:
             for d in v.get("days", []):
                 if d.get("date") == date:
                     ids |= set(d.get("places") or [])
-        for p in self.places:
-            if date in [str(x) for x in (p.get("suggested_dates") or [])]:
-                ids.add(p["id"])
+        # suggested_dates aus der Recherche vom 7.12. zählen nicht mehr: der Plan hat sich geändert.
         return {i for i in ids if i in self.by_id}
 
     def jokers(self) -> list[dict]:
@@ -177,6 +192,66 @@ class Trip:
 
     def availability(self, pid: str) -> dict | None:
         return (self.avail.get("places") or {}).get(pid)
+
+    # --- Zeit: was ist vorbei, was kommt -------------------------------
+    def today(self, override: str | None = None) -> str:
+        """Heutiger Reisetag. Jeder Tag zählt in seiner eigenen Zeitzone. Override (YYYY-MM-DD) zum Testen."""
+        dates = [d["date"] for d in self.days]
+        if not dates:
+            return dt.date.today().isoformat()
+        if override:
+            try:
+                o = dt.date.fromisoformat(str(override)).isoformat()
+                return min(max(o, dates[0]), dates[-1])
+            except ValueError:
+                pass
+        cur = dates[0]
+        for d in self.days:
+            now = dt.datetime.now(ZoneInfo(d.get("tz") or "America/Los_Angeles")).date().isoformat()
+            if d["date"] <= now:
+                cur = d["date"]
+        return cur
+
+    def upcoming_days(self, today: str) -> list[dict]:
+        return [d for d in self.days if d["date"] >= today]
+
+    def past_days(self, today: str) -> list[dict]:
+        return [d for d in self.days if d["date"] < today]
+
+    def upcoming_regions(self, today: str) -> set[str]:
+        regs = {d.get("base") for d in self.upcoming_days(today)}
+        for d in self.upcoming_days(today):
+            regs |= {self.by_id[i].get("region") for i in self.places_for_date(d["date"])}
+        return {r for r in regs if r}
+
+    def variants_differ(self, date: str) -> bool:
+        """Unterscheiden sich die Routenvarianten an diesem Tag?"""
+        seen = []
+        for v in self.variants.get("variants") or []:
+            vd = self.variant_day(v["id"], date)
+            key = None if not vd else (vd.get("title"), tuple(vd.get("night_options") or []), vd.get("text"))
+            seen.append(key)
+        return len(set(seen)) > 1
+
+    def joker_state(self, j: dict, today: str) -> str:
+        """aktiv | vergangen | verworfen"""
+        if (j.get("status") or "") in ("verworfen", "gestrichen"):
+            return "verworfen"
+        if j.get("status") == "vergangen":
+            return "vergangen"
+        ds = [s.get("date") for s in j.get("steps") or [] if s.get("date")]
+        if ds and max(ds) < today:
+            return "vergangen"
+        return "aktiv"
+
+    def bookings(self, done: bool) -> list[dict]:
+        """Buchungsliste: offene (done=False) oder erledigte/gestrichene (done=True)."""
+        out = []
+        for u in self.variants.get("booking_priority") or []:
+            st = u.get("status") or "offen"
+            if (st != "offen") == done:
+                out.append(u)
+        return out
 
     def is_closed(self, p: dict, date: str) -> str | None:
         d = dt.date.fromisoformat(date)

@@ -50,6 +50,17 @@ h1, h2, h3 {{ letter-spacing: -.01em; }}
 .b.nein {{ color: var(--bad); border-color: var(--bad); }} .b.s {{ color: var(--warn); border-color: var(--warn); }}
 .b.kind {{ color: var(--ink); background: var(--soft); border-color: var(--soft); }}
 .b.closed {{ color: var(--bad); border-color: var(--bad); }}
+.b.st-gebucht {{ color: var(--paper); background: var(--ok); border-color: var(--ok); }}
+.b.st-vorbereitet {{ color: var(--paper); background: var(--warn); border-color: var(--warn); }}
+.b.st-gestrichen, .b.st-geschlossen {{ color: var(--paper); background: var(--bad); border-color: var(--bad); }}
+.card.dropped h4 {{ text-decoration: line-through; opacity: .7; }}
+.stnote {{ font-size: .9rem; font-weight: 600; margin: 2px 0 4px; }}
+.stnote.st-gebucht {{ color: var(--ok); }} .stnote.st-vorbereitet {{ color: var(--warn); }}
+.stnote.st-gestrichen, .stnote.st-geschlossen {{ color: var(--bad); }}
+.campline {{ margin: 2px 0 4px !important; }}
+.todo {{ border-left: 4px solid var(--warn); }}
+.todo li {{ margin: 2px 0; }}
+.recap p {{ margin: 0 0 4px; }}
 .b.costco {{ color: var(--paper); background: var(--ink); border-color: var(--ink); }}
 .legend i.costco {{ border-radius: 2px; background: var(--ink); }}
 .legend i.costco.gas {{ box-shadow: 0 0 0 2px var(--ok); }}

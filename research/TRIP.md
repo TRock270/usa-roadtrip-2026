@@ -1,6 +1,6 @@
 # Rahmen der Reise (Stand 7.12.2026)
 
-- Gruppe: 5 Erwachsene (alle 21+), ab 27.12. nachmittags 4 (eine Person fliegt ab LAX heim).
+- Gruppe: 5 Erwachsene (alle 21+), ab So 27.12. morgens 3 (06:00 Union Station, 07:00 LAX). Stand 22.12.2026.
 - 16.–18.12.: Hotel in Las Vegas (gebucht, am Strip anzunehmen), KEIN Auto. 16.12. Ankunft, 17.12. freier Tag.
 - Wohnmobil: Class C "C25" (Vermieter heißt laut Buchung "Best Camper" oder Kategorie "Best Camper", ca. 25 ft = 7,6 m, real oft 25–26 ft, Breite ca. 2,5 m mit Spiegeln). Übernahme Fr 18.12. früh in Las Vegas, Rückgabe Sa 2.1.2027 in San Francisco / Bay Area (Station noch unbekannt).
 - Fester Termin: So 27.12. nachmittags Abflug einer Person ab LAX (die Gruppe muss bis ca. 13–14 Uhr am LAX sein).

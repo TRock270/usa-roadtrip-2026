@@ -3,7 +3,7 @@
 Prüfungen:
   - jede Inventar-ID kommt in places/jokers/variants vor ("nichts weglassen")
   - Koordinaten liegen in der Bounding-Box der Region
-  - jede Wohnmobil-Nacht hat mindestens 2 Stellplatz-Optionen (Varianten + Recherche)
+  - jede Wohnmobil-Nacht hat mindestens 2 Stellplatz-Optionen (Varianten + Recherche), außer sie ist gebucht
   - Datumsregeln: vorgeschlagene Daten kollidieren nicht mit closed_weekdays/closed_dates
   - Referenzen in variants.yaml existieren
   - Stilregeln: keine Gedankenstriche als Satzzeichen, keine Werbewörter (Warnung)
@@ -128,7 +128,8 @@ def main() -> int:
                 if day.get("date") == date:
                     opts |= set(day.get("night_options") or [])
         camps = [o for o in opts if pid.get(o, {}).get("kind") == "camp"]
-        if len(camps) < 2:
+        booked = any(pid.get(o, {}).get("status") == "gebucht" for o in camps)
+        if len(camps) < 2 and not booked:
             errors.append(f"Nacht {date}: nur {len(camps)} Stellplatz-Optionen")
 
     # 4. Datumsregeln

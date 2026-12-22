@@ -1,5 +1,6 @@
 status:
 - topic: Shutdown-Frist 11.12.2026
+  resolved: true
   text: 'Die Finanzierung der Bundesbehörden läuft am Fr 11.12. aus. Stand 7./8.12. gibt es keine Einigung. House-Republikaner
     wollen eine schlanke Übergangslösung (eine Quelle nennt bis 19.3.), Senats-Republikaner ein größeres Paket,
     Demokraten verlangen Auflagen zur Iran-Finanzierung. Eine Analyse erwartet eine weitere Übergangslösung bis
@@ -14,6 +15,7 @@ status:
   inventory_ids:
   - x-shutdown
 - topic: Grand Canyon South Rim, Wasser nach Sturzflut vom 29.8.
+  resolved: true
   text: 'Am Fr 20.11. ging der Park von Stufe 4 auf Stufe 3 der Wasserbeschränkungen, alle sechs Hotels im Park
     (u. a. Yavapai Lodge mit 50 Zimmern im Soft-Opening) haben wieder geöffnet. Die Reparatur der Trans-Canyon-Leitung
     läuft weiter, eine neue Aufbereitungsanlage sollte laut NPS (Stand 5.11.) ab ca. 16.11. Wasser liefern, Verteilung
@@ -42,6 +44,7 @@ status:
   severity: hoch
   inventory_ids: []
 - topic: Zion-Mount-Carmel-Highway, Großfahrzeug-Regel
+  resolved: true
   text: 'Die Regel gilt seit 7.6.2026 für den gesamten Abschnitt Canyon Junction bis East Entrance, nicht nur für
     den Tunnel. Grenzen mit Spiegeln, Klimaanlage und Anbauten: Breite 7 ft 10 in (2,39 m), Höhe 11 ft 4 in (3,45
     m), Länge 35 ft 9 in (10,9 m), 50.000 lb. Der C25 ist ca. 2,5 m breit (laut Vermieter 8,3 ft ohne Spiegel) und
@@ -53,6 +56,7 @@ status:
   severity: hoch
   inventory_ids: []
 - topic: 'Valley of Fire: Westeinfahrt und Jahresschließung'
+  resolved: true
   text: Die Westeinfahrt (I-15 Exit 75) ist seit 3.8.2026 montags bis donnerstags für den Bau einer neuen Spur und
     eines Kassenhäuschens zu, Fr–So offen, Bauarbeiten laut Presse bis Ende 2026. Die Osteinfahrt (Overton, SR-169)
     ist immer offen. Dazu schließt der Park jedes Jahr vom 1. bis 14.12. komplett und öffnet am 15.12. wieder. Am
@@ -76,6 +80,7 @@ status:
   severity: mittel
   inventory_ids: []
 - topic: NPS-Zuschlag für Nicht-Residenten und Jahrespass
+  resolved: true
   text: Seit 1.1.2026 kostet der Eintritt in elf Parks für Nicht-Residenten ab 16 Jahren 100 USD pro Person zusätzlich,
     auf eurer Route Zion, Bryce und Grand Canyon. Der Jahrespass für Nicht-Residenten kostet 250 USD und deckt das
     Fahrzeug (die Gruppe) und den Zuschlag ab. Es gibt keine Hinweise auf eine Preisänderung für Privatreisende.
@@ -109,6 +114,7 @@ status:
   severity: hoch
   inventory_ids: []
 - topic: Getty Center schließt 15.3.2027
+  resolved: true
   text: Das Getty Center schließt laut Ankündigung ab 15.3.2027 für rund ein Jahr (Wiedereröffnung Frühjahr 2028).
     Im Dezember 2026 ist es noch offen, aber voll. Das Getty Villa in Malibu bleibt offen. Mit dem Wohnmobil kommt
     ihr an Getty Center und Getty Villa nicht auf die Parkplätze.
@@ -135,6 +141,8 @@ status:
   severity: niedrig
   inventory_ids: []
 rental:
+  vendor: Cruise America, C25 Standard, gebucht über bestCAMPER. Übernahme Fr 18.12. in Henderson, Rückgabe Sa 2.1.2027
+    bei Cruise America San Francisco, das ist die Station in Newark, CA (5623 John Muir Dr, Sa 9–16 Uhr).
   vendor_guess: Cruise America, Fahrzeugkategorie C25 Standard, gebucht über das deutsche Portal bestCAMPER (bestcamper.de)
   confidence: 'mittel-hoch (ca. 85 %). Das Portal bestCAMPER führt Cruise America mit den Kategorien C18, C21, C25
     Standard und C30 und nennt als Stationen genau Las Vegas (Henderson) und San Francisco (Newark). Das passt zu
@@ -209,6 +217,7 @@ rental:
   - https://caravanclub.co.uk/contentassets/76e465a6dd1642efbf450d5c086e19ae/c25-cruise-america-standard-260724.pdf
 checklist:
 - id: chk-shutdown
+  done: true
   title: Shutdown-Nachrichten 8.–11.12. verfolgen
   text: 'Am Fr 11.12. endet die Finanzierung. Am 11., 14. und 16.12. nachsehen, ob es eine Übergangsregelung gibt.
     Bei Shutdown: NPS-Seiten und Campingplatz-Status prüfen, Plan B mit Staats- und Privatplätzen.'
@@ -217,6 +226,7 @@ checklist:
   inventory_ids:
   - x-shutdown
 - id: chk-costco
+  done: true
   title: Costco-Mitgliedschaft sofort online abschließen (Aktion bis So 20.12.)
   text: 'Nur online auf costco.com, die Aktion endet am 20.12.2026. Am besten sofort, denn die Mitgliedsnummer kann
     laut Costco bis zu 2 Werktage dauern und die nächsten Costcos an der Route sind Henderson am 18.12. und St.
@@ -229,6 +239,7 @@ checklist:
   urgency: sofort
   inventory_ids: []
 - id: chk-esta
+  done: true
   title: ESTA prüfen oder beantragen
   text: Nur auf der offiziellen Seite. Die Entscheidung kommt meist innerhalb von Minuten, kann aber bis zu 72 h
     dauern. Für jeden der 5 Reisenden prüfen, ob die Genehmigung noch gilt und bis 4.1.2027 reicht. Reisepass muss
@@ -238,6 +249,7 @@ checklist:
   inventory_ids:
   - x-esta
 - id: chk-recgov
+  done: true
   title: recreation.gov-Konto anlegen
   text: Konto mit Zahlungsmittel und Handynummer vorbereiten. Campingplätze sind bis 6 Monate im Voraus buchbar,
     Dezember-Termine also jetzt. Wichtig ist Mather Campground am Grand Canyon (ID 232490), dazu Zion und Joshua
@@ -247,6 +259,7 @@ checklist:
   inventory_ids:
   - x-recgov-konto
 - id: chk-jahrespass
+  done: true
   title: Jahrespass Nicht-Residenten (250 USD) einplanen
   text: 'Ohne Pass kostet der Zuschlag 100 USD pro Person ab 16 Jahren und Park: bei 5 Personen 500 USD je Park,
     in Zion, Bryce und Grand Canyon zusammen 1.500 USD. Mit Pass 250 USD für die ganze Gruppe, also 50 USD pro Person
@@ -259,6 +272,7 @@ checklist:
   inventory_ids:
   - x-jahrespass
 - id: chk-rental
+  done: true
   title: Vermieter-Details schriftlich klären
   text: 'Bestätigung bestCAMPER/Cruise America prüfen: Station Henderson, Übergabe Fr 18.12. ab 8:30 Uhr, Rückgabe
     Sa 2.1. Newark bis 16:00 Uhr. Fragen: Zustand winterisiert?, Frostschutz erlaubt?, Schneeketten?, Generatorstunden
@@ -268,6 +282,7 @@ checklist:
   urgency: sofort
   inventory_ids: []
 - id: chk-stornoalarm
+  done: true
   title: Storno-Alarme einrichten
   text: Campflare (App und Website, nach Angabe der Anbieter kostenlos) und Campnab (Scan auf campnab.com, Preise
     seit 2024 geändert, (S)) melden freiwerdende Plätze bei recreation.gov. Alarme für Mather (232490), Watchman
@@ -278,6 +293,7 @@ checklist:
   inventory_ids:
   - x-stornoalarm
 - id: chk-gc-water
+  done: true
   title: 'Grand Canyon: Wasserstand bei der Parkverwaltung erfragen'
   text: 'Vor Abreise anrufen oder NPS-Seite prüfen: Duschen und Toiletten am Mather, Trailer Village, Entsorgung,
     Restaurants an Heiligabend. Wasserkanister mitnehmen.'
@@ -285,6 +301,7 @@ checklist:
   urgency: vor-abflug
   inventory_ids: []
 - id: chk-winterfest
+  done: true
   title: Wohnmobil winterfest übernehmen
   text: Siehe Abschnitt Winter und Wohnmobil. Bei der Übergabe Frostzustand, Propanstand, Batterie, Generator und
     Heizung zeigen lassen, Kanister und Frostschutz klären.
@@ -293,6 +310,7 @@ checklist:
   inventory_ids:
   - x-winterfest
 - id: chk-apps
+  done: true
   title: Straßenlage-Apps installieren
   text: NPS-App (Park laden für Offline), Caltrans QuickMap (Kalifornien), UDOT Traffic bzw. Zion Area Road Restrictions
     (Utah), az511.gov (Arizona), NWS weather.gov. Für Mojave die NPS-Seite „Road Conditions“.
@@ -301,6 +319,7 @@ checklist:
   inventory_ids:
   - x-strassenlage
 - id: chk-offline
+  done: true
   title: Offline-Karten und NPS-App laden
   text: 'Google Maps Offline-Gebiete für Utah/Arizona, Mojave, Big Sur, Death Valley laden. Alternativ Organic Maps
     oder Gaia. NPS-App: Zion, Grand Canyon, Joshua Tree, Mojave offline speichern. Navi nicht auf Schotterabkürzungen
@@ -310,12 +329,32 @@ checklist:
   inventory_ids:
   - x-offline-karten
 - id: chk-packen
+  done: true
   title: Packliste prüfen
   text: Microspikes, Stirnlampen, warme Schichten, Schlafsäcke, Fernglas, Trockenbeutel. Siehe Info-Abschnitt Packliste.
   url: ''
   urgency: vor-abflug
   inventory_ids:
   - x-mitbringen
+- id: chk-propan-weihnachten
+  title: Propan, Einkauf und Tanks vor Weihnachten
+  urgency: unterwegs
+  text: Das Camper Village verkauft kein Propan, und am 25.12. haben fast alle Läden zu. Am 23. oder 24.12. Propan
+    nachfüllen, für die Fahrt am 25.12. und das Frühstück einkaufen, Grau- und Schwarzwasser leeren, Tank voll.
+    Wo es Propan gibt, steht beim Grand Canyon unter Versorgung.
+- id: chk-paket-boston
+  title: Paket nach Boston (ca. 600 g, 15 × 15 × 10 cm)
+  urgency: unterwegs
+  text: Karton und Versand sind noch offen. USPS-Filialen haben am 24.12. kürzer offen und am 25.12. zu.
+- id: chk-costco-shopcard
+  title: Costco Shop Card über einen Freund
+  urgency: unterwegs
+  text: Gewollt, Kauf noch nicht bestätigt. Mit Shop Card darf man auch ohne eigene Mitgliedskarte bezahlen.
+- id: chk-virgin-kulanz
+  title: 'Virgin Hotels: Kulanz für den geschlossenen Pool'
+  urgency: unterwegs
+  text: Ihr hattet wegen des offenen Pools gebucht, er war saisonal zu. Ein Getränkegutschein oder eine Erstattung
+    ist nicht bestätigt. Per Mail nachfassen.
 - id: chk-wetter
   title: Wetter und Straßensperrungen täglich prüfen
   text: Ab 14.12. NWS-Vorhersage für Zion, Page, Grand Canyon, Joshua Tree, Big Sur. Vor jeder Etappe QuickMap/UDOT/az511

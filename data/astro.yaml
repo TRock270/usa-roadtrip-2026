@@ -46,84 +46,84 @@ astro:
   moon_text: zunehmend, hell
 - date: '2026-12-21'
   sunrise: 07:35
-  sunset: '17:12'
-  dawn: 07:05
-  dusk: '17:42'
+  sunset: '17:17'
+  dawn: 07:06
+  dusk: '17:47'
   moon_phase: 11.2
-  moonrise: '14:48'
+  moonrise: '14:54'
   moonset: 05:00
   moon_text: zunehmend, hell
 - date: '2026-12-22'
-  sunrise: 07:35
-  sunset: '17:13'
+  sunrise: 07:36
+  sunset: '17:18'
   dawn: 07:06
-  dusk: '17:42'
+  dusk: '17:47'
   moon_phase: 12.2
-  moonrise: '15:43'
-  moonset: 06:16
+  moonrise: '15:50'
+  moonset: 06:15
   moon_text: zunehmend, hell
 - date: '2026-12-23'
   sunrise: 07:36
   sunset: '17:18'
   dawn: 07:07
-  dusk: '17:47'
+  dusk: '17:48'
   moon_phase: 13.3
   moonrise: '16:57'
   moonset: 07:26
   moon_text: Vollmond
 - date: '2026-12-24'
-  sunrise: 07:37
+  sunrise: 07:36
   sunset: '17:19'
   dawn: 07:07
   dusk: '17:48'
   moon_phase: 14.3
   moonrise: null
-  moonset: 08:29
+  moonset: 08:28
   moon_text: Vollmond
 - date: '2026-12-25'
-  sunrise: 06:47
-  sunset: '16:35'
-  dawn: 06:19
-  dusk: '17:04'
+  sunrise: 06:49
+  sunset: '16:41'
+  dawn: 06:20
+  dusk: '17:09'
   moon_phase: 15.5
-  moonrise: '18:47'
-  moonset: 08:30
+  moonrise: '18:53'
+  moonset: 08:32
   moon_text: abnehmend, hell
 - date: '2026-12-26'
-  sunrise: 06:48
-  sunset: '16:41'
-  dawn: 06:19
-  dusk: '17:09'
+  sunrise: 06:54
+  sunset: '16:48'
+  dawn: 06:26
+  dusk: '17:16'
   moon_phase: 16.6
-  moonrise: '20:06'
-  moonset: 09:13
+  moonrise: '20:13'
+  moonset: 09:19
   moon_text: abnehmend, hell
 - date: '2026-12-27'
   sunrise: 06:57
-  sunset: '16:51'
+  sunset: '16:50'
   dawn: 06:29
-  dusk: '17:20'
+  dusk: '17:19'
   moon_phase: 17.6
   moonrise: '21:26'
-  moonset: 09:58
+  moonset: 09:57
   moon_text: abnehmend, hell
 - date: '2026-12-28'
-  sunrise: 07:00
-  sunset: '16:54'
-  dawn: 06:32
-  dusk: '17:22'
+  sunrise: 07:04
+  sunset: '16:56'
+  dawn: 06:36
+  dusk: '17:24'
   moon_phase: 18.7
-  moonrise: '22:35'
-  moonset: '10:31'
+  moonrise: '22:38'
+  moonset: '10:34'
   moon_text: abnehmend, hell
 - date: '2026-12-29'
-  sunrise: 07:04
-  sunset: '16:57'
-  dawn: 06:36
-  dusk: '17:25'
+  sunrise: 07:11
+  sunset: '16:59'
+  dawn: 06:42
+  dusk: '17:27'
   moon_phase: 19.7
-  moonrise: '23:41'
-  moonset: '11:02'
+  moonrise: '23:46'
+  moonset: '11:06'
   moon_text: abnehmend, hell
 - date: '2026-12-30'
   sunrise: 07:12

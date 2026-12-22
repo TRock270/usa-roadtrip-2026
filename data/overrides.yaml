@@ -1,14 +1,31 @@
 # Feldkorrekturen nach Prüfung (werden beim Zusammenführen über die Recherche gelegt)
+# status: gebucht | vorbereitet | gestrichen | geschlossen, status_note: kurzer Grund (Stand 22.12.2026)
 zion-watchman-cg:
   rv_fit: ok
   rv_max_ft: 44
-  uncertain_note: "Laut recreation.gov haben die Stromplätze in Loop A/B Stellflächen bis 44 ft. Am 7.12. waren für 18.–20.12. über 100 Plätze frei."
+  status: gebucht
+  status_note: "Selbst gebucht, Nächte ab 18.12."
 moj-seligman:
   suggested_dates: []
-gc-mather-cg:
-  uncertain: true
-  uncertain_note: "Stand 7.12. abends: Im Winter ist nur der Pine Loop offen. Alle Wohnmobil-Plätze (bis 25 ft) sind für 22.–25.12. belegt, frei sind nur Zeltplätze. Chance nur über Storno-Alarm oder den Verkauf am selben Tag ab 8 Uhr."
 cc-morro-strand-rv:
   lat: 35.3912
   lon: -120.8585
   coord_source: estimate
+kanab-peekaboo-tour:
+  status: gestrichen
+  status_note: "Endgültig gestrichen (20.12.)."
+kanab-wirepass:
+  status: gestrichen
+  status_note: "Nicht mehr auf der Strecke. Spooky Gulch, die enge Schlucht mit dem Breiten-Schild, liegt an einer Schotterpiste: mit dem Miet-RV nicht machbar."
+page-lower-antelope:
+  status: gestrichen
+  status_note: "Keine Page-Nacht und keine Antelope-Tour (Entscheidung 20.12.)."
+page-canyon-x:
+  status: gestrichen
+  status_note: "Keine Page-Nacht und keine Canyon-X-Tour (Entscheidung 20.12.)."
+zion-angels-landing:
+  status: gestrichen
+  status_note: "Gestrichen."
+zion-al-lotterie:
+  status: gestrichen
+  status_note: "Angels Landing gestrichen, keine Lotterie nötig."

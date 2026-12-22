@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import base64
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -14,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from ui.cards import esc, md_block, md_inline, place_card, sun_line, warning_html  # noqa: E402
-from ui.data import KIND_LABEL, fmt_date, is_costco, load_trip  # noqa: E402
+from ui.data import KIND_LABEL, fmt_date, is_costco, is_dropped, load_trip  # noqa: E402
 from ui.style import DARK, LIGHT, css  # noqa: E402
 
 BASE = json.loads((ROOT / "tools" / "basemap.json").read_text())
@@ -145,12 +146,29 @@ details[open]>summary{{border-bottom:1px solid var(--line);margin-bottom:8px}}
 def main():
     trip = load_trip()
     vs = trip.variants.get("variants") or []
+    # Schlank: nur ab heute (Bauzeitpunkt). Zum Testen ROADTRIP_HEUTE=YYYY-MM-DD setzen.
+    today = trip.today(os.environ.get("ROADTRIP_HEUTE"))
+    upcoming = trip.upcoming_days(today)
+    regs = trip.upcoming_regions(today) | {"extra", "general"}
+    shown = [p for p in trip.places if p.get("region") in regs and not is_dropped(p) and not is_costco(p)]
+    shown_ids = {p["id"] for p in shown}
+    up_dates = {d["date"] for d in upcoming}
+    cos_all = [p for p in trip.costcos()
+               if {str(x) for x in ((p.get("costco") or {}).get("route_dates") or [])} & up_dates]
+    linkable = shown_ids | {p["id"] for p in cos_all}
+
+    def chip(i):
+        if i not in trip.by_id or is_dropped(trip.by_id[i]):
+            return ""
+        name = esc(trip.by_id[i]["name"])
+        return f"<a class='chip' href='#p-{esc(i)}'>{name}</a> " if i in linkable else f"<span class='chip'>{name}</span> "
+
     css_app = css("light").replace("<style>", "").replace("</style>", "")
     # css() enthält :root mit hellen Farben; dunkle Farben kommen aus page_css (später definiert, gewinnt)
     out = ["<!DOCTYPE html><html lang='de'><head><meta charset='utf-8'>",
            "<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>",
            "<title>Roadtrip Winter 2026/27 (offline)</title><style>", css_app, page_css(), "</style></head><body><main>",
-           f"<p class='eyebrow'>USA-Roadtrip Winter 2026/27 • offline • Stand {esc(trip.frame.get('stand', ''))}</p>",
+           f"<p class='eyebrow'>USA-Roadtrip Winter 2026/27 • offline • Stand {esc(trip.frame.get('stand', ''))} • ab {fmt_date(today)}</p>",
            "<h1>Las Vegas bis San Francisco</h1>",
            "<p class='lede'>Alle Optionen, Stellplätze und Ideen ohne Netz. Die Karte ist eine Übersicht: Tipp auf einen "
            "Pin springt zur Beschreibung. Links zu Websites und Google Maps brauchen Netz. Verfügbarkeiten sind ein "
@@ -159,7 +177,7 @@ def main():
            "<a href='#joker'>Joker</a><a href='#orte'>Alle Orte</a><a href='#costco'>Costco</a><a href='#buchen'>Buchen</a><a href='#infos'>Infos</a></nav>"]
 
     out.append("<h2 id='karte'>Karte</h2>")
-    out.append(svg_map(trip, trip.places))
+    out.append(svg_map(trip, shown + cos_all))
     out.append("<div class='legend'><span><i style='background:var(--c1)'></i>Vegas und Canyons</span>"
                "<span><i style='background:var(--c2)'></i>Grand Canyon und Wüste</span>"
                "<span><i style='background:var(--c3)'></i>Los Angeles</span>"
@@ -170,33 +188,32 @@ def main():
     out.append("<p class='hint'>Die Übersicht ist klein. Darunter vier Ausschnitte mit größeren Pins. Die Küstenlinie ist grob gezeichnet, Pins direkt an der Küste können im Meer liegen.</p>")
     for lab, box in INSETS:
         out.append(f"<p class='maplab'>{esc(lab)}</p>")
-        out.append(svg_map(trip, trip.places, box, lab))
+        out.append(svg_map(trip, shown + cos_all, box, lab))
 
     out.append("<h2 id='tage'>Tage</h2>")
     for v in vs:
         out.append(f"<details><summary>Variante {esc(v['name'])}</summary>{md_block(v.get('summary'))}</details>")
-    for d in trip.days:
+    for d in upcoming:
         date = d["date"]
         out.append(f"<details id='d-{date}'><summary>{fmt_date(date)} • {esc(d.get('title', ''))}</summary>")
         out.append(f"<p>{sun_line(trip, date)}</p>")
         for f in trip.frame.get("fixed") or []:
             if f["date"] == date:
                 out.append(f"<div class='fixed'>Fest: {esc(f['text'])}</div>")
-        for v in vs:
+        for v in (vs if trip.variants_differ(date) else vs[:1]):
             vd = trip.variant_day(v["id"], date)
             if vd:
                 dtx = trip.drive_text(v["id"], date)
                 drive = f" • {esc(dtx)}" if dtx else ""
                 night = f" • Nacht: {esc(vd['night'])}" if vd.get("night") else ""
-                out.append(f"<div class='card'><p class='eyebrow'>{esc(v['name'])}{drive}{night}</p>"
+                vname = esc(v['name']) if trip.variants_differ(date) else "Plan"
+                out.append(f"<div class='card'><p class='eyebrow'>{vname}{drive}{night}</p>"
                            f"<h4>{esc(vd.get('title', ''))}</h4>{md_block(vd.get('text'))}"
-                           + "".join(f"<a class='chip' href='#p-{esc(i)}'>{esc(trip.by_id[i]['name'])}</a> "
-                                     for i in vd.get("places") or [] if i in trip.by_id) + "</div>")
+                           + "".join(chip(i) for i in vd.get("places") or []) + "</div>")
         for di in trip.ideas_for(date):
             opts = "".join(
                 f"<div class='opt'><b class='l'>{esc(o.get('label', ''))}</b> {md_inline(o.get('text'))} "
-                + "".join(f"<a class='chip' href='#p-{esc(i)}'>{esc(trip.by_id[i]['name'])}</a> "
-                          for i in o.get("place_ids") or [] if i in trip.by_id) + "</div>"
+                + "".join(chip(i) for i in o.get("place_ids") or []) + "</div>"
                 for o in di.get("options") or [])
             out.append(f"<div class='card'><h4>{esc(di.get('title', ''))}</h4>{opts}</div>")
         nights = trip.nights_for(date)
@@ -204,15 +221,19 @@ def main():
             out.append("<h3>Nacht</h3>")
             for n in trip.night_notes(date):
                 out.append(f"<p class='lede'>{md_inline(n)}</p>")
-            out.append("<div class='chips'>" + "".join(
-                f"<a class='chip' href='#p-{esc(o['place']['id'])}'>{esc(o['place']['name'])}</a>" for o in nights)
-                + "</div>")
+            out.append("<div class='chips'>" + "".join(chip(o["place"]["id"]) for o in nights) + "</div>")
+        out.append("</details>")
+    past = trip.past_days(today)
+    if past:
+        out.append(f"<details><summary>Rückblick ({len(past)} Tage)</summary>")
+        for d in past:
+            out.append(f"<p class='eyebrow'>{fmt_date(d['date'])} • {esc(d.get('title', ''))}</p>{md_block(d.get('recap'))}")
         out.append("</details>")
 
     out.append("<h2 id='naechte'>Stellplätze je Nacht</h2>")
     nights_dates = sorted({d for d in (trip.plan.get("nights") or {})} |
                           {d["date"] for v in vs for d in v.get("days", []) if d.get("night_options")})
-    for date in nights_dates:
+    for date in [n for n in nights_dates if n >= today]:
         opts = trip.nights_for(date)
         if not opts:
             continue
@@ -222,7 +243,11 @@ def main():
         out.append("</details>")
 
     out.append("<h2 id='joker'>Joker</h2>")
-    for j in trip.jokers():
+    gone = [j for j in trip.jokers() if trip.joker_state(j, today) != "aktiv"]
+    if gone:
+        out.append("<p class='hint'>Verworfen oder vorbei: " + ", ".join(
+            esc(j.get("title", "")) + (f" ({esc(j['status_note'])})" if j.get("status_note") else "") for j in gone) + "</p>")
+    for j in [j for j in trip.jokers() if trip.joker_state(j, today) == "aktiv"]:
         steps = "".join(f"<div class='opt'><b class='l'>{fmt_date(s['date']) if s.get('date') else ''}</b> "
                         f"{md_inline(s.get('text'))}</div>" for s in j.get("steps") or [])
         out.append(f"<details><summary>{esc(j.get('title', ''))}</summary>"
@@ -231,19 +256,17 @@ def main():
 
     out.append("<h2 id='orte'>Alle Orte</h2><p class='lede'>Nach Region. Zurück zur <a href='#karte'>Karte</a>.</p>")
     regions = []
-    for p in trip.places:
-        if is_costco(p):
-            continue
+    for p in shown:
         if p.get("region") not in regions:
             regions.append(p.get("region"))
     regions.sort(key=lambda r: (trip.regions.get(r, {}).get("part", 0) or 9, r))
     for r in regions:
         out.append(f"<h3 id='r-{esc(r)}'>{esc(trip.region_name(r))}</h3>")
-        for p in [x for x in trip.places if x.get("region") == r and not is_costco(x)]:
+        for p in [x for x in shown if x.get("region") == r]:
             out.append(place_card(trip, p, anchor=True))
             out.append("<p class='top'><a href='#karte'>zur Karte</a> • <a href='#tage'>zu den Tagen</a></p>")
 
-    cos = trip.costcos()
+    cos = cos_all
     if cos:
         out.append("<h2 id='costco'>Costco an der Strecke</h2>")
         hint = (trip.general.get("costco_hint") or "").strip()
@@ -261,20 +284,24 @@ def main():
             out.append("<p class='top'><a href='#karte'>zur Karte</a> • <a href='#costco'>zum Anfang Costco</a></p>")
 
     out.append("<h2 id='buchen'>Buchen und erledigen</h2>")
-    for i, u in enumerate(trip.variants.get("booking_priority") or [], 1):
-        link = f" <a href='#p-{esc(u['place_id'])}'>Details</a>" if u.get("place_id") in trip.by_id else ""
+    for i, u in enumerate(trip.bookings(done=False), 1):
+        link = f" <a href='#p-{esc(u['place_id'])}'>Details</a>" if u.get("place_id") in linkable else ""
         out.append(f"<div class='card'><h4>{i}. {esc(u.get('title', ''))}</h4>{md_block(u.get('text'))}{link}</div>")
-    for c in trip.general.get("checklist") or []:
+    for c in [c for c in trip.general.get("checklist") or [] if not c.get("done")]:
         out.append(f"<details><summary>{esc(c.get('title', ''))}</summary>{md_block(c.get('text'))}</details>")
+    done = trip.bookings(done=True)
+    if done:
+        out.append("<details><summary>Erledigt oder gestrichen</summary>" + "".join(
+            f"<p><b>{esc(u.get('title', ''))}</b> {md_inline(u.get('short') or '')}</p>" for u in done) + "</details>")
 
     out.append("<h2 id='infos'>Infos</h2>")
-    for s in trip.general.get("status") or []:
+    for s in [s for s in trip.general.get("status") or [] if not s.get("resolved")]:
         out.append(warning_html(s))
     for s in trip.general.get("info_sections") or []:
         out.append(f"<details><summary>{esc(s.get('title', ''))}</summary>{md_block(s.get('text'))}</details>")
     out.append("<details><summary>Warnungen nach Region</summary>" + "".join(
         f"<p class='eyebrow'>{esc(trip.region_name(w.get('region', '')))}</p>{warning_html(w)}"
-        for w in trip.plan.get("warnings") or []) + "</details>")
+        for w in trip.plan.get("warnings") or [] if w.get("region") in regs) + "</details>")
     out.append("</main></body></html>")
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
